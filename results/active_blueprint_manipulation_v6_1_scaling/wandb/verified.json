@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "group": "v6.1-targeted-capacity-scaling",
+  "project": "formal-strategy-world-models",
+  "native_runs": 7,
+  "training_timelines": 6,
+  "verified_media": 4,
+  "checksummed_checkpoint_and_media_items": 15,
+  "file": "wandb/offline.tar.gz",
+  "sha256": "b7a7030bd8bf056ba895863caf79dc3a2a8b153d3c09176d030294227af886e9",
+  "bytes": 33776537
+}

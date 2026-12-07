@@ -33,24 +33,37 @@ class Links(HTMLParser):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("out",type=Path,nargs="?",default=RESULT)
-    root=p.parse_args().out
-    required=REQUIRED
+    p.add_argument("--scaling",action="store_true")
+    a=p.parse_args()
+    root=a.out
+    scaling=("REPORT.md REPORT.html configs/protocol.json reproduce.md dataset_manifest.json checkpoint_manifest.json "
+             "per_seed.csv success_by_suite.csv training_metrics.csv paired_differences.csv physical_metrics.csv "
+             "physics_robustness.csv continuation_selection.csv inference_latency.csv compute_accounting.csv "
+             "slurm_accounting.tsv checkpoints plots media wandb").split()
+    required=scaling if a.scaling else REQUIRED
     missing=[k for k in required if not (root/k).exists()]
     if missing: raise FileNotFoundError(missing)
-    for d in (root,root/"main_data"):
+    source=Path(read(root/"configs/protocol.json")["dataset_source"]).parent if a.scaling else None
+    if a.scaling: assert (root/"dataset_manifest.json").read_bytes()==(source/"dataset_manifest.json").read_bytes()
+    for d in ((source,) if a.scaling else (root,root/"main_data")):
         manifest=read(d/"dataset_manifest.json")
         for record in manifest["splits"].values():assert checksum(d/record["file"])==record["sha256"]
         assert manifest["exact_scene_split_overlap"]==0
-    assert read(root/"expert-gate.json")["expert_gate_passed"]
-    inv=read(root/"checkpoint_manifest.json")["checkpoints"]
+    if not a.scaling: assert read(root/"expert-gate.json")["expert_gate_passed"]
+    manifest=read(root/"checkpoint_manifest.json")
+    inv=manifest if a.scaling else manifest["checkpoints"]
+    if a.scaling:
+        assert len([r for r in inv if r["controller"].startswith("scaled") and r["updates"]==10000])==6
+        assert {p.name for p in (root/"checkpoints").glob("*.pt")}=={Path(r["file"]).name for r in inv if r["controller"].startswith("scaled")}
     for r in inv:
         path=root/r["file"]
         assert checksum(path)==r["sha256"]
         _,_,_,digest=load(path)
         assert digest==r["weight_hash"]
     film=read(root/"media"/"manifest.json")
+    if a.scaling: assert len(film)==3
     for item in film.values():
-        video=root/item["mp4"]
+        video=root/(item["file"] if a.scaling else item["mp4"])
         with Image.open(video.with_suffix(".gif")) as m:assert m.n_frames==item["frames"]
         subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(),"-v","error","-i",str(video),"-f","null","-"],
                        capture_output=True,check=True)
@@ -60,6 +73,7 @@ def main():
         assert path.with_suffix(".pdf").read_bytes()[:4]==b"%PDF"
     wandb=read(root/"wandb"/"verified.json")
     assert checksum(root/wandb["file"])==wandb["sha256"]
+    if a.scaling: assert wandb["training_timelines"]==6 and wandb["native_runs"]==7 and wandb["verified_media"]==4
     parser=Links(root);parser.feed((root/"REPORT.html").read_text())
     verified={"required_artifacts":len(required),"strict_frozen_loads":len(inv),"real_comparison_videos":len(film),
               "plots_checked":len(draws),"working_report_links":len(parser.links),

@@ -1,0 +1,24 @@
+scope,id,name,seconds,gpu_minutes,start,end,resources,seed,updates,draws,simulator_steps
+H200 allocation,585301,v6-scaling,695,11.583333333333334,2026-12-07T11:23:36,2026-12-07T11:35:11,"billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1",,,,
+optimizer intervals,,scaled_A,101.09641968272626,,,,,1741,10000,3840000,
+CPU frozen evaluation,,scaled_A,10.384174333,,,,,1741,,,77376
+optimizer intervals,,scaled_A,101.9835320445709,,,,,2647,10000,3840000,
+CPU frozen evaluation,,scaled_A,6.919162,,,,,2647,,,77376
+optimizer intervals,,scaled_A,101.77027852181345,,,,,3571,10000,3840000,
+CPU frozen evaluation,,scaled_A,6.832088666,,,,,3571,,,77376
+optimizer intervals,,scaled_D,103.74979520961642,,,,,1741,10000,3840000,
+CPU frozen evaluation,,scaled_D,5.989522083000001,,,,,1741,,,77376
+optimizer intervals,,scaled_D,104.3658629078418,,,,,2647,10000,3840000,
+CPU frozen evaluation,,scaled_D,5.479684042,,,,,2647,,,77376
+optimizer intervals,,scaled_D,104.89582483004779,,,,,3571,10000,3840000,
+CPU frozen evaluation,,scaled_D,5.376553875,,,,,3571,,,77376
+optimizer intervals,,continued_A,12.644559482112527,,,,,1741,1250,480000,
+CPU frozen evaluation,,continued_A,7.03457475,,,,,1741,,,77376
+optimizer intervals,,continued_A,12.7148557160981,,,,,2647,1250,480000,
+CPU frozen evaluation,,continued_A,6.6939614999999995,,,,,2647,,,77376
+optimizer intervals,,continued_A,12.83278029691428,,,,,3571,1250,480000,
+CPU frozen evaluation,,continued_A,6.927603125,,,,,3571,,,77376
+optimizer intervals,,continued_D,13.03027377044782,,,,,1741,1250,480000,
+CPU frozen evaluation,,continued_D,5.4421085829999996,,,,,1741,,,77376
+optimizer intervals,,continued_D,13.166817755904049,,,,,3571,1250,480000,
+CPU frozen evaluation,,continued_D,5.616125875,,,,,3571,,,77376

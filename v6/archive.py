@@ -15,6 +15,7 @@ from .report import read,mean
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("out",type=Path,nargs="?",default=RESULT)
+    p.add_argument("--scaling",action="store_true")
     a=p.parse_args()
     root=a.out.resolve()
     dest=root/"wandb";dest.mkdir(exist_ok=True)
@@ -26,14 +27,16 @@ def main():
     sys.modules.setdefault("pyarrow",None)
     import wandb
     project="formal-strategy-world-models"
-    group="v6-active-blueprint-manipulation"
+    group="v6.1-targeted-capacity-scaling" if a.scaling else "v6-active-blueprint-manipulation"
     def new(label,config):
         return wandb.init(project=project,group=group,name=label,dir=str(runtime),mode="offline",config=config,
                           settings=wandb.Settings(disable_git=True,console="off",x_disable_stats=True))
     def bind(path):
         return wandb.Video(str(path),format="mp4") if path.suffix==".mp4" else wandb.Image(str(path))
-    sources=[root/"pilot",root]
-    sources.extend(p for p in (root/"efficiency"/"capacity",root/"efficiency"/"subset") if p.exists())
+    targeted=a.scaling
+    sources=[root] if targeted else [root/"pilot",root]
+    if not targeted:
+        sources.extend(p for p in (root/"efficiency"/"capacity",root/"efficiency"/"subset") if p.exists())
     all_runs=[(src,r) for src in sources for r in sorted((src/"runs").glob("*.json"))]
     inventory={}; timelines=[]; media_count=0
     partial=dest/"offline.tar.gz.part"
@@ -68,9 +71,12 @@ def main():
             run.summary["dataset_trajectories"]=cfg["available_trajectories"]
             run.summary["checkpoint"]=r["checkpoint"]
             run.summary["environment"]="V52 tabletop contact solver, 80 ms"
-            run.summary["compiler_gate"]=read(root/"compiler_audit.json")
+            if not a.scaling: run.summary["compiler_gate"]=read(root/"compiler_audit.json")
             metrics=(root/"evaluation"/f"pilot-{label}.json" if src==root/"pilot" else
                      src/"evaluation"/f"full-{label}.json")
+            extension_file=root/"continuation"/"runs"/file.name
+            extension=read(extension_file) if a.scaling and extension_file.exists() else None
+            continuation_metrics=root/"continuation"/"evaluation"/f"full-{label}.json"
             def physical_metrics(path,phase):
                 ev=read(path)
                 for k in sorted({(q["suite"],q.get("mode","normal")) for q in ev["rows"]}):
@@ -78,10 +84,13 @@ def main():
                     run.summary[phase+"physical/"+"/".join(k)]={"success":mean(subset,"success"),
                         "n":len(subset),"terminal_violation":mean(subset,"terminal_violation")}
                 run.summary[phase+"latency"]=ev["latency"]
-            if metrics.exists(): physical_metrics(metrics,"")
+            if metrics.exists(): physical_metrics(metrics,"matched/" if a.scaling else "")
+            if extension:
+                run.summary["continuation_checkpoint"]=extension["checkpoint"]
+                physical_metrics(continuation_metrics,"continuation/")
             v_dir=src/"training_progress"/label
             expected={}
-            timeline=r["history"]
+            timeline=extension["history"] if extension else r["history"]
             for item in timeline:
                 step=item["step"]
                 values={k:v for k,v in item.items() if type(v) in (int,float) and k!="step"}
@@ -97,6 +106,7 @@ def main():
             timelines.append({"model":label,"stage":cfg["stage"],"steps":steps,"training_media":len(expected)})
             media_count+=len(expected)
             artifacts=[r["checkpoint"],*r["training_progress"]]
+            if extension: artifacts.append(extension["checkpoint"])
             for item in artifacts:
                 path=src/item["file"]
                 digest=checksum(path)
@@ -104,7 +114,12 @@ def main():
                 key=f"results/{path.relative_to(root)}"
                 inventory[key]=digest
                 tar.add(path,arcname=key)
-        study=new("Frozen evaluations and actual manipulation videos",{"selection":read(root/"selection.json")})
+        study_cfg=read(root/"configs"/"protocol.json") if targeted else read(root/"selection.json")
+        study=new("Frozen evaluations and actual manipulation videos",{"protocol":study_cfg} if targeted
+                  else {"selection":study_cfg})
+        if targeted:
+            study.summary["dataset"]=read(root/"dataset_manifest.json")["splits"]["train"]["sha256"]
+            study.summary["allocation"]=read(root/"completion-scaling.json")
         expected={}
         for step,path in enumerate(sorted((root/"plots").glob("*.png"))+sorted((root/"media").glob("*.mp4"))):
             key=path.parent.name+"/"+path.stem
@@ -114,7 +129,11 @@ def main():
         media_count+=len(expected)
         for pattern in ("*.md","*.csv","*manifest.json","*selection.json","*audit.json","slurm_accounting.tsv"):
             for pth in root.glob(pattern):tar.add(pth,arcname=f"results/{pth.name}")
-        tar.add(root/"main_data"/"dataset_manifest.json",arcname="results/main_dataset_manifest.json")
+        if targeted:
+            for relative in ("configs", "REPORT.html", "media/manifest.json", "continuation/evaluation/completion-full.json"):
+                path=root/relative
+                if path.exists(): tar.add(path,arcname=f"results/{relative}")
+        else: tar.add(root/"main_data"/"dataset_manifest.json",arcname="results/main_dataset_manifest.json")
         file=dest/"inventory.json"
         file.write_text(json.dumps({"timelines":timelines,"checksums":inventory},indent=2)+"\n")
         tar.add(file,arcname="results/wandb_inventory.json")

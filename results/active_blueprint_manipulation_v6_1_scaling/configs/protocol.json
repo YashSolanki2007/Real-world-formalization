@@ -1,0 +1,35 @@
+{
+  "dataset_source": "results/active_blueprint_manipulation_v6/main_data/dataset_manifest.json",
+  "widths": {
+    "A": 192,
+    "D": 132
+  },
+  "parameters": {
+    "A": 1019954,
+    "D": 487394
+  },
+  "architecture": {
+    "A": "V6 information-matched numerical",
+    "D": "V6 compiled semantics and sensitivities"
+  },
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "matched_updates": 10000,
+  "batch": 384,
+  "validate_every": 1250,
+  "test_split": "test",
+  "episodes_per_group": 24,
+  "target": {
+    "familiar": 0.85,
+    "structural": 0.7
+  },
+  "continuation": {
+    "extra_updates": 1250,
+    "minimum_relative_validation_mse_drop_last_two": 0.03,
+    "minimum_relative_validation_mse_drop_last_one": 0.01,
+    "learning_rate": 0.0003125
+  }
+}

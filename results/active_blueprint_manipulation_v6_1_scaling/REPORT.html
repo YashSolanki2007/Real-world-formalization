@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V6.1 Targeted capacity scaling</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 68em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v6.1-targeted-neural-capacity-scaling">V6.1 · Targeted neural
+capacity scaling</h1>
+<p>The 487,394-parameter compiled controller reached
+<strong>16.4%</strong> on held-out expressions, compared with
+<strong>16.9%</strong> for its 261,170-parameter V6 counterpart and
+<strong>10.3%</strong> for the 1,019,954-parameter numerical controller.
+On the midpoint-to-weighted edit, the scaled compiled and numerical
+controllers achieved <strong>0.0%</strong> and <strong>0.0%</strong>,
+respectively.</p>
+<h2 id="matched-at-10000-optimizer-updates">Matched at 10,000 optimizer
+updates</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Parameters</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edits</th>
+<th style="text-align: right;">Numerical edits</th>
+<th style="text-align: right;">Feasible axis swap</th>
+<th style="text-align: right;">Dependency swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original numerical</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">95.3%</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">69.4%</td>
+<td style="text-align: right;">18.1%</td>
+<td style="text-align: right;">65.3%</td>
+</tr>
+<tr>
+<td>Original compiled blueprint</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">94.8%</td>
+<td style="text-align: right;">16.9%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">58.3%</td>
+</tr>
+<tr>
+<td>Scaled numerical</td>
+<td style="text-align: right;">1,019,954</td>
+<td style="text-align: right;">93.9%</td>
+<td style="text-align: right;">10.3%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">68.1%</td>
+<td style="text-align: right;">56.9%</td>
+<td style="text-align: right;">55.6%</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint</td>
+<td style="text-align: right;">487,394</td>
+<td style="text-align: right;">95.5%</td>
+<td style="text-align: right;">16.4%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">62.5%</td>
+<td style="text-align: right;">41.7%</td>
+<td style="text-align: right;">63.9%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">97.4%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">66.7%</td>
+</tr>
+</tbody>
+</table>
+<p>Three independent training seeds per neural controller. The same 744
+frozen V6 episodes serve each seed and the classical reference. Each
+episode must satisfy all mandatory clauses on at least seven of its last
+eight observations in every phase. Safety failures persist within a
+phase. Dependency and numerical edit scores use the same
+complete-episode criterion.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Paired comparison</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scaled numerical minus Original numerical</td>
+<td style="text-align: right;">-0.8 pp (95% CI -3.4 to +1.2)</td>
+<td style="text-align: right;">+9.7 pp (95% CI +0.0 to +19.2)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint minus Original compiled blueprint</td>
+<td style="text-align: right;">+0.4 pp (95% CI -1.5 to +2.4)</td>
+<td style="text-align: right;">-0.6 pp (95% CI -5.0 to +2.5)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint minus Scaled numerical</td>
+<td style="text-align: right;">+0.9 pp (95% CI -0.6 to +2.7)</td>
+<td style="text-align: right;">+6.1 pp (95% CI -1.7 to +16.1)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint minus Contact-aware classical</td>
+<td style="text-align: right;">-1.1 pp (95% CI -3.4 to +0.7)</td>
+<td style="text-align: right;">-71.1 pp (95% CI -79.4 to -62.5)</td>
+<td style="text-align: right;">-100.0 pp (95% CI -100.0 to -100.0)</td>
+</tr>
+</tbody>
+</table>
+<p>Intervals use the existing paired bootstrap over training seeds and
+matched physical-scene clusters. A zero-width interval for all-zero
+paired differences describes the observed benchmark. The classical
+controller has no training seed.</p>
+<h2 id="what-greater-width-changed">What greater width changed</h2>
+<ol type="1">
+<li><strong>Capacity and held-out expressions.</strong> Widening the
+numerical policy changed success by +9.7 pp (95% CI +0.0 to +19.2).
+Widening the compiled policy changed it by -0.6 pp (95% CI -5.0 to
++2.5).</li>
+<li><strong>Compiled model within its own family.</strong> Familiar
+success changed by +0.4 pp (95% CI -1.5 to +2.4). Midpoint success was
+0.0% at 261K and 0.0% at 487K. The complete held-out expression result
+was 16.4% against the original V6 70% competency gate.</li>
+<li><strong>487K compiled versus 1.02M numerical.</strong> The compiled
+result on held-out expressions differs by +6.1 pp (95% CI -1.7 to
++16.1). Frozen feasible-axis performance differs by -15.3 pp (95% CI
+-100.0 to +100.0).</li>
+<li><strong>Frozen structural editability.</strong> With the edited
+objective active, the final phase alone passed on 0.0% of scaled
+compiled and 0.0% of scaled numerical trials. Passing every phase gave
+the structural-edit scores in the main table. The classical controller
+passed 100.0% of these episodes.</li>
+<li><strong>Parameter efficiency.</strong> The compiled model used 47.8%
+as many parameters as the scaled numerical model. The scaled comparison
+fell short of the joint V6 competency criteria of 85% familiar and 70%
+held-out structural success, so the performance difference does not
+establish parameter efficiency.</li>
+</ol>
+<h2 id="physical-robustness">Physical robustness</h2>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Unfamiliar physics</th>
+<th style="text-align: right;">Impulse</th>
+<th style="text-align: right;">Observation noise</th>
+<th style="text-align: right;">Motor error</th>
+<th style="text-align: right;">Extrapolated target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original numerical</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">76.4%</td>
+<td style="text-align: right;">97.2%</td>
+<td style="text-align: right;">86.1%</td>
+<td style="text-align: right;">94.4%</td>
+</tr>
+<tr>
+<td>Original compiled blueprint</td>
+<td style="text-align: right;">93.1%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">84.7%</td>
+<td style="text-align: right;">98.6%</td>
+</tr>
+<tr>
+<td>Scaled numerical</td>
+<td style="text-align: right;">93.1%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">90.3%</td>
+<td style="text-align: right;">81.9%</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint</td>
+<td style="text-align: right;">90.3%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">88.9%</td>
+<td style="text-align: right;">90.3%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">91.7%</td>
+</tr>
+</tbody>
+</table>
+<p>The episode ledger and per-seed metrics include safety, terminal
+violation, contact, and command enforcement errors.</p>
+<h2 id="cpu-timing">CPU timing</h2>
+<p>The table averages per-seed batch-one medians with warmed caches and
+two PyTorch CPU threads. Neural time includes input marshalling.
+Observation-to-command latency includes the observation history, runtime
+execution, neural output, and deterministic enforcement. The 80 ms
+period is the simulated control interval.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Nominal neural (ms)</th>
+<th style="text-align: right;">Nominal observation to command (ms)</th>
+<th style="text-align: right;">Axis swap observation to command
+(ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original numerical</td>
+<td style="text-align: right;">0.405</td>
+<td style="text-align: right;">0.591</td>
+<td style="text-align: right;">0.538</td>
+</tr>
+<tr>
+<td>Original compiled blueprint</td>
+<td style="text-align: right;">0.435</td>
+<td style="text-align: right;">0.537</td>
+<td style="text-align: right;">0.566</td>
+</tr>
+<tr>
+<td>Scaled numerical</td>
+<td style="text-align: right;">0.451</td>
+<td style="text-align: right;">0.613</td>
+<td style="text-align: right;">0.582</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint</td>
+<td style="text-align: right;">0.609</td>
+<td style="text-align: right;">0.534</td>
+<td style="text-align: right;">0.521</td>
+</tr>
+</tbody>
+</table>
+<h2 id="optional-continuation-at-11250-updates">Optional continuation at
+11,250 updates</h2>
+<p>A fit could continue for 1,250 updates at the original cosine
+schedule’s final learning rate. Selection used the fixed validation
+draws. Action MSE had to improve by at least 3% over the last two
+validation intervals and 1% in the last interval. The matched results
+above always use the 10,000-update checkpoint.</p>
+<p>The table compares only the same selected seeds within each
+controller. Selection counts can differ by controller.</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th>Seeds</th>
+<th style="text-align: right;">Familiar matched → continued</th>
+<th style="text-align: right;">Held-out matched → continued</th>
+<th style="text-align: right;">Structural edit matched → continued</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scaled numerical</td>
+<td>1741, 2647, 3571</td>
+<td style="text-align: right;">93.9% → 95.8%</td>
+<td style="text-align: right;">10.3% → 8.1%</td>
+<td style="text-align: right;">0.0% → 0.0%</td>
+</tr>
+<tr>
+<td>Scaled compiled blueprint</td>
+<td>1741, 3571</td>
+<td style="text-align: right;">94.5% → 98.2%</td>
+<td style="text-align: right;">16.2% → 14.6%</td>
+<td style="text-align: right;">0.0% → 0.0%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="data-compute-and-artifacts">Data, compute, and artifacts</h2>
+<p>The original training replay contains 5,162 demonstrations, 536,848
+transitions and 448,169 distinct state/action pairs. Both archived
+replay files matched their V6 hashes. The six new fits ran serially on
+one H200 for <strong>11.6 GPU-minutes</strong> in Slurm job 585301,
+including any continuations.</p>
+<figure>
+<img src="plots/learning-curves.png"
+alt="Training and validation curves. Dashed segments show qualifying continuations." />
+<figcaption aria-hidden="true">Training and validation curves. Dashed
+segments show qualifying continuations.</figcaption>
+</figure>
+<ul>
+<li><a href="per_seed.csv">Per seed</a>, <a
+href="success_by_suite.csv">aggregate metrics</a>, <a
+href="paired_differences.csv">paired effects</a>, <a
+href="physical_metrics.csv">all physical episodes</a>, and <a
+href="physics_robustness.csv">physical robustness</a></li>
+<li><a href="training_metrics.csv">Training curves data</a>, <a
+href="continuation_selection.csv">continuation decisions</a>, <a
+href="inference_latency.csv">inference timing</a>, and <a
+href="compute_accounting.csv">compute accounting</a></li>
+<li><a href="dataset_manifest.json">Dataset manifest</a>, <a
+href="checkpoint_manifest.json">frozen checkpoint hashes</a>, and <a
+href="reproduce.md">reproduction commands</a></li>
+<li><a href="media/held-out-midpoint.mp4">held out midpoint</a>, <a
+href="media/frozen-structure-edit.mp4">frozen structure edit</a>, <a
+href="media/feasible-axis-swap.mp4">feasible axis swap</a></li>
+<li><a href="wandb/offline.tar.gz">Verified offline W&amp;B
+archive</a></li>
+</ul>
+</body>
+</html>

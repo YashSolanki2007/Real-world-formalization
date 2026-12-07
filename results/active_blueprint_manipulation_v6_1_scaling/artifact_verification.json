@@ -1,0 +1,9 @@
+{
+  "required_artifacts": 20,
+  "strict_frozen_loads": 17,
+  "real_comparison_videos": 3,
+  "plots_checked": 1,
+  "working_report_links": 17,
+  "verified_offline_native_runs": 7,
+  "verified_offline_media": 4
+}

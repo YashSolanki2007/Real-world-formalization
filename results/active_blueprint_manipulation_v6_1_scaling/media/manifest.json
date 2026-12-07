@@ -1,0 +1,29 @@
+{
+  "held-out-midpoint": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "fixture": "structural/midpoint/familiar/normal",
+    "episode_id": 7644116,
+    "file": "media/held-out-midpoint.mp4",
+    "seed_for_neural_controllers": 1741
+  },
+  "frozen-structure-edit": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "fixture": "structural_edit/midpoint/familiar/normal",
+    "episode_id": 7644116,
+    "file": "media/frozen-structure-edit.mp4",
+    "seed_for_neural_controllers": 1741
+  },
+  "feasible-axis-swap": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "fixture": "axis_swap/feasible/familiar/normal",
+    "episode_id": 7668376,
+    "file": "media/feasible-axis-swap.mp4",
+    "seed_for_neural_controllers": 1741
+  }
+}
