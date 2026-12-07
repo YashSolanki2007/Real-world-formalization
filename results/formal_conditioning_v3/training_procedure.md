@@ -1,0 +1,11 @@
+# Training and reproducibility
+
+The three study seeds are 1741, 2647 and 3571. The main optimizer is AdamW with learning rate up to 4.5e-4, weight decay 0.015, an initial warm-up and cosine decay to 24% of the peak. Global gradient norm is clipped to 1.0. BF16 autocast is used for neural forward passes, with FP32 stored weights. Each primary and sample-efficiency run uses batch size 256 and 2,000 updates. Single-seed pilots use 460 updates.
+
+The common stream contains 20,000 demonstrations. Deterministic layout generation is checked by exact hashes. Full trajectories retain current categorical observations, actual previous action/surface/outcome, the ground-truth primitive label, active interpreter condition, executed action, next observation scalars, task/operation completion, and episode seed. A privileged BFS teacher targets the same bound public subgoal for every model. Small randomized action perturbations create off-plan recovery examples, and V2 stochastic dynamics produce failed pickups and slips. Data generation runs on the compute node and data are held in RAM.
+
+Nested prefixes contain 500, 1,000, 2,500, 5,000, 10,000 and 20,000 demonstrations. A and D receive the same primary optimization draw budget at each subset. The separate primitive experiment replaces one in four full-task minibatches with isolated operation starts and preserves total optimizer draws. Dataset novelty comes from new layout streams, held-out program combinations, and shifted physics parameters or independent disturbance mixtures.
+
+Final checkpoints are saved for every trained configuration and intermediate weights for selected A and D configurations. Each file is strict-loaded after serialization and hash-verified before evaluation. Completed configurations resume from their recorded finals. An interrupted unfinished run can restart from its deterministic seed. Intermediate models are for evaluation, without optimizer state. The full job is bounded by Slurm wall time and runs on one H200.
+
+The reproduction sequence in REPORT.md runs training, evaluation and artifact export as dependent allocations. The persistent logs and temporary files are contained in the authorized project. The initial audit found approximately 9.9 GiB available; the planned checkpoint budget was below 850 MiB.

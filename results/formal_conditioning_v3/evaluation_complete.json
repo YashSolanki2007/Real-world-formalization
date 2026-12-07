@@ -1,0 +1,16 @@
+{
+  "seconds": 481.4023666959256,
+  "job": "574592",
+  "workload_count": 97,
+  "media": [
+    "A-success",
+    "A-failure",
+    "D-success",
+    "D-failure",
+    "stochastic-recovery",
+    "edit-original",
+    "edit-modified"
+  ],
+  "gpu": "NVIDIA H200",
+  "pilot": false
+}

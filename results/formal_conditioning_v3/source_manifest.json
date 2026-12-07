@@ -1,0 +1,18 @@
+{
+  "formal_world_model/v3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "formal_world_model/v3/data.py": "031a8171d7e91cc2441b5194912787b87e543ac5af2e96813aadc4c4bfea5aa0",
+  "formal_world_model/v3/evaluate.py": "720372ed642d1a258fee93313660317811c25a70fcfa9576fb0828386c70e717",
+  "formal_world_model/v3/extended.py": "5e73476c605aad65c545db211df4ab329b7d80653131944667194bc458ea81f5",
+  "formal_world_model/v3/language.py": "fd5add303b576d63506e0df7d1e80d10ab201f7d1969e21e483a56d79f7aa5f9",
+  "formal_world_model/v3/model.py": "31211b173f68741d35f0b5f5ae106b16ec22eadd61c8d7e4d8e1a21f8609b512",
+  "formal_world_model/v3/report.py": "ec7cb9b755deb97cde549ca91d0dd6fb0c35f6a1d0f40ab9dbc70b0000db02bb",
+  "formal_world_model/v3/runner.py": "f4d5a01f9f48e6fb52f11b5d42d29723f767df3615f3211daf980ee7dba0bef5",
+  "formal_world_model/v3/verify.py": "5a6315f29f4df318047374b7c4c3c5c063f5e8d742a580616149dd1ccb571bb8",
+  "formal_world_model/v3/viz.py": "4d5421f1c11030909e35453ba06faa191d21d596df2e16c89912f8bfcf712ec5",
+  "formal_world_model/v3/wandb.py": "94683bbf873c1dd2c82acabb67ea99125b1783398193bf86b8ac1f4ddb06e3b8",
+  "formal_world_model/v3/world.py": "a5e1b695425ac1fdd9e9947e05b38a2222a21cd3688ca11b6a9175faccdac4d2",
+  "v3_train.slurm": "b9b527a4de71986644c3a8cf2f543ec5ed37d334a2574945b8a74246b594f667",
+  "v3_eval.slurm": "cef802c5f7b605bd377233811c02301ddc983d01107cb61e2c81bffaf8680f5f",
+  "v3_extended.slurm": "3faa20ebe6fc9f780052dcc385642a7d48149a7069b132196a4c7732e21ffae1",
+  "v3_finalize.slurm": "42cbf7ab4bed81e5db48873bd8d9357b22b80c7835a6874d7489a6be1de85407"
+}

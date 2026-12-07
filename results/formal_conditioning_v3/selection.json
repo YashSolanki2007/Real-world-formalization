@@ -1,0 +1,35 @@
+{
+  "conditioning": "structured",
+  "validation_pilot": [
+    {
+      "name": "conditioning_pilot-D-500-structured-1741-20000",
+      "success": 0.7142857142857143,
+      "nll": 0.46078741550445557
+    },
+    {
+      "name": "conditioning_pilot-D-500-film-1741-20000",
+      "success": 0.42857142857142855,
+      "nll": 0.5233836770057678
+    },
+    {
+      "name": "conditioning_pilot-D-500-cross-1741-20000",
+      "success": 0.39285714285714285,
+      "nll": 0.520803689956665
+    },
+    {
+      "name": "conditioning_pilot-D-500-token-1741-20000",
+      "success": 0.32142857142857145,
+      "nll": 0.5717385411262512
+    }
+  ],
+  "criterion": "highest held-out validation rollout success; tie by validation NLL and then parameter count",
+  "predeclared_margin": 0.02,
+  "target_successes": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ]
+}

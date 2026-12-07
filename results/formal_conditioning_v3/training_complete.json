@@ -1,0 +1,16 @@
+{
+  "gpu": "NVIDIA H200",
+  "seconds": 1044.868068087846,
+  "job": "574538",
+  "steps": 2000,
+  "pilot_steps": 460,
+  "batch": 256,
+  "workload_count": 97,
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "mini": false,
+  "test_cases": 48
+}

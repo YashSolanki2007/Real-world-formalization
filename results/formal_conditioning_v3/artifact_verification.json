@@ -1,0 +1,104 @@
+{
+  "primary_and_pilot_runs": 97,
+  "checkpoint_files": 116,
+  "supplemental_runs": 7,
+  "checkpoint_hashes_verified": true,
+  "native_wandb_runs": 105,
+  "visuals": {
+    "execution_and_latency.png": {
+      "frames": 1,
+      "size": [
+        1560,
+        924
+      ]
+    },
+    "capacity_and_training.png": {
+      "frames": 1,
+      "size": [
+        1560,
+        924
+      ]
+    },
+    "conditions_and_generalization.png": {
+      "frames": 1,
+      "size": [
+        1560,
+        924
+      ]
+    },
+    "edit-modified.gif": {
+      "frames": 27,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "edit-original.gif": {
+      "frames": 19,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "stochastic-recovery.gif": {
+      "frames": 39,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "D-failure.gif": {
+      "frames": 72,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "D-success.gif": {
+      "frames": 27,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "A-success.gif": {
+      "frames": 31,
+      "size": [
+        424,
+        290
+      ]
+    },
+    "A-failure.gif": {
+      "frames": 72,
+      "size": [
+        424,
+        290
+      ]
+    }
+  },
+  "actual_traces": [
+    "A-failure",
+    "A-success",
+    "D-failure",
+    "D-success",
+    "edit-modified",
+    "edit-original",
+    "stochastic-recovery"
+  ],
+  "delivered_files": [
+    "REPORT.md",
+    "training_procedure.md",
+    "formal_language_spec.md",
+    "architecture.md",
+    "information_access_audit.md",
+    "dataset_manifest.json",
+    "metrics.csv",
+    "capacity_scaling.csv",
+    "sample_efficiency.csv",
+    "compositional_generalization.csv",
+    "frozen_program_edits.csv",
+    "conditioning_ablations.csv",
+    "inference_efficiency.csv",
+    "checkpoint_manifest.json"
+  ]
+}

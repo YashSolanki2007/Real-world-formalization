@@ -1,0 +1,2234 @@
+{
+  "runs": [
+    {
+      "name": "conditioning_pilot-D-500-structured-1741-20000",
+      "configuration": {
+        "phase": "conditioning_pilot",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 460,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-conditioning_pilot-D-500-structured-1741-20000.pt",
+        "bytes": 1921193,
+        "sha256": "68838fe7b52c0942f596ac6520944c3db753646b019a19879a9f0696a064a6cb",
+        "load_verified": true,
+        "step": 460
+      },
+      "intermediate": []
+    },
+    {
+      "name": "conditioning_pilot-D-500-token-1741-20000",
+      "configuration": {
+        "phase": "conditioning_pilot",
+        "model": "D",
+        "size": 500,
+        "method": "token",
+        "seed": 1741,
+        "steps": 460,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 484773,
+      "final": {
+        "file": "checkpoint-conditioning_pilot-D-500-token-1741-20000.pt",
+        "bytes": 1953562,
+        "sha256": "c90da63e497f27381beaacd57399e89edc9655c74bc5d417e5666829eac66e77",
+        "load_verified": true,
+        "step": 460
+      },
+      "intermediate": []
+    },
+    {
+      "name": "conditioning_pilot-D-500-film-1741-20000",
+      "configuration": {
+        "phase": "conditioning_pilot",
+        "model": "D",
+        "size": 500,
+        "method": "film",
+        "seed": 1741,
+        "steps": 460,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 490989,
+      "final": {
+        "file": "checkpoint-conditioning_pilot-D-500-film-1741-20000.pt",
+        "bytes": 1977989,
+        "sha256": "db0d8c02cb46612fba93e9573a49a70ab5ca03cc0e9c4ac05e0351b117381d29",
+        "load_verified": true,
+        "step": 460
+      },
+      "intermediate": []
+    },
+    {
+      "name": "conditioning_pilot-D-500-cross-1741-20000",
+      "configuration": {
+        "phase": "conditioning_pilot",
+        "model": "D",
+        "size": 500,
+        "method": "cross",
+        "seed": 1741,
+        "steps": 460,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 493869,
+      "final": {
+        "file": "checkpoint-conditioning_pilot-D-500-cross-1741-20000.pt",
+        "bytes": 1991596,
+        "sha256": "df323d3d8a785872211ada4894e0b463ec9f197a940e8690b2fa471c5176bbc0",
+        "load_verified": true,
+        "step": 460
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-100-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 100,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-A-100-structured-1741-20000.pt",
+        "bytes": 405286,
+        "sha256": "d0b4f843d41bcd609f2db30531c196e4ed991bae5306db844473af02e082dd3f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-100-structured-1741-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "f52153815caf2567ab8e935fc11886bb0fb40b6a9522822bb017fcfff9bf2c80",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-100-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 100,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 102645,
+      "final": {
+        "file": "checkpoint-primary-B-100-structured-1741-20000.pt",
+        "bytes": 424594,
+        "sha256": "29eebff9c534ea2dc41c0a468daadf20235c9c92641c22f66d8c8275bd43427a",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-100-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 100,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 103021,
+      "final": {
+        "file": "checkpoint-primary-C-100-structured-1741-20000.pt",
+        "bytes": 427134,
+        "sha256": "2faf7ed8f0972360dea897cba610b46a44f4cbc71d93d68442fd9a7ae97c65cf",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-100-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 100,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-D-100-structured-1741-20000.pt",
+        "bytes": 405286,
+        "sha256": "6f20ee1c3d5d2eb5673b8bf175464e355cc7959b4232e45a8e30a6bbbc68ccd9",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-100-structured-1741-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "c3ecd1f52fb20621decfe9c2c71e26be32bd208e66a6147d45e41f7955df67f3",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-500-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-A-500-structured-1741-20000.pt",
+        "bytes": 1920678,
+        "sha256": "849bb4638191316ba6be55f02204bc816e5e226fcde981bdd7b2dd48fd5a7c9b",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-500-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481461,
+      "final": {
+        "file": "checkpoint-primary-B-500-structured-1741-20000.pt",
+        "bytes": 1939986,
+        "sha256": "4fe1441cddd4bbf3a3f11b73f0ddba61b630473a7c6cc1df03761af765db4211",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-500-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481837,
+      "final": {
+        "file": "checkpoint-primary-C-500-structured-1741-20000.pt",
+        "bytes": 1942526,
+        "sha256": "d95dadd3543e4e0f9234eac99cc694274dc60b71ec1c11ea999ccfe516f95123",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-500-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-D-500-structured-1741-20000.pt",
+        "bytes": 1920678,
+        "sha256": "00bf3cd737a2bf5749c269e5c79c70b42f91eb4d1a0af2c49ebe560a71203a7c",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-1000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 1000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-A-1000-structured-1741-20000.pt",
+        "bytes": 3968463,
+        "sha256": "3042d90d75a14538d01532b1a8712923018565919d162130810064da85994bc0",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-1000-structured-1741-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "46ed51527a61fd6750cab84db15b4ced9cfb6f333ac6e9d63f3b78ba61c413e3",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-1000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 1000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993429,
+      "final": {
+        "file": "checkpoint-primary-B-1000-structured-1741-20000.pt",
+        "bytes": 3987774,
+        "sha256": "9f197bf067e4d6fed840ee9b0c00284aaaf5c4901f3169de5d9dc63272a2dd1a",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-1000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 1000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993805,
+      "final": {
+        "file": "checkpoint-primary-C-1000-structured-1741-20000.pt",
+        "bytes": 3990317,
+        "sha256": "60da023e1b63221e5c9c31b53a0d5c4eaab80f8f62a07b454192647d0114bf1b",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-1000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 1000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-D-1000-structured-1741-20000.pt",
+        "bytes": 3968463,
+        "sha256": "89072dfd1aed8f5a95de6e41579ef6385d93b04cc1c6a3fd5ac3f308f27c0394",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-1000-structured-1741-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "084cf3462d7d7d31bfee0da5a3b1a349c3473a7c0f0f37f2beea766bf1cffe1f",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-5000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-A-5000-structured-1741-20000.pt",
+        "bytes": 19872399,
+        "sha256": "444d50036f2728479e39e83f4b53665c2bf5a58c1b5066874ac14ac2e5385613",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-5000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969341,
+      "final": {
+        "file": "checkpoint-primary-B-5000-structured-1741-20000.pt",
+        "bytes": 19891774,
+        "sha256": "00ff61cf09b1a541db9c37270f7199b396b255377f3d080b096004e259e27669",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-5000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969717,
+      "final": {
+        "file": "checkpoint-primary-C-5000-structured-1741-20000.pt",
+        "bytes": 19894253,
+        "sha256": "dbbbc9cb77156dcfffaaeb0c09bf27c1b0ea2d5dabf8ce6825dbd29fe874d82b",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-5000-structured-1741-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-D-5000-structured-1741-20000.pt",
+        "bytes": 19872399,
+        "sha256": "bfa1b2d8292f4e0bde7f8d131508b2dd779590b6d7ba2db19499cbebaa2ffd8e",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "learned_hierarchy-H-500-structured-1741-20000",
+      "configuration": {
+        "phase": "learned_hierarchy",
+        "model": "H",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 511219,
+      "final": {
+        "file": "checkpoint-learned_hierarchy-H-500-structured-1741-20000.pt",
+        "bytes": 2061232,
+        "sha256": "5972d870b4d78741d5519deddac3a628fade55aa474cae88a3d72fc8eacadc37",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "numeric-N-500-structured-1741-20000",
+      "configuration": {
+        "phase": "numeric",
+        "model": "N",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-numeric-N-500-structured-1741-20000.pt",
+        "bytes": 1920678,
+        "sha256": "057860e94c4e51e765580f893ac3593fe4490e38ff066522e798680ce9a85cf5",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "extra_features-L-500-structured-1741-20000",
+      "configuration": {
+        "phase": "extra_features",
+        "model": "L",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-extra_features-L-500-structured-1741-20000.pt",
+        "bytes": 1920965,
+        "sha256": "260056ce7b107b6f5f54d9782757109d4254716261b64dc2a6d46b4fea3f3909",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "token_baseline-D-500-token-1741-20000",
+      "configuration": {
+        "phase": "token_baseline",
+        "model": "D",
+        "size": 500,
+        "method": "token",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 484773,
+      "final": {
+        "file": "checkpoint-token_baseline-D-500-token-1741-20000.pt",
+        "bytes": 1953386,
+        "sha256": "b530c81960bfc378bdd327c2a8c9555c9ec8dafc1236304336248e75f3cacdf2",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primitive-D-500-structured-1741-20000",
+      "configuration": {
+        "phase": "primitive",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primitive-D-500-structured-1741-20000.pt",
+        "bytes": 1920760,
+        "sha256": "5b6c7a5411449aaa61517d44910c4c5402e4dc3d49b02f200f6993cceddde5d1",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-1741-500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-1741-500.pt",
+        "bytes": 1920409,
+        "sha256": "8d23571a52edf9aec1901e03cd1071c5cdd0d775558256b5bd106889527d3c10",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-1741-500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-1741-500.pt",
+        "bytes": 1920409,
+        "sha256": "79a5b73b981b6f3bd3e609bfa73a7bee9a6320e4aeb5194eca62014d835fbfcc",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-1741-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-1741-1000.pt",
+        "bytes": 1920450,
+        "sha256": "083ba302ec46dc399a493e0aaa98e9a8e077834c60587ae85cc9b229ce54cc9c",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-1741-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-1741-1000.pt",
+        "bytes": 1920450,
+        "sha256": "60d48218479997ae52c6a17d3a73b642271a2ec1451668db6b755a32ca88c9c8",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-1741-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-1741-2500.pt",
+        "bytes": 1920450,
+        "sha256": "7b44af6f3941b31808bb63a5d151eefbc3b1893a8ffcd6bcdb2cc42113e70170",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-1741-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-1741-2500.pt",
+        "bytes": 1920450,
+        "sha256": "76299bd6a936d9ea67669329c43422976e6384471cde5704dfa4e58166913fb5",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-1741-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-1741-5000.pt",
+        "bytes": 1920450,
+        "sha256": "6269b000758cf7ea78eebfa545c79a1768f14dd87a17b041794f4509b3a95b7f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-1741-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-1741-5000.pt",
+        "bytes": 1920450,
+        "sha256": "95244840c0e07ddd107bde2604ad91cb2a53a204968744beb774e3915a0daaf8",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-1741-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-1741-10000.pt",
+        "bytes": 1920491,
+        "sha256": "64e08147a4a145b20bbba3ab4d082cf663b405d0df873d0773bf1052f4cea10e",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-1741-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-1741-10000.pt",
+        "bytes": 1920491,
+        "sha256": "f5fab5f352ad885a92d6134def437d27b1792e7e3b6be886c2819f3337cc7217",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-100-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 100,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-A-100-structured-2647-20000.pt",
+        "bytes": 405286,
+        "sha256": "aa24365fe3932f20f01e00264da82328ceeaac661b7a6a3372cf3ac5d1553690",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-100-structured-2647-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "94e2f13d0104bd993caf9f196d419688c0186e925be283d64ec447b384137cbf",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-100-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 100,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 102645,
+      "final": {
+        "file": "checkpoint-primary-B-100-structured-2647-20000.pt",
+        "bytes": 424594,
+        "sha256": "fedff24ebcef0edff57f7c8480b28802b1ffc2aabc7bd700fde16f7f6b66eb59",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-100-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 100,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 103021,
+      "final": {
+        "file": "checkpoint-primary-C-100-structured-2647-20000.pt",
+        "bytes": 427134,
+        "sha256": "bd7873c9008fb6c9fbc7ab3050a1509f9ef48212e50485c03092fb2c43e0cdfd",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-100-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 100,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-D-100-structured-2647-20000.pt",
+        "bytes": 405286,
+        "sha256": "de688dc0bc268febf70da57bd23e0f3929f4173596e7462a6d46d6507291a753",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-100-structured-2647-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "55dae45bbdd87b0facc643e267fd7904da49b83b63dd57c6da3e913a1f5bd900",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-500-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-A-500-structured-2647-20000.pt",
+        "bytes": 1920678,
+        "sha256": "7cf1157f2b6aac38ee3bff724d2d4b24a32f86d1f2616afc4174996fd9a6b86f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-500-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481461,
+      "final": {
+        "file": "checkpoint-primary-B-500-structured-2647-20000.pt",
+        "bytes": 1939986,
+        "sha256": "447e0352d1c433b175ddb01616c56933a3a58923a759fe4537a8b15c64327e26",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-500-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481837,
+      "final": {
+        "file": "checkpoint-primary-C-500-structured-2647-20000.pt",
+        "bytes": 1942526,
+        "sha256": "49a7c0e4f0f77b8f183fe18420991d8a159b2f92031369c67ac4106d6d9713ed",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-500-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-D-500-structured-2647-20000.pt",
+        "bytes": 1920678,
+        "sha256": "a5d7fc893b2060897543c737fda71c3c20bc4c67caa9a0a2a7809e2a0e22004d",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-1000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 1000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-A-1000-structured-2647-20000.pt",
+        "bytes": 3968463,
+        "sha256": "73c1777433480de5e0157bfa2f4af07c6386f9083c6a1600a4d4d52ca290ee45",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-1000-structured-2647-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "77ebaa1fe072eaa125f08553dc2ebf0cbdda3520d906f200bc93c433a8eca3ec",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-1000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 1000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993429,
+      "final": {
+        "file": "checkpoint-primary-B-1000-structured-2647-20000.pt",
+        "bytes": 3987774,
+        "sha256": "d9140508d5cb2d91b42a28a1dc05bb7b6fefd4d117668894ff6b64f70ee6e118",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-1000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 1000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993805,
+      "final": {
+        "file": "checkpoint-primary-C-1000-structured-2647-20000.pt",
+        "bytes": 3990317,
+        "sha256": "4eb973b3492f9eeca8055f6116546c95894491c5699c9b279661b54dfdb3bcc0",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-1000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 1000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-D-1000-structured-2647-20000.pt",
+        "bytes": 3968463,
+        "sha256": "2d733e9fd7de92ef3bbc8bd9df303f3923f4a2ab3c94104fb12ce7b3c9126ee5",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-1000-structured-2647-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "6e8cb9018e50529649abd79498bdbe662e4ef6c6fbbe93f175e5d8ca10a8cb3d",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-5000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 5000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-A-5000-structured-2647-20000.pt",
+        "bytes": 19872399,
+        "sha256": "59093d497d02fcbe585032d2115cb738a40bde4c326131cedad1865f53416f95",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-5000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 5000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969341,
+      "final": {
+        "file": "checkpoint-primary-B-5000-structured-2647-20000.pt",
+        "bytes": 19891774,
+        "sha256": "06d03cb09771e44c28fbac8da379358b757543940ae166cad187bfca7f09ac20",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-5000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 5000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969717,
+      "final": {
+        "file": "checkpoint-primary-C-5000-structured-2647-20000.pt",
+        "bytes": 19894253,
+        "sha256": "0cb0ca7bf9796730f0b1f4251de495137b0f3188daa99a3e5514e2225cc58ccb",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-5000-structured-2647-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 5000,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-D-5000-structured-2647-20000.pt",
+        "bytes": 19872399,
+        "sha256": "903662197d0163f63c7049d03391cf87afdc1af3d59895d21257449942294a2e",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "learned_hierarchy-H-500-structured-2647-20000",
+      "configuration": {
+        "phase": "learned_hierarchy",
+        "model": "H",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 511219,
+      "final": {
+        "file": "checkpoint-learned_hierarchy-H-500-structured-2647-20000.pt",
+        "bytes": 2061232,
+        "sha256": "aa6773b3b626abd997e4aee8c5e29bfe5bda345afb7041f3e16a174f6047624e",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "numeric-N-500-structured-2647-20000",
+      "configuration": {
+        "phase": "numeric",
+        "model": "N",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-numeric-N-500-structured-2647-20000.pt",
+        "bytes": 1920678,
+        "sha256": "b0be1704f8fc7da005bf73c20bba8ff10595abf2e490af1c85493f192be64631",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "extra_features-L-500-structured-2647-20000",
+      "configuration": {
+        "phase": "extra_features",
+        "model": "L",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-extra_features-L-500-structured-2647-20000.pt",
+        "bytes": 1920965,
+        "sha256": "b2fca1c4a66bc463b5fd11cd1521877b8f78534e897d0d438a080711754e88be",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "token_baseline-D-500-token-2647-20000",
+      "configuration": {
+        "phase": "token_baseline",
+        "model": "D",
+        "size": 500,
+        "method": "token",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 484773,
+      "final": {
+        "file": "checkpoint-token_baseline-D-500-token-2647-20000.pt",
+        "bytes": 1953386,
+        "sha256": "7ccb77cc5b6dc7a744b65614a75ab64db6f47ed8c0d4cb0f98ab0c48a764c218",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primitive-D-500-structured-2647-20000",
+      "configuration": {
+        "phase": "primitive",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primitive-D-500-structured-2647-20000.pt",
+        "bytes": 1920760,
+        "sha256": "7ddbedb5fdaac9cf171ec717d12ebf7fcbdb5fc1e7e9acb11627357b78ce228a",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-2647-500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-2647-500.pt",
+        "bytes": 1920409,
+        "sha256": "36fe4803fcff0e20ae725d9e5439d3675093d19c13a0cf69ad57fc83e9dbf874",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-2647-500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-2647-500.pt",
+        "bytes": 1920409,
+        "sha256": "32906df3e9d1036c02960966310e24b232ff09d3ab59cb9de80d1f2f0ff6ccf7",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-2647-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-2647-1000.pt",
+        "bytes": 1920450,
+        "sha256": "583ac0dee9887c80d57fd654013c7932a018a685e6b73bcf99163f0c61c04b03",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-2647-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-2647-1000.pt",
+        "bytes": 1920450,
+        "sha256": "8c777a95a6fef5daaa375d6268b9bb22b04ab617d4e8b265350c3b9ebd1c2098",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-2647-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-2647-2500.pt",
+        "bytes": 1920450,
+        "sha256": "3b896ae0ab37a36f03e1186a878859bd4f00a8b486b24dd8fda6e0b514919b1b",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-2647-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-2647-2500.pt",
+        "bytes": 1920450,
+        "sha256": "cc2a9e3c817c21d0ad08f5bab257069b9df4ffd4bd78b4d5c4b05d4d5ac1e731",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-2647-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-2647-5000.pt",
+        "bytes": 1920450,
+        "sha256": "d30caa13e2732ccc9981da171025a8b87d85a95c9d56a821fe0eb815389ff607",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-2647-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-2647-5000.pt",
+        "bytes": 1920450,
+        "sha256": "1469b016f143793e116f1ac21325b46303501a5add90beeeb6e2a2255e8495c8",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-2647-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-2647-10000.pt",
+        "bytes": 1920491,
+        "sha256": "301c54f25032d6dc37a0ab67c1a94775715d4cf803cc364c9c5113c5c8994599",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-2647-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 2647,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-2647-10000.pt",
+        "bytes": 1920491,
+        "sha256": "4fe14003243bbf5a5f6ca38af9a1ad2288c20ad43c09c409708a1f79adce13bd",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-100-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 100,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-A-100-structured-3571-20000.pt",
+        "bytes": 405286,
+        "sha256": "5e40688f6f81ddb6a93f79a789b265aa3099bb3a016c9c2458ef0f14749cc7da",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-100-structured-3571-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "cf6d1b65e8501a39ac9c7b7f2ec78e0a6097186cefea29975c11206791da4afe",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-100-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 100,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 102645,
+      "final": {
+        "file": "checkpoint-primary-B-100-structured-3571-20000.pt",
+        "bytes": 424594,
+        "sha256": "03a39d19b027ce0cec3deac5c33c6fd76028062b75c4fbade6ef2b5caea75ce9",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-100-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 100,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 103021,
+      "final": {
+        "file": "checkpoint-primary-C-100-structured-3571-20000.pt",
+        "bytes": 427134,
+        "sha256": "1623a980d5d245e1bbfe6ac5a40c75e3163c92f353e32d988f9d618b974b6941",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-100-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 100,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 98061,
+      "final": {
+        "file": "checkpoint-primary-D-100-structured-3571-20000.pt",
+        "bytes": 405286,
+        "sha256": "3949e8b0fef1bb4dad6ec88d2aee15d913fc82969d5e2cbf38e4c1b63e3028f4",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-100-structured-3571-20000-mid.pt",
+          "bytes": 405450,
+          "sha256": "3c1063094afb419a3b946e0e2f51dfc600202de8e00c21631527c8503dd8c5a6",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-500-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-A-500-structured-3571-20000.pt",
+        "bytes": 1920678,
+        "sha256": "f9ce358ed30783f2a95648d55a1d5b9267ada2b21d948e31e5f10f51485e4068",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-500-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481461,
+      "final": {
+        "file": "checkpoint-primary-B-500-structured-3571-20000.pt",
+        "bytes": 1939986,
+        "sha256": "1dc3fe07c4a5f0d4be5d423de5125d7a6c3922843e5f6b81c299848d21735a87",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-500-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 481837,
+      "final": {
+        "file": "checkpoint-primary-C-500-structured-3571-20000.pt",
+        "bytes": 1942526,
+        "sha256": "3f1304d98dc674e6b9a7da1c7f4e05c3371f9730c1a4d970a5fd89d35b3f80de",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-500-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primary-D-500-structured-3571-20000.pt",
+        "bytes": 1920678,
+        "sha256": "e741ed8c230d2709e4469968c1143b244364dcdd9a66c71db91436b04d302af2",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-A-1000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 1000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-A-1000-structured-3571-20000.pt",
+        "bytes": 3968463,
+        "sha256": "31032fd0ccab5b55c0409d12a2782c3419a07e56e7767ae3fef47a384c35b8b5",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-A-1000-structured-3571-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "78af6ed63da7dbda5d158c3b7e16a7ecd6b82c5e4d31e2ffeb40f23a4f9e5cec",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-B-1000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 1000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993429,
+      "final": {
+        "file": "checkpoint-primary-B-1000-structured-3571-20000.pt",
+        "bytes": 3987774,
+        "sha256": "4d323c36a134b2aca622ecca03331f57fc5fe12bc6681d0059c5e91a50ac1b2f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-1000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 1000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 993805,
+      "final": {
+        "file": "checkpoint-primary-C-1000-structured-3571-20000.pt",
+        "bytes": 3990317,
+        "sha256": "f80824dd3d67e72f0a331ab726c34a19a58e5e077ebde03e749425cd1b4ad84f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-1000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 1000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 988845,
+      "final": {
+        "file": "checkpoint-primary-D-1000-structured-3571-20000.pt",
+        "bytes": 3968463,
+        "sha256": "29e4008529e597e45f67341dd4a9f0903694694a39bccc2fc65f830a6f4fd0fa",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": [
+        {
+          "file": "checkpoint-primary-D-1000-structured-3571-20000-mid.pt",
+          "bytes": 3968627,
+          "sha256": "8d34df5369881af86ed5d440b65933df89728c09deb3c2586f62b5a6b79a2c97",
+          "load_verified": true,
+          "step": 1000
+        }
+      ]
+    },
+    {
+      "name": "primary-A-5000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "A",
+        "size": 5000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-A-5000-structured-3571-20000.pt",
+        "bytes": 19872399,
+        "sha256": "647eba4cfcb613544eca57990911543c546558a5a612d786edb3cd2ee490e6db",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-B-5000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "B",
+        "size": 5000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969341,
+      "final": {
+        "file": "checkpoint-primary-B-5000-structured-3571-20000.pt",
+        "bytes": 19891774,
+        "sha256": "8a937f47f33a1ddcaeb3323e4eab5e17653a5ba819d6e4e38128bd71603e3cde",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-C-5000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "C",
+        "size": 5000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4969717,
+      "final": {
+        "file": "checkpoint-primary-C-5000-structured-3571-20000.pt",
+        "bytes": 19894253,
+        "sha256": "83aebcc1f1bcbced8f303852923eca7430dcb2a99bf13689fa5b0a295d27edf8",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primary-D-5000-structured-3571-20000",
+      "configuration": {
+        "phase": "primary",
+        "model": "D",
+        "size": 5000,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 4964757,
+      "final": {
+        "file": "checkpoint-primary-D-5000-structured-3571-20000.pt",
+        "bytes": 19872399,
+        "sha256": "5db3448259051e0e60523e355f985173719d09e8be591dda64d2f0afe60b1a25",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "learned_hierarchy-H-500-structured-3571-20000",
+      "configuration": {
+        "phase": "learned_hierarchy",
+        "model": "H",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 511219,
+      "final": {
+        "file": "checkpoint-learned_hierarchy-H-500-structured-3571-20000.pt",
+        "bytes": 2061232,
+        "sha256": "9d7eeddc028d5ca88f60a455bdb46a52e95508d298539bd024485722e3a74f98",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "numeric-N-500-structured-3571-20000",
+      "configuration": {
+        "phase": "numeric",
+        "model": "N",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-numeric-N-500-structured-3571-20000.pt",
+        "bytes": 1920678,
+        "sha256": "b514eb5a1a19c0fbc05533473ca0a2eca2928ab2d67584055e6293383a120700",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "extra_features-L-500-structured-3571-20000",
+      "configuration": {
+        "phase": "extra_features",
+        "model": "L",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-extra_features-L-500-structured-3571-20000.pt",
+        "bytes": 1920965,
+        "sha256": "7a8e4a20d313a368b0c1a73c3aff201505910c9547917de26c15833ffea75330",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "token_baseline-D-500-token-3571-20000",
+      "configuration": {
+        "phase": "token_baseline",
+        "model": "D",
+        "size": 500,
+        "method": "token",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 484773,
+      "final": {
+        "file": "checkpoint-token_baseline-D-500-token-3571-20000.pt",
+        "bytes": 1953386,
+        "sha256": "57b3b1da7e093050f35faa125dc1b47c7c1c3c86b8d10cef25ffd1f5391f4fa2",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "primitive-D-500-structured-3571-20000",
+      "configuration": {
+        "phase": "primitive",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-primitive-D-500-structured-3571-20000.pt",
+        "bytes": 1920760,
+        "sha256": "1f3f9558a8fc4423be42460067af1c33274b6ee81d51eab5f444ac49ab8ea9d0",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-3571-500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-3571-500.pt",
+        "bytes": 1920409,
+        "sha256": "09930d29d9856180c63e0966d42365a548c99c005b21e7f3069fb71d8f966d52",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-3571-500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-3571-500.pt",
+        "bytes": 1920409,
+        "sha256": "0a9bf1edb538987f76c1658150e9c41ce1f798a3a3484c61b1d58052793a4439",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-3571-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-3571-1000.pt",
+        "bytes": 1920450,
+        "sha256": "cc879e9b80413da4d8a078de718de19649a09d572f86795ca15e2aeefb5eaab7",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-3571-1000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 1000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-3571-1000.pt",
+        "bytes": 1920450,
+        "sha256": "891f5049912dcc18b3d6a5d027a46dcb9cddf842d406bb7c3eb67fb9d64e4b8a",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-3571-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-3571-2500.pt",
+        "bytes": 1920450,
+        "sha256": "b0da807abf151bc04ec0ecdfb8ba35452d783d7ff7808d025d685771198daa38",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-3571-2500",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 2500,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-3571-2500.pt",
+        "bytes": 1920450,
+        "sha256": "2aeea6b237843c1cf422959d07100fbaae652c6bf877691a9b1141b035b0b5a7",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-3571-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-3571-5000.pt",
+        "bytes": 1920450,
+        "sha256": "267639a667171baf16a13a1cff6b71115aa16c01b3be18c3ebcf55619679562f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-3571-5000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 5000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-3571-5000.pt",
+        "bytes": 1920450,
+        "sha256": "7c45b8777d0b2fce675c69de4a80e24a31a4621f358075b54168a2ad28131cf9",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-A-500-structured-3571-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "A",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-A-500-structured-3571-10000.pt",
+        "bytes": 1920491,
+        "sha256": "6ac18c03f8ef28206b0c2a34397c3d93e2f87a93853722f9e2710cb76d26657f",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    },
+    {
+      "name": "data-D-500-structured-3571-10000",
+      "configuration": {
+        "phase": "data",
+        "model": "D",
+        "size": 500,
+        "method": "structured",
+        "seed": 3571,
+        "steps": 2000,
+        "demos": 10000,
+        "batch": 256
+      },
+      "parameters": 476877,
+      "final": {
+        "file": "checkpoint-data-D-500-structured-3571-10000.pt",
+        "bytes": 1920491,
+        "sha256": "b40c701626d9c72246aef252c6325b28363a0f1c836afbc3ea208f47c48ec786",
+        "load_verified": true,
+        "step": 2000
+      },
+      "intermediate": []
+    }
+  ]
+}

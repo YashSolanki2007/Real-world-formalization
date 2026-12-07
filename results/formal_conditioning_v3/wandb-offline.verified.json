@@ -1,0 +1,9 @@
+{
+  "archive": "wandb-offline.tar.gz",
+  "sha256": "ccc63a93167dd4506388913d94ce94067dc049a687136a8a4bcb02f6ec0842ca",
+  "native_runs": 105,
+  "rollout_tables": 1,
+  "media_assets": 10,
+  "project": "formal-strategy-world-models",
+  "group": "v3-executable-formal-conditioning"
+}

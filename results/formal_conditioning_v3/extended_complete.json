@@ -1,0 +1,154 @@
+{
+  "job": "574611",
+  "seed": 1741,
+  "notes": "Single-seed diagnostic. S marks all public objects/bins compatible with remaining count goals without interpreting active operation or selecting an object.",
+  "checkpoints": [
+    {
+      "name": "extended-O-500-structured-1741-20000",
+      "steps": 2000,
+      "config": {
+        "phase": "extended",
+        "model": "O",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-O-500-structured-1741-20000.pt",
+        "bytes": 1920719,
+        "sha256": "217bdf60642660e3ce86d2659b2e55a78a7c8aa99702c20e9e425b2b48a0f7e1",
+        "load_verified": true,
+        "step": 2000
+      }
+    },
+    {
+      "name": "extended-G-500-structured-1741-20000",
+      "steps": 2000,
+      "config": {
+        "phase": "extended",
+        "model": "G",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-G-500-structured-1741-20000.pt",
+        "bytes": 1920719,
+        "sha256": "c89f3d386a742c5832af0d60b957e536d955d9e103f19648d8ffb16f957aa01c",
+        "load_verified": true,
+        "step": 2000
+      }
+    },
+    {
+      "name": "extended-A-5000-structured-1741-20000",
+      "steps": 8000,
+      "config": {
+        "phase": "extended",
+        "model": "A",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 8000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-A-5000-structured-1741-20000.pt",
+        "bytes": 19872440,
+        "sha256": "050f43e0cb8b817a6315cc1bf8f5cfd57b8ae900e5528943c1b547081a814344",
+        "load_verified": true,
+        "step": 8000
+      }
+    },
+    {
+      "name": "extended-S-5000-structured-1741-20000",
+      "steps": 2000,
+      "config": {
+        "phase": "extended",
+        "model": "S",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 2000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-S-5000-structured-1741-20000.pt",
+        "bytes": 19872440,
+        "sha256": "ca7941ff9a09a8ad9a4e6eedd74764e87f49075e1652aa834201edd73571a734",
+        "load_verified": true,
+        "step": 2000
+      }
+    },
+    {
+      "name": "extended-S-5000-structured-1741-20000",
+      "steps": 8000,
+      "config": {
+        "phase": "extended",
+        "model": "S",
+        "size": 5000,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 8000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-S-5000-structured-1741-20000.pt",
+        "bytes": 19872440,
+        "sha256": "a6269f0b6ff21105f705431c812e897ad662f9d26d690b1cc65c75a0e885f78e",
+        "load_verified": true,
+        "step": 8000
+      }
+    },
+    {
+      "name": "extended-D-100-structured-1741-20000",
+      "steps": 8000,
+      "config": {
+        "phase": "extended",
+        "model": "D",
+        "size": 100,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 8000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-D-100-structured-1741-20000.pt",
+        "bytes": 405327,
+        "sha256": "23875c837d4693ad384cb459ce1455ce77fe18795823eba48e83d9a494fb28df",
+        "load_verified": true,
+        "step": 8000
+      }
+    },
+    {
+      "name": "extended-H-500-structured-1741-20000",
+      "steps": 8000,
+      "config": {
+        "phase": "extended",
+        "model": "H",
+        "size": 500,
+        "method": "structured",
+        "seed": 1741,
+        "steps": 8000,
+        "demos": 20000,
+        "batch": 256
+      },
+      "checkpoint": {
+        "file": "checkpoint-extended-H-500-structured-1741-20000.pt",
+        "bytes": 2060663,
+        "sha256": "47e776ae200695910e096308bad62521aa6b05dcdabd86c068b89c35c03f2eee",
+        "load_verified": true,
+        "step": 8000
+      }
+    }
+  ]
+}

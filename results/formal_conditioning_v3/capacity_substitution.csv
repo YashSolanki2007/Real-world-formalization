@@ -1,0 +1,13 @@
+suite,target,a_parameters,d_parameters,factor,noninferior
+iid,0.2,,98061,,
+iid,0.3,,98061,,
+iid,0.4,,98061,,
+iid,0.5,,98061,,
+iid,0.6,,98061,,
+iid,0.7,,476877,,
+composition,0.2,,98061,,
+composition,0.3,,98061,,
+composition,0.4,,98061,,
+composition,0.5,,98061,,
+composition,0.6,,98061,,
+composition,0.7,,476877,,

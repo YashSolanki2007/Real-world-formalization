@@ -1,0 +1,13 @@
+suite,target,a_demos,d_demos
+iid,0.2,,500
+iid,0.3,,500
+iid,0.4,,500
+iid,0.5,,500
+iid,0.6,,1000
+iid,0.7,,2500
+composition,0.2,,500
+composition,0.3,,500
+composition,0.4,,500
+composition,0.5,,500
+composition,0.6,,1000
+composition,0.7,,2500
