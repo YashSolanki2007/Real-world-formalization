@@ -10,6 +10,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V4 | Formal program-conditioned neural locomotion | [Report](results/formal_locomotion_v4/REPORT.md) |
 | V5 | Semantically pretrained neural execution | [Report](results/semantic_blueprint_v5/REPORT.md) |
 | V5.1 | Compositional formal language semantics | [Report](results/semantic_learning_v5_1/REPORT.md) |
+| V5.2 | Multi-object manipulation simulator and formal programs | [Source](v52/) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
