@@ -1,0 +1,115 @@
+{
+  "status": "primary_checkpoints_preserved",
+  "configuration": {
+    "architecture": {
+      "width": 384,
+      "channels": 128,
+      "history": 96
+    },
+    "trajectories": 20000,
+    "base_steps": 5200,
+    "head_steps": 1300,
+    "batch": 384,
+    "dataset_seed": 86215,
+    "validation_seed": 65019,
+    "policies": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "C",
+      "X": "C",
+      "R": "C"
+    },
+    "precision": "BF16 autocast, FP32 checkpoint weights",
+    "training_transitions": 858361,
+    "guidance_transitions": 107138,
+    "validation_transitions": 11838
+  },
+  "trained_checkpoints": [
+    {
+      "seed": 1741,
+      "policies": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X",
+        "R"
+      ],
+      "beta": 0.1,
+      "final": {
+        "file": "checkpoint-final-1741.pt",
+        "bytes": 21080012,
+        "sha256": "0108ca5d330de67dbb83aae5d236fe18b6bd700100e7feb4e1cdac3785c19bb9",
+        "load_checked": true
+      },
+      "intermediate": {
+        "file": "checkpoint-intermediate-1741.pt",
+        "bytes": 54764906,
+        "sha256": "e22f44361e441ff75748ad46eb1226ef45b67cc7f3d3bcbfba7131ee8bc5ee81",
+        "load_checked": true,
+        "includes_base_optimizer_for_resume": true
+      },
+      "dynamics_and_shared_backbone_parameters": 3925107,
+      "parameters_per_policy_head": 222903,
+      "training_seconds": 54.464473457075655
+    },
+    {
+      "seed": 2647,
+      "policies": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X",
+        "R"
+      ],
+      "beta": 0.1,
+      "final": {
+        "file": "checkpoint-final-2647.pt",
+        "bytes": 21080012,
+        "sha256": "b4d19f656b4d9a6fc65748904c43cd0ea990e42d2ae9493bfe40d66098c001c7",
+        "load_checked": true
+      },
+      "intermediate": {
+        "file": "checkpoint-intermediate-2647.pt",
+        "bytes": 54764906,
+        "sha256": "ed4b8251932a81affc2a20a8928a0982d8aef7878e8c43ab8ebefbb32d97416f",
+        "load_checked": true,
+        "includes_base_optimizer_for_resume": true
+      },
+      "dynamics_and_shared_backbone_parameters": 3925107,
+      "parameters_per_policy_head": 222903,
+      "training_seconds": 49.625012677162886
+    },
+    {
+      "seed": 3571,
+      "policies": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "X",
+        "R"
+      ],
+      "beta": 0.1,
+      "final": {
+        "file": "checkpoint-final-3571.pt",
+        "bytes": 21080012,
+        "sha256": "8767786e140962f13bd39f38d06f8b7d252b731b9faab2b65648d6eb2ea8d2ea",
+        "load_checked": true
+      },
+      "intermediate": {
+        "file": "checkpoint-intermediate-3571.pt",
+        "bytes": 54764906,
+        "sha256": "a2803b695802852be3fbef65006e7ecb922a3ba306adfc77f2324caf46280448",
+        "load_checked": true,
+        "includes_base_optimizer_for_resume": true
+      },
+      "dynamics_and_shared_backbone_parameters": 3925107,
+      "parameters_per_policy_head": 222903,
+      "training_seconds": 49.859839702025056
+    }
+  ],
+  "slurm_job": "574167"
+}

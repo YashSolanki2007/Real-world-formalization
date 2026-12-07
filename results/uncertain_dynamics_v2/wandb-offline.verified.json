@@ -1,0 +1,10 @@
+{
+  "archive": "wandb-offline.tar.gz",
+  "sha256": "bd5c89fa64f79da5cdfd3ecce0e8ecda703a3ead6cce1b337715d5ccb501a520",
+  "runs": 5,
+  "media_assets": 11,
+  "rollout_tables": 1,
+  "project": "formal-strategy-world-models",
+  "group": "uncertain-dynamics-neural-symbolic-v2",
+  "supplemental_controls": true
+}

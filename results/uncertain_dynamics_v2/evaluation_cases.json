@@ -1,0 +1,3514 @@
+{
+  "iid": [
+    {
+      "seed": 247985606475002733,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_RED",
+      "signature": "201ac7c6ae04949e6825",
+      "radius": null
+    },
+    {
+      "seed": 1709528411705344762,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_GREEN",
+      "signature": "307fc164e8468f419858",
+      "radius": null
+    },
+    {
+      "seed": 105821315438574986,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_BLUE",
+      "signature": "2978ff560a8956bb24be",
+      "radius": null
+    },
+    {
+      "seed": 416472479485765991,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_RED",
+      "signature": "a3d6f355bc6f9a4d9722",
+      "radius": null
+    },
+    {
+      "seed": 1587034455828557791,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_GREEN",
+      "signature": "ae58cb81bdd0bc83af0b",
+      "radius": null
+    },
+    {
+      "seed": 117514933722159727,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_BLUE",
+      "signature": "a07de48b2d7e75dd630e",
+      "radius": null
+    },
+    {
+      "seed": 37526530029909740,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_R",
+      "signature": "aa584ee51bad278566a0",
+      "radius": null
+    },
+    {
+      "seed": 1103296792920622118,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_B",
+      "signature": "ac49967b67af07ec0a5c",
+      "radius": null
+    },
+    {
+      "seed": 2194068974089442004,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_G",
+      "signature": "f7827a97a1056feabe51",
+      "radius": null
+    },
+    {
+      "seed": 1508049903804302817,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_B",
+      "signature": "ffec1216ae4371042570",
+      "radius": null
+    },
+    {
+      "seed": 1686108711088371904,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_avoid_R",
+      "signature": "7f9178837d91c21c055a",
+      "radius": null
+    },
+    {
+      "seed": 435213032617329949,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_avoid_G",
+      "signature": "24fcfeff09ee1078f028",
+      "radius": null
+    },
+    {
+      "seed": 2100215735173399695,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_restricted",
+      "signature": "4bcba51ee3ec91615e4a",
+      "radius": null
+    },
+    {
+      "seed": 1939815484783889542,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted",
+      "signature": "42577691bf9ab994ab91",
+      "radius": null
+    },
+    {
+      "seed": 1812795079447528123,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_no_preference",
+      "signature": "7862a54dc9bc90cce0f4",
+      "radius": null
+    },
+    {
+      "seed": 55024057539472717,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_before_B",
+      "signature": "3274843a35f874d7a2c5",
+      "radius": null
+    },
+    {
+      "seed": 2185025141819485816,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_G",
+      "signature": "760f0781f5f0cf89e3c4",
+      "radius": null
+    },
+    {
+      "seed": 1841760746785606843,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_before_R",
+      "signature": "663d36e7010cb09d45a6",
+      "radius": null
+    },
+    {
+      "seed": 2006215890364494638,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_restricted_avoid_B",
+      "signature": "ce9776481ac8a84cde0d",
+      "radius": null
+    },
+    {
+      "seed": 516438095847477837,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_RED",
+      "signature": "8263f696dd1a7649a136",
+      "radius": null
+    },
+    {
+      "seed": 733982798379003121,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_GREEN",
+      "signature": "9c6e5f0672a022ae7fe8",
+      "radius": null
+    },
+    {
+      "seed": 260367499284489103,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_BLUE",
+      "signature": "4d0dde84f70c36f667fd",
+      "radius": null
+    },
+    {
+      "seed": 1710217911459142300,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_RED",
+      "signature": "4cf113be4d6a86595195",
+      "radius": null
+    },
+    {
+      "seed": 468536205405244224,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_GREEN",
+      "signature": "136836a891bd754aacc6",
+      "radius": null
+    },
+    {
+      "seed": 1544069096973853794,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_BLUE",
+      "signature": "34cb5bb43c97500f72bb",
+      "radius": null
+    },
+    {
+      "seed": 1778255752107254038,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_R",
+      "signature": "a965f3e46f8ba32c4ba5",
+      "radius": null
+    },
+    {
+      "seed": 1748445376707156085,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_B",
+      "signature": "99a43366bd5765a249e1",
+      "radius": null
+    },
+    {
+      "seed": 636090225240241430,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_G",
+      "signature": "98eaf3ac8abc5b5529c9",
+      "radius": null
+    },
+    {
+      "seed": 869347746654147252,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_B",
+      "signature": "1cbd14de7c929953a468",
+      "radius": null
+    },
+    {
+      "seed": 870572443066690809,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_avoid_R",
+      "signature": "729281c1ddbef3639396",
+      "radius": null
+    },
+    {
+      "seed": 305947057006100955,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_avoid_G",
+      "signature": "72beb865721812770dcf",
+      "radius": null
+    },
+    {
+      "seed": 492345170636585332,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_restricted",
+      "signature": "e442aa83f8060241225f",
+      "radius": null
+    },
+    {
+      "seed": 1312310205013773765,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted",
+      "signature": "99f661b62536ec45c8b1",
+      "radius": null
+    },
+    {
+      "seed": 191115234977936901,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_no_preference",
+      "signature": "53dac2c39cee6d99edce",
+      "radius": null
+    },
+    {
+      "seed": 2141714607766627604,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_before_B",
+      "signature": "a254d986ffbd42847a7b",
+      "radius": null
+    },
+    {
+      "seed": 1241997523721139793,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_G",
+      "signature": "bb716173ccc1303fd315",
+      "radius": null
+    },
+    {
+      "seed": 130413368370928733,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_before_R",
+      "signature": "6dbb308ceb91672c43a4",
+      "radius": null
+    },
+    {
+      "seed": 331776501232516266,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_restricted_avoid_B",
+      "signature": "c977b1229f8b16d6d942",
+      "radius": null
+    },
+    {
+      "seed": 771606335584549042,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_RED",
+      "signature": "7ad378c54554a46403cf",
+      "radius": null
+    },
+    {
+      "seed": 1031713211251328003,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_GREEN",
+      "signature": "d260b326d53111829098",
+      "radius": null
+    },
+    {
+      "seed": 2002607841893083134,
+      "noise": 0.0,
+      "held": false,
+      "task": "all_BLUE",
+      "signature": "abe1831bab5cbc37dea1",
+      "radius": null
+    },
+    {
+      "seed": 932124351915860629,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_RED",
+      "signature": "ce84b2358401c8a2597f",
+      "radius": null
+    },
+    {
+      "seed": 225988862045091208,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_GREEN",
+      "signature": "496c01628dca895c5965",
+      "radius": null
+    },
+    {
+      "seed": 1594842451992623515,
+      "noise": 0.0,
+      "held": false,
+      "task": "one_BLUE",
+      "signature": "8fbc1942a4ba3e90fa99",
+      "radius": null
+    },
+    {
+      "seed": 1487337958504155077,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_R",
+      "signature": "38ba0900e5c4f7319cd3",
+      "radius": null
+    },
+    {
+      "seed": 672973639015684131,
+      "noise": 0.0,
+      "held": false,
+      "task": "two_B",
+      "signature": "702e022cab15b432bd95",
+      "radius": null
+    },
+    {
+      "seed": 299508577414158321,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_G",
+      "signature": "1f3d4de9683d0b0dbbdc",
+      "radius": null
+    },
+    {
+      "seed": 670536632382307914,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_B",
+      "signature": "1c97a1d1bf30ce3814f5",
+      "radius": null
+    }
+  ],
+  "composition": [
+    {
+      "seed": 472408189646329758,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "f7eb6089158432dbb3a1",
+      "radius": null
+    },
+    {
+      "seed": 924096934352912787,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "3133a911c72b7a2745aa",
+      "radius": null
+    },
+    {
+      "seed": 1455805508770183845,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "cb8ca5574d9f4ebdfd78",
+      "radius": null
+    },
+    {
+      "seed": 1429790105725917822,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "c82b70525e33ef608628",
+      "radius": null
+    },
+    {
+      "seed": 693652391304327913,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "de06070afa14080faefc",
+      "radius": null
+    },
+    {
+      "seed": 993316704322598361,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "5630811ab8a4abbff3d2",
+      "radius": null
+    },
+    {
+      "seed": 932227682214127256,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "d15c3c66b27810c56d00",
+      "radius": null
+    },
+    {
+      "seed": 673315820093637489,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "bd756c90fe34457dac19",
+      "radius": null
+    },
+    {
+      "seed": 978271452964566239,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "b85836597020030a09f4",
+      "radius": null
+    },
+    {
+      "seed": 225712396121801471,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "b84eaf08345b15d39152",
+      "radius": null
+    },
+    {
+      "seed": 555162597621331497,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "5ef83db3a54ed2531e1d",
+      "radius": null
+    },
+    {
+      "seed": 120492547832103169,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "f8cb2c6e6b36bfe1016e",
+      "radius": null
+    },
+    {
+      "seed": 1569512610427285112,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "e64e64b26d14413ccdba",
+      "radius": null
+    },
+    {
+      "seed": 1905657029973685709,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "2a414e2d45a7074c5c23",
+      "radius": null
+    },
+    {
+      "seed": 888117081171353392,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "2e4798e7dfc54dea823b",
+      "radius": null
+    },
+    {
+      "seed": 441488756718345601,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "04e88d580872deeaed1f",
+      "radius": null
+    },
+    {
+      "seed": 532288609000828608,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "1987cdf23101b21c464a",
+      "radius": null
+    },
+    {
+      "seed": 6782069195061126,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "a8c2df6fdfae3e2ce13c",
+      "radius": null
+    },
+    {
+      "seed": 38330119886321499,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "5b4a67adca360245ac22",
+      "radius": null
+    },
+    {
+      "seed": 1761521547197860725,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "57ac0658e3e5a6366991",
+      "radius": null
+    },
+    {
+      "seed": 491620184829322636,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "28437f0d60b32f20fa20",
+      "radius": null
+    },
+    {
+      "seed": 1181397377420807014,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "3318e77707becb268677",
+      "radius": null
+    },
+    {
+      "seed": 2274611641078059832,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "8f602e07db71e6e7e3d3",
+      "radius": null
+    },
+    {
+      "seed": 677319738629617400,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "d9416b0dc825e26e86ca",
+      "radius": null
+    },
+    {
+      "seed": 1466608133695816683,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "f94c737b8a9abda46a3b",
+      "radius": null
+    },
+    {
+      "seed": 2097700252770411519,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "334000c2630a190b917c",
+      "radius": null
+    },
+    {
+      "seed": 1751918531809104098,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "aef129dd758ad0871402",
+      "radius": null
+    },
+    {
+      "seed": 1595128701262630264,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "cf904c4d0d78e49a6725",
+      "radius": null
+    },
+    {
+      "seed": 1059131782207442640,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "28b02fd075b73ca24865",
+      "radius": null
+    },
+    {
+      "seed": 880888640459909399,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "6faa51a65635aa642aa2",
+      "radius": null
+    },
+    {
+      "seed": 1225842955575427821,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "8cc4d892effbba3e3855",
+      "radius": null
+    },
+    {
+      "seed": 782646711772270051,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "183057835605ba87c804",
+      "radius": null
+    },
+    {
+      "seed": 1594513999971457294,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "f2b1071ce359ad804d66",
+      "radius": null
+    },
+    {
+      "seed": 345437180783697475,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "d2dc6f2eead92f24a62d",
+      "radius": null
+    },
+    {
+      "seed": 1871045899878178648,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "6bc7277e2adb0f399900",
+      "radius": null
+    },
+    {
+      "seed": 2264822865368053086,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "a20731044850b3e2b3b9",
+      "radius": null
+    },
+    {
+      "seed": 2058320376058048015,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "f1cd15cf4b0b598e9493",
+      "radius": null
+    },
+    {
+      "seed": 1206207460456496548,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "df4ca100098e53e9ecfe",
+      "radius": null
+    },
+    {
+      "seed": 293683673549358477,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "e9cbead5234938382a18",
+      "radius": null
+    },
+    {
+      "seed": 721552194957429160,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "4615f3265513feeb8744",
+      "radius": null
+    },
+    {
+      "seed": 449170201607930204,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "2e536af3c6748da8fb37",
+      "radius": null
+    },
+    {
+      "seed": 2230514342722958265,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "7a0d8973e90c372bcad5",
+      "radius": null
+    },
+    {
+      "seed": 1764777393802953831,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "864f59b55a193274cc1a",
+      "radius": null
+    },
+    {
+      "seed": 2049821095607406489,
+      "noise": 0.0,
+      "held": false,
+      "task": "G_restricted",
+      "signature": "613a453065178ff8eae0",
+      "radius": null
+    },
+    {
+      "seed": 1197395491702278062,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_restricted_avoid_G",
+      "signature": "05e1a7e8edfc26265d56",
+      "radius": null
+    },
+    {
+      "seed": 1418113917741407135,
+      "noise": 0.0,
+      "held": false,
+      "task": "R_avoid_G",
+      "signature": "edd27150034f95ad2e68",
+      "radius": null
+    },
+    {
+      "seed": 1488076464111576178,
+      "noise": 0.0,
+      "held": false,
+      "task": "three_R",
+      "signature": "9720a754216b9fd57d1a",
+      "radius": null
+    },
+    {
+      "seed": 2220719201223529000,
+      "noise": 0.0,
+      "held": false,
+      "task": "B_before_R",
+      "signature": "2befcba7484888972249",
+      "radius": null
+    }
+  ],
+  "validation": [
+    {
+      "seed": 2286126607598807832,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_RED",
+      "signature": "7750d29ac9d8e93f1e3d",
+      "radius": null
+    },
+    {
+      "seed": 93801342831947995,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_GREEN",
+      "signature": "3a44b4c2b00cd5c46ad4",
+      "radius": null
+    },
+    {
+      "seed": 733455078125380525,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_BLUE",
+      "signature": "d79a886e6eb3441ebdca",
+      "radius": null
+    },
+    {
+      "seed": 134240103903331391,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_RED",
+      "signature": "84824b98dcf707cc7e15",
+      "radius": null
+    },
+    {
+      "seed": 1318574267167504762,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_GREEN",
+      "signature": "bad7547b92805190ec90",
+      "radius": null
+    },
+    {
+      "seed": 932414672635749409,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_BLUE",
+      "signature": "7cfda75cf9b5d3385d03",
+      "radius": null
+    },
+    {
+      "seed": 1688914481978118935,
+      "noise": 0.2,
+      "held": false,
+      "task": "two_R",
+      "signature": "ddb490659b4ef2e9aa99",
+      "radius": null
+    },
+    {
+      "seed": 1558926179017919968,
+      "noise": 0.2,
+      "held": false,
+      "task": "two_B",
+      "signature": "93394944c074ba412208",
+      "radius": null
+    },
+    {
+      "seed": 750091857606247281,
+      "noise": 0.2,
+      "held": false,
+      "task": "three_G",
+      "signature": "9b2de1fb12f71862ac55",
+      "radius": null
+    },
+    {
+      "seed": 1679427306152069521,
+      "noise": 0.2,
+      "held": false,
+      "task": "R_avoid_B",
+      "signature": "4e256c96bef27afac5e2",
+      "radius": null
+    },
+    {
+      "seed": 492856435504486513,
+      "noise": 0.2,
+      "held": false,
+      "task": "G_avoid_R",
+      "signature": "b3d3fa8931bdbf0c5a22",
+      "radius": null
+    },
+    {
+      "seed": 1140298295820976239,
+      "noise": 0.2,
+      "held": false,
+      "task": "B_avoid_G",
+      "signature": "352be582a6d2930ba3ef",
+      "radius": null
+    },
+    {
+      "seed": 1561920123795143859,
+      "noise": 0.2,
+      "held": false,
+      "task": "R_restricted",
+      "signature": "60123e27b6fe72d6eb30",
+      "radius": null
+    },
+    {
+      "seed": 1674033256896684529,
+      "noise": 0.2,
+      "held": false,
+      "task": "B_restricted",
+      "signature": "6dcf5bb2ca127e877931",
+      "radius": null
+    },
+    {
+      "seed": 1904096765477015432,
+      "noise": 0.2,
+      "held": false,
+      "task": "G_no_preference",
+      "signature": "1cc3aa41580a82c67ad7",
+      "radius": null
+    },
+    {
+      "seed": 2048222771651644623,
+      "noise": 0.2,
+      "held": false,
+      "task": "R_before_B",
+      "signature": "46dfc598e2e8192dfe93",
+      "radius": null
+    },
+    {
+      "seed": 1062817228632472356,
+      "noise": 0.2,
+      "held": false,
+      "task": "B_before_G",
+      "signature": "a735729de582e01f96e4",
+      "radius": null
+    },
+    {
+      "seed": 1069613892304134691,
+      "noise": 0.2,
+      "held": false,
+      "task": "G_before_R",
+      "signature": "4bde6b9775d8313be755",
+      "radius": null
+    },
+    {
+      "seed": 2290268073565936998,
+      "noise": 0.2,
+      "held": false,
+      "task": "R_restricted_avoid_B",
+      "signature": "3457c0b1c3c55b31be9c",
+      "radius": null
+    },
+    {
+      "seed": 150705275326362046,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_RED",
+      "signature": "b31e27de28da2996348d",
+      "radius": null
+    },
+    {
+      "seed": 1177833171848441010,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_GREEN",
+      "signature": "78fb7afeba0f00699594",
+      "radius": null
+    },
+    {
+      "seed": 1974679455111913462,
+      "noise": 0.2,
+      "held": false,
+      "task": "all_BLUE",
+      "signature": "e8675aa7aee42b3594fd",
+      "radius": null
+    },
+    {
+      "seed": 1451092367944066255,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_RED",
+      "signature": "376fa5681ffd7bd999ac",
+      "radius": null
+    },
+    {
+      "seed": 1957656928779133335,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_GREEN",
+      "signature": "1130d083c69b21c5aa27",
+      "radius": null
+    },
+    {
+      "seed": 658080249627767132,
+      "noise": 0.2,
+      "held": false,
+      "task": "one_BLUE",
+      "signature": "4b62ba3fd0854a8d5f94",
+      "radius": null
+    },
+    {
+      "seed": 2039521311244521814,
+      "noise": 0.2,
+      "held": false,
+      "task": "two_R",
+      "signature": "9c611c981221696f53ba",
+      "radius": null
+    },
+    {
+      "seed": 573914152197019536,
+      "noise": 0.2,
+      "held": false,
+      "task": "two_B",
+      "signature": "d2be66d50b75aa86183a",
+      "radius": null
+    },
+    {
+      "seed": 1859628750993405286,
+      "noise": 0.2,
+      "held": false,
+      "task": "three_G",
+      "signature": "c845b01fbf212fda0094",
+      "radius": null
+    }
+  ],
+  "edits_unseen_physics": [
+    {
+      "label": "target",
+      "original": {
+        "seed": 649591571706063837,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "c6ee54e489bca2181267",
+        "radius": null
+      },
+      "edited": {
+        "seed": 649591571706063837,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "c6ee54e489bca2181267",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 205809910521292021,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "78caec61dd095d6a1f6a",
+        "radius": null
+      },
+      "edited": {
+        "seed": 205809910521292021,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "78caec61dd095d6a1f6a",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 387746177761169633,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "932a9b0522cb2e91cae7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 387746177761169633,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "932a9b0522cb2e91cae7",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 2019452033123852937,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "fa93bf8c3a1b287f9120",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2019452033123852937,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "fa93bf8c3a1b287f9120",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 792616560642425298,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "7926ef64689261d1548a",
+        "radius": null
+      },
+      "edited": {
+        "seed": 792616560642425298,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "7926ef64689261d1548a",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1365766621353001476,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "dc5dc5d8dd2f6361f603",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1365766621353001476,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "dc5dc5d8dd2f6361f603",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1580464264299748198,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "6bf17ee62841446263a7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1580464264299748198,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "6bf17ee62841446263a7",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 810587125109434092,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "fae85cc17b28075ee6ec",
+        "radius": null
+      },
+      "edited": {
+        "seed": 810587125109434092,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "fae85cc17b28075ee6ec",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1147191231276645026,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "35aa87673fa180714d8d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1147191231276645026,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "35aa87673fa180714d8d",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1212734708616774961,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "f6c036c8df4df4a16c9b",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1212734708616774961,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_GREEN",
+        "signature": "f6c036c8df4df4a16c9b",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1062710455041686868,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "f458b452a89be11fb2ae",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1062710455041686868,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "f458b452a89be11fb2ae",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1540840355699864686,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "f5a8d198307ce7ee4bb4",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1540840355699864686,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "f5a8d198307ce7ee4bb4",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 946993332713288355,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "1cb531e822895fcd9f73",
+        "radius": null
+      },
+      "edited": {
+        "seed": 946993332713288355,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "1cb531e822895fcd9f73",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1578419878862501768,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "61058bfd298a3dd0c04e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1578419878862501768,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "61058bfd298a3dd0c04e",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1375572766112321677,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "355b4169b5d68ed5edf7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1375572766112321677,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "355b4169b5d68ed5edf7",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1308913634017780852,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "31bcab79149055933128",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1308913634017780852,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "31bcab79149055933128",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1908062473713451737,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "c79fdb18fc96c17b3de5",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1908062473713451737,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "c79fdb18fc96c17b3de5",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 875926964079446417,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "30319a20c27fef204c9d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 875926964079446417,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "30319a20c27fef204c9d",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 2156642219429916222,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "0d009f163151ee4a0fde",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2156642219429916222,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "0d009f163151ee4a0fde",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 785439328632041241,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_RED",
+        "signature": "4b86920ecce0989e1877",
+        "radius": null
+      },
+      "edited": {
+        "seed": 785439328632041241,
+        "noise": 0.3,
+        "held": true,
+        "task": "three_R",
+        "signature": "4b86920ecce0989e1877",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 590045270217146564,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "fff73e110ba058c9725d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 590045270217146564,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "fff73e110ba058c9725d",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 12783364021909652,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "6cf7f178e27bc70b79ca",
+        "radius": null
+      },
+      "edited": {
+        "seed": 12783364021909652,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "6cf7f178e27bc70b79ca",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 139185037866252877,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "2124596c8d8c35bd6051",
+        "radius": null
+      },
+      "edited": {
+        "seed": 139185037866252877,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "2124596c8d8c35bd6051",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1732358766090008506,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "c8aba0d9b5068d57c3b7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1732358766090008506,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "c8aba0d9b5068d57c3b7",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 2162061918058028464,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "3d64bd445e296a751b50",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2162061918058028464,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "3d64bd445e296a751b50",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 227813424509072901,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "2b5bc8443558f50dd276",
+        "radius": null
+      },
+      "edited": {
+        "seed": 227813424509072901,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "2b5bc8443558f50dd276",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1426452941427768984,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "212a2c6d8b2bd81b2395",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1426452941427768984,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "212a2c6d8b2bd81b2395",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 122713676753703357,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "0b9b94fc3c035efb0e78",
+        "radius": null
+      },
+      "edited": {
+        "seed": 122713676753703357,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "0b9b94fc3c035efb0e78",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1888325858990641395,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "618f8e993522c8d8eccc",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1888325858990641395,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "618f8e993522c8d8eccc",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1999963008007834547,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_before_B",
+        "signature": "102dffcd0885a27f5d76",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1999963008007834547,
+        "noise": 0.3,
+        "held": true,
+        "task": "B_before_R",
+        "signature": "102dffcd0885a27f5d76",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 2100738319816127659,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "b8e01a1a5fd07914f4b6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2100738319816127659,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "b8e01a1a5fd07914f4b6",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1757773036015890946,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "9b8798d285411772c9f2",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1757773036015890946,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "9b8798d285411772c9f2",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 559765599252247904,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "225dd575ef5bb6a47c67",
+        "radius": null
+      },
+      "edited": {
+        "seed": 559765599252247904,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "225dd575ef5bb6a47c67",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1503109132347390555,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "ff0b3475a8498336c8a7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1503109132347390555,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "ff0b3475a8498336c8a7",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 2095913784098483131,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "dbb193155fbf5c1d6887",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2095913784098483131,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "dbb193155fbf5c1d6887",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 942613408681258367,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "3f1cc20d29e068ef9c7e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 942613408681258367,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "3f1cc20d29e068ef9c7e",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 299645163329707978,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "edd9234fc912dfbda158",
+        "radius": null
+      },
+      "edited": {
+        "seed": 299645163329707978,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "edd9234fc912dfbda158",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 2234409628720461761,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "a6d3974da195141de58c",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2234409628720461761,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "a6d3974da195141de58c",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1752105879676303604,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "5692d20c4430b1290943",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1752105879676303604,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "5692d20c4430b1290943",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 777034068743959589,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_GREEN",
+        "signature": "090c36aeb4a01d476034",
+        "radius": null
+      },
+      "edited": {
+        "seed": 777034068743959589,
+        "noise": 0.3,
+        "held": true,
+        "task": "G_restricted",
+        "signature": "090c36aeb4a01d476034",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1182262387694360170,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "3623803f78d401cf9de9",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1182262387694360170,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "3623803f78d401cf9de9",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1731595934668760406,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "6a17721a2a8b4c4c5e7b",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1731595934668760406,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "6a17721a2a8b4c4c5e7b",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 2187362577263619470,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "739cd9ebe521223f0de1",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2187362577263619470,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "739cd9ebe521223f0de1",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1719734300165810645,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "b5d6b9a2e2949a2b76a6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1719734300165810645,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "b5d6b9a2e2949a2b76a6",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 113830095076774813,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "ae20048171aeea67fe1f",
+        "radius": null
+      },
+      "edited": {
+        "seed": 113830095076774813,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "ae20048171aeea67fe1f",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 2053960083754497122,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "34330e0cfad41828e2a7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2053960083754497122,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "34330e0cfad41828e2a7",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 602438947150170834,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "ae63f7a100ba4168ed40",
+        "radius": null
+      },
+      "edited": {
+        "seed": 602438947150170834,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "ae63f7a100ba4168ed40",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 2199279660569143712,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "118083672e695574f8a3",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2199279660569143712,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "118083672e695574f8a3",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 391568567107115451,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "e100dd67bc9bf0a257b5",
+        "radius": null
+      },
+      "edited": {
+        "seed": 391568567107115451,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "e100dd67bc9bf0a257b5",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1476527603790147348,
+        "noise": 0.3,
+        "held": true,
+        "task": "all_RED",
+        "signature": "14fa927f4b02360c6af6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1476527603790147348,
+        "noise": 0.3,
+        "held": true,
+        "task": "R_avoid_G",
+        "signature": "14fa927f4b02360c6af6",
+        "radius": null
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 910918079799816327,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "533d6cfa07acb7fd1e37",
+        "radius": null
+      },
+      "edited": {
+        "seed": 910918079799816327,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "533d6cfa07acb7fd1e37",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1004171699217858070,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "426df1d8f4e6bca5342b",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1004171699217858070,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "426df1d8f4e6bca5342b",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 156806867854798285,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "e6c75491d05468687cc8",
+        "radius": null
+      },
+      "edited": {
+        "seed": 156806867854798285,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "e6c75491d05468687cc8",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1221175696831716648,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "44724211bf32f89f6360",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1221175696831716648,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "44724211bf32f89f6360",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1308754666366946231,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "6a67840381e4b31214d6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1308754666366946231,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "6a67840381e4b31214d6",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1743696291220344075,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "eaba5b57cbde6a78e7f2",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1743696291220344075,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "eaba5b57cbde6a78e7f2",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1498635477588452294,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "2ec77dd60d297201a811",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1498635477588452294,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "2ec77dd60d297201a811",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 2026442211400448309,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "773cfb2bf9d8cdc6e614",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2026442211400448309,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "773cfb2bf9d8cdc6e614",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 218452104541422161,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "d01c9c3b5dd61991fac0",
+        "radius": null
+      },
+      "edited": {
+        "seed": 218452104541422161,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "d01c9c3b5dd61991fac0",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1572023491521940560,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "99eb1d49fe8943a5a55f",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1572023491521940560,
+        "noise": 0.3,
+        "held": true,
+        "task": "one_BLUE",
+        "signature": "99eb1d49fe8943a5a55f",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    }
+  ],
+  "edits_seen_physics": [
+    {
+      "label": "target",
+      "original": {
+        "seed": 910375291707506006,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "b06ebe651fc8d15d7739",
+        "radius": null
+      },
+      "edited": {
+        "seed": 910375291707506006,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "b06ebe651fc8d15d7739",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 281150210990322952,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "c390d83ae91a39fd37c7",
+        "radius": null
+      },
+      "edited": {
+        "seed": 281150210990322952,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "c390d83ae91a39fd37c7",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1647845974302995340,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "be102b727a737b72f80c",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1647845974302995340,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "be102b727a737b72f80c",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 354470643306022080,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "6eaed0eaf7ae865c4948",
+        "radius": null
+      },
+      "edited": {
+        "seed": 354470643306022080,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "6eaed0eaf7ae865c4948",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 671082091481857664,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "62427fb7bab8a0628e68",
+        "radius": null
+      },
+      "edited": {
+        "seed": 671082091481857664,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "62427fb7bab8a0628e68",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1912759434632188524,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "1114963701038b0575ed",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1912759434632188524,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "1114963701038b0575ed",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1480807398481155792,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "a59a9cdcb3a991bd05c0",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1480807398481155792,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "a59a9cdcb3a991bd05c0",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 191657462233449413,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "d056c3d969e173f2151e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 191657462233449413,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "d056c3d969e173f2151e",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 1832362381936601807,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "b19eeab52f28cb10360d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1832362381936601807,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "b19eeab52f28cb10360d",
+        "radius": null
+      }
+    },
+    {
+      "label": "target",
+      "original": {
+        "seed": 344198784406288842,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "7f7cc51fc421c2ddfd41",
+        "radius": null
+      },
+      "edited": {
+        "seed": 344198784406288842,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_GREEN",
+        "signature": "7f7cc51fc421c2ddfd41",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 152650330821755999,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "a5073c06cf14d44c6f9f",
+        "radius": null
+      },
+      "edited": {
+        "seed": 152650330821755999,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "a5073c06cf14d44c6f9f",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 112921121082928101,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "9ec092799ac3b3820cc4",
+        "radius": null
+      },
+      "edited": {
+        "seed": 112921121082928101,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "9ec092799ac3b3820cc4",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 289352802181488949,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "b2558eb0fd77cfcf72aa",
+        "radius": null
+      },
+      "edited": {
+        "seed": 289352802181488949,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "b2558eb0fd77cfcf72aa",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1423175733633554532,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "74366ea3bf862d8d2d30",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1423175733633554532,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "74366ea3bf862d8d2d30",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1569279641943546934,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "3d049f396dcd2c66e58b",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1569279641943546934,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "3d049f396dcd2c66e58b",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 465858769965136074,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "9ad4e117369de154ab5d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 465858769965136074,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "9ad4e117369de154ab5d",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1147038605548637134,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "9060e7d5a31431186c82",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1147038605548637134,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "9060e7d5a31431186c82",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 1357042398720409038,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "ae17f93beec83940ba52",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1357042398720409038,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "ae17f93beec83940ba52",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 2115125979208128505,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "db8f8ffdb2de47eb65dc",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2115125979208128505,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "db8f8ffdb2de47eb65dc",
+        "radius": null
+      }
+    },
+    {
+      "label": "quantity",
+      "original": {
+        "seed": 2125062389368210885,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_RED",
+        "signature": "084ad3c6289844e86a5e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2125062389368210885,
+        "noise": 0.1,
+        "held": false,
+        "task": "three_R",
+        "signature": "084ad3c6289844e86a5e",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1881044970393846167,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "ac46b86c508df86dca5d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1881044970393846167,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "ac46b86c508df86dca5d",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 466613413574978181,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "ccd8822a1d5f37ae8088",
+        "radius": null
+      },
+      "edited": {
+        "seed": 466613413574978181,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "ccd8822a1d5f37ae8088",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 266364362915456893,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "f9ea3444c15d673247e8",
+        "radius": null
+      },
+      "edited": {
+        "seed": 266364362915456893,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "f9ea3444c15d673247e8",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 177652591156774824,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "95964c076d1b47b887b6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 177652591156774824,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "95964c076d1b47b887b6",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1223100135624982303,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "dba09301998ad6026246",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1223100135624982303,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "dba09301998ad6026246",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1208471211118498982,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "deb778f13a0cecb3f226",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1208471211118498982,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "deb778f13a0cecb3f226",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 994149058318733382,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "386b6f6b4b4473932f28",
+        "radius": null
+      },
+      "edited": {
+        "seed": 994149058318733382,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "386b6f6b4b4473932f28",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 261538712491121139,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "b32d0400835db13df351",
+        "radius": null
+      },
+      "edited": {
+        "seed": 261538712491121139,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "b32d0400835db13df351",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 2288987201826646949,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "c3f73ad31e01ecd124d3",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2288987201826646949,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "c3f73ad31e01ecd124d3",
+        "radius": null
+      }
+    },
+    {
+      "label": "order",
+      "original": {
+        "seed": 1615762788680471277,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_before_B",
+        "signature": "71dde340fe12776ef40d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1615762788680471277,
+        "noise": 0.1,
+        "held": false,
+        "task": "B_before_R",
+        "signature": "71dde340fe12776ef40d",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 130121727402983464,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "43e8e387432a8a80aa27",
+        "radius": null
+      },
+      "edited": {
+        "seed": 130121727402983464,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "43e8e387432a8a80aa27",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 260360360319194120,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "fe4f8a8b940f91f9001c",
+        "radius": null
+      },
+      "edited": {
+        "seed": 260360360319194120,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "fe4f8a8b940f91f9001c",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 955233291993748249,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "5f6fc44f4a4a572f9fb1",
+        "radius": null
+      },
+      "edited": {
+        "seed": 955233291993748249,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "5f6fc44f4a4a572f9fb1",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 2196116423392981634,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "089ae8c2a1e604c2ffb2",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2196116423392981634,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "089ae8c2a1e604c2ffb2",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1876299171555744211,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "8cbcafd85ccd82cd3ced",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1876299171555744211,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "8cbcafd85ccd82cd3ced",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1625895307244589990,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "41241f3ec6c7751dd14e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1625895307244589990,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "41241f3ec6c7751dd14e",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 565557915991604957,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "11dcf55fc8da45bd114b",
+        "radius": null
+      },
+      "edited": {
+        "seed": 565557915991604957,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "11dcf55fc8da45bd114b",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1147208832465671656,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "4005c4b78484f779b629",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1147208832465671656,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "4005c4b78484f779b629",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 371459053928976049,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "81e9281f73d7336b7e25",
+        "radius": null
+      },
+      "edited": {
+        "seed": 371459053928976049,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "81e9281f73d7336b7e25",
+        "radius": null
+      }
+    },
+    {
+      "label": "restriction",
+      "original": {
+        "seed": 1712574062717220324,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_GREEN",
+        "signature": "e8e03a6eee40f05d5838",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1712574062717220324,
+        "noise": 0.1,
+        "held": false,
+        "task": "G_restricted",
+        "signature": "e8e03a6eee40f05d5838",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1193252176129665542,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "1a9fffc103b7772cd3d5",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1193252176129665542,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "1a9fffc103b7772cd3d5",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1223951736929250567,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "e67caa257be016d60e57",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1223951736929250567,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "e67caa257be016d60e57",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 2083892599561606372,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "432110e9c9f20bc6cf75",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2083892599561606372,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "432110e9c9f20bc6cf75",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1495078848221389581,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "b32ef65e7dcc6d4049bd",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1495078848221389581,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "b32ef65e7dcc6d4049bd",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 2080829448104445125,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "659359597934182e38cf",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2080829448104445125,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "659359597934182e38cf",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1710911916252740783,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "e5ce87dd8bf09d408f5d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1710911916252740783,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "e5ce87dd8bf09d408f5d",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1203684234480680226,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "94951b256390f817b93a",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1203684234480680226,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "94951b256390f817b93a",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1110010094475375377,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "c3c9d9a8f5af1466e5b2",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1110010094475375377,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "c3c9d9a8f5af1466e5b2",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 956347769406668163,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "36d5dcabb3435e457bca",
+        "radius": null
+      },
+      "edited": {
+        "seed": 956347769406668163,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "36d5dcabb3435e457bca",
+        "radius": null
+      }
+    },
+    {
+      "label": "avoidance",
+      "original": {
+        "seed": 1132283850466988634,
+        "noise": 0.1,
+        "held": false,
+        "task": "all_RED",
+        "signature": "89b089a1bcf538278bd6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1132283850466988634,
+        "noise": 0.1,
+        "held": false,
+        "task": "R_avoid_G",
+        "signature": "89b089a1bcf538278bd6",
+        "radius": null
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 212804381065064810,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "1dcb9805d37459a7420d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 212804381065064810,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "1dcb9805d37459a7420d",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1692665684759453148,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "e7c632502e92fcdae2a2",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1692665684759453148,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "e7c632502e92fcdae2a2",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1842448950141286739,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "56a7f4d2bfc45ca249d1",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1842448950141286739,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "56a7f4d2bfc45ca249d1",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 111985754646080532,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "066824e96f1ccfb8d469",
+        "radius": null
+      },
+      "edited": {
+        "seed": 111985754646080532,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "066824e96f1ccfb8d469",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1772022772476751065,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "65875757edd652671f3d",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1772022772476751065,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "65875757edd652671f3d",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1049868575686134052,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "bc9856d38cd3797b9232",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1049868575686134052,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "bc9856d38cd3797b9232",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 894100388181625005,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "e90eaa5d6536a37400e6",
+        "radius": null
+      },
+      "edited": {
+        "seed": 894100388181625005,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "e90eaa5d6536a37400e6",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 2061179438475652658,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "87394e8f888abd620b88",
+        "radius": null
+      },
+      "edited": {
+        "seed": 2061179438475652658,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "87394e8f888abd620b88",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1635954046403298061,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "c384661063b6ed1f823e",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1635954046403298061,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "c384661063b6ed1f823e",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    },
+    {
+      "label": "fragility_invariant",
+      "original": {
+        "seed": 1527188560610333050,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "0cb03af067bab1aa8d9c",
+        "radius": null
+      },
+      "edited": {
+        "seed": 1527188560610333050,
+        "noise": 0.1,
+        "held": false,
+        "task": "one_BLUE",
+        "signature": "0cb03af067bab1aa8d9c",
+        "radius": null,
+        "new_rule": "fragile"
+      }
+    }
+  ],
+  "forecast_unseen": [
+    {
+      "seed": 69825032985373990,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "992ceb8b25bb3631bcf8",
+      "radius": null
+    },
+    {
+      "seed": 415762903374402815,
+      "noise": 0.3,
+      "held": true,
+      "task": "three_R",
+      "signature": "cd9c7077997f0c6a29ba",
+      "radius": null
+    },
+    {
+      "seed": 2188892383065950794,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_before_R",
+      "signature": "a59ab5e32277dc3bdb43",
+      "radius": null
+    },
+    {
+      "seed": 1223821691740001195,
+      "noise": 0.3,
+      "held": true,
+      "task": "G_restricted",
+      "signature": "b979214423c4bddbf7c4",
+      "radius": null
+    },
+    {
+      "seed": 850976749290217835,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_restricted_avoid_G",
+      "signature": "ac627e786193221cca77",
+      "radius": null
+    },
+    {
+      "seed": 100295190399346275,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "d31ea94da679cfa79707",
+      "radius": null
+    },
+    {
+      "seed": 467496769566853489,
+      "noise": 0.3,
+      "held": true,
+      "task": "three_R",
+      "signature": "7933622877a79e9f2d9b",
+      "radius": null
+    },
+    {
+      "seed": 1756742174308019086,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_before_R",
+      "signature": "fad71a54e084e1722033",
+      "radius": null
+    },
+    {
+      "seed": 1584316613939638803,
+      "noise": 0.3,
+      "held": true,
+      "task": "G_restricted",
+      "signature": "8a7fcb0e051c2e1a5305",
+      "radius": null
+    },
+    {
+      "seed": 1279077836164330447,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_restricted_avoid_G",
+      "signature": "e4e2b2ccdded7ec1b169",
+      "radius": null
+    },
+    {
+      "seed": 1399780759206929488,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "042634c41693bf8bbb3a",
+      "radius": null
+    },
+    {
+      "seed": 1625508436236697834,
+      "noise": 0.3,
+      "held": true,
+      "task": "three_R",
+      "signature": "02b591eb11dd5e73f42d",
+      "radius": null
+    },
+    {
+      "seed": 474597801575884104,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_before_R",
+      "signature": "cd90c318c409226e78ca",
+      "radius": null
+    },
+    {
+      "seed": 836752513828808584,
+      "noise": 0.3,
+      "held": true,
+      "task": "G_restricted",
+      "signature": "1caf17721dc405f53b15",
+      "radius": null
+    },
+    {
+      "seed": 1751655835401646272,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_restricted_avoid_G",
+      "signature": "966e0f3270995065126a",
+      "radius": null
+    },
+    {
+      "seed": 700013647268401235,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "2ace9543f7cc95945e99",
+      "radius": null
+    },
+    {
+      "seed": 1005943736320989777,
+      "noise": 0.3,
+      "held": true,
+      "task": "three_R",
+      "signature": "28283b1813ea9339fb48",
+      "radius": null
+    },
+    {
+      "seed": 1565333006903026560,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_before_R",
+      "signature": "a2ebe2992595ac29b1f6",
+      "radius": null
+    },
+    {
+      "seed": 1511969126133303589,
+      "noise": 0.3,
+      "held": true,
+      "task": "G_restricted",
+      "signature": "37d64ef659ac02c80fdf",
+      "radius": null
+    },
+    {
+      "seed": 523492130298684402,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_restricted_avoid_G",
+      "signature": "8cee624d0fab31ed1bc6",
+      "radius": null
+    },
+    {
+      "seed": 1877804591277008370,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "4c695ccc3ec2d8d014bb",
+      "radius": null
+    },
+    {
+      "seed": 1218720270008354783,
+      "noise": 0.3,
+      "held": true,
+      "task": "three_R",
+      "signature": "d587b89d4e6418b5aca9",
+      "radius": null
+    },
+    {
+      "seed": 342497622517931745,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_before_R",
+      "signature": "33242c45e106cb8d8469",
+      "radius": null
+    },
+    {
+      "seed": 1210657902307377718,
+      "noise": 0.3,
+      "held": true,
+      "task": "G_restricted",
+      "signature": "43b4f66e5c9bf14df99b",
+      "radius": null
+    },
+    {
+      "seed": 451119167178272963,
+      "noise": 0.3,
+      "held": true,
+      "task": "B_restricted_avoid_G",
+      "signature": "02b286a7178b11f94f5e",
+      "radius": null
+    },
+    {
+      "seed": 1106492502705636294,
+      "noise": 0.3,
+      "held": true,
+      "task": "R_avoid_G",
+      "signature": "e3f782cb4979e3674a47",
+      "radius": null
+    }
+  ]
+}

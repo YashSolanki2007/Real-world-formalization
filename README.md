@@ -5,6 +5,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | Version | Experiment | Entry point |
 | --- | --- | --- |
 | V1 | Formal strategy-conditioned world models and follow-up | [Report](results/main/REPORT.md) · [Follow-up report](results/neural_symbolic_ablation/REPORT.md) · [Reproduction](docs/v1-reproduction.md) |
+| V2 | Neural-symbolic world models under environmental uncertainty | [Report](results/uncertain_dynamics_v2/REPORT.md) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

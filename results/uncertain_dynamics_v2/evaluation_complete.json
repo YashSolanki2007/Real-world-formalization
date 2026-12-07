@@ -1,0 +1,25 @@
+{
+  "job": "574181",
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "seconds": 287.1871558306739,
+  "seed_seconds": [
+    92.85484139528126,
+    96.71779488679022,
+    97.07525793695822
+  ],
+  "gpu": "NVIDIA H200",
+  "cases_per_split": 48,
+  "representatives": [
+    "symbolic-only-failure",
+    "neural-only-failure",
+    "process-success",
+    "hybrid-recovery",
+    "prediction-error-with-failure",
+    "frozen-edit-before",
+    "frozen-edit-after"
+  ]
+}

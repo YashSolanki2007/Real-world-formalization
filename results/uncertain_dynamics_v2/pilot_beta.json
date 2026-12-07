@@ -1,0 +1,39 @@
+{
+  "pilot": [
+    {
+      "beta": 0,
+      "action_ce": 0.4770868122577667,
+      "expected_formal_score": 0.2034335732460022,
+      "teacher_accuracy": 0.7880597114562988,
+      "n": 335,
+      "rank_score": 0.40588506162166593
+    },
+    {
+      "beta": 0.01,
+      "action_ce": 0.47603267431259155,
+      "expected_formal_score": 0.2033921480178833,
+      "teacher_accuracy": 0.7880597114562988,
+      "n": 335,
+      "rank_score": 0.4048454225063324
+    },
+    {
+      "beta": 0.1,
+      "action_ce": 0.47379979491233826,
+      "expected_formal_score": 0.2029028683900833,
+      "teacher_accuracy": 0.7880597114562988,
+      "n": 335,
+      "rank_score": 0.4027837909758091
+    },
+    {
+      "beta": 0.5,
+      "action_ce": 0.5546150207519531,
+      "expected_formal_score": 0.17250624299049377,
+      "teacher_accuracy": 0.7910447716712952,
+      "n": 335,
+      "rank_score": 0.4942378357052803
+    }
+  ],
+  "selected_positive_beta": 0.1,
+  "criterion": "validation action CE minus 0.35 times expected formal score",
+  "zero_beta_is_the_comparison_control": true
+}

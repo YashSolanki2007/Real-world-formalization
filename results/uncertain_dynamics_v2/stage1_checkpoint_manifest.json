@@ -1,0 +1,17 @@
+{
+  "status": "stage_1_smoke_only",
+  "durable_trained_checkpoints": [],
+  "stage1": {
+    "slurm_job": 574144,
+    "seed": 1701,
+    "parameters": 491082,
+    "weight_round_trip": "torch.save and strict torch.load verified in memory",
+    "source_manifest": "stage1_source_manifest.json",
+    "results": "stage1_smoke.json.gz"
+  },
+  "primary_training": {
+    "status": "blocked_by_project_fileset_quota",
+    "quota_probe": "1 MiB durable write failed with EDQUOT",
+    "free_bytes_at_probe": 0
+  }
+}

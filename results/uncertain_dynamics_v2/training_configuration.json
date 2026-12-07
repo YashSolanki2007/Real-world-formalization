@@ -1,0 +1,25 @@
+{
+  "architecture": {
+    "width": 384,
+    "channels": 128,
+    "history": 96
+  },
+  "trajectories": 20000,
+  "base_steps": 5200,
+  "head_steps": 1300,
+  "batch": 384,
+  "dataset_seed": 86215,
+  "validation_seed": 65019,
+  "policies": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "C",
+    "X": "C",
+    "R": "C"
+  },
+  "precision": "BF16 autocast, FP32 checkpoint weights",
+  "training_transitions": 858361,
+  "guidance_transitions": 107138,
+  "validation_transitions": 11838
+}

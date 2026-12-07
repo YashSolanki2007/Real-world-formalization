@@ -1,0 +1,16 @@
+{
+  "parts": [
+    "stage1_source.py.gz.part-00",
+    "stage1_source.py.gz.part-01",
+    "stage1_source.py.gz.part-02",
+    "stage1_source.py.gz.part-03",
+    "stage1_source.py.gz.part-04",
+    "stage1_source.py.gz.part-05",
+    "stage1_source.py.gz.part-06",
+    "stage1_source.py.gz.part-07",
+    "stage1_source.py.gz.part-08"
+  ],
+  "source_sha256": "d3a34398e85d3f1be0f05bf63bef9380bf6d3ac4466d6483c1b7c4812b0e1e02",
+  "source_format": "gzip-compressed UTF-8 Python bootstrap",
+  "smoke_job": 574144
+}
