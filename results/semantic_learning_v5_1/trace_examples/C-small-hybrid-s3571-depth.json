@@ -1,0 +1,589 @@
+{
+  "failure": {
+    "program": "OBSERVE velocity\nFIX force.x = (-1.11256)\nPREDICT force.y\nPREFER MINIMIZE(abs(force.x), .2)\nLET v1063197 = ((-1.11256)+((1.52249)-((3.03192)+(0.5*((2.55749)-(abs((-1.94114))+sin((3.77985))))))))\nQUERY (force.x+(1.52249))+(abs(v1063197) if (-0.47004)>0 else v1063197)",
+    "row": {
+      "i": 0,
+      "task": "delegation",
+      "task_id": 9,
+      "level": 7,
+      "correct": 0,
+      "relative_correct": 0,
+      "answer": [
+        -2.8181333541870117
+      ],
+      "prediction": [
+        1.28773033618927
+      ],
+      "abs_error": 4.105863571166992,
+      "nonzero_relative_error": 1.4569443464279175,
+      "bool_query": false,
+      "length": 67,
+      "depth": 13,
+      "composition_depth": 0,
+      "known_unknown_correct": 0,
+      "is_novel_ast": true,
+      "structure_expected": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "structure_predicted": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "structural_accuracy": 0.4166666666666667,
+      "first_wrong_value": 0,
+      "first_wrong_operation": 1,
+      "value_steps": 28,
+      "semantic_step_mae": 2.285001516342163,
+      "operation_steps": 28,
+      "operation_error_fraction": 0.7142857313156128,
+      "branch_count": 1,
+      "incorrect_branch_count": 0
+    },
+    "trace": [
+      {
+        "step": 0,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -1.1125600337982178,
+        "predicted": 1.7559640407562256,
+        "correct": false,
+        "node": 0
+      },
+      {
+        "step": 1,
+        "operation": "FIX",
+        "predicted_operation": "NUMBER",
+        "expected": -1.1125600337982178,
+        "predicted": 0.6128790378570557,
+        "correct": false,
+        "node": 1
+      },
+      {
+        "step": 2,
+        "operation": "REF",
+        "predicted_operation": "NUMBER",
+        "expected": -1.1125600337982178,
+        "predicted": 1.9170198440551758,
+        "correct": false,
+        "node": 2
+      },
+      {
+        "step": 3,
+        "operation": "NUMBER",
+        "predicted_operation": "GT",
+        "expected": 1.5224900245666504,
+        "predicted": 1.0364649295806885,
+        "correct": false,
+        "node": 3
+      },
+      {
+        "step": 4,
+        "operation": "ADD",
+        "predicted_operation": "GT",
+        "expected": 0.4099299907684326,
+        "predicted": 2.307586193084717,
+        "correct": false,
+        "node": 4
+      },
+      {
+        "step": 5,
+        "operation": "NUMBER",
+        "predicted_operation": "ANSWER",
+        "expected": -0.4700399935245514,
+        "predicted": 1.1077489852905273,
+        "correct": false,
+        "node": 5
+      },
+      {
+        "step": 6,
+        "operation": "NUMBER",
+        "predicted_operation": "ANSWER",
+        "expected": 0.0,
+        "predicted": 0.6661922931671143,
+        "correct": false,
+        "node": 6
+      },
+      {
+        "step": 7,
+        "operation": "GT",
+        "predicted_operation": "ANSWER",
+        "expected": 0.0,
+        "predicted": 1.0,
+        "correct": false,
+        "node": 7
+      },
+      {
+        "step": 8,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -1.1125600337982178,
+        "predicted": 1.66392183303833,
+        "correct": false,
+        "node": 8
+      },
+      {
+        "step": 9,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 1.5224900245666504,
+        "predicted": 1.6679513454437256,
+        "correct": false,
+        "node": 9
+      },
+      {
+        "step": 10,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 3.0319199562072754,
+        "predicted": 1.671081781387329,
+        "correct": false,
+        "node": 10
+      },
+      {
+        "step": 11,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 0.5,
+        "predicted": 1.676654577255249,
+        "correct": false,
+        "node": 11
+      },
+      {
+        "step": 12,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 2.557490110397339,
+        "predicted": 1.7127466201782227,
+        "correct": false,
+        "node": 12
+      },
+      {
+        "step": 13,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -1.941140055656433,
+        "predicted": 1.6135673522949219,
+        "correct": false,
+        "node": 13
+      },
+      {
+        "step": 14,
+        "operation": "ABS",
+        "predicted_operation": "NUMBER",
+        "expected": 1.941140055656433,
+        "predicted": 1.6961562633514404,
+        "correct": false,
+        "node": 14
+      },
+      {
+        "step": 15,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 3.7798500061035156,
+        "predicted": 1.6519885063171387,
+        "correct": false,
+        "node": 15
+      },
+      {
+        "step": 16,
+        "operation": "SIN",
+        "predicted_operation": "NUMBER",
+        "expected": -0.5957967638969421,
+        "predicted": 1.6951758861541748,
+        "correct": false,
+        "node": 16
+      },
+      {
+        "step": 17,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": 1.3453432321548462,
+        "predicted": 1.6681058406829834,
+        "correct": false,
+        "node": 17
+      },
+      {
+        "step": 18,
+        "operation": "SUB",
+        "predicted_operation": "NUMBER",
+        "expected": 1.2121467590332031,
+        "predicted": 1.6775376796722412,
+        "correct": false,
+        "node": 18
+      },
+      {
+        "step": 19,
+        "operation": "MUL",
+        "predicted_operation": "NUMBER",
+        "expected": 0.6060733795166016,
+        "predicted": 1.666391134262085,
+        "correct": false,
+        "node": 19
+      },
+      {
+        "step": 20,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": 3.637993335723877,
+        "predicted": 1.6387662887573242,
+        "correct": false,
+        "node": 20
+      },
+      {
+        "step": 21,
+        "operation": "SUB",
+        "predicted_operation": "NUMBER",
+        "expected": -2.1155033111572266,
+        "predicted": 1.683481216430664,
+        "correct": false,
+        "node": 21
+      },
+      {
+        "step": 22,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": -3.2280633449554443,
+        "predicted": 1.6767375469207764,
+        "correct": false,
+        "node": 22
+      },
+      {
+        "step": 23,
+        "operation": "LET",
+        "predicted_operation": "NUMBER",
+        "expected": -3.2280633449554443,
+        "predicted": 1.692986249923706,
+        "correct": false,
+        "node": 23
+      },
+      {
+        "step": 24,
+        "operation": "REF",
+        "predicted_operation": "NUMBER",
+        "expected": -3.2280633449554443,
+        "predicted": 1.656024694442749,
+        "correct": false,
+        "node": 24
+      },
+      {
+        "step": 25,
+        "operation": "IF",
+        "predicted_operation": "NUMBER",
+        "expected": -3.2280633449554443,
+        "predicted": 1.6520166397094727,
+        "correct": false,
+        "node": 25
+      },
+      {
+        "step": 26,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": -2.8181333541870117,
+        "predicted": 1.6833202838897705,
+        "correct": false,
+        "node": 26
+      },
+      {
+        "step": 27,
+        "operation": "ANSWER",
+        "predicted_operation": "NUMBER",
+        "expected": -2.8181333541870117,
+        "predicted": 1.661865234375,
+        "correct": false,
+        "node": 27
+      }
+    ]
+  },
+  "success": {
+    "program": "QUERY ((((1.69569)+((-2.24355)-((-3.77896)+(0.5*((-3.48673)-(abs((0.21805))+sin((1.32278))))))))) > (1.32278)) and (not ((-3.77896)<=(-3.48673)))",
+    "row": {
+      "i": 10,
+      "task": "logic",
+      "task_id": 6,
+      "level": 6,
+      "correct": 1,
+      "relative_correct": 1,
+      "answer": [
+        0.0
+      ],
+      "prediction": [
+        0.0
+      ],
+      "abs_error": 0.0,
+      "nonzero_relative_error": null,
+      "bool_query": true,
+      "length": 32,
+      "depth": 10,
+      "composition_depth": 0,
+      "known_unknown_correct": 0,
+      "is_novel_ast": true,
+      "structure_expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "structure_predicted": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "structural_accuracy": 0.4166666666666667,
+      "first_wrong_value": 0,
+      "first_wrong_operation": 2,
+      "value_steps": 23,
+      "semantic_step_mae": 2.3069233894348145,
+      "operation_steps": 23,
+      "operation_error_fraction": 0.782608687877655,
+      "branch_count": 1,
+      "incorrect_branch_count": 0
+    },
+    "trace": [
+      {
+        "step": 0,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 1.6956900358200073,
+        "predicted": -1.0824260711669922,
+        "correct": false,
+        "node": 0
+      },
+      {
+        "step": 1,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -2.2435500621795654,
+        "predicted": 0.006876647472381592,
+        "correct": false,
+        "node": 1
+      },
+      {
+        "step": 2,
+        "operation": "NUMBER",
+        "predicted_operation": "MAX",
+        "expected": -3.7789599895477295,
+        "predicted": 0.18461573123931885,
+        "correct": false,
+        "node": 2
+      },
+      {
+        "step": 3,
+        "operation": "NUMBER",
+        "predicted_operation": "CLAMP",
+        "expected": 0.5,
+        "predicted": -0.45870673656463623,
+        "correct": false,
+        "node": 3
+      },
+      {
+        "step": 4,
+        "operation": "NUMBER",
+        "predicted_operation": "ANSWER",
+        "expected": -3.4867300987243652,
+        "predicted": -0.056325674057006836,
+        "correct": false,
+        "node": 4
+      },
+      {
+        "step": 5,
+        "operation": "NUMBER",
+        "predicted_operation": "ANSWER",
+        "expected": 0.2180500030517578,
+        "predicted": -0.5861630439758301,
+        "correct": false,
+        "node": 5
+      },
+      {
+        "step": 6,
+        "operation": "ABS",
+        "predicted_operation": "ANSWER",
+        "expected": 0.2180500030517578,
+        "predicted": -0.38194739818573,
+        "correct": false,
+        "node": 6
+      },
+      {
+        "step": 7,
+        "operation": "NUMBER",
+        "predicted_operation": "ANSWER",
+        "expected": 1.3227800130844116,
+        "predicted": -1.4306156635284424,
+        "correct": false,
+        "node": 7
+      },
+      {
+        "step": 8,
+        "operation": "SIN",
+        "predicted_operation": "NUMBER",
+        "expected": 0.9694012999534607,
+        "predicted": -0.6562147736549377,
+        "correct": false,
+        "node": 8
+      },
+      {
+        "step": 9,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": 1.1874512434005737,
+        "predicted": -0.6137073636054993,
+        "correct": false,
+        "node": 9
+      },
+      {
+        "step": 10,
+        "operation": "SUB",
+        "predicted_operation": "NUMBER",
+        "expected": -4.6741814613342285,
+        "predicted": -0.5773429274559021,
+        "correct": false,
+        "node": 10
+      },
+      {
+        "step": 11,
+        "operation": "MUL",
+        "predicted_operation": "NUMBER",
+        "expected": -2.3370907306671143,
+        "predicted": -0.5973321795463562,
+        "correct": false,
+        "node": 11
+      },
+      {
+        "step": 12,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": -6.116050720214844,
+        "predicted": -0.5617266893386841,
+        "correct": false,
+        "node": 12
+      },
+      {
+        "step": 13,
+        "operation": "SUB",
+        "predicted_operation": "NUMBER",
+        "expected": 3.8725006580352783,
+        "predicted": -0.6668816208839417,
+        "correct": false,
+        "node": 13
+      },
+      {
+        "step": 14,
+        "operation": "ADD",
+        "predicted_operation": "NUMBER",
+        "expected": 5.568190574645996,
+        "predicted": -0.586550235748291,
+        "correct": false,
+        "node": 14
+      },
+      {
+        "step": 15,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": 1.3227800130844116,
+        "predicted": -0.5792107582092285,
+        "correct": false,
+        "node": 15
+      },
+      {
+        "step": 16,
+        "operation": "GT",
+        "predicted_operation": "NUMBER",
+        "expected": 1.0,
+        "predicted": 1.0,
+        "correct": true,
+        "node": 16
+      },
+      {
+        "step": 17,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -3.7789599895477295,
+        "predicted": -0.584090530872345,
+        "correct": false,
+        "node": 17
+      },
+      {
+        "step": 18,
+        "operation": "NUMBER",
+        "predicted_operation": "NUMBER",
+        "expected": -3.4867300987243652,
+        "predicted": -0.5771687626838684,
+        "correct": false,
+        "node": 18
+      },
+      {
+        "step": 19,
+        "operation": "LE",
+        "predicted_operation": "NUMBER",
+        "expected": 1.0,
+        "predicted": 1.0,
+        "correct": true,
+        "node": 19
+      },
+      {
+        "step": 20,
+        "operation": "NOT",
+        "predicted_operation": "NUMBER",
+        "expected": 0.0,
+        "predicted": 0.0,
+        "correct": true,
+        "node": 20
+      },
+      {
+        "step": 21,
+        "operation": "AND",
+        "predicted_operation": "NUMBER",
+        "expected": 0.0,
+        "predicted": 1.0,
+        "correct": false,
+        "node": 21
+      },
+      {
+        "step": 22,
+        "operation": "ANSWER",
+        "predicted_operation": "NUMBER",
+        "expected": 0.0,
+        "predicted": 1.0,
+        "correct": false,
+        "node": 22
+      }
+    ]
+  }
+}

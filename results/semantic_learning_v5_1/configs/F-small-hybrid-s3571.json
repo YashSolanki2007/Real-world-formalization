@@ -1,0 +1,23 @@
+{
+  "id": "F-small-hybrid-s3571",
+  "architecture": "ast",
+  "model": "F",
+  "width": 160,
+  "layers": 4,
+  "size": "small",
+  "seed": 3571,
+  "parameters": 1546600,
+  "numerics": "hybrid",
+  "trace_supervision": true,
+  "structure_supervision": false,
+  "curriculum": true,
+  "training_examples": 998991,
+  "batch": 192,
+  "steps": 9000,
+  "gate_threshold": 0.95,
+  "gate_every": 750,
+  "stage": "core",
+  "learning_rate": 0.0008,
+  "gate_selection": "final checkpoint",
+  "precision": "BF16 autocast"
+}

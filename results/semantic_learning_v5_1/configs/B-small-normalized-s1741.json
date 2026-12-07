@@ -1,0 +1,29 @@
+{
+  "id": "B-small-normalized-s1741",
+  "architecture": "flat",
+  "model": "B",
+  "width": 160,
+  "layers": 4,
+  "size": "small",
+  "seed": 1741,
+  "parameters": 1454136,
+  "numerics": "normalized",
+  "trace_supervision": true,
+  "structure_supervision": false,
+  "curriculum": false,
+  "training_examples": 998991,
+  "batch": 192,
+  "steps": 9000,
+  "gate_threshold": 0.95,
+  "gate_every": 750,
+  "train_profile": "template",
+  "stage": "core",
+  "learning_rate": 0.0008,
+  "gate_selection": "final checkpoint",
+  "operator_local_supervision": false,
+  "numeric_training_statistics": {
+    "training_literal_mean": 0.15780958533287048,
+    "training_literal_std": 2.1014485359191895
+  },
+  "precision": "BF16 autocast"
+}

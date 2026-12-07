@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "teacher_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "specification": "V5.1 is an ordered, typed scalar program language. DEFINE f(x): expr\ncreates a pure function with lexical binding; calls evaluate the arguments in\norder, enter the function with bound parameters, and return its expression\nvalue. LET/parameter bindings are immutable. FIX assigns an action variable\nforce.x or force.y; PREDICT delegates that coordinate. REQUIRE TRACK records\na mandatory declaration, and PREFER a soft declaration. OBSERVE declares\nposition, velocity and time. QUERY, QUERY_EDIT and EXPECT are result expressions.\nArithmetic + - * and / use real numbers; unary negation, comparisons,\nand/or/not, and the Python ternary if/else have standard deterministic meaning.\nSupported functions are abs, sign, square, sqrt, min, max, clamp, sin, and cos.\nAngles use radians. Both arguments to a function call are evaluated left to\nright. Logical and/or short-circuit. A conditional selects exactly one branch.\nFor trace numbering start at one. The trace visits each required literal,\nreference and mathematical operation in depth-first order. The first needed\nbinding records its assigned value, semantically identical reused bindings\nare read from the existing scope, and each lexical function call has CALL,\nBIND, and RETURN events. The query's last event is ANSWER.",
+  "worked_examples": "Worked examples.\nDEFINE f(x): 2*x+1\nDEFINE g(x): f(x)+x\nQUERY g(3)\nf's bound x is 3, multiplication gives 6, addition gives 7. g adds 3 and returns 10.\nLET x = 4\nQUERY x - 2 if x > 1 else 0\nThe predicate x > 1 is true, so evaluate x - 2 and answer 2. The else branch is inactive.\n",
+  "mcq_prompts": 2288,
+  "per_split": 52
+}

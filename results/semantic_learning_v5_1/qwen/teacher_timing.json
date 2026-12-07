@@ -1,0 +1,9 @@
+{
+  "job": "582164",
+  "prompt_count": 2288,
+  "wall_seconds": 502.2107427511364,
+  "setup_seconds": 0.41602913988754153,
+  "weight_download_and_hydration_seconds": 469.2799412389286,
+  "inference_and_decode_wall_seconds": 32.514772372320294,
+  "verified_choice_agreement": 1.0
+}

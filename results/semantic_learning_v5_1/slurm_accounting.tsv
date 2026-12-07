@@ -1,0 +1,17 @@
+581771	v51-audit	COMPLETED	00:00:38	38	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g019	2026-12-06T23:11:45	2026-12-06T23:12:23	0:0
+581793	v51-pilot-flat	COMPLETED	00:01:27	87	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g011	2026-12-06T23:18:47	2026-12-06T23:20:14	0:0
+581794	v51-pilot-rec	COMPLETED	00:02:15	135	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g017	2026-12-06T23:20:18	2026-12-06T23:22:33	0:0
+581795	v51-qwen	CANCELLED by 1517107	00:00:15	15	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-06T23:20:18	2026-12-06T23:20:33	0:0
+581804	v51-qwen	COMPLETED	00:08:25	505	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-06T23:20:48	2026-12-06T23:29:13	0:0
+581845	v51-pilot-route	FAILED	00:00:14	14	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g003	2026-12-06T23:22:37	2026-12-06T23:22:51	1:0
+581853	v51-pilot-route	COMPLETED	00:03:30	210	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g003	2026-12-06T23:22:55	2026-12-06T23:26:25	0:0
+581872	v51-recursive	FAILED	00:00:58	58	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g003	2026-12-06T23:27:20	2026-12-06T23:28:18	1:0
+581879	v51-recursive	COMPLETED	01:11:00	4260	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g003	2026-12-06T23:28:51	2026-12-07T00:39:51	0:0
+581880	v51-controls	COMPLETED	00:27:46	1666	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-06T23:29:21	2026-12-06T23:57:07	0:0
+582074	v51-capacity10	COMPLETED	00:02:53	173	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-06T23:57:13	2026-12-07T00:00:06	0:0
+582084	v51-numerics	COMPLETED	00:06:51	411	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-07T00:00:08	2026-12-07T00:06:59	0:0
+582108	v51-structure-local	COMPLETED	00:12:04	724	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-07T00:07:00	2026-12-07T00:19:04	0:0
+582148	v51-matched-compute	COMPLETED	00:09:43	583	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g006	2026-12-07T00:19:17	2026-12-07T00:29:00	0:0
+582164	v51-qwen-timing	COMPLETED	00:08:31	511	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g008	2026-12-07T00:29:00	2026-12-07T00:37:31	0:0
+582196	v51-syntax-diversity	COMPLETED	00:08:22	502	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g002	2026-12-07T00:37:43	2026-12-07T00:46:05	0:0
+582211	v51-operator-replication	COMPLETED	00:12:15	735	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=48G,node=1	g003	2026-12-07T00:39:57	2026-12-07T00:52:12	0:0

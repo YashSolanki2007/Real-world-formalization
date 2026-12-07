@@ -1,0 +1,594 @@
+{
+  "seconds": 28.63020798424259,
+  "parameters": 1667524,
+  "examples": 256,
+  "steps": 4250,
+  "reached_near_perfect": true,
+  "first_step_gradient_norms": {
+    "formal.position": 0.04501614347100258,
+    "formal.symbol.weight": 0.04683149233460426,
+    "formal.number.0.weight": 0.007989765144884586,
+    "formal.number.0.bias": 0.0025757241528481245,
+    "formal.number.2.weight": 0.04097311198711395,
+    "formal.number.2.bias": 0.0075725289061665535,
+    "formal.layers.0.self_attn.in_proj_weight": 0.20507343113422394,
+    "formal.layers.0.self_attn.in_proj_bias": 0.02982177399098873,
+    "formal.layers.0.self_attn.out_proj.weight": 0.22770491242408752,
+    "formal.layers.0.self_attn.out_proj.bias": 0.05079182609915733,
+    "formal.layers.0.linear1.weight": 0.2067393660545349,
+    "formal.layers.0.linear1.bias": 0.0168678630143404,
+    "formal.layers.0.linear2.weight": 0.4002596437931061,
+    "formal.layers.0.linear2.bias": 0.04925263300538063,
+    "formal.layers.0.norm1.weight": 0.011694288812577724,
+    "formal.layers.0.norm1.bias": 0.02068658173084259,
+    "formal.layers.0.norm2.weight": 0.008382363244891167,
+    "formal.layers.0.norm2.bias": 0.00921726506203413,
+    "formal.layers.1.self_attn.in_proj_weight": 0.19682908058166504,
+    "formal.layers.1.self_attn.in_proj_bias": 0.02553066611289978,
+    "formal.layers.1.self_attn.out_proj.weight": 0.23432613909244537,
+    "formal.layers.1.self_attn.out_proj.bias": 0.04722747206687927,
+    "formal.layers.1.linear1.weight": 0.20175741612911224,
+    "formal.layers.1.linear1.bias": 0.01626691222190857,
+    "formal.layers.1.linear2.weight": 0.4018661379814148,
+    "formal.layers.1.linear2.bias": 0.04708256945014,
+    "formal.layers.1.norm1.weight": 0.010896037332713604,
+    "formal.layers.1.norm1.bias": 0.016423122957348824,
+    "formal.layers.1.norm2.weight": 0.009071968495845795,
+    "formal.layers.1.norm2.bias": 0.008963796310126781,
+    "formal.layers.2.self_attn.in_proj_weight": 0.19668197631835938,
+    "formal.layers.2.self_attn.in_proj_bias": 0.026559272781014442,
+    "formal.layers.2.self_attn.out_proj.weight": 0.21491113305091858,
+    "formal.layers.2.self_attn.out_proj.bias": 0.045347440987825394,
+    "formal.layers.2.linear1.weight": 0.20216912031173706,
+    "formal.layers.2.linear1.bias": 0.0157382283359766,
+    "formal.layers.2.linear2.weight": 0.4057040214538574,
+    "formal.layers.2.linear2.bias": 0.044481147080659866,
+    "formal.layers.2.norm1.weight": 0.009711184538900852,
+    "formal.layers.2.norm1.bias": 0.01654747501015663,
+    "formal.layers.2.norm2.weight": 0.008726632222533226,
+    "formal.layers.2.norm2.bias": 0.00893340352922678,
+    "formal.layers.3.self_attn.in_proj_weight": 0.16955147683620453,
+    "formal.layers.3.self_attn.in_proj_bias": 0.022986693307757378,
+    "formal.layers.3.self_attn.out_proj.weight": 0.23197001218795776,
+    "formal.layers.3.self_attn.out_proj.bias": 0.04290357604622841,
+    "formal.layers.3.linear1.weight": 0.19469743967056274,
+    "formal.layers.3.linear1.bias": 0.015290774405002594,
+    "formal.layers.3.linear2.weight": 0.382676362991333,
+    "formal.layers.3.linear2.bias": 0.04195919632911682,
+    "formal.layers.3.norm1.weight": 0.010555337183177471,
+    "formal.layers.3.norm1.bias": 0.015852469950914383,
+    "formal.layers.3.norm2.weight": 0.008232392370700836,
+    "formal.layers.3.norm2.bias": 0.00890322681516409,
+    "formal.final.weight": 0.04942886903882027,
+    "formal.final.bias": 0.048774123191833496,
+    "semantic.0.weight": 1.4578944444656372,
+    "semantic.0.bias": 0.10875920206308365,
+    "semantic.2.weight": 0.8453696966171265,
+    "semantic.2.bias": 0.32986530661582947
+  },
+  "curve": [
+    {
+      "step": 0,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.0,
+          "numeric_mae": 7.574506949546725
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.0,
+          "numeric_mae": 3.9310897855197684
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.0,
+          "numeric_mae": 7.339223209549399
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.0,
+          "numeric_mae": 6.286657040007412
+        }
+      ]
+    },
+    {
+      "step": 250,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.011627906976744186,
+          "numeric_mae": 3.401398933211038
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.07058823529411765,
+          "numeric_mae": 2.057866838273099
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.0,
+          "numeric_mae": 4.91378636868561
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.02734375,
+          "numeric_mae": 3.457464182998592
+        }
+      ]
+    },
+    {
+      "step": 500,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.06976744186046512,
+          "numeric_mae": 1.894784585832683
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.09411764705882353,
+          "numeric_mae": 1.1823577162754886
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.011764705882352941,
+          "numeric_mae": 1.8290707742466645
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.05859375,
+          "numeric_mae": 1.6364175627968507
+        }
+      ]
+    },
+    {
+      "step": 750,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.06976744186046512,
+          "numeric_mae": 1.5859412062306737
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.058823529411764705,
+          "numeric_mae": 1.041861959765939
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.08235294117647059,
+          "numeric_mae": 1.241389502804069
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.0703125,
+          "numeric_mae": 1.290887961149565
+        }
+      ]
+    },
+    {
+      "step": 1000,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.29069767441860467,
+          "numeric_mae": 0.2845116654237689
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.43529411764705883,
+          "numeric_mae": 0.15716633490725038
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.24705882352941178,
+          "numeric_mae": 0.25650633965235425
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.32421875,
+          "numeric_mae": 0.23293039282816608
+        }
+      ]
+    },
+    {
+      "step": 1250,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.627906976744186,
+          "numeric_mae": 0.13200251209051456
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.8823529411764706,
+          "numeric_mae": 0.04524669499300858
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.5176470588235295,
+          "numeric_mae": 0.13699645198443355
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.67578125,
+          "numeric_mae": 0.10485501380026108
+        }
+      ]
+    },
+    {
+      "step": 1500,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.8837209302325582,
+          "numeric_mae": 0.047216485963787795
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 1.0,
+          "numeric_mae": 0.019944203398464356
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.9294117647058824,
+          "numeric_mae": 0.049539061631623874
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.9375,
+          "numeric_mae": 0.038932403595481446
+        }
+      ]
+    },
+    {
+      "step": 1750,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.6395348837209303,
+          "numeric_mae": 0.1078461663808327
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.9058823529411765,
+          "numeric_mae": 0.0558098256615374
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.6470588235294118,
+          "numeric_mae": 0.09530618407708757
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.73046875,
+          "numeric_mae": 0.08640480912708881
+        }
+      ]
+    },
+    {
+      "step": 2000,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.5465116279069767,
+          "numeric_mae": 0.13455447483114724
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.6235294117647059,
+          "numeric_mae": 0.09618797201444121
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.6352941176470588,
+          "numeric_mae": 0.0924294852596872
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.6015625,
+          "numeric_mae": 0.10782878399913898
+        }
+      ]
+    },
+    {
+      "step": 2250,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.10465116279069768,
+          "numeric_mae": 1.0768526017037763
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.09411764705882353,
+          "numeric_mae": 0.8396289007464314
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.07058823529411765,
+          "numeric_mae": 1.1451053666717865
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.08984375,
+          "numeric_mae": 1.0207489706135675
+        }
+      ]
+    },
+    {
+      "step": 2500,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.023255813953488372,
+          "numeric_mae": 3.812215840227382
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.023529411764705882,
+          "numeric_mae": 2.2555952731300803
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.023529411764705882,
+          "numeric_mae": 3.5252216111211214
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.0234375,
+          "numeric_mae": 3.200078114925418
+        }
+      ]
+    },
+    {
+      "step": 2750,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.046511627906976744,
+          "numeric_mae": 1.6875266711725745
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.03529411764705882,
+          "numeric_mae": 1.0434462010860444
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.047058823529411764,
+          "numeric_mae": 1.5472144116373623
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.04296875,
+          "numeric_mae": 1.4270837726653554
+        }
+      ]
+    },
+    {
+      "step": 3000,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.09302325581395349,
+          "numeric_mae": 1.2674343950050169
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.1411764705882353,
+          "numeric_mae": 0.6804711344925797
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.03529411764705882,
+          "numeric_mae": 1.1398393892190035
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.08984375,
+          "numeric_mae": 1.0301787206481094
+        }
+      ]
+    },
+    {
+      "step": 3250,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.046511627906976744,
+          "numeric_mae": 1.584606838087703
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.07058823529411765,
+          "numeric_mae": 1.1383915018947686
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.047058823529411764,
+          "numeric_mae": 1.7676169234163621
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.0546875,
+          "numeric_mae": 1.497214469636674
+        }
+      ]
+    },
+    {
+      "step": 3500,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.4069767441860465,
+          "numeric_mae": 0.20878885500133038
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.6235294117647059,
+          "numeric_mae": 0.09784571894389742
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.4823529411764706,
+          "numeric_mae": 0.18665500218596529
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.50390625,
+          "numeric_mae": 0.16460313603965915
+        }
+      ]
+    },
+    {
+      "step": 3750,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 0.9186046511627907,
+          "numeric_mae": 0.034659550795981355
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 0.9764705882352941,
+          "numeric_mae": 0.024942390412530477
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.9411764705882353,
+          "numeric_mae": 0.04672464333365069
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.9453125,
+          "numeric_mae": 0.0354391376440617
+        }
+      ]
+    },
+    {
+      "step": 4000,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 1.0,
+          "numeric_mae": 0.01085516007016088
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 1.0,
+          "numeric_mae": 0.006692572250304853
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.9764705882352941,
+          "numeric_mae": 0.011763764164574883
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.9921875,
+          "numeric_mae": 0.009774735786322708
+        }
+      ]
+    },
+    {
+      "step": 4250,
+      "scores": [
+        {
+          "task": "arithmetic",
+          "count": 86,
+          "accuracy": 1.0,
+          "numeric_mae": 0.013679488608072143
+        },
+        {
+          "task": "binding",
+          "count": 85,
+          "accuracy": 1.0,
+          "numeric_mae": 0.00681475682375843
+        },
+        {
+          "task": "composition",
+          "count": 85,
+          "accuracy": 0.9882352941176471,
+          "numeric_mae": 0.012976968293899998
+        },
+        {
+          "task": "all",
+          "count": 256,
+          "accuracy": 0.99609375,
+          "numeric_mae": 0.011166924434746761
+        }
+      ]
+    }
+  ],
+  "same_v5_head_target_and_metric": true
+}

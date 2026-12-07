@@ -1,0 +1,22 @@
+{
+  "canonical_expanded_ast_shapes": 93,
+  "training_examples": 998991,
+  "shape_counts_per_task": {
+    "number": 1,
+    "arithmetic": 12,
+    "binding": 1,
+    "function": 10,
+    "composition": 10,
+    "conditional": 10,
+    "logic": 24,
+    "requirement": 1,
+    "dependency": 1,
+    "delegation": 1,
+    "counterfactual": 10,
+    "equivalence": 2,
+    "complex": 10
+  },
+  "top1_shape_frequency": 76923,
+  "top10_shapes_frequency": 518347,
+  "top25_shapes_frequency": 704015
+}

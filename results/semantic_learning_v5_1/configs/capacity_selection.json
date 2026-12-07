@@ -1,0 +1,9 @@
+{
+  "architecture": "E",
+  "screen_structural": 0.25,
+  "full_small_structural": 0.2897970085470085,
+  "run_10M": true,
+  "delta_structural": -0.05528846153846151,
+  "delta_composition": -0.040598290598290565,
+  "run_50M": false
+}

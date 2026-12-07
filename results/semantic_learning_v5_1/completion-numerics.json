@@ -1,0 +1,7 @@
+{
+  "wall_seconds": 405.39064403576776,
+  "job": "582084",
+  "models": "B:token,B:continuous,B:sign,B:normalized",
+  "seeds": "1741",
+  "stage": "core"
+}

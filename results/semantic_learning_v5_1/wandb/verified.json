@@ -1,0 +1,13 @@
+{
+  "project": "formal-strategy-world-models",
+  "group": "v5.1-compositional-semantic-learning",
+  "native_runs": 55,
+  "verified_figures": 28,
+  "verified_checkpoints": 54,
+  "directory": "wandb/offline.tar.gz",
+  "sha256": "4d62e7a7e574d1027109ddabeec7f943f817a9f26f97ad68caf008810833e68b",
+  "bytes": 404490030,
+  "sdk": "0.19.11",
+  "optimizer_step_mapping_verified": true,
+  "offline": true
+}

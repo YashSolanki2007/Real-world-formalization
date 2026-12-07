@@ -1,0 +1,33 @@
+{
+  "frozen_models": 54,
+  "main_study_models": 45,
+  "strict_checkpoint_loads": 54,
+  "training_examples": 998991,
+  "locked_npz_pools_checked": [
+    "bindings.npz",
+    "composition.npz",
+    "condition.npz",
+    "counterfactual.npz",
+    "depth.npz",
+    "edits_after.npz",
+    "edits_before.npz",
+    "equivalence.npz",
+    "gate-validation.npz",
+    "iid.npz",
+    "length.npz",
+    "numerical.npz",
+    "operations.npz",
+    "trees.npz"
+  ],
+  "plots_verified": 28,
+  "offline_wandb_runs": 55,
+  "report_links_verified": 27,
+  "dataset_and_checkpoint_sha256_verified": true,
+  "frozen_weight_hashes_verified": true,
+  "locked_train_test_exact_overlap": 0,
+  "requested_fit_matrix_verified": true,
+  "template_ast_shapes": 93,
+  "expanded_ast_shapes": 264712,
+  "syntax_diversity_frozen_suite_match": true,
+  "syntax_diversity_exact_overlap": 0
+}

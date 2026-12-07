@@ -1,0 +1,6 @@
+{
+  "programs_checked": 1320,
+  "max_abs_discrepancy": 1.8526742167068733e-06,
+  "seconds": 0.8033355,
+  "independent_reference": "existing V5 typed AST evaluator, with FIX values assigned to observed forces"
+}

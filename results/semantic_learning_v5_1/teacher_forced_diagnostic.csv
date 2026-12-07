@@ -1,0 +1,2017 @@
+id,model,size,seed,split,evaluation,operation,count,accuracy,mae
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,ADD,56,0.6785714285714286,0.13239514827728271
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SUB,42,0.5238095238095238,0.13514140248298645
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,MUL,37,0.40540540540540543,0.20113447308540344
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,DIV,2,1.0,0.05120312049984932
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,GT,20,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,AND,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,IF,10,0.4,0.2276633083820343
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,ABS,19,0.5789473684210527,0.12306959927082062
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SQUARE,1,0.0,0.30435776710510254
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,MIN,1,1.0,0.007912874221801758
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,CLAMP,2,0.5,0.11978602409362793
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SIN,2,0.5,0.10382908582687378
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,COS,1,0.0,0.29110050201416016
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,ADD,56,0.75,0.07676686346530914
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SUB,42,0.5476190476190477,0.14965730905532837
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,MUL,37,0.4594594594594595,0.19060185551643372
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,DIV,2,0.5,0.07122527062892914
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,LT,5,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,GT,20,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,AND,1,0.0,1.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,OR,4,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,IF,10,0.5,0.269613653421402
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,ABS,19,0.5263157894736842,0.19132287800312042
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SQUARE,1,0.0,0.30435776710510254
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,MIN,1,1.0,0.007912874221801758
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,CLAMP,2,0.5,0.11978602409362793
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SIN,2,0.5,0.10382908582687378
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,COS,1,0.0,0.29110050201416016
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,ADD,67,0.6119402985074627,0.15032045543193817
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SUB,38,0.5789473684210527,0.22330838441848755
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,MUL,38,0.2631578947368421,0.25117725133895874
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,DIV,5,0.4,0.1458004266023636
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,GT,19,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,AND,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,OR,3,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,IF,10,0.4,0.26381421089172363
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,ABS,18,0.2222222222222222,0.21139442920684814
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SQUARE,1,0.0,0.5022783279418945
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,CLAMP,2,1.0,0.09192050993442535
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,SIN,4,1.0,0.03269064426422119
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,COS,1,1.0,0.004632294178009033
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,ADD,67,0.7910447761194029,0.09654147922992706
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SUB,38,0.6052631578947368,0.2367115467786789
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,MUL,38,0.2631578947368421,0.24825473129749298
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,DIV,5,0.4,0.13301369547843933
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,LT,5,0.8,0.20000000298023224
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,GT,19,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,AND,2,0.5,0.5
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,OR,3,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,IF,10,0.4,0.20321521162986755
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,ABS,18,0.2222222222222222,0.41581520438194275
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SQUARE,1,0.0,0.5022783279418945
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,CLAMP,2,1.0,0.09192050993442535
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,SIN,4,1.0,0.03269064426422119
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,COS,1,1.0,0.004632294178009033
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,MUL,1,0.0,0.47460782527923584
+R-small-hybrid-s1741,R,small,1741,iid,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,MUL,1,0.0,0.47460782527923584
+R-small-hybrid-s1741,R,small,1741,iid,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,ADD,194,0.3402061855670103,1.1221386194229126
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SUB,81,0.4691358024691358,0.17531806230545044
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MUL,101,0.31683168316831684,0.6151467561721802
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,DIV,6,0.16666666666666666,0.1697053164243698
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,LE,8,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,GT,20,0.95,0.05000000074505806
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,AND,19,0.5789473684210527,0.42105263471603394
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,OR,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,NOT,3,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,IF,10,0.0,1.6692755222320557
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,ABS,22,0.4090909090909091,0.19068528711795807
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SQRT,2,0.5,0.10441136360168457
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MIN,2,0.5,0.13344413042068481
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MAX,9,0.5555555555555556,0.07370728254318237
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,CLAMP,3,0.3333333333333333,0.13445790112018585
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SIN,4,1.0,0.028115276247262955
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,COS,2,0.5,0.0686468780040741
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,ADD,194,0.6391752577319587,0.9794996380805969
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SUB,81,0.7407407407407407,0.10743790864944458
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MUL,101,0.32673267326732675,0.6007469296455383
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,DIV,6,0.16666666666666666,0.1881808042526245
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,LE,8,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,GT,20,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,AND,19,0.47368421052631576,0.5263158082962036
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,OR,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,NOT,3,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,IF,10,0.4,0.23702117800712585
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,ABS,22,0.45454545454545453,0.28451061248779297
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SQRT,2,0.0,0.12050807476043701
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MIN,2,0.5,0.13344413042068481
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MAX,9,0.6666666666666666,0.06563252210617065
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,CLAMP,3,0.6666666666666666,0.1148427352309227
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SIN,4,1.0,0.028115276247262955
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,COS,2,0.5,0.0686468780040741
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,ADD,219,0.3881278538812785,0.9506601691246033
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SUB,82,0.5,0.1424224078655243
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MUL,115,0.391304347826087,0.19432081282138824
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,DIV,3,0.6666666666666666,0.08199277520179749
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,LT,10,0.7,0.30000001192092896
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,LE,7,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,GT,24,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,AND,16,0.5,0.5
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,IF,10,0.2,0.32407721877098083
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,ABS,25,0.6,0.11162503063678741
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SQRT,2,0.0,0.20505350828170776
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MAX,3,0.6666666666666666,0.06802388280630112
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,CLAMP,4,0.75,0.09802573919296265
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SIN,9,0.8888888888888888,0.034564241766929626
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,COS,3,0.6666666666666666,0.08408912271261215
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,ADD,219,0.634703196347032,0.9743492603302002
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SUB,82,0.7317073170731707,0.11298791319131851
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MUL,115,0.391304347826087,0.18312066793441772
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,DIV,3,0.3333333333333333,0.2195361852645874
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,LE,7,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,GT,24,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,AND,16,0.5,0.5
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,OR,4,0.75,0.25
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,NOT,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,IF,10,0.8,0.07306307554244995
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,ABS,25,0.52,0.23691411316394806
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SQRT,2,0.0,0.3004513084888458
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MAX,3,0.6666666666666666,0.06802388280630112
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,CLAMP,4,0.75,0.11502748727798462
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SIN,9,0.7777777777777778,0.046392928808927536
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,COS,3,0.6666666666666666,0.08408912271261215
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,ADD,6,0.6666666666666666,0.30482277274131775
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,SUB,1,1.0,0.016132256016135216
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,MUL,5,0.8,0.08519397675991058
+R-small-hybrid-s1741,R,small,1741,composition,autonomous,DIV,1,0.0,0.19792956113815308
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,ADD,6,0.6666666666666666,0.2361270636320114
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,SUB,1,1.0,0.007802387699484825
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,MUL,5,0.8,0.07609225809574127
+R-small-hybrid-s1741,R,small,1741,composition,teacher-forced local operands,DIV,1,0.0,0.21017760038375854
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ADD,238,0.15966386554621848,22.420557022094727
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SUB,146,0.15753424657534246,2.7199628353118896
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,MUL,84,0.14285714285714285,1.2695634365081787
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,LT,10,0.9,0.10000000149011612
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,GT,52,0.9807692307692307,0.01923076994717121
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,AND,8,0.625,0.375
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,IF,44,0.09090909090909091,2.1413767337799072
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ABS,84,0.4880952380952381,0.4654489755630493
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,MAX,1,1.0,0.03597307205200195
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,CLAMP,3,0.3333333333333333,0.17206083238124847
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SIN,52,0.7115384615384616,0.07097477465867996
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ADD,238,0.21008403361344538,26.156898498535156
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SUB,146,0.1643835616438356,1.8188939094543457
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,MUL,84,0.17857142857142858,0.8108584880828857
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,GT,52,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,AND,8,0.625,0.375
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,IF,44,0.18181818181818182,1.1421188116073608
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ABS,84,0.5,0.3536883294582367
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,MAX,1,1.0,0.03597307205200195
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.17206083238124847
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SIN,52,0.7115384615384616,0.07097477465867996
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ADD,248,0.1814516129032258,22.47089195251465
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SUB,135,0.17037037037037037,3.3647913932800293
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,MUL,90,0.13333333333333333,1.32195246219635
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,DIV,3,0.0,0.17034761607646942
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,LT,10,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,GT,51,0.9607843137254902,0.03921568766236305
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,AND,7,0.7142857142857143,0.2857142984867096
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,IF,45,0.1111111111111111,1.9749560356140137
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ABS,79,0.379746835443038,0.5956612825393677
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,MAX,1,1.0,0.020773649215698242
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,CLAMP,1,0.0,0.17167222499847412
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SIN,51,0.9019607843137255,0.05086718499660492
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ADD,248,0.28225806451612906,25.797460556030273
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SUB,135,0.2074074074074074,2.3482439517974854
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,MUL,90,0.13333333333333333,0.8587951064109802
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,DIV,3,0.0,0.1740916520357132
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,GT,51,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,AND,7,0.42857142857142855,0.5714285969734192
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,NOT,2,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,IF,45,0.2,1.293872356414795
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ABS,79,0.45569620253164556,0.31561508774757385
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,MAX,1,1.0,0.020773649215698242
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,CLAMP,1,0.0,0.17167222499847412
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SIN,51,0.9019607843137255,0.05086718499660492
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ADD,5,0.2,21.2535457611084
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SUB,5,0.4,0.4109130799770355
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,MUL,1,0.0,0.9279420375823975
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,LE,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,AND,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,IF,1,0.0,7.709690570831299
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,ABS,4,0.5,0.17324198782444
+R-small-hybrid-s1741,R,small,1741,depth,autonomous,SIN,1,1.0,0.06692451238632202
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ADD,5,0.2,25.212451934814453
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SUB,5,0.2,0.2389632761478424
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,MUL,1,0.0,0.4561065435409546
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,LE,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,AND,1,1.0,0.0
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,IF,1,0.0,8.134925842285156
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,ABS,4,0.25,0.2333548218011856
+R-small-hybrid-s1741,R,small,1741,depth,teacher-forced local operands,SIN,1,1.0,0.06692451238632202
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,ADD,56,0.07142857142857142,0.2202174812555313
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SUB,42,0.5476190476190477,0.14088553190231323
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,MUL,37,0.5945945945945946,0.20202425122261047
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,DIV,2,0.5,0.07217687368392944
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,GT,20,0.95,0.05000000074505806
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,AND,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,IF,10,0.4,0.3183305859565735
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,ABS,19,0.47368421052631576,0.21414977312088013
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SQUARE,1,0.0,0.5612189769744873
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,MIN,1,1.0,0.021276473999023438
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,CLAMP,2,0.0,0.2171391248703003
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SIN,2,0.0,0.3243524134159088
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,COS,1,0.0,0.7012442350387573
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,ADD,56,0.017857142857142856,0.18403415381908417
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SUB,42,0.42857142857142855,0.13270729780197144
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,MUL,37,0.5945945945945946,0.169796422123909
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,DIV,2,0.5,0.051257360726594925
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,LT,5,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,GT,20,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,AND,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,OR,4,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,NOT,1,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,IF,10,0.4,0.33169591426849365
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,ABS,19,0.5263157894736842,0.19490979611873627
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SQUARE,1,0.0,0.5612189769744873
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,MIN,1,1.0,0.021276473999023438
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,CLAMP,2,0.0,0.2171391248703003
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SIN,2,0.0,0.3243524134159088
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,COS,1,0.0,0.7012442350387573
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,ADD,67,0.13432835820895522,0.20918206870555878
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SUB,38,0.5263157894736842,0.19009454548358917
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,MUL,38,0.6052631578947368,0.1455635130405426
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,DIV,5,0.0,0.2542853057384491
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,GT,19,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,AND,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,OR,3,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,IF,10,0.4,0.25438955426216125
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,ABS,18,0.4444444444444444,0.301693856716156
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SQUARE,1,0.0,0.836090087890625
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,CLAMP,2,0.5,0.15367235243320465
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,SIN,4,0.25,0.30592769384384155
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,COS,1,1.0,0.02924060821533203
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,ADD,67,0.05970149253731343,0.2044367790222168
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SUB,38,0.3157894736842105,0.19308491051197052
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,MUL,38,0.631578947368421,0.1363716721534729
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,DIV,5,0.2,0.20288896560668945
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,LT,5,0.8,0.20000000298023224
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,GT,19,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,AND,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,OR,3,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,NOT,1,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,IF,10,0.4,0.3049023747444153
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,ABS,18,0.4444444444444444,0.29612383246421814
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SQUARE,1,0.0,0.836090087890625
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,CLAMP,2,0.5,0.15367235243320465
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,SIN,4,0.25,0.30592769384384155
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,COS,1,1.0,0.02924060821533203
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,MUL,1,1.0,0.03387904167175293
+R-small-hybrid-s2647,R,small,2647,iid,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,MUL,1,1.0,0.03387904167175293
+R-small-hybrid-s2647,R,small,2647,iid,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,ADD,194,0.030927835051546393,1.760701298713684
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SUB,81,0.37037037037037035,0.19838735461235046
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MUL,101,0.42574257425742573,0.497672438621521
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,DIV,6,0.16666666666666666,0.45497190952301025
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,LT,10,0.7,0.30000001192092896
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,LE,8,0.875,0.125
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,GT,20,0.95,0.05000000074505806
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,AND,19,0.7368421052631579,0.2631579041481018
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,OR,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,NOT,3,0.6666666666666666,0.3333333432674408
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,IF,10,0.1,1.1963789463043213
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,ABS,22,0.5,0.2722688615322113
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SQRT,2,0.0,0.3564842939376831
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MIN,2,0.5,0.11349785327911377
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MAX,9,0.6666666666666666,0.07229828834533691
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,CLAMP,3,0.6666666666666666,0.12736018002033234
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SIN,4,0.75,0.1837959885597229
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,COS,2,0.0,0.44479671120643616
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,ADD,194,0.05154639175257732,1.9278218746185303
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SUB,81,0.3950617283950617,0.20445406436920166
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MUL,101,0.7524752475247525,0.4749009609222412
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,DIV,6,0.0,0.3983815014362335
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,LE,8,0.875,0.125
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,AND,19,0.9473684210526315,0.05263157933950424
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,OR,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,NOT,3,0.6666666666666666,0.3333333432674408
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,IF,10,0.2,0.6933078765869141
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,ABS,22,0.5454545454545454,0.22051948308944702
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SQRT,2,0.0,0.29457712173461914
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MIN,2,0.5,0.11349785327911377
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MAX,9,0.6666666666666666,0.07563186436891556
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,CLAMP,3,0.6666666666666666,0.1421693116426468
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SIN,4,0.75,0.1837959885597229
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,COS,2,0.0,0.44479671120643616
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,ADD,219,0.0273972602739726,1.537615180015564
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SUB,82,0.36585365853658536,0.18422462046146393
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MUL,115,0.4782608695652174,0.1729096621274948
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,DIV,3,0.3333333333333333,0.12383845448493958
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,LT,10,0.7,0.30000001192092896
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,LE,7,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,GT,24,0.9583333333333334,0.0416666679084301
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,AND,16,0.875,0.125
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,IF,10,0.2,0.264741450548172
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,ABS,25,0.56,0.25467053055763245
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SQRT,2,0.0,0.4662553071975708
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MAX,3,0.6666666666666666,0.10678712278604507
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,CLAMP,4,0.0,0.5050720572471619
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SIN,9,0.4444444444444444,0.22500711679458618
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,COS,3,1.0,0.01988009549677372
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,ADD,219,0.0410958904109589,1.6531105041503906
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SUB,82,0.5121951219512195,0.14448533952236176
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MUL,115,0.7913043478260869,0.13714484870433807
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,DIV,3,0.3333333333333333,0.09162307530641556
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,LT,10,0.7,0.30000001192092896
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,LE,7,0.8571428571428571,0.1428571492433548
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,GT,24,0.9583333333333334,0.0416666679084301
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,AND,16,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,OR,4,0.75,0.25
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,NOT,2,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,IF,10,0.5,0.21051833033561707
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,ABS,25,0.56,0.2190907895565033
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SQRT,2,0.0,0.4294922351837158
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MAX,3,0.6666666666666666,0.10678712278604507
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,CLAMP,4,0.0,0.5181818604469299
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SIN,9,0.3333333333333333,0.24539655447006226
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,COS,3,1.0,0.01988009549677372
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,ADD,6,0.0,0.37028300762176514
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,SUB,1,0.0,0.17239446938037872
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,MUL,5,0.8,0.06040879338979721
+R-small-hybrid-s2647,R,small,2647,composition,autonomous,DIV,1,0.0,0.233747661113739
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,ADD,6,0.0,0.20116864144802094
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,SUB,1,0.0,0.1877082735300064
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,MUL,5,1.0,0.04532412439584732
+R-small-hybrid-s2647,R,small,2647,composition,teacher-forced local operands,DIV,1,0.0,0.15641146898269653
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ADD,238,0.14285714285714285,5.269791603088379
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SUB,146,0.15753424657534246,0.5697606205940247
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,MUL,84,0.38095238095238093,0.47183895111083984
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,LE,6,0.6666666666666666,0.3333333432674408
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,GT,52,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,AND,8,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,IF,44,0.11363636363636363,0.6696847677230835
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ABS,84,0.47619047619047616,0.29804468154907227
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,MAX,1,1.0,0.06487202644348145
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,CLAMP,3,0.3333333333333333,0.22390002012252808
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SIN,52,0.36538461538461536,0.2027968317270279
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ADD,238,0.16806722689075632,6.320906162261963
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SUB,146,0.1506849315068493,0.3088955879211426
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,MUL,84,0.39285714285714285,0.4129106104373932
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,LE,6,0.8333333333333334,0.1666666716337204
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,GT,52,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,AND,8,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,NOT,1,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,IF,44,0.38636363636363635,0.21548786759376526
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ABS,84,0.4642857142857143,0.2132844179868698
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,MAX,1,1.0,0.06487202644348145
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.22390002012252808
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SIN,52,0.36538461538461536,0.2027968317270279
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ADD,248,0.08870967741935484,5.795050144195557
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SUB,135,0.14074074074074075,0.6474132537841797
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,MUL,90,0.37777777777777777,0.546188235282898
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,DIV,3,0.0,0.19743208587169647
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,LT,10,0.5,0.5
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,GT,51,0.9803921568627451,0.019607843831181526
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,AND,7,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,IF,45,0.2,0.9675658941268921
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ABS,79,0.34177215189873417,0.37861984968185425
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,MAX,1,1.0,0.001320958137512207
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,CLAMP,1,1.0,0.07550704479217529
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SIN,51,0.43137254901960786,0.19131776690483093
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ADD,248,0.14919354838709678,7.206088066101074
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SUB,135,0.07407407407407407,0.3410595655441284
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,MUL,90,0.45555555555555555,0.3781249523162842
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,DIV,3,0.0,0.18984174728393555
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,LT,10,0.5,0.5
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,GT,51,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,AND,7,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,NOT,2,0.5,0.5
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,IF,45,0.4888888888888889,0.21446198225021362
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ABS,79,0.35443037974683544,0.291129469871521
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,MAX,1,1.0,0.001320958137512207
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,CLAMP,1,1.0,0.07550704479217529
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SIN,51,0.43137254901960786,0.19131776690483093
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ADD,5,0.4,9.851165771484375
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SUB,5,0.2,0.22631315886974335
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,MUL,1,0.0,0.182514488697052
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,LE,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,AND,1,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,IF,1,0.0,2.1600661277770996
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,ABS,4,0.5,0.4377313256263733
+R-small-hybrid-s2647,R,small,2647,depth,autonomous,SIN,1,0.0,0.30805665254592896
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ADD,5,0.0,11.119696617126465
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SUB,5,0.6,0.15639705955982208
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,MUL,1,1.0,0.04543471336364746
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,LE,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,AND,1,0.0,1.0
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,IF,1,0.0,0.8054776191711426
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,ABS,4,0.5,0.4003567695617676
+R-small-hybrid-s2647,R,small,2647,depth,teacher-forced local operands,SIN,1,0.0,0.30805665254592896
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,ADD,56,0.6428571428571429,0.1015079990029335
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SUB,42,0.35714285714285715,0.1667034924030304
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,MUL,37,0.3783783783783784,0.26521721482276917
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,DIV,2,0.5,0.09256260097026825
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,GT,20,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,AND,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,IF,10,0.2,0.26130834221839905
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,ABS,19,0.2631578947368421,0.1703813523054123
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SQUARE,1,0.0,0.16181373596191406
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,MIN,1,1.0,0.058942317962646484
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,CLAMP,2,0.0,0.31799769401550293
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SIN,2,0.0,0.21571844816207886
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,COS,1,0.0,0.1033661961555481
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,ADD,56,0.7678571428571429,0.06529074162244797
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SUB,42,0.40476190476190477,0.19144894182682037
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,MUL,37,0.4594594594594595,0.25662514567375183
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,DIV,2,0.5,0.08219306170940399
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,LT,5,0.8,0.20000000298023224
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,GT,20,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,AND,1,0.0,1.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,OR,4,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,IF,10,0.3,0.1651042252779007
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,ABS,19,0.3157894736842105,0.1667744666337967
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SQUARE,1,0.0,0.16181373596191406
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,MIN,1,1.0,0.058942317962646484
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,CLAMP,2,0.0,0.31799769401550293
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SIN,2,0.0,0.21571844816207886
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,COS,1,0.0,0.1033661961555481
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,ADD,67,0.5373134328358209,0.16863489151000977
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SUB,38,0.21052631578947367,0.21654106676578522
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,MUL,38,0.5263157894736842,0.22553260624408722
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,DIV,5,0.2,0.13246595859527588
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,LT,5,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,AND,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,OR,3,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,IF,10,0.4,0.15411365032196045
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,ABS,18,0.3333333333333333,0.1639333963394165
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SQUARE,1,0.0,0.2452073097229004
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,CLAMP,2,0.5,0.22111396491527557
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,SIN,4,0.5,0.1075136810541153
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,COS,1,0.0,0.22531604766845703
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,ADD,67,0.6567164179104478,0.09474756568670273
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SUB,38,0.18421052631578946,0.20940880477428436
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,MUL,38,0.5263157894736842,0.22570495307445526
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,DIV,5,0.2,0.13518674671649933
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,LT,5,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,AND,2,0.5,0.5
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,OR,3,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,IF,10,0.5,0.18493680655956268
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,ABS,18,0.5,0.14184637367725372
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SQUARE,1,0.0,0.2452073097229004
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,CLAMP,2,0.5,0.22111396491527557
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,SIN,4,0.5,0.1075136810541153
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,COS,1,0.0,0.22531604766845703
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,MUL,1,0.0,0.3280904293060303
+R-small-hybrid-s3571,R,small,3571,iid,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,MUL,1,0.0,0.3280904293060303
+R-small-hybrid-s3571,R,small,3571,iid,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,ADD,194,0.4072164948453608,0.4777348041534424
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SUB,81,0.2222222222222222,0.23003935813903809
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MUL,101,0.6534653465346535,0.4449436068534851
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,DIV,6,0.5,0.20129907131195068
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,LE,8,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,GT,20,0.9,0.10000000149011612
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,AND,19,0.8421052631578947,0.15789473056793213
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,OR,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,NOT,3,0.6666666666666666,0.3333333432674408
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,IF,10,0.4,2.017293691635132
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,ABS,22,0.2727272727272727,0.16894477605819702
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SQRT,2,0.0,0.231967031955719
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MIN,2,0.0,0.15775132179260254
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MAX,9,0.5555555555555556,0.09629286825656891
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,CLAMP,3,0.3333333333333333,0.157693549990654
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SIN,4,0.5,0.095859594643116
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,COS,2,0.0,0.5216958522796631
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,ADD,194,0.6288659793814433,0.33742624521255493
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SUB,81,0.2345679012345679,0.22257232666015625
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MUL,101,0.6534653465346535,0.4520174562931061
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,DIV,6,0.5,0.1969694346189499
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,LE,8,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,AND,19,0.7368421052631579,0.2631579041481018
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,OR,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,NOT,3,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,IF,10,0.3,0.6963536143302917
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,ABS,22,0.4090909090909091,0.1448952555656433
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SQRT,2,0.0,0.14480406045913696
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MIN,2,0.0,0.15775132179260254
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MAX,9,0.5555555555555556,0.10034910589456558
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.2302141934633255
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SIN,4,0.5,0.095859594643116
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,COS,2,0.0,0.5216958522796631
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,ADD,219,0.3607305936073059,0.25289106369018555
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SUB,82,0.1951219512195122,0.21270263195037842
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MUL,115,0.6695652173913044,0.1222238764166832
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,DIV,3,1.0,0.04173390939831734
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,LE,7,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,GT,24,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,AND,16,0.9375,0.0625
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,OR,4,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,IF,10,0.1,0.20969288051128387
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,ABS,25,0.24,0.15989845991134644
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SQRT,2,0.5,0.09844088554382324
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MAX,3,0.3333333333333333,0.10541427135467529
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,CLAMP,4,0.0,0.2500658631324768
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SIN,9,0.4444444444444444,0.10390792787075043
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,COS,3,0.6666666666666666,0.0703318640589714
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,ADD,219,0.5251141552511416,0.2297101616859436
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SUB,82,0.23170731707317074,0.2097969502210617
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MUL,115,0.6869565217391305,0.11797724664211273
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,DIV,3,1.0,0.067195825278759
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,LE,7,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,GT,24,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,AND,16,0.8125,0.1875
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,OR,4,0.75,0.25
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,NOT,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,IF,10,0.3,0.24132633209228516
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,ABS,25,0.36,0.15645352005958557
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SQRT,2,1.0,0.05535686016082764
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MAX,3,0.3333333333333333,0.10541427135467529
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,CLAMP,4,0.25,0.23514574766159058
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SIN,9,0.4444444444444444,0.1086653545498848
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,COS,3,0.6666666666666666,0.0703318640589714
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,ADD,6,0.16666666666666666,0.2164469212293625
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,SUB,1,0.0,0.27958521246910095
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,MUL,5,0.4,0.21030625700950623
+R-small-hybrid-s3571,R,small,3571,composition,autonomous,DIV,1,1.0,0.019488275051116943
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,ADD,6,0.8333333333333334,0.05873880162835121
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,SUB,1,0.0,0.17242224514484406
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,MUL,5,0.6,0.16831478476524353
+R-small-hybrid-s3571,R,small,3571,composition,teacher-forced local operands,DIV,1,1.0,0.003546774387359619
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ADD,238,0.2857142857142857,0.8589701652526855
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SUB,146,0.1643835616438356,0.3889237642288208
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,MUL,84,0.5357142857142857,0.29009199142456055
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,GT,52,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,AND,8,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,IF,44,0.2727272727272727,0.6861924529075623
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ABS,84,0.4642857142857143,0.213035449385643
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,MAX,1,0.0,0.18933796882629395
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,CLAMP,3,0.3333333333333333,0.21030300855636597
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SIN,52,0.5384615384615384,0.11810341477394104
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ADD,238,0.5,0.7324110269546509
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SUB,146,0.22602739726027396,0.3350599706172943
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,MUL,84,0.4523809523809524,0.25399327278137207
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,GT,52,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,AND,8,0.875,0.125
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,NOT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,IF,44,0.25,0.489737331867218
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ABS,84,0.5476190476190477,0.1155899167060852
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,MAX,1,0.0,0.18933796882629395
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.21030300855636597
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SIN,52,0.5384615384615384,0.11810341477394104
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ADD,248,0.2540322580645161,0.7916354537010193
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SUB,135,0.1111111111111111,0.428009957075119
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,MUL,90,0.5,0.3546401262283325
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,DIV,3,0.3333333333333333,0.14357413351535797
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,GT,51,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,AND,7,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,OR,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,NOT,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,IF,45,0.13333333333333333,1.3214133977890015
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ABS,79,0.4050632911392405,0.20040158927440643
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,MAX,1,1.0,0.011399507522583008
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,CLAMP,1,0.0,0.16698920726776123
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SIN,51,0.3333333333333333,0.12075459957122803
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ADD,248,0.45564516129032256,0.5676442980766296
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SUB,135,0.17037037037037037,0.3918818235397339
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,MUL,90,0.4666666666666667,0.2604402005672455
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,DIV,3,1.0,0.0285880658775568
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,LT,10,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,GT,51,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,AND,7,0.8571428571428571,0.1428571492433548
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,NOT,2,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,IF,45,0.24444444444444444,0.6569877862930298
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ABS,79,0.5063291139240507,0.15754804015159607
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,MAX,1,1.0,0.011399507522583008
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,CLAMP,1,0.0,0.16698920726776123
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SIN,51,0.3333333333333333,0.12075459957122803
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ADD,5,0.6,0.4260989725589752
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SUB,5,0.2,0.17371423542499542
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,MUL,1,1.0,0.028280138969421387
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,LE,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,GT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,AND,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,IF,1,0.0,0.8759303092956543
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,ABS,4,0.25,0.15919026732444763
+R-small-hybrid-s3571,R,small,3571,depth,autonomous,SIN,1,1.0,0.09394937753677368
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ADD,5,0.8,0.40071383118629456
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SUB,5,0.4,0.17711982131004333
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,MUL,1,1.0,0.00957787036895752
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,LE,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,GT,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,AND,1,1.0,0.0
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,IF,1,0.0,0.41652631759643555
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,ABS,4,0.25,0.215366393327713
+R-small-hybrid-s3571,R,small,3571,depth,teacher-forced local operands,SIN,1,1.0,0.09394937753677368
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,ADD,56,0.75,0.08568673580884933
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SUB,42,0.5476190476190477,0.1534145176410675
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,MUL,37,0.5945945945945946,0.12496224045753479
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,DIV,2,0.0,0.13727448880672455
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,GT,20,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,AND,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,IF,10,0.0,0.23817798495292664
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,ABS,19,0.3157894736842105,0.19089296460151672
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SQUARE,1,0.0,0.6984454393386841
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,MIN,1,1.0,0.012001752853393555
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,CLAMP,2,0.5,0.10199987888336182
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SIN,2,0.5,0.16108393669128418
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,COS,1,0.0,0.1778736114501953
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,ADD,56,0.8571428571428571,0.06539745628833771
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SUB,42,0.5476190476190477,0.11355762183666229
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,MUL,37,0.5945945945945946,0.13008341193199158
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,DIV,2,0.5,0.1506989747285843
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,LT,5,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,GT,20,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,AND,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,OR,4,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,IF,10,0.2,0.3641432225704193
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,ABS,19,0.3684210526315789,0.1553651988506317
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SQUARE,1,0.0,0.6984454393386841
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,MIN,1,1.0,0.012001752853393555
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,CLAMP,2,0.5,0.10199987888336182
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SIN,2,0.5,0.16108393669128418
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,COS,1,0.0,0.1778736114501953
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,ADD,67,0.7164179104477612,0.0863126814365387
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SUB,38,0.4473684210526316,0.18505792319774628
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,MUL,38,0.631578947368421,0.11268223077058792
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,DIV,5,0.2,0.19974792003631592
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,AND,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,OR,3,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,IF,10,0.0,0.2914286255836487
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,ABS,18,0.3333333333333333,0.20904476940631866
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SQUARE,1,0.0,0.45034122467041016
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,CLAMP,2,0.5,0.09733431041240692
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,SIN,4,0.5,0.07108300924301147
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,COS,1,1.0,0.02855527400970459
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,ADD,67,0.8059701492537313,0.07620110362768173
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SUB,38,0.39473684210526316,0.19915656745433807
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,MUL,38,0.6578947368421053,0.11054728925228119
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,DIV,5,0.4,0.16596820950508118
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,LT,5,0.6,0.4000000059604645
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,AND,2,0.5,0.5
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,OR,3,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,IF,10,0.1,0.33077579736709595
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,ABS,18,0.4444444444444444,0.17737847566604614
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SQUARE,1,0.0,0.45034122467041016
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,CLAMP,2,0.5,0.09733431041240692
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,SIN,4,0.5,0.07108300924301147
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,COS,1,1.0,0.02855527400970459
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,MUL,1,0.0,0.3189035654067993
+U-small-hybrid-s1741,U,small,1741,iid,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,MUL,1,0.0,0.3189035654067993
+U-small-hybrid-s1741,U,small,1741,iid,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,ADD,194,0.4845360824742268,0.9756179451942444
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SUB,81,0.3950617283950617,0.21889366209506989
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MUL,101,0.5544554455445545,0.5355439782142639
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,DIV,6,0.0,0.18449926376342773
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,LT,10,0.8,0.20000000298023224
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,LE,8,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,GT,20,0.85,0.15000000596046448
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,AND,19,0.47368421052631576,0.5263158082962036
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,OR,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,NOT,3,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,IF,10,0.2,1.6575342416763306
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,ABS,22,0.3181818181818182,0.2841135263442993
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SQRT,2,0.0,0.16717565059661865
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MIN,2,0.5,0.07324838638305664
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MAX,9,0.7777777777777778,0.06550484895706177
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,CLAMP,3,0.6666666666666666,0.7572087645530701
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SIN,4,0.5,0.07636663317680359
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,COS,2,1.0,0.0368952751159668
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,ADD,194,0.7268041237113402,0.8054432272911072
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SUB,81,0.41975308641975306,0.1582774817943573
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MUL,101,0.5643564356435643,0.525486171245575
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,DIV,6,0.3333333333333333,0.17449574172496796
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,LE,8,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,AND,19,0.47368421052631576,0.5263158082962036
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,OR,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,NOT,3,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,IF,10,0.1,0.6584233045578003
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,ABS,22,0.3181818181818182,0.1987658143043518
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SQRT,2,0.0,0.19077622890472412
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MIN,2,0.5,0.07324838638305664
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MAX,9,0.7777777777777778,0.06719687581062317
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,CLAMP,3,0.6666666666666666,0.7248143553733826
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SIN,4,0.5,0.07636663317680359
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,COS,2,1.0,0.0368952751159668
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,ADD,219,0.5114155251141552,0.6879163980484009
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SUB,82,0.34146341463414637,0.20490451157093048
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MUL,115,0.6,0.12636366486549377
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,DIV,3,0.6666666666666666,0.08219396322965622
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,LT,10,0.9,0.10000000149011612
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,LE,7,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,GT,24,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,AND,16,0.5,0.5
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,IF,10,0.0,0.4232531487941742
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,ABS,25,0.32,0.27154892683029175
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SQRT,2,0.5,0.113311767578125
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MAX,3,1.0,0.049537498503923416
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,CLAMP,4,0.75,0.38718193769454956
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SIN,9,0.5555555555555556,0.1668723225593567
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,COS,3,0.3333333333333333,0.12753529846668243
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,ADD,219,0.7488584474885844,0.664756178855896
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SUB,82,0.2926829268292683,0.1526223123073578
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MUL,115,0.6260869565217392,0.11048178374767303
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,DIV,3,0.3333333333333333,0.2754042446613312
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,LE,7,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,GT,24,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,AND,16,0.5,0.5
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,OR,4,0.75,0.25
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,NOT,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,IF,10,0.4,0.10445817559957504
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,ABS,25,0.36,0.2182779312133789
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SQRT,2,0.5,0.13289874792099
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MAX,3,1.0,0.049537498503923416
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,CLAMP,4,0.75,0.39793604612350464
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SIN,9,0.5555555555555556,0.16510790586471558
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,COS,3,0.3333333333333333,0.12753529846668243
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,ADD,6,0.5,0.44044551253318787
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,SUB,1,1.0,0.06818065792322159
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,MUL,5,0.6,0.10045605897903442
+U-small-hybrid-s1741,U,small,1741,composition,autonomous,DIV,1,1.0,0.07975786924362183
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,ADD,6,0.8333333333333334,0.3745791018009186
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,SUB,1,0.0,0.13446463644504547
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,MUL,5,0.6,0.09564918279647827
+U-small-hybrid-s1741,U,small,1741,composition,teacher-forced local operands,DIV,1,1.0,0.09708136320114136
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ADD,238,0.1722689075630252,37.89459228515625
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SUB,146,0.1506849315068493,11.26866626739502
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,MUL,84,0.27380952380952384,3.5435338020324707
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,LT,10,0.7,0.30000001192092896
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,GT,52,0.9423076923076923,0.057692307978868484
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,AND,8,0.75,0.25
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,OR,2,0.5,0.5
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,IF,44,0.022727272727272728,3.7298576831817627
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ABS,84,0.23809523809523808,1.8794035911560059
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,MAX,1,1.0,0.05260825157165527
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,CLAMP,3,1.0,0.03707386925816536
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SIN,52,0.7115384615384616,0.0777740478515625
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ADD,238,0.18487394957983194,45.12752914428711
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SUB,146,0.14383561643835616,9.524543762207031
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,MUL,84,0.2857142857142857,3.04636287689209
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,LT,10,0.5,0.5
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,GT,52,0.9615384615384616,0.03846153989434242
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,AND,8,0.75,0.25
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,IF,44,0.045454545454545456,8.30332088470459
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ABS,84,0.27380952380952384,0.8376015424728394
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,MAX,1,1.0,0.05260825157165527
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,CLAMP,3,1.0,0.03707386925816536
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SIN,52,0.7115384615384616,0.0777740478515625
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ADD,248,0.1814516129032258,37.14313888549805
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SUB,135,0.0962962962962963,11.606112480163574
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,MUL,90,0.3333333333333333,3.1180524826049805
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,DIV,3,0.6666666666666666,0.048257481306791306
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,LT,10,0.9,0.10000000149011612
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,GT,51,0.9607843137254902,0.03921568766236305
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,AND,7,0.8571428571428571,0.1428571492433548
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,OR,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,IF,45,0.06666666666666667,3.1150054931640625
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ABS,79,0.3037974683544304,1.3243207931518555
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,MAX,1,0.0,0.10099923610687256
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,CLAMP,1,1.0,0.0688396692276001
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SIN,51,0.7647058823529411,0.06361638009548187
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ADD,248,0.22983870967741934,38.48636245727539
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SUB,135,0.1111111111111111,9.231711387634277
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,MUL,90,0.34444444444444444,2.7948849201202393
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,DIV,3,0.6666666666666666,0.07413815706968307
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,LT,10,0.7,0.30000001192092896
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,GT,51,0.9411764705882353,0.05882352963089943
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,AND,7,0.8571428571428571,0.1428571492433548
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,NOT,2,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,IF,45,0.022222222222222223,6.484650135040283
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ABS,79,0.3291139240506329,0.8930710554122925
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,MAX,1,0.0,0.10099923610687256
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,CLAMP,1,1.0,0.0688396692276001
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SIN,51,0.7647058823529411,0.06361638009548187
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ADD,5,0.2,21.343669891357422
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SUB,5,0.0,1.777799367904663
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,MUL,1,0.0,3.4070487022399902
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,LE,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,AND,1,0.0,1.0
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,IF,1,0.0,3.005300283432007
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,ABS,4,0.5,1.8127906322479248
+U-small-hybrid-s1741,U,small,1741,depth,autonomous,SIN,1,1.0,0.02095353603363037
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ADD,5,0.2,21.875852584838867
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SUB,5,0.2,1.4849122762680054
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,MUL,1,0.0,1.0246883630752563
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,LE,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,AND,1,0.0,1.0
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,IF,1,0.0,4.184260845184326
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,ABS,4,0.75,0.09103208780288696
+U-small-hybrid-s1741,U,small,1741,depth,teacher-forced local operands,SIN,1,1.0,0.02095353603363037
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,ADD,56,0.3392857142857143,0.17167846858501434
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SUB,42,0.30952380952380953,0.22431305050849915
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,MUL,37,0.5135135135135135,0.1589595377445221
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,DIV,2,1.0,0.04588918760418892
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,GT,20,0.9,0.10000000149011612
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,AND,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,IF,10,0.5,0.3484165072441101
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,ABS,19,0.631578947368421,0.21686671674251556
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SQUARE,1,0.0,0.12073063850402832
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,MIN,1,0.0,0.27379846572875977
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,CLAMP,2,0.5,0.08117592334747314
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SIN,2,0.5,0.18241098523139954
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,COS,1,0.0,0.400492787361145
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,ADD,56,0.35714285714285715,0.16539296507835388
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SUB,42,0.2619047619047619,0.22039443254470825
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,MUL,37,0.5135135135135135,0.1629309207201004
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,DIV,2,1.0,0.031032849103212357
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,LT,5,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,AND,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,OR,4,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,NOT,1,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,IF,10,0.4,0.4544013440608978
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,ABS,19,0.47368421052631576,0.26375049352645874
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SQUARE,1,0.0,0.12073063850402832
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,MIN,1,0.0,0.27379846572875977
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,CLAMP,2,0.5,0.08117592334747314
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SIN,2,0.5,0.18241098523139954
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,COS,1,0.0,0.400492787361145
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,ADD,67,0.208955223880597,0.24986383318901062
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SUB,38,0.5,0.2344069480895996
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,MUL,38,0.6052631578947368,0.17101441323757172
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,DIV,5,0.4,0.2340211123228073
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,AND,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,OR,3,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,IF,10,0.6,0.10961355268955231
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,ABS,18,0.3333333333333333,0.3664928674697876
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SQUARE,1,1.0,0.06479597091674805
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,CLAMP,2,1.0,0.007057890295982361
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,SIN,4,0.25,0.16226252913475037
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,COS,1,0.0,0.8901206254959106
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,ADD,67,0.26865671641791045,0.19399310648441315
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SUB,38,0.39473684210526316,0.23675262928009033
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,MUL,38,0.6052631578947368,0.16747313737869263
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,DIV,5,0.4,0.15266868472099304
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,LT,5,0.8,0.20000000298023224
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,AND,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,OR,3,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,NOT,1,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,IF,10,0.5,0.1656615436077118
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,ABS,18,0.3888888888888889,0.4353065490722656
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SQUARE,1,1.0,0.06479597091674805
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,CLAMP,2,1.0,0.007057890295982361
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,SIN,4,0.25,0.16226252913475037
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,COS,1,0.0,0.8901206254959106
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,MUL,1,0.0,0.3160194158554077
+U-small-hybrid-s2647,U,small,2647,iid,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,MUL,1,0.0,0.3160194158554077
+U-small-hybrid-s2647,U,small,2647,iid,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,ADD,194,0.26288659793814434,2.0454118251800537
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SUB,81,0.2962962962962963,0.22929228842258453
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MUL,101,0.6336633663366337,0.3633093237876892
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,DIV,6,0.0,0.27910658717155457
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,LT,10,0.6,0.4000000059604645
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,LE,8,0.875,0.125
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,GT,20,0.95,0.05000000074505806
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,AND,19,0.8421052631578947,0.15789473056793213
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,OR,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,NOT,3,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,IF,10,0.1,0.5856791734695435
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,ABS,22,0.5,0.15669699013233185
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SQRT,2,0.0,0.25660836696624756
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MIN,2,0.5,0.46405935287475586
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MAX,9,0.4444444444444444,0.12821561098098755
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,CLAMP,3,0.3333333333333333,0.1587815284729004
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SIN,4,0.5,0.12513069808483124
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,COS,2,0.0,1.156748652458191
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,ADD,194,0.23711340206185566,2.3332715034484863
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SUB,81,0.24691358024691357,0.25429338216781616
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MUL,101,0.6138613861386139,0.4053860604763031
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,DIV,6,0.5,0.1130879744887352
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,LT,10,0.6,0.4000000059604645
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,LE,8,0.875,0.125
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,GT,20,0.9,0.10000000149011612
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,AND,19,0.8947368421052632,0.10526315867900848
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,OR,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,NOT,3,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,IF,10,0.1,0.9486055374145508
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,ABS,22,0.36363636363636365,0.11344165354967117
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SQRT,2,0.0,0.38453900814056396
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MIN,2,0.5,0.46405935287475586
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MAX,9,0.4444444444444444,0.1264035403728485
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.16758322715759277
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SIN,4,0.5,0.12513069808483124
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,COS,2,0.0,1.156748652458191
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,ADD,219,0.2831050228310502,1.841670036315918
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SUB,82,0.2804878048780488,0.24465875327587128
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MUL,115,0.6347826086956522,0.122463658452034
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,DIV,3,0.6666666666666666,0.11541399359703064
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,LT,10,0.7,0.30000001192092896
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,LE,7,0.8571428571428571,0.1428571492433548
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,GT,24,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,AND,16,0.875,0.125
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,IF,10,0.5,0.1176484078168869
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,ABS,25,0.4,0.19506262242794037
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SQRT,2,0.5,0.25085556507110596
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MAX,3,0.3333333333333333,0.12595336139202118
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,CLAMP,4,0.0,0.2460727095603943
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SIN,9,0.5555555555555556,0.10165093094110489
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,COS,3,0.0,0.3488640785217285
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,ADD,219,0.2146118721461187,2.048494338989258
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SUB,82,0.2804878048780488,0.24616241455078125
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MUL,115,0.6173913043478261,0.13981913030147552
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,DIV,3,0.6666666666666666,0.09508181363344193
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,LT,10,0.7,0.30000001192092896
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,LE,7,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,GT,24,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,AND,16,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,OR,4,0.75,0.25
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,NOT,2,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,IF,10,0.5,0.1169855147600174
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,ABS,25,0.4,0.1696116030216217
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SQRT,2,0.5,0.33820128440856934
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MAX,3,0.3333333333333333,0.12595336139202118
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,CLAMP,4,0.0,0.22844868898391724
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SIN,9,0.7777777777777778,0.08625998347997665
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,COS,3,0.0,0.3488640785217285
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,ADD,6,0.3333333333333333,0.2157437652349472
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,SUB,1,0.0,0.11958327144384384
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,MUL,5,0.6,0.08800601959228516
+U-small-hybrid-s2647,U,small,2647,composition,autonomous,DIV,1,0.0,0.40909343957901
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,ADD,6,0.16666666666666666,0.20283590257167816
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,SUB,1,0.0,0.26498860120773315
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,MUL,5,0.6,0.09782620519399643
+U-small-hybrid-s2647,U,small,2647,composition,teacher-forced local operands,DIV,1,1.0,0.09249168634414673
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ADD,238,0.12184873949579832,5.211330890655518
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SUB,146,0.0821917808219178,2.5766897201538086
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,MUL,84,0.2857142857142857,1.2461950778961182
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,LT,10,0.5,0.5
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,LE,6,0.8333333333333334,0.1666666716337204
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,GT,52,0.9423076923076923,0.057692307978868484
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,AND,8,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,OR,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,IF,44,0.11363636363636363,1.6656664609909058
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ABS,84,0.32142857142857145,0.32651016116142273
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,MAX,1,0.0,0.15575599670410156
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,CLAMP,3,0.3333333333333333,0.16745434701442719
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SIN,52,0.5384615384615384,0.13691477477550507
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ADD,238,0.14285714285714285,5.773481845855713
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SUB,146,0.0958904109589041,1.8652390241622925
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,MUL,84,0.2976190476190476,1.4217654466629028
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,LT,10,0.5,0.5
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,LE,6,0.8333333333333334,0.1666666716337204
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,GT,52,0.9807692307692307,0.01923076994717121
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,AND,8,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,NOT,1,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,IF,44,0.25,0.8438099026679993
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ABS,84,0.40476190476190477,0.1758534461259842
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,MAX,1,0.0,0.15575599670410156
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.16745434701442719
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SIN,52,0.5384615384615384,0.13691477477550507
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ADD,248,0.13709677419354838,5.449573516845703
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SUB,135,0.11851851851851852,2.4451184272766113
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,MUL,90,0.28888888888888886,1.3889727592468262
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,DIV,3,0.0,0.43478068709373474
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,LT,10,0.6,0.4000000059604645
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,GT,51,0.9803921568627451,0.019607843831181526
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,AND,7,0.5714285714285714,0.4285714328289032
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,OR,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,IF,45,0.08888888888888889,1.8176608085632324
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ABS,79,0.22784810126582278,0.47371214628219604
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,MAX,1,1.0,0.007216930389404297
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,CLAMP,1,0.0,0.18130481243133545
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SIN,51,0.49019607843137253,0.12989594042301178
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ADD,248,0.14516129032258066,5.7411885261535645
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SUB,135,0.13333333333333333,1.8003790378570557
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,MUL,90,0.26666666666666666,1.3150562047958374
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,DIV,3,0.3333333333333333,0.18194003403186798
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,LT,10,0.6,0.4000000059604645
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,GT,51,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,AND,7,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,NOT,2,0.5,0.5
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,IF,45,0.4,1.0156515836715698
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ABS,79,0.2911392405063291,0.24190442264080048
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,MAX,1,1.0,0.007216930389404297
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,CLAMP,1,0.0,0.18130481243133545
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SIN,51,0.49019607843137253,0.12989594042301178
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ADD,5,0.0,5.486811637878418
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SUB,5,0.0,2.378920078277588
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,MUL,1,0.0,1.136731505393982
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,LE,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,AND,1,0.0,1.0
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,IF,1,0.0,1.8527169227600098
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,ABS,4,0.25,0.3259757161140442
+U-small-hybrid-s2647,U,small,2647,depth,autonomous,SIN,1,0.0,0.2330443263053894
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ADD,5,0.0,5.994958400726318
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SUB,5,0.0,1.650416374206543
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,MUL,1,0.0,4.746653079986572
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,LE,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,AND,1,1.0,0.0
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,IF,1,0.0,1.624525547027588
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,ABS,4,0.25,0.20053823292255402
+U-small-hybrid-s2647,U,small,2647,depth,teacher-forced local operands,SIN,1,0.0,0.2330443263053894
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,ADD,56,0.5714285714285714,0.09807510673999786
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SUB,42,0.47619047619047616,0.1531001329421997
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,MUL,37,0.5945945945945946,0.20917272567749023
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,DIV,2,0.5,0.13577698171138763
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,GT,20,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,AND,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,IF,10,0.1,0.23605254292488098
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,ABS,19,0.3157894736842105,0.27274954319000244
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SQUARE,1,1.0,0.025903701782226562
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,MIN,1,1.0,0.05594277381896973
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,CLAMP,2,0.0,0.15384316444396973
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SIN,2,0.5,0.09733515977859497
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,COS,1,0.0,0.23915159702301025
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,ADD,56,0.6428571428571429,0.10045843571424484
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SUB,42,0.4523809523809524,0.1405709832906723
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,MUL,37,0.5945945945945946,0.19318565726280212
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,DIV,2,0.5,0.11246131360530853
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,LT,5,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,GT,20,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,AND,1,0.0,1.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,OR,4,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,IF,10,0.1,0.3447468876838684
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,ABS,19,0.3684210526315789,0.19853372871875763
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SQUARE,1,1.0,0.025903701782226562
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,MIN,1,1.0,0.05594277381896973
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,CLAMP,2,0.0,0.15384316444396973
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SIN,2,0.5,0.09733515977859497
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,COS,1,0.0,0.23915159702301025
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,ADD,67,0.7611940298507462,0.12543882429599762
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SUB,38,0.39473684210526316,0.14171163737773895
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,MUL,38,0.6052631578947368,0.17669133841991425
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,DIV,5,0.6,0.08112990856170654
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,LT,5,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,AND,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,OR,3,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,IF,10,0.3,0.19775390625
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,ABS,18,0.1111111111111111,0.2793046236038208
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SQUARE,1,1.0,0.09123516082763672
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,CLAMP,2,0.5,0.20056097209453583
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,SIN,4,0.75,0.09277559816837311
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,COS,1,1.0,0.04148578643798828
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,ADD,67,0.6716417910447762,0.1315830796957016
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SUB,38,0.39473684210526316,0.13720090687274933
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,MUL,38,0.631578947368421,0.17514841258525848
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,DIV,5,0.6,0.09721531718969345
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,LT,5,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,AND,2,0.5,0.5
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,OR,3,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,IF,10,0.1,0.26011747121810913
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,ABS,18,0.1111111111111111,0.272966593503952
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SQUARE,1,1.0,0.09123516082763672
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,CLAMP,2,0.5,0.20056097209453583
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,SIN,4,0.75,0.09277559816837311
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,COS,1,1.0,0.04148578643798828
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,MUL,1,0.0,0.11468470096588135
+U-small-hybrid-s3571,U,small,3571,iid,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,MUL,1,0.0,0.11468470096588135
+U-small-hybrid-s3571,U,small,3571,iid,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,ADD,194,0.6855670103092784,1.6397541761398315
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SUB,81,0.38271604938271603,0.15479551255702972
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MUL,101,0.7326732673267327,0.3856784403324127
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,DIV,6,0.3333333333333333,0.16743558645248413
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,LT,10,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,LE,8,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,GT,20,0.95,0.05000000074505806
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,AND,19,0.8947368421052632,0.10526315867900848
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,OR,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,NOT,3,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,IF,10,0.3,0.7223919034004211
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,ABS,22,0.09090909090909091,0.27073022723197937
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SQRT,2,1.0,0.05746805667877197
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MIN,2,0.5,0.09846651554107666
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MAX,9,0.2222222222222222,0.1425362229347229
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,CLAMP,3,0.0,0.3309757709503174
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SIN,4,1.0,0.02858809009194374
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,COS,2,0.0,0.2880416810512543
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,ADD,194,0.7010309278350515,1.893007516860962
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SUB,81,0.30864197530864196,0.1515556424856186
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MUL,101,0.693069306930693,0.3740004599094391
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,DIV,6,0.3333333333333333,0.17336438596248627
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,LT,10,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,LE,8,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,AND,19,0.6842105263157895,0.31578946113586426
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,OR,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,NOT,3,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,IF,10,0.3,0.46973496675491333
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,ABS,22,0.13636363636363635,0.22965799272060394
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SQRT,2,1.0,0.0041201114654541016
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MIN,2,0.5,0.09846651554107666
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MAX,9,0.2222222222222222,0.14774054288864136
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.22079777717590332
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SIN,4,1.0,0.02858809009194374
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,COS,2,0.0,0.2880416810512543
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,ADD,219,0.6757990867579908,1.3759528398513794
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SUB,82,0.4024390243902439,0.12847134470939636
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MUL,115,0.782608695652174,0.11070051044225693
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,DIV,3,0.6666666666666666,0.09151453524827957
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,LT,10,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,LE,7,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,GT,24,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,AND,16,0.9375,0.0625
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,OR,4,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,IF,10,0.4,0.15317492187023163
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,ABS,25,0.24,0.23639324307441711
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SQRT,2,1.0,0.05779224634170532
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MAX,3,0.3333333333333333,0.2817218601703644
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,CLAMP,4,0.75,0.11107903718948364
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SIN,9,0.8888888888888888,0.05735039710998535
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,COS,3,1.0,0.05198782682418823
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,ADD,219,0.7214611872146118,1.615618109703064
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SUB,82,0.3048780487804878,0.14941838383674622
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MUL,115,0.7565217391304347,0.11168785393238068
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,DIV,3,0.6666666666666666,0.07949883490800858
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,LT,10,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,LE,7,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,GT,24,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,AND,16,0.8125,0.1875
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,OR,4,0.75,0.25
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,NOT,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,IF,10,0.0,0.27945512533187866
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,ABS,25,0.2,0.22112810611724854
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SQRT,2,1.0,0.03404664993286133
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MAX,3,0.3333333333333333,0.2817218601703644
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,CLAMP,4,0.75,0.08545094728469849
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SIN,9,1.0,0.04638035595417023
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,COS,3,1.0,0.05198782682418823
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,ADD,6,0.8333333333333334,0.10844876617193222
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,SUB,1,0.0,0.17980296909809113
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,MUL,5,0.6,0.12118305265903473
+U-small-hybrid-s3571,U,small,3571,composition,autonomous,DIV,1,0.0,0.1085711121559143
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,ADD,6,0.8333333333333334,0.04647421836853027
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,SUB,1,0.0,0.1691647320985794
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,MUL,5,0.6,0.12086646258831024
+U-small-hybrid-s3571,U,small,3571,composition,teacher-forced local operands,DIV,1,1.0,0.09914654493331909
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ADD,238,0.23109243697478993,2.876203775405884
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SUB,146,0.273972602739726,0.36025723814964294
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,MUL,84,0.39285714285714285,0.36538878083229065
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,LT,10,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,GT,52,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,AND,8,0.875,0.125
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,OR,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,IF,44,0.11363636363636363,0.6846972107887268
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ABS,84,0.23809523809523808,0.21665291488170624
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,MAX,1,0.0,0.34928202629089355
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,CLAMP,3,0.0,0.29062744975090027
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SIN,52,0.8653846153846154,0.057086434215307236
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ADD,238,0.35714285714285715,3.3993148803710938
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SUB,146,0.3287671232876712,0.2790839672088623
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,MUL,84,0.4880952380952381,0.3194139897823334
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,GT,52,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,AND,8,0.75,0.25
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,NOT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,IF,44,0.09090909090909091,0.5479711890220642
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ABS,84,0.2261904761904762,0.16765397787094116
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,MAX,1,0.0,0.34928202629089355
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,CLAMP,3,0.0,0.29062744975090027
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SIN,52,0.8653846153846154,0.057086434215307236
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ADD,248,0.31451612903225806,2.933990478515625
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SUB,135,0.2222222222222222,0.3712361752986908
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,MUL,90,0.4888888888888889,0.4327651858329773
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,DIV,3,0.6666666666666666,0.07600592821836472
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,LT,10,0.9,0.10000000149011612
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,GT,51,0.9803921568627451,0.019607843831181526
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,AND,7,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,OR,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,NOT,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,IF,45,0.1111111111111111,0.6267274618148804
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ABS,79,0.379746835443038,0.18518881499767303
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,MAX,1,1.0,0.09570729732513428
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,CLAMP,1,1.0,0.06728661060333252
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SIN,51,0.9019607843137255,0.046551138162612915
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ADD,248,0.45564516129032256,3.644958734512329
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SUB,135,0.2962962962962963,0.323246031999588
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,MUL,90,0.5111111111111111,0.3142198622226715
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,DIV,3,0.6666666666666666,0.0715760886669159
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,GT,51,0.9803921568627451,0.019607843831181526
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,AND,7,0.5714285714285714,0.4285714328289032
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,NOT,2,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,IF,45,0.13333333333333333,0.6850498914718628
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ABS,79,0.35443037974683544,0.16783593595027924
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,MAX,1,1.0,0.09570729732513428
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,CLAMP,1,1.0,0.06728661060333252
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SIN,51,0.9019607843137255,0.046551138162612915
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ADD,5,0.4,3.4036002159118652
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SUB,5,0.8,0.06662850081920624
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,MUL,1,0.0,0.11228382587432861
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,LE,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,GT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,AND,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,IF,1,0.0,4.235194683074951
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,ABS,4,0.0,0.3076901137828827
+U-small-hybrid-s3571,U,small,3571,depth,autonomous,SIN,1,0.0,0.10340207815170288
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ADD,5,0.2,4.76700496673584
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SUB,5,0.6,0.08620274066925049
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,MUL,1,1.0,0.034098029136657715
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,LE,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,GT,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,AND,1,1.0,0.0
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,IF,1,0.0,3.3914999961853027
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,ABS,4,0.0,0.29386600852012634
+U-small-hybrid-s3571,U,small,3571,depth,teacher-forced local operands,SIN,1,0.0,0.10340207815170288
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,ADD,56,0.7321428571428571,0.08458057790994644
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SUB,42,0.7857142857142857,0.06311441957950592
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,MUL,37,0.6486486486486487,0.09674717485904694
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,DIV,2,0.0,0.18515922129154205
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,GT,20,0.95,0.05000000074505806
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,IF,10,0.7,0.10291699320077896
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,ABS,19,0.3684210526315789,0.15628837049007416
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SQUARE,1,1.0,0.030690312385559082
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,MIN,1,1.0,0.06353473663330078
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,CLAMP,2,0.5,0.08880019187927246
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SIN,2,1.0,0.05550330877304077
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,COS,1,0.0,0.17047011852264404
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,ADD,56,0.8392857142857143,0.0817830041050911
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SUB,42,0.8809523809523809,0.048400912433862686
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,MUL,37,0.6756756756756757,0.08748268336057663
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,DIV,2,0.5,0.14448155462741852
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,GT,20,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,IF,10,0.7,0.1503162533044815
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,ABS,19,0.3684210526315789,0.14925406873226166
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SQUARE,1,1.0,0.030690312385559082
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,MIN,1,1.0,0.06353473663330078
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,CLAMP,2,0.5,0.08880019187927246
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SIN,2,1.0,0.05550330877304077
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,COS,1,0.0,0.17047011852264404
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,ADD,67,0.6865671641791045,0.0883028507232666
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SUB,38,0.7894736842105263,0.10586610436439514
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,MUL,38,0.7105263157894737,0.0984526127576828
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,DIV,5,0.6,0.14621171355247498
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,AND,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,OR,3,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,IF,10,0.8,0.07903879135847092
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,ABS,18,0.3888888888888889,0.18245282769203186
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SQUARE,1,0.0,0.16170835494995117
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,CLAMP,2,1.0,0.07193975150585175
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,SIN,4,1.0,0.01573134958744049
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,COS,1,0.0,0.163612961769104
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,ADD,67,0.8059701492537313,0.09182160347700119
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SUB,38,0.8947368421052632,0.09032032638788223
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,MUL,38,0.6842105263157895,0.09718618541955948
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,DIV,5,0.4,0.1765470802783966
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,AND,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,OR,3,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,IF,10,0.8,0.05352072790265083
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,ABS,18,0.3888888888888889,0.1419910043478012
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SQUARE,1,0.0,0.16170835494995117
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,CLAMP,2,1.0,0.07193975150585175
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,SIN,4,1.0,0.01573134958744049
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,COS,1,0.0,0.163612961769104
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,MUL,1,1.0,0.06829535961151123
+W-small-hybrid-s1741,W,small,1741,iid,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,MUL,1,1.0,0.06829535961151123
+W-small-hybrid-s1741,W,small,1741,iid,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,ADD,194,0.39690721649484534,0.7729784250259399
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SUB,81,0.4691358024691358,0.23045076429843903
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MUL,101,0.48514851485148514,0.6018996834754944
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,DIV,6,0.6666666666666666,0.08708059787750244
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,LE,8,0.875,0.125
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,GT,20,0.95,0.05000000074505806
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,AND,19,0.8421052631578947,0.15789473056793213
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,OR,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,NOT,3,0.6666666666666666,0.3333333432674408
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,IF,10,0.6,1.3517204523086548
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,ABS,22,0.5454545454545454,0.1223907396197319
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SQRT,2,1.0,0.0484432578086853
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MIN,2,0.5,0.15995925664901733
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MAX,9,0.7777777777777778,0.04291441664099693
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,CLAMP,3,0.3333333333333333,0.24860906600952148
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SIN,4,1.0,0.029720276594161987
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,COS,2,1.0,0.028221160173416138
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,ADD,194,0.7216494845360825,0.49255332350730896
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SUB,81,0.9506172839506173,0.047721318900585175
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MUL,101,0.49504950495049505,0.5942551493644714
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,DIV,6,0.5,0.09649252891540527
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,LE,8,0.875,0.125
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,GT,20,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,AND,19,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,OR,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,NOT,3,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,IF,10,0.5,0.6164911985397339
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,ABS,22,0.5,0.17736788094043732
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SQRT,2,0.5,0.11439388990402222
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MIN,2,0.5,0.15995925664901733
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MAX,9,0.7777777777777778,0.04585464671254158
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.20626910030841827
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SIN,4,1.0,0.029720276594161987
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,COS,2,1.0,0.028221160173416138
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,ADD,219,0.3607305936073059,0.525557279586792
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SUB,82,0.4268292682926829,0.25484907627105713
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MUL,115,0.46956521739130436,0.21020343899726868
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,DIV,3,0.0,0.23867829144001007
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,LE,7,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,GT,24,0.9583333333333334,0.0416666679084301
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,AND,16,0.9375,0.0625
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,IF,10,0.8,0.14242689311504364
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,ABS,25,0.44,0.13489912450313568
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SQRT,2,0.5,0.09171062707901001
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MAX,3,1.0,0.0626879557967186
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,CLAMP,4,0.25,0.177046000957489
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SIN,9,0.6666666666666666,0.21185597777366638
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,COS,3,0.6666666666666666,0.08588158339262009
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,ADD,219,0.730593607305936,0.422705739736557
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SUB,82,0.9390243902439024,0.052438292652368546
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MUL,115,0.48695652173913045,0.19768331944942474
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,DIV,3,0.3333333333333333,0.20186185836791992
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,LE,7,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,GT,24,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,AND,16,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,IF,10,0.6,0.1113375574350357
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,ABS,25,0.36,0.17298807203769684
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SQRT,2,0.5,0.11916553974151611
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MAX,3,1.0,0.0626879557967186
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,CLAMP,4,0.25,0.18904489278793335
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SIN,9,0.6666666666666666,0.1979472041130066
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,COS,3,0.6666666666666666,0.08588158339262009
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,ADD,6,0.3333333333333333,0.2880360782146454
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,SUB,1,0.0,0.5302221775054932
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,MUL,5,0.6,0.15376374125480652
+W-small-hybrid-s1741,W,small,1741,composition,autonomous,DIV,1,1.0,0.06445711851119995
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,ADD,6,1.0,0.05392324924468994
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,SUB,1,1.0,0.02219810150563717
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,MUL,5,0.6,0.15062116086483002
+W-small-hybrid-s1741,W,small,1741,composition,teacher-forced local operands,DIV,1,1.0,0.09405440092086792
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ADD,238,0.12184873949579832,20.26647186279297
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SUB,146,0.19863013698630136,4.2437543869018555
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,MUL,84,0.27380952380952384,1.1857049465179443
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,GT,52,0.9615384615384616,0.03846153989434242
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,AND,8,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,IF,44,0.1590909090909091,5.8370819091796875
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ABS,84,0.5119047619047619,1.4514789581298828
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,MAX,1,1.0,0.049083709716796875
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,CLAMP,3,0.0,0.15798209607601166
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SIN,52,0.9807692307692307,0.03376268595457077
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ADD,238,0.1722689075630252,20.972986221313477
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SUB,146,0.2465753424657534,1.7416572570800781
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,MUL,84,0.27380952380952384,1.1388581991195679
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,GT,52,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,AND,8,0.875,0.125
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,IF,44,0.2727272727272727,5.722954273223877
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ABS,84,0.5119047619047619,0.774949848651886
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,MAX,1,1.0,0.049083709716796875
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,CLAMP,3,0.0,0.15798209607601166
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SIN,52,0.9807692307692307,0.03376268595457077
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ADD,248,0.20161290322580644,17.244768142700195
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SUB,135,0.2,4.894700050354004
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,MUL,90,0.36666666666666664,1.1260396242141724
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,DIV,3,1.0,0.05919487401843071
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,GT,51,0.9803921568627451,0.019607843831181526
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,AND,7,0.8571428571428571,0.1428571492433548
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,IF,45,0.17777777777777778,6.728093147277832
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ABS,79,0.4430379746835443,0.8216260075569153
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,MAX,1,1.0,0.07689559459686279
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,CLAMP,1,1.0,0.058893799781799316
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SIN,51,1.0,0.03382056578993797
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ADD,248,0.21774193548387097,23.51291847229004
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SUB,135,0.22962962962962963,1.927459955215454
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,MUL,90,0.3888888888888889,1.2328020334243774
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,DIV,3,0.6666666666666666,0.10370412468910217
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,GT,51,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,AND,7,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,IF,45,0.26666666666666666,6.4185919761657715
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ABS,79,0.45569620253164556,0.5781780481338501
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,MAX,1,1.0,0.07689559459686279
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,CLAMP,1,1.0,0.058893799781799316
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SIN,51,1.0,0.03382056578993797
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ADD,5,0.2,22.131893157958984
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SUB,5,0.4,0.48610633611679077
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,MUL,1,0.0,0.1411319375038147
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,LE,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,IF,1,0.0,0.783480167388916
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,ABS,4,0.5,0.42971059679985046
+W-small-hybrid-s1741,W,small,1741,depth,autonomous,SIN,1,1.0,0.005681514739990234
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ADD,5,0.2,19.005260467529297
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SUB,5,0.4,0.32472214102745056
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,MUL,1,0.0,0.35579073429107666
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,LE,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,IF,1,0.0,1.1960387229919434
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,ABS,4,0.5,0.664706826210022
+W-small-hybrid-s1741,W,small,1741,depth,teacher-forced local operands,SIN,1,1.0,0.005681514739990234
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,ADD,56,0.5892857142857143,0.1317344605922699
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SUB,42,0.23809523809523808,0.2139851450920105
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,MUL,37,0.4594594594594595,0.18817323446273804
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,DIV,2,0.5,0.11246798932552338
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,GT,20,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,IF,10,0.6,0.25439193844795227
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,ABS,19,0.21052631578947367,0.17695793509483337
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SQUARE,1,1.0,0.06495547294616699
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,MIN,1,1.0,0.010034799575805664
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,CLAMP,2,0.5,0.3562585711479187
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SIN,2,1.0,0.040929973125457764
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,COS,1,0.0,0.5579087734222412
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,ADD,56,0.9107142857142857,0.04361343011260033
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SUB,42,0.2619047619047619,0.21482661366462708
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,MUL,37,0.43243243243243246,0.19295646250247955
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,DIV,2,0.5,0.11192445456981659
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,GT,20,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,IF,10,0.6,0.16595463454723358
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,ABS,19,0.05263157894736842,0.21088263392448425
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SQUARE,1,1.0,0.06495547294616699
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,MIN,1,1.0,0.010034799575805664
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,CLAMP,2,0.5,0.3562585711479187
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SIN,2,1.0,0.040929973125457764
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,COS,1,0.0,0.5579087734222412
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,ADD,67,0.5970149253731343,0.12951244413852692
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SUB,38,0.2631578947368421,0.2704510986804962
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,MUL,38,0.5526315789473685,0.13302087783813477
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,DIV,5,0.6,0.1340910643339157
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,GT,19,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,AND,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,OR,3,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,IF,10,0.5,0.1051526665687561
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,ABS,18,0.1111111111111111,0.2207811027765274
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SQUARE,1,0.0,0.43047332763671875
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,CLAMP,2,0.0,0.5411596894264221
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,SIN,4,1.0,0.05747794359922409
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,COS,1,1.0,0.03816133737564087
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,ADD,67,0.8955223880597015,0.05436514690518379
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SUB,38,0.2631578947368421,0.2365591675043106
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,MUL,38,0.5263157894736842,0.13771717250347137
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,DIV,5,0.6,0.10687869787216187
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,GT,19,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,AND,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,OR,3,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,IF,10,0.5,0.2203453779220581
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,ABS,18,0.0,0.30258676409721375
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SQUARE,1,0.0,0.43047332763671875
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,CLAMP,2,0.0,0.5411596894264221
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,SIN,4,1.0,0.05747794359922409
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,COS,1,1.0,0.03816133737564087
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,MUL,1,1.0,0.04378104209899902
+W-small-hybrid-s2647,W,small,2647,iid,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,MUL,1,1.0,0.04378104209899902
+W-small-hybrid-s2647,W,small,2647,iid,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,ADD,194,0.4896907216494845,1.5663738250732422
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SUB,81,0.14814814814814814,0.3341052234172821
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MUL,101,0.693069306930693,0.4369211792945862
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,DIV,6,0.5,0.22452640533447266
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,LE,8,0.875,0.125
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,GT,20,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,AND,19,0.8947368421052632,0.10526315867900848
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,OR,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,NOT,3,0.6666666666666666,0.3333333432674408
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,IF,10,0.3,1.4448492527008057
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,ABS,22,0.22727272727272727,0.1909153312444687
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SQRT,2,1.0,0.05976879596710205
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MIN,2,1.0,0.013013243675231934
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MAX,9,0.3333333333333333,0.15776270627975464
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,CLAMP,3,0.3333333333333333,0.8740494251251221
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SIN,4,1.0,0.05447809398174286
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,COS,2,0.5,0.0690288245677948
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,ADD,194,0.8247422680412371,1.6483094692230225
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SUB,81,0.16049382716049382,0.30280056595802307
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MUL,101,0.7227722772277227,0.4518769085407257
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,DIV,6,0.5,0.2078005075454712
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,LE,8,0.875,0.125
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,AND,19,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,OR,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,NOT,3,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,IF,10,0.3,0.4053041338920593
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,ABS,22,0.045454545454545456,0.22454491257667542
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SQRT,2,0.0,0.1220582127571106
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MIN,2,1.0,0.013013243675231934
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MAX,9,0.3333333333333333,0.1557295024394989
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,CLAMP,3,0.3333333333333333,0.8452854752540588
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SIN,4,1.0,0.05447809398174286
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,COS,2,0.5,0.0690288245677948
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,ADD,219,0.5159817351598174,1.3321387767791748
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SUB,82,0.15853658536585366,0.3090374767780304
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MUL,115,0.7652173913043478,0.1274305284023285
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,DIV,3,0.3333333333333333,0.22326131165027618
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,LT,10,0.7,0.30000001192092896
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,LE,7,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,GT,24,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,AND,16,0.875,0.125
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,IF,10,0.5,0.16121849417686462
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,ABS,25,0.2,0.18646474182605743
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SQRT,2,0.5,0.13882893323898315
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MAX,3,0.0,0.286373108625412
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,CLAMP,4,0.25,1.559098720550537
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SIN,9,0.7777777777777778,0.09734639525413513
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,COS,3,0.3333333333333333,0.2058635950088501
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,ADD,219,0.8127853881278538,1.3502166271209717
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SUB,82,0.23170731707317074,0.24472858011722565
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MUL,115,0.7652173913043478,0.13048362731933594
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,DIV,3,0.3333333333333333,0.22953708469867706
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,LT,10,0.7,0.30000001192092896
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,LE,7,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,GT,24,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,AND,16,0.9375,0.0625
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,IF,10,0.4,0.17828328907489777
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,ABS,25,0.04,0.21615800261497498
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SQRT,2,0.0,0.11333531141281128
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MAX,3,0.0,0.286373108625412
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,CLAMP,4,0.25,1.5519299507141113
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SIN,9,0.7777777777777778,0.09163018316030502
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,COS,3,0.3333333333333333,0.2058635950088501
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,ADD,6,0.6666666666666666,0.13111309707164764
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,SUB,1,0.0,0.29815301299095154
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,MUL,5,0.8,0.06416933983564377
+W-small-hybrid-s2647,W,small,2647,composition,autonomous,DIV,1,1.0,0.0394136905670166
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,ADD,6,1.0,0.01560164988040924
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,SUB,1,0.0,0.31229308247566223
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,MUL,5,0.8,0.06213473528623581
+W-small-hybrid-s2647,W,small,2647,composition,teacher-forced local operands,DIV,1,1.0,0.011857688426971436
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ADD,238,0.24789915966386555,3.7017176151275635
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SUB,146,0.19863013698630136,0.35501396656036377
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,MUL,84,0.40476190476190477,0.5292147397994995
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,LE,6,0.8333333333333334,0.1666666716337204
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,GT,52,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,AND,8,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,IF,44,0.25,0.38799428939819336
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ABS,84,0.11904761904761904,0.2339058816432953
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,MAX,1,0.0,0.27742838859558105
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,CLAMP,3,0.6666666666666666,0.25423505902290344
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SIN,52,1.0,0.05879707634449005
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ADD,238,0.680672268907563,4.5442214012146
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SUB,146,0.18493150684931506,0.28342291712760925
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,MUL,84,0.5476190476190477,0.588242769241333
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,GT,52,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,AND,8,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,IF,44,0.45454545454545453,0.2078024297952652
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ABS,84,0.03571428571428571,0.20852911472320557
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,MAX,1,0.0,0.27742838859558105
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,CLAMP,3,0.6666666666666666,0.25423505902290344
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SIN,52,1.0,0.05879707634449005
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ADD,248,0.2661290322580645,3.932832717895508
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SUB,135,0.18518518518518517,0.4122273325920105
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,MUL,90,0.4444444444444444,0.48227864503860474
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,DIV,3,0.6666666666666666,0.12831000983715057
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,LT,10,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,GT,51,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,AND,7,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,IF,45,0.24444444444444444,0.6897950768470764
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ABS,79,0.10126582278481013,0.2799310088157654
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,MAX,1,1.0,0.07305729389190674
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,CLAMP,1,1.0,0.05883324146270752
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SIN,51,1.0,0.04812217131257057
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ADD,248,0.7096774193548387,5.25945520401001
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SUB,135,0.13333333333333333,0.31966716051101685
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,MUL,90,0.5888888888888889,0.6565120220184326
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,DIV,3,0.6666666666666666,0.11980343610048294
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,GT,51,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,AND,7,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,IF,45,0.4666666666666667,0.2695332467556
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ABS,79,0.012658227848101266,0.2464924305677414
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,MAX,1,1.0,0.07305729389190674
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,CLAMP,1,1.0,0.05883324146270752
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SIN,51,1.0,0.04812217131257057
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ADD,5,0.2,7.800952911376953
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SUB,5,0.8,0.14456073939800262
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,MUL,1,0.0,0.2239934206008911
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,LE,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,IF,1,0.0,1.288011074066162
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,ABS,4,0.25,0.4437844753265381
+W-small-hybrid-s2647,W,small,2647,depth,autonomous,SIN,1,1.0,0.08275073766708374
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ADD,5,0.6,8.535869598388672
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SUB,5,0.6,0.1441313773393631
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,MUL,1,1.0,0.03512728214263916
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,LE,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,IF,1,0.0,0.20865488052368164
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,ABS,4,0.0,0.40797096490859985
+W-small-hybrid-s2647,W,small,2647,depth,teacher-forced local operands,SIN,1,1.0,0.08275073766708374
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,ADD,56,0.19642857142857142,0.14525209367275238
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SUB,42,0.4523809523809524,0.1309690773487091
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,MUL,37,0.6216216216216216,0.11354492604732513
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,DIV,2,0.5,0.08555641770362854
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,GT,20,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,IF,10,0.4,0.18984976410865784
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,ABS,19,0.5263157894736842,0.12679779529571533
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SQUARE,1,0.0,0.16997694969177246
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,MIN,1,0.0,0.2767143249511719
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,CLAMP,2,0.0,0.18308532238006592
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SIN,2,1.0,0.03197246789932251
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,COS,1,0.0,0.11362719535827637
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,ADD,56,0.42857142857142855,0.0995965376496315
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SUB,42,0.2857142857142857,0.164755180478096
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,MUL,37,0.6486486486486487,0.11376303434371948
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,DIV,2,0.5,0.0758853405714035
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,GT,20,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,IF,10,0.0,0.27820152044296265
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,ABS,19,0.42105263157894735,0.1562548130750656
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SQUARE,1,0.0,0.16997694969177246
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,MIN,1,0.0,0.2767143249511719
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,CLAMP,2,0.0,0.18308532238006592
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SIN,2,1.0,0.03197246789932251
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,COS,1,0.0,0.11362719535827637
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,ADD,67,0.1791044776119403,0.18257763981819153
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SUB,38,0.5263157894736842,0.12931345403194427
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,MUL,38,0.6842105263157895,0.11128513514995575
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,DIV,5,0.4,0.17596788704395294
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,LT,5,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,GT,19,0.9473684210526315,0.05263157933950424
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,AND,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,OR,3,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,IF,10,0.2,0.22054755687713623
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,ABS,18,0.7222222222222222,0.15284043550491333
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SQUARE,1,0.0,0.3512606620788574
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,CLAMP,2,0.5,0.17929424345493317
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,SIN,4,0.75,0.07900916039943695
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,COS,1,0.0,0.21489650011062622
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,ADD,67,0.373134328358209,0.11709139496088028
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SUB,38,0.3157894736842105,0.15204226970672607
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,MUL,38,0.6578947368421053,0.10465750843286514
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,DIV,5,0.6,0.1554301232099533
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,LT,5,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,GT,19,0.9473684210526315,0.05263157933950424
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,AND,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,OR,3,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,IF,10,0.2,0.23506538569927216
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,ABS,18,0.7777777777777778,0.10934586077928543
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SQUARE,1,0.0,0.3512606620788574
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,CLAMP,2,0.5,0.17929424345493317
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,SIN,4,0.75,0.07900916039943695
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,COS,1,0.0,0.21489650011062622
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,MUL,1,0.0,0.18266546726226807
+W-small-hybrid-s3571,W,small,3571,iid,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,MUL,1,0.0,0.18266546726226807
+W-small-hybrid-s3571,W,small,3571,iid,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,ADD,194,0.25257731958762886,0.4744761288166046
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SUB,81,0.35802469135802467,0.18022140860557556
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MUL,101,0.594059405940594,0.551734209060669
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,DIV,6,0.5,0.17441882193088531
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,LE,8,0.875,0.125
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,GT,20,0.95,0.05000000074505806
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,AND,19,0.8421052631578947,0.15789473056793213
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,OR,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,NOT,3,0.6666666666666666,0.3333333432674408
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,IF,10,0.1,1.6979360580444336
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,ABS,22,0.5454545454545454,0.15048961341381073
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SQRT,2,0.0,0.1925925612449646
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MIN,2,0.0,0.3564126491546631
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MAX,9,0.5555555555555556,0.09890938550233841
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,CLAMP,3,0.0,1.4629554748535156
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SIN,4,0.75,0.08672472834587097
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,COS,2,1.0,0.059591978788375854
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,ADD,194,0.4948453608247423,0.25881099700927734
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SUB,81,0.24691358024691357,0.14780516922473907
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MUL,101,0.693069306930693,0.5328693389892578
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,DIV,6,0.3333333333333333,0.1599922925233841
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,LE,8,0.875,0.125
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,GT,20,0.95,0.05000000074505806
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,AND,19,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,OR,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,NOT,3,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,IF,10,0.3,0.4358481466770172
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,ABS,22,0.6818181818181818,0.12204474955797195
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SQRT,2,0.0,0.13362360000610352
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MIN,2,0.0,0.3564126491546631
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MAX,9,0.6666666666666666,0.08802008628845215
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,CLAMP,3,0.0,1.398999810218811
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SIN,4,0.75,0.08672472834587097
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,COS,2,1.0,0.059591978788375854
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,ADD,219,0.2420091324200913,0.27004432678222656
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SUB,82,0.4878048780487805,0.21871957182884216
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MUL,115,0.6173913043478261,0.1516495943069458
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,DIV,3,1.0,0.06726912409067154
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,LE,7,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,GT,24,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,AND,16,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,OR,4,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,IF,10,0.2,0.3591073155403137
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,ABS,25,0.48,0.15470804274082184
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SQRT,2,0.0,0.21648359298706055
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MAX,3,0.3333333333333333,0.1672581434249878
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,CLAMP,4,0.25,2.095895767211914
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SIN,9,0.6666666666666666,0.1373521089553833
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,COS,3,0.6666666666666666,0.07078573107719421
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,ADD,219,0.4748858447488584,0.16250190138816833
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SUB,82,0.24390243902439024,0.16249361634254456
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MUL,115,0.7391304347826086,0.1326565146446228
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,DIV,3,0.6666666666666666,0.09695091843605042
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,LT,10,0.8,0.20000000298023224
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,LE,7,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,GT,24,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,AND,16,0.9375,0.0625
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,OR,4,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,IF,10,0.1,0.30168455839157104
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,ABS,25,0.52,0.13743960857391357
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SQRT,2,0.0,0.14883965253829956
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MAX,3,0.3333333333333333,0.1672581434249878
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,CLAMP,4,0.25,2.0678372383117676
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SIN,9,0.6666666666666666,0.08141952008008957
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,COS,3,0.6666666666666666,0.07078573107719421
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,ADD,6,0.16666666666666666,0.24425052106380463
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,SUB,1,1.0,0.07270262390375137
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,MUL,5,0.8,0.10735931247472763
+W-small-hybrid-s3571,W,small,3571,composition,autonomous,DIV,1,0.0,0.22881674766540527
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,ADD,6,0.3333333333333333,0.08433238416910172
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,SUB,1,0.0,0.13438691198825836
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,MUL,5,0.8,0.10869401693344116
+W-small-hybrid-s3571,W,small,3571,composition,teacher-forced local operands,DIV,1,0.0,0.1716718077659607
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ADD,238,0.15126050420168066,0.8965858817100525
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SUB,146,0.1095890410958904,0.5054598450660706
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,MUL,84,0.5357142857142857,0.4547708034515381
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,GT,52,0.9423076923076923,0.057692307978868484
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,AND,8,0.875,0.125
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,IF,44,0.045454545454545456,3.676405429840088
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ABS,84,0.5714285714285714,0.3372175991535187
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,MAX,1,0.0,0.1986246109008789
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,CLAMP,3,0.6666666666666666,0.15756386518478394
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SIN,52,0.8653846153846154,0.062213003635406494
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ADD,238,0.31512605042016806,0.4486551284790039
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SUB,146,0.273972602739726,0.46162331104278564
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,MUL,84,0.47619047619047616,0.4263516068458557
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,LT,10,0.9,0.10000000149011612
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,GT,52,0.9423076923076923,0.057692307978868484
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,AND,8,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,NOT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,IF,44,0.11363636363636363,3.479116201400757
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ABS,84,0.6071428571428571,0.29447242617607117
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,MAX,1,0.0,0.1986246109008789
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,CLAMP,3,0.6666666666666666,0.15756386518478394
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SIN,52,0.8653846153846154,0.062213003635406494
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ADD,248,0.18951612903225806,0.91354900598526
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SUB,135,0.14074074074074075,0.4692726731300354
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,MUL,90,0.5444444444444444,0.5369697213172913
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,DIV,3,0.0,0.3218870759010315
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,LT,10,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,GT,51,0.9607843137254902,0.03921568766236305
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,AND,7,0.8571428571428571,0.1428571492433548
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,OR,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,NOT,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,IF,45,0.06666666666666667,3.4891934394836426
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ABS,79,0.45569620253164556,0.5283328890800476
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,MAX,1,1.0,0.039186835289001465
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,CLAMP,1,1.0,0.03058946132659912
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SIN,51,0.7647058823529411,0.068750761449337
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ADD,248,0.3790322580645161,0.425987184047699
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SUB,135,0.28888888888888886,0.473531574010849
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,MUL,90,0.5111111111111111,0.4295892119407654
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,DIV,3,0.0,0.2490190714597702
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,LT,10,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,LE,6,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,GT,51,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,AND,7,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,OR,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,NOT,2,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,IF,45,0.1111111111111111,2.0803606510162354
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ABS,79,0.46835443037974683,0.3735208511352539
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,MAX,1,1.0,0.039186835289001465
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,CLAMP,1,1.0,0.03058946132659912
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SIN,51,0.7647058823529411,0.068750761449337
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ADD,5,0.0,1.9618675708770752
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SUB,5,0.4,0.1585768163204193
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,MUL,1,1.0,0.038375139236450195
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,LE,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,GT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,AND,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,IF,1,0.0,8.152236938476562
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,ABS,4,0.5,0.7426151037216187
+W-small-hybrid-s3571,W,small,3571,depth,autonomous,SIN,1,1.0,0.09504860639572144
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ADD,5,0.2,0.5983985066413879
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SUB,5,0.4,0.19759264588356018
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,MUL,1,0.0,0.19779205322265625
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,LE,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,GT,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,AND,1,1.0,0.0
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,IF,1,0.0,8.686054229736328
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,ABS,4,0.75,0.8454163074493408
+W-small-hybrid-s3571,W,small,3571,depth,teacher-forced local operands,SIN,1,1.0,0.09504860639572144

@@ -1,0 +1,139 @@
+{
+  "before_locked_pool_filter": {
+    "iid": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 468,
+      "novel_ast_tokens": 0
+    },
+    "numerical": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 468,
+      "novel_ast_tokens": 0
+    },
+    "operations": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 47
+    },
+    "trees": {
+      "rows": 468,
+      "exact_overlap": 3,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 45
+    },
+    "composition": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 86
+    },
+    "depth": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 46
+    },
+    "length": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 71
+    },
+    "bindings": {
+      "rows": 468,
+      "exact_overlap": 1,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 46
+    },
+    "condition": {
+      "rows": 468,
+      "exact_overlap": 1,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 35
+    },
+    "counterfactual": {
+      "rows": 468,
+      "exact_overlap": 2,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 72
+    },
+    "equivalence": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 67
+    }
+  },
+  "exact_training_rows_removed": 8,
+  "after_locked_pool_filter": {
+    "iid": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 468,
+      "novel_ast_tokens": 0
+    },
+    "numerical": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 468,
+      "novel_ast_tokens": 0
+    },
+    "operations": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 47
+    },
+    "trees": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 45
+    },
+    "composition": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 86
+    },
+    "depth": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 46
+    },
+    "length": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 71
+    },
+    "bindings": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 72,
+      "novel_ast_tokens": 46
+    },
+    "condition": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 35
+    },
+    "counterfactual": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 72
+    },
+    "equivalence": {
+      "rows": 468,
+      "exact_overlap": 0,
+      "ast_shape_overlap": 108,
+      "novel_ast_tokens": 67
+    }
+  }
+}

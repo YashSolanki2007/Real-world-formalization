@@ -1,0 +1,20 @@
+{
+  "target_optimizer_seconds": 82,
+  "pilot_H200_seconds": {
+    "A": 77.9625076004304,
+    "B": 90.34476056322455,
+    "D": 78.77753736590967,
+    "E": 89.3255069795996,
+    "H": 252.22009971225634,
+    "R": 312.9856784422882
+  },
+  "updates": {
+    "A": 9470,
+    "B": 8170,
+    "D": 9370,
+    "E": 8260,
+    "H": 2930,
+    "R": 2360
+  },
+  "method": "same node for six re-fits, a cosine schedule over each preset update budget"
+}

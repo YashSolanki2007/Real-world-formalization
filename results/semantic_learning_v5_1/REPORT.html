@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V5.1 compositional formal-language semantics</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 64em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v5.1-compositional-formal-language-semantics">V5.1 compositional
+formal-language semantics</h1>
+<p>V5.1 completed 45 main fits. The highest macro accuracy in the main
+matrix across the eight structural suites was <strong>34.7%</strong> for
+<strong>Routed / local operator supervision</strong>, with
+<strong>1,730,554 parameters</strong> and <strong>3 training
+seeds</strong> in that configuration. The flat answer-only control
+scored 26.0%. The strongest three-seed configuration was <strong>Routed
+/ local operator supervision</strong> (34.7% structural, 65.6% IID).</p>
+<p>The benchmarks score exact Boolean answers and numeric answers within
+0.10 absolute units. The scale-aware results allow the larger of 0.10 or
+5% of target magnitude. Structural suite averages include all examples
+in each designated distribution. Strict novelty results include only
+examples whose canonical expanded AST shape was absent from training.
+These are finite benchmark measurements of learned execution.</p>
+<p>The eight structural suites contain 3,744 programs, with 3,060 strict
+novel AST cases. Across these suites the leading fit group scored 11.0%
+on numeric queries and 87.8% on Boolean queries. A constant zero/false
+predictor scored 19.7% across the same suites.</p>
+<p>The semantic gate for downstream physical grounding remained unmet.
+No physical-control training was performed. Accounted Slurm allocations
+consumed 2.952 aggregate H200-hours, including development, the audit,
+Qwen, pilots and retries. The matched-example core pools had 998,991
+unique training records and the included effects tables resample matched
+programs and training seeds.</p>
+<h2 id="matched-results-and-capacity">Matched results and capacity</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Architecture</th>
+<th style="text-align: right;">Parameters</th>
+<th style="text-align: right;">Seeds</th>
+<th style="text-align: right;">IID</th>
+<th style="text-align: right;">Structural</th>
+<th style="text-align: right;">Strict novel AST</th>
+<th style="text-align: right;">Unseen composition</th>
+<th style="text-align: right;">Depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Routed / local operator supervision / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">65.6%</td>
+<td style="text-align: right;">34.7%</td>
+<td style="text-align: right;">24.5%</td>
+<td style="text-align: right;">37.6%</td>
+<td style="text-align: right;">32.8%</td>
+</tr>
+<tr>
+<td>Routed / combined / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">58.4%</td>
+<td style="text-align: right;">31.6%</td>
+<td style="text-align: right;">21.6%</td>
+<td style="text-align: right;">39.0%</td>
+<td style="text-align: right;">27.6%</td>
+</tr>
+<tr>
+<td>Routed / structure / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">66.0%</td>
+<td style="text-align: right;">30.0%</td>
+<td style="text-align: right;">20.8%</td>
+<td style="text-align: right;">27.6%</td>
+<td style="text-align: right;">24.6%</td>
+</tr>
+<tr>
+<td>Routed / answer / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">60.9%</td>
+<td style="text-align: right;">29.5%</td>
+<td style="text-align: right;">19.4%</td>
+<td style="text-align: right;">30.8%</td>
+<td style="text-align: right;">27.7%</td>
+</tr>
+<tr>
+<td>Routed / trace / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">58.3%</td>
+<td style="text-align: right;">29.0%</td>
+<td style="text-align: right;">19.2%</td>
+<td style="text-align: right;">31.7%</td>
+<td style="text-align: right;">29.6%</td>
+</tr>
+<tr>
+<td>Flat / trace / small / sign</td>
+<td style="text-align: right;">1,454,136</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">81.4%</td>
+<td style="text-align: right;">28.0%</td>
+<td style="text-align: right;">15.6%</td>
+<td style="text-align: right;">26.5%</td>
+<td style="text-align: right;">28.2%</td>
+</tr>
+<tr>
+<td>AST / trace / small / hybrid</td>
+<td style="text-align: right;">1,546,600</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">76.9%</td>
+<td style="text-align: right;">27.9%</td>
+<td style="text-align: right;">16.9%</td>
+<td style="text-align: right;">29.2%</td>
+<td style="text-align: right;">29.3%</td>
+</tr>
+<tr>
+<td>Recursive / trace / small / hybrid</td>
+<td style="text-align: right;">1,578,090</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">57.2%</td>
+<td style="text-align: right;">27.5%</td>
+<td style="text-align: right;">17.7%</td>
+<td style="text-align: right;">30.5%</td>
+<td style="text-align: right;">26.9%</td>
+</tr>
+<tr>
+<td>Flat / trace / small / token</td>
+<td style="text-align: right;">1,469,320</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">76.9%</td>
+<td style="text-align: right;">27.4%</td>
+<td style="text-align: right;">16.1%</td>
+<td style="text-align: right;">28.8%</td>
+<td style="text-align: right;">27.4%</td>
+</tr>
+<tr>
+<td>Flat / trace / small / hybrid</td>
+<td style="text-align: right;">1,469,960</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">77.4%</td>
+<td style="text-align: right;">27.3%</td>
+<td style="text-align: right;">15.9%</td>
+<td style="text-align: right;">26.6%</td>
+<td style="text-align: right;">28.4%</td>
+</tr>
+<tr>
+<td>AST / answer / small / hybrid</td>
+<td style="text-align: right;">1,546,600</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">69.4%</td>
+<td style="text-align: right;">27.1%</td>
+<td style="text-align: right;">16.5%</td>
+<td style="text-align: right;">28.3%</td>
+<td style="text-align: right;">28.3%</td>
+</tr>
+<tr>
+<td>Flat / trace / small / normalized</td>
+<td style="text-align: right;">1,454,136</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">83.5%</td>
+<td style="text-align: right;">26.9%</td>
+<td style="text-align: right;">14.6%</td>
+<td style="text-align: right;">24.6%</td>
+<td style="text-align: right;">28.6%</td>
+</tr>
+<tr>
+<td>Flat / trace / small / continuous</td>
+<td style="text-align: right;">1,453,976</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">86.5%</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">15.1%</td>
+<td style="text-align: right;">26.3%</td>
+<td style="text-align: right;">28.8%</td>
+</tr>
+<tr>
+<td>Flat / answer / small / hybrid</td>
+<td style="text-align: right;">1,469,960</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">66.5%</td>
+<td style="text-align: right;">26.0%</td>
+<td style="text-align: right;">15.9%</td>
+<td style="text-align: right;">26.1%</td>
+<td style="text-align: right;">26.9%</td>
+</tr>
+<tr>
+<td>AST / trace / 10m / hybrid</td>
+<td style="text-align: right;">11,555,464</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">61.3%</td>
+<td style="text-align: right;">23.5%</td>
+<td style="text-align: right;">14.8%</td>
+<td style="text-align: right;">26.3%</td>
+<td style="text-align: right;">20.3%</td>
+</tr>
+<tr>
+<td>Routed / curriculum / small / hybrid</td>
+<td style="text-align: right;">1,730,554</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">40.9%</td>
+<td style="text-align: right;">18.5%</td>
+<td style="text-align: right;">12.6%</td>
+<td style="text-align: right;">18.5%</td>
+<td style="text-align: right;">18.9%</td>
+</tr>
+<tr>
+<td>AST / curriculum / small / hybrid</td>
+<td style="text-align: right;">1,546,600</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">26.4%</td>
+<td style="text-align: right;">16.7%</td>
+<td style="text-align: right;">12.6%</td>
+<td style="text-align: right;">15.7%</td>
+<td style="text-align: right;">15.6%</td>
+</tr>
+<tr>
+<td>Flat / curriculum / small / hybrid</td>
+<td style="text-align: right;">1,469,960</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">29.1%</td>
+<td style="text-align: right;">15.5%</td>
+<td style="text-align: right;">11.7%</td>
+<td style="text-align: right;">12.5%</td>
+<td style="text-align: right;">17.6%</td>
+</tr>
+<tr>
+<td>Recursive / curriculum / small / hybrid</td>
+<td style="text-align: right;">1,578,090</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">27.6%</td>
+<td style="text-align: right;">15.3%</td>
+<td style="text-align: right;">11.2%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">14.2%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="training-syntax-diversity">Training syntax diversity</h2>
+<p>The primary training pool contained 93 expanded AST shapes after
+canonicalizing names and literal values. A matched three-seed AST trace
+re-fit increased the shape count to 264,712 at 998,991 examples. This
+follow-up was selected after the training shape audit. The broader
+recipe changes topology, operator combinations and dependency chains. It
+excludes the original benchmark’s strictly held-out AST signatures
+before training.</p>
+<p>Structural macro accuracy moved from 27.9% to 25.5%, an effect of
+-2.4 percentage points (95% bootstrap interval -3.7 to -1.1). With
+varied syntax, the strict novel score was 15.9% and composition was
+26.6%.</p>
+<figure>
+<img src="plots/21-training-syntax-diversity.png"
+alt="Frozen accuracy for the three-seed syntax comparison" />
+<figcaption aria-hidden="true">Frozen accuracy for the three-seed syntax
+comparison</figcaption>
+</figure>
+<p><a href="syntax_diversity_paired.csv">Paired syntax-diversity
+results</a></p>
+<h2 id="compatible-original-v5-benchmark">Compatible original V5
+benchmark</h2>
+<p>The bridge replays 989 compatible exact-query programs from the
+original V5 structural benchmark. The full V5.1 benchmark above uses a
+different suite. The original V5 E accuracy over that original full
+suite was 38.4%.</p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Study</th>
+<th>Model</th>
+<th>Capacity group</th>
+<th>Numeric input</th>
+<th style="text-align: right;">Seeds</th>
+<th style="text-align: right;">Exact accuracy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V5</td>
+<td>D</td>
+<td>small</td>
+<td>original</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">21.6%</td>
+</tr>
+<tr>
+<td>V5</td>
+<td>E</td>
+<td>small</td>
+<td>original</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">22.2%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>B</td>
+<td>small</td>
+<td>continuous</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">14.8%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>B</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">17.4%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>B</td>
+<td>small</td>
+<td>normalized</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">15.7%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>B</td>
+<td>small</td>
+<td>sign</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">17.1%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>B</td>
+<td>small</td>
+<td>token</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">15.8%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>D</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">17.0%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>E</td>
+<td>10m</td>
+<td>hybrid</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">18.5%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>E</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">17.7%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>H</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">21.6%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>R</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">21.5%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>U</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">18.8%</td>
+</tr>
+<tr>
+<td>V5.1</td>
+<td>W</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">22.9%</td>
+</tr>
+<tr>
+<td>V5.1 varied syntax</td>
+<td>E</td>
+<td>small</td>
+<td>hybrid</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">19.5%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="audit-and-research-questions">Audit and research questions</h2>
+<ol type="1">
+<li><strong>V5 implementation.</strong> The original encoder achieved
+99.6% on 256 fixed elementary programs after 4,250 updates. The audited
+dataset had 116,333 distinct tokenized program/task rows from 250,000
+entries. The numeric sign channel got only nonnegative literal values
+because minus was serialized separately. Padding-invariance and gradient
+checks passed. The V5.1 serializer retains signed literals and exact
+duplicate records are removed.</li>
+<li><strong>Execution-trace supervision.</strong> Matched structural
+effects with 95% bootstrap intervals were B minus A +1.3 pp (+0.5 to
++2.1), E minus D +0.7 pp (-0.9 to +2.3), R minus V -0.5 pp (-3.2 to
++3.2).</li>
+<li><strong>Structural targets.</strong> Matched structural effects were
+U minus T -1.9 pp (-3.3 to -0.6), U minus R +2.6 pp (-0.3 to +5.6), T
+minus V -1.2 pp (-2.2 to -0.1), W minus U +3.1 pp (-4.0 to +7.8).
+Targets cover fixed and delegated variables, statement priority, call
+depth and edit locality. Parser-supplied binding links are shared by the
+routed controls. Single-seed ablations estimate uncertainty across test
+programs only.</li>
+<li><strong>Curriculum.</strong> At the 95% prerequisite, the maximum
+unlocked levels across seeds were C 3, F 2, G 2, S 2. The corresponding
+matched structural effects were C minus B -11.7 pp (-13.1 to -10.5), F
+minus E -11.2 pp (-12.4 to -9.9), G minus H -12.2 pp (-14.6 to -9.9), S
+minus R -10.5 pp (-13.4 to -7.2).</li>
+<li><strong>Flat versus AST-aware.</strong> Flat trace B scored 27.3%,
+and AST trace E scored 27.9%. The paired table controls fitted seeds and
+test programs.</li>
+<li><strong>Recursive execution.</strong> Recursive H depth accuracy was
+26.9%, routed R was 29.6%, and AST E was 29.3% at the roughly matched
+small sizes. The routed variant delegates only lexical transfer and
+keeps operators learned.</li>
+<li><strong>Difficult operations.</strong> The leading fit’s lowest
+structural task-family scores were conditional 1.6%, complex 5.3%,
+dependency 6.7%, composition 7.5%. For routed R on depth and
+composition, isolated learned operation accuracy with exact operands
+versus autonomous operands was ADD 35.2% versus 22.1%, MUL 49.2% versus
+42.8%, DIV 33.3% versus 33.3%, IF 31.2% versus 15.5%. With the extra
+operator loss, autonomous operation accuracy was ADD 27.9%, MUL 52.9%,
+DIV 53.8%, IF 20.3%. The exact-operand scores diagnose operator errors
+under correct inputs.</li>
+<li><strong>Smallest strong model.</strong> The top configuration in the
+main matrix used 1,730,554 parameters. All frozen fits fell below the
+joint competency threshold for strict novelty, composition and
+depth.</li>
+<li><strong>Capacity.</strong> For AST trace E with seed 1741 and
+matched updates, structural accuracy was 1,546,600 parameters at 29.0%,
+11,555,464 parameters at 23.5%. Larger capacity used the same optimizer
+settings and remains a single-seed diagnostic. The frozen structural
+suite informed the decision about a further increase. The moderate
+increase changed structural accuracy by -5.5 points and composition by
+-4.1 points. The scaling protocol stopped at that result.</li>
+<li><strong>Unseen definitions.</strong> The best structural group
+achieved 37.6% on the compositional suite.</li>
+<li><strong>Frozen structural edits.</strong> The best group answered
+both versions correctly on 4.3% of authored definition, dependency and
+locality pairs. The numerical edit delta was accurate on 73.5% of pairs
+and both absolute outputs were correct on 0.9%. In a separate one-way
+edit that fixed the sole remaining unknown, both delegation states were
+identified on 0.0% and both query versions were correct on 65.3%. The
+graph encoding mapped 39 of 39 delegation switches with different target
+states to identical inputs. The graph models cannot distinguish those
+label pairs without an axis-aware declaration input.</li>
+<li><strong>Equivalence.</strong> The top group answered both equivalent
+programs correctly on 2.6% of primary pairs. The supplemental exact-pair
+breakdown was algebraic rewrite 5.6%, extra definition 1.9%, independent
+reorder 9.3%, renaming 9.3%. Renaming is canonicalized in preprocessing,
+so its consistency primarily tests the serializer.</li>
+<li><strong>Qwen teacher.</strong> Exact-option accuracy for final
+answers moved from 44.6% to 46.5% with worked examples. The
+corresponding queried intermediate-step scores were 37.8% and 39.3%.
+Paired 95% intervals for worked-example gains were answer -1.2 to +5.1
+pp, trace -1.7 to +4.9 pp. Uniform option selection would score 29.2% in
+expectation.</li>
+<li><strong>Distillation.</strong> These Qwen results give limited
+support for generating more training data with this prompt and model.
+The interpreter supplied all exact student labels.</li>
+<li><strong>Cost.</strong> Optimizer-interval wall time summed to
+7,476.6 seconds across the main fits. It includes batching and device
+updates. The compute ledger records CPU generation, interpreter worker
+time and Qwen inference separately. Main structural comparisons use
+matched update and draw budgets. The single-seed approximate
+matched-time structural check gave A 25.8% at 84 s, B 27.2% at 83 s, D
+26.5% at 84 s, E 27.6% at 84 s, H 25.9% at 86 s, R 23.7% at 86 s.</li>
+<li><strong>Physical retention.</strong> The semantic gate for
+downstream physical grounding remained unmet. No physical-control
+training was performed.</li>
+<li><strong>V5.2 evidence.</strong> Preserve the typed parser and
+lexical routing as transparent experimental controls. Compare autonomous
+execution with isolated operator competence before coupling either model
+to physics. Use the oracle with a frozen neural residual as an explicit
+hybrid baseline if guaranteed program execution is a downstream
+requirement.</li>
+</ol>
+<p>Numerical extrapolation on the matched flat trace seed gave token
+30.1%, continuous 33.1%, sign 32.5%, normalized 31.2%, hybrid 32.1%. The
+holdout puts the varied magnitudes outside their training range.
+Per-example errors and scale-aware scores are in the numerical
+table.</p>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="dataset_manifest.json">Dataset manifest</a>, <a
+href="split_audit.json">split audit</a> and <a
+href="checkpoint_manifest.json">checkpoint manifest</a></li>
+<li><a href="architecture_comparison.csv">Architecture comparison</a>,
+<a href="task_family_metrics.csv">task results</a> and <a
+href="architecture_paired_differences.csv">paired differences</a></li>
+<li><a href="counterfactual_edits.csv">Frozen edits</a>, <a
+href="execution_failure_analysis.csv">trace failure analysis</a> and <a
+href="qwen_teacher_evaluation.csv">Qwen diagnostic</a></li>
+<li><a href="teacher_forced_diagnostic.csv">Operator diagnosis</a>, <a
+href="equivalence_rewrite_breakdown.csv">equivalence by rewrite</a> and
+<a href="oracle_validation.json">oracle cross-check</a></li>
+<li><a href="trace_cascade_summary.csv">Early trace errors and final
+outcomes</a></li>
+<li><a href="qwen_task_breakdown.csv">Qwen by task</a>, <a
+href="numerical_generalization.csv">numerical extrapolation</a> and <a
+href="data_and_teacher_accounting.csv">data and teacher costs</a></li>
+<li><a href="matched_compute_structural.csv">Matched-time structural
+benchmark</a></li>
+<li><a href="one_way_delegation_edits.csv">One-way delegation edits</a>
+and <a href="trace_examples/edit-before-and-after.png">before-and-after
+example</a></li>
+<li><a href="delegation_input_aliases.csv">Delegation input alias
+audit</a></li>
+<li><a href="plots/">Scientific plots</a> and <a
+href="trace_examples/">annotated trace examples</a></li>
+<li><a href="v5_implementation_audit.md">V5 implementation audit</a> and
+<a href="semantic_training_procedure.md">reproduction</a></li>
+<li><a href="wandb/offline.tar.gz">Verified native W&amp;B offline
+archive</a></li>
+</ul>
+</body>
+</html>

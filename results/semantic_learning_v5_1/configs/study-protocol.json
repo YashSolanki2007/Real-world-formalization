@@ -1,0 +1,15 @@
+{
+  "seeds": [1741, 2647, 3571],
+  "absolute_numeric_tolerance": 0.1,
+  "scale_aware_tolerance": "max(0.1, 0.05 * abs(truth))",
+  "curriculum_prerequisite_exact_accuracy": 0.95,
+  "physical_grounding_gate": {"strict_novel": 0.85, "unseen_composition": 0.90, "longer_depth": 0.85},
+  "capacity_selection": {
+    "screen": "one seed each, combine structural accuracy with pilot time",
+    "10m": "evaluate the best effective structured transformer if the first full seed improves on the screening run",
+    "50m": "proceed if the 10M test improves structural accuracy by at least 2 percentage points or composition accuracy by at least 8 points at matched updates",
+    "notes": "Capacity runs are exploratory if fit with one seed"
+  },
+  "primary": ["A","B","C","D","E","F","G","H","R","S","U","V"],
+  "same_physical_control_experiment": false
+}

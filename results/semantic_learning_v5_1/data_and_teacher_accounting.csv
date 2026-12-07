@@ -1,0 +1,14 @@
+task,run,job,wall_seconds,training_generation_wall_seconds,oracle_cpu_worker_seconds,items,teacher_setup_seconds,teacher_model_hydration_seconds,teacher_inference_seconds,teacher_repeat_agreement
+dataset generation and oracle,capacity10,582074,53.09798839176074,49.17494429182261,258.72845292650163,,,,,
+dataset generation and oracle,controls,581880,52.18573817284778,48.265002094674855,253.43814508710057,,,,,
+dataset generation and oracle,numerics,582084,53.06042362982407,49.13196619274095,258.4846684727818,,,,,
+dataset generation and oracle,operator-replication,582211,52.730384164024144,48.771218047942966,256.8064072607085,,,,,
+dataset generation and oracle,recursive,581879,52.26923916814849,48.392026039771736,254.8309240709059,,,,,
+dataset generation and oracle,structure-local,582108,52.857633284293115,48.93964080978185,256.7283368855715,,,,,
+dataset generation and oracle,matched-compute,582148,55.229368404019624,51.02076179301366,270.3976994655095,,,,,
+dataset generation and oracle,pilot-flat,581793,4.677903193980455,3.59597205882892,16.222633704077452,,,,,
+dataset generation and oracle,pilot-rec,581794,4.85646946914494,3.709897542838007,16.93491260893643,,,,,
+dataset generation and oracle,pilot-route,581853,4.953049922827631,3.8069141069427133,17.63376567652449,,,,,
+dataset generation and oracle,syntax-diversity,582196,140.858388424851,85.33585717109963,440.8118278463371,,,,,
+"original Qwen setup, download and inference",qwen,581804,499.3027157317847,,,2288,,,,
+timed repeat of Qwen diagnostic,qwen-timing,582164,502.2107427511364,,,2288,0.41602913988754153,469.2799412389286,32.514772372320294,1.0
