@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V5.2 proof of concept</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 67em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v5.2-proof-of-concept-active-blueprint-execution">V5.2 proof of
+concept · Active blueprint execution</h1>
+<p>Among the three-seed neural variants, executed final values led on
+new static expressions at <strong>77.1%</strong>. Populated graphs with
+sensitivities reached <strong>55.6%</strong> on that suite and
+<strong>34.7%</strong> on mid-episode equation changes. Raw graphs
+scored 5.8% and 0.0% on those same suites.</p>
+<p>The study reused 12,000 V5 training trajectories and 1.44 million
+physical transitions, verified by replay and SHA-256. All neural
+policies use only generic behavior cloning unless explicitly labeled
+interleaved. The privileged feasibility reference confirmed 816 of 816
+test episodes. The main rates below use the confirmed-feasible episodes.
+Slurm charged 0.631 H200-hours across the recorded allocations.</p>
+<h2 id="frozen-closed-loop-results">Frozen closed-loop results</h2>
+<p>Episode success requires at least 95% exact mandatory satisfaction
+over the scored portion of every phase. V5 tolerances and settling
+windows were preserved. The new linear objectives use a 0.13 tolerance
+in their declared units. The nonlinear energy objective uses 0.16 and
+the balance inequality uses a 0.10 m/s separation limit.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Parameters</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">V5 topology</th>
+<th style="text-align: right;">New expressions</th>
+<th style="text-align: right;">Mid-episode structure</th>
+<th style="text-align: right;">Axis swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numerical relations</td>
+<td style="text-align: right;">174,146</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">61.1%</td>
+<td style="text-align: right;">72.5%</td>
+<td style="text-align: right;">36.1%</td>
+<td style="text-align: right;">16.7%</td>
+</tr>
+<tr>
+<td>Raw graph</td>
+<td style="text-align: right;">175,074</td>
+<td style="text-align: right;">47.2%</td>
+<td style="text-align: right;">17.1%</td>
+<td style="text-align: right;">5.8%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Executed final values</td>
+<td style="text-align: right;">175,074</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">92.6%</td>
+<td style="text-align: right;">77.1%</td>
+<td style="text-align: right;">5.6%</td>
+<td style="text-align: right;">77.8%</td>
+</tr>
+<tr>
+<td>Populated graph</td>
+<td style="text-align: right;">175,074</td>
+<td style="text-align: right;">98.6%</td>
+<td style="text-align: right;">81.9%</td>
+<td style="text-align: right;">24.8%</td>
+<td style="text-align: right;">1.4%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Populated + sensitivities</td>
+<td style="text-align: right;">175,074</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">90.7%</td>
+<td style="text-align: right;">55.6%</td>
+<td style="text-align: right;">34.7%</td>
+<td style="text-align: right;">20.8%</td>
+</tr>
+<tr>
+<td>Interleaved</td>
+<td style="text-align: right;">278,344</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">84.0%</td>
+<td style="text-align: right;">83.3%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Generic gradient feedback</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">88.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V5 estimator</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Privileged expert</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+</tbody>
+</table>
+<p>The V5 topology suite uses T3, T4 and T7. The new-expression suite
+spans weighted sums, subtraction, energy, balance, conditional
+relations, and a dot product. Five of its six families introduce a
+strictly new objective tree. The remaining weighted sum changes the
+coefficients of a familiar tree.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Paired comparison</th>
+<th style="text-align: right;">V5 topology</th>
+<th style="text-align: right;">New expressions</th>
+<th style="text-align: right;">Mid-episode structure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D minus B</td>
+<td style="text-align: right;">+64.8 pp (95% interval +47.4 to
++81.0)</td>
+<td style="text-align: right;">+19.0 pp (95% interval -0.7 to
++40.2)</td>
+<td style="text-align: right;">+1.4 pp (95% interval +0.0 to +8.3)</td>
+</tr>
+<tr>
+<td>D minus C</td>
+<td style="text-align: right;">-10.6 pp (95% interval -24.5 to
++0.5)</td>
+<td style="text-align: right;">-52.3 pp (95% interval -74.3 to
+-25.7)</td>
+<td style="text-align: right;">-4.2 pp (95% interval -15.3 to +2.8)</td>
+</tr>
+<tr>
+<td>E minus D</td>
+<td style="text-align: right;">+8.8 pp (95% interval -1.4 to +19.0)</td>
+<td style="text-align: right;">+30.8 pp (95% interval +11.1 to
++53.5)</td>
+<td style="text-align: right;">+33.3 pp (95% interval +0.0 to
++75.0)</td>
+</tr>
+<tr>
+<td>E minus C</td>
+<td style="text-align: right;">-1.9 pp (95% interval -12.5 to +8.3)</td>
+<td style="text-align: right;">-21.5 pp (95% interval -62.5 to
++6.0)</td>
+<td style="text-align: right;">+29.2 pp (95% interval -4.2 to
++70.8)</td>
+</tr>
+<tr>
+<td>E minus A</td>
+<td style="text-align: right;">+29.6 pp (95% interval +13.4 to
++46.3)</td>
+<td style="text-align: right;">-16.9 pp (95% interval -55.6 to
++7.9)</td>
+<td style="text-align: right;">-1.4 pp (95% interval -18.1 to
++15.3)</td>
+</tr>
+<tr>
+<td>F minus E</td>
+<td style="text-align: right;">+2.8 pp (95% interval +0.0 to +6.9)</td>
+<td style="text-align: right;">+4.2 pp (95% interval +1.4 to +7.6)</td>
+<td style="text-align: right;">+4.2 pp (95% interval -16.7 to
++25.0)</td>
+</tr>
+</tbody>
+</table>
+<p>The archived V5 executed-conditioning checkpoints replayed on the
+same original topology suite scored 76.4% with assignment enforcement.
+The archived models support the original V5 suite. The independent V5.2
+numerical relations baseline can express all new test objectives.</p>
+<h2 id="research-questions">Research questions</h2>
+<ol type="1">
+<li><strong>Dynamic values.</strong> D minus B on static new expressions
+was +19.0 pp (95% interval -0.7 to +40.2). The comparison matches
+architecture size, observations, labels, update budget and fixed-axis
+execution.</li>
+<li><strong>Graph structure.</strong> D minus C was -52.3 pp (95%
+interval -74.3 to -25.7) on new static expressions and -4.2 pp (95%
+interval -15.3 to +2.8) on edited equations. C sees exact top-level
+values through the same-sized controller. The broader A baseline also
+receives exact relational values and sensitivities in conventional
+numeric rows.</li>
+<li><strong>New definitions.</strong> D’s per-family scores were
+weighted 11.1%, subtract 11.1%, energy 20.8%, balance 0.0%, branch
+58.3%, dot 47.2%. Paired structural and numerical traces report the
+actual targets, settling times, and overshoot.</li>
+<li><strong>Sensitivities.</strong> E minus D on static new definitions
+was +30.8 pp (95% interval +11.1 to +53.5). Removing sensitivities from
+frozen E gave 49.5%, compared with 55.6% with its trained inputs. These
+are derivatives of the formal objective with respect to observed
+velocity.</li>
+<li><strong>Interleaving.</strong> Interleaved F scored 84.0% on static
+new expressions and 83.3% on definition edits. On the edit suite, its
+initial-only action scored 79.2% and replacing the forecast with the
+current graph scored 83.3%. The interleaving table compares predicted
+next states and refined actions against measured closed-loop
+transitions. In the single-seed held-out demonstration audit, action MSE
+moved from 0.0105 to 0.0067 N² and the learned one-step velocity MAE was
+0.0102 m/s.</li>
+<li><strong>Language execution.</strong> 4,096 expression programs
+matched V5 oracle values to at most 3.6e-07, and 1,366 velocity
+sensitivities matched Torch autodiff. Unknown force operands stayed
+masked. Both swapped axes had separate representations. D’s raw fixed
+force error averaged 0.268 N and enforced assignment error was 2.58e-06
+N on the fixed-axis switch suite.</li>
+<li><strong>Capacity.</strong> D uses 175,074 neural parameters,
+compared with 1,741,010 for the archived V5 executed numerical policy.
+The compact fits share the archived demonstration pool and use 16,000
+optimizer updates per core fit. The original V5 run allowed 3,200
+physical updates. The measured improvement on a shared physical
+benchmark establishes a smaller successful model at this budget. A lower
+demonstration requirement remains unmeasured.</li>
+<li><strong>Causal utilization.</strong> D’s mid-episode success under
+matched interventions was normal 1.4%, final only 51.4%, shuffled 0.0%,
+incorrect 0.0%, no edges 0.0%, no identity 15.3%, irrelevant 0.0%.
+Deterministic evaluator parity on equivalent rewrites was 0 maximum
+discrepancy over shared states. D’s paired actions still differed by
+0.027 N on average.</li>
+<li><strong>Latency.</strong> Median D end-to-end single-episode latency
+on this machine was 0.373 ms, including 0.013 ms for deterministic
+execution. The V5 simulator uses a 50 ms step.</li>
+<li><strong>Transfer.</strong> The study tests neural use of formal
+computation in the V5 force domain. Generic classical feedback scored
+88.2% on new expressions. The across-seed edit results and axis-swap
+performance support another targeted force-domain test before
+contact-rich manipulation.</li>
+</ol>
+<h2 id="resistance-robustness-and-edit-tracking">Resistance, robustness
+and edit tracking</h2>
+<p>E scored 97.2% on hidden familiar physics, 81.9% on unfamiliar
+physics, and 6.9% under disturbances. In V5’s resistance-edit suite, E
+scored 97.2% with the correct published equation, 94.4% with the
+equation absent, and 97.2% with the incorrect equation. This benchmark
+changes the physical knowledge made available in the source. It measures
+a separate effect from changing a behavioral expression of unchanged
+observations.</p>
+<p>E scored 87.5% on the original numerical benchmark combining
+extrapolation and within-episode target changes. The episode tables
+retain each requested value, achieved value, first directed response
+time, settling time, and signed-direction overshoot. The y-axis drift
+field records the change in settled velocity across phases for checking
+locality in edits with an unchanged y-axis target.</p>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="per_seed_results.csv">Per-seed results</a>, <a
+href="paired_differences.csv">paired intervals</a>, <a
+href="causal_effects.csv">causal effects</a>, and <a
+href="inference_latency.csv">inference timing</a></li>
+<li><a href="deterministic_execution_tests.csv">Deterministic
+checks</a>, <a href="dataset_manifest.json">dataset manifest</a>, and <a
+href="checkpoint_manifest.json">checkpoint manifest</a></li>
+<li><a href="physical_metrics.csv">Physical outcomes</a>, <a
+href="structural_edits.csv">edited definitions</a>, <a
+href="dynamic_delegation.csv">dynamic delegation</a>, and <a
+href="interleaved_execution.csv">interleaving</a></li>
+<li><a href="media/">Synchronized media</a>, <a href="plots/">plots</a>,
+and <a href="reproduce.md">reproduction commands</a></li>
+<li><a href="wandb/offline.tar.gz">Verified native offline
+W&amp;B</a></li>
+</ul>
+</body>
+</html>

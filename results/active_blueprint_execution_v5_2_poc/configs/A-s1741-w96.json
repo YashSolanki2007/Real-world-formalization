@@ -1,0 +1,15 @@
+{
+  "architecture": "A",
+  "width": 96,
+  "seed": 1741,
+  "parameters": 174146,
+  "batch": 384,
+  "total_updates": 16000,
+  "available_transitions": 1440000,
+  "job": "582344",
+  "label": "A-s1741-w96",
+  "stage": "pilot",
+  "loss": "mean squared error on normalized V5 expert actions",
+  "selection": "final fixed-budget checkpoint",
+  "device": "cuda"
+}

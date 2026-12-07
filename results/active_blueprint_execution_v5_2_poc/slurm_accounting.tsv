@@ -1,0 +1,7 @@
+582331	v52poc-pilot	FAILED	13	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T01:23:29	2026-12-07T01:23:42	1:0
+582333	v52poc-pilot	COMPLETED	180	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T01:24:21	2026-12-07T01:27:21	0:0
+582343	v52poc-pilot	CANCELLED by 1517107	39	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T01:27:39	2026-12-07T01:28:18	0:0
+582344	v52poc-pilot	COMPLETED	525	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T01:28:38	2026-12-07T01:37:23	0:0
+582367	v52poc-replica	COMPLETED	1350	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T01:38:03	2026-12-07T02:00:33	0:0
+582444	v52poc-interleaved	CANCELLED by 1517107	55	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T02:00:36	2026-12-07T02:01:31	0:0
+582447	v52poc-interleaved	COMPLETED	108	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=36G,node=1	2026-12-07T02:02:29	2026-12-07T02:04:17	0:0

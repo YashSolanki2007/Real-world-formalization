@@ -1,0 +1,12 @@
+{
+  "project": "formal-strategy-world-models",
+  "group": "v5.2-poc-active-blueprint-execution",
+  "offline": true,
+  "native_runs": 17,
+  "step_timelines_verified": 16,
+  "media_verified": 16,
+  "checkpoints_verified": 16,
+  "archive": "wandb/offline.tar.gz",
+  "sha256": "be1810cc610f301fbffdd9de20a20f93ed49f08d47c6ffb2a8acf18e114a50f6",
+  "bytes": 18811035
+}

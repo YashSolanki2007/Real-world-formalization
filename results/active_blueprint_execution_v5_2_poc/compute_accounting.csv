@@ -1,0 +1,43 @@
+kind,job,name,state,wall_seconds,gpu_hours,updates,unique_transitions,seed
+Slurm allocation,582331,v52poc-pilot,FAILED,13,0.003611111111111111,,,
+Slurm allocation,582333,v52poc-pilot,COMPLETED,180,0.05,,,
+Slurm allocation,582343,v52poc-pilot,CANCELLED by 1517107,39,0.010833333333333334,,,
+Slurm allocation,582344,v52poc-pilot,COMPLETED,525,0.14583333333333334,,,
+Slurm allocation,582367,v52poc-replica,COMPLETED,1350,0.375,,,
+Slurm allocation,582444,v52poc-interleaved,CANCELLED by 1517107,55,0.015277777777777777,,,
+Slurm allocation,582447,v52poc-interleaved,COMPLETED,108,0.03,,,
+optimizer intervals,582344,A,,207.4424999775365,,16000,1317326,1741
+optimizer intervals,582367,A,,47.82277986314148,,16000,1317712,2647
+optimizer intervals,582367,A,,47.386254399083555,,16000,1318156,3571
+optimizer intervals,582344,B,,70.2612024541013,,16000,1317326,1741
+optimizer intervals,582367,B,,73.45515391882509,,16000,1317712,2647
+optimizer intervals,582367,B,,82.03513835929334,,16000,1318156,3571
+optimizer intervals,582344,C,,77.91367375478148,,16000,1317326,1741
+optimizer intervals,582367,C,,79.84714642073959,,16000,1317712,2647
+optimizer intervals,582367,C,,78.85736905550584,,16000,1318156,3571
+optimizer intervals,582344,D,,77.57804541289806,,16000,1317326,1741
+optimizer intervals,582367,D,,78.9034603391774,,16000,1317712,2647
+optimizer intervals,582367,D,,77.8175661014393,,16000,1318156,3571
+optimizer intervals,582344,E,,74.72395745012909,,16000,1317326,1741
+optimizer intervals,582367,E,,78.49876875989139,,16000,1317712,2647
+optimizer intervals,582367,E,,75.43618907034397,,16000,1318156,3571
+optimizer intervals,582447,F,,84.84238511463627,,10500,1183876,1741
+CPU rollout assessment,,A-s1741-w96,,0.9535112920000004,,,,
+CPU rollout assessment,,A-s2647-w96,,0.9423248750000002,,,,
+CPU rollout assessment,,A-s3571-w96,,1.0170793330000008,,,,
+CPU rollout assessment,,B-s1741-w96,,6.258095042,,,,
+CPU rollout assessment,,B-s2647-w96,,6.294085708000001,,,,
+CPU rollout assessment,,B-s3571-w96,,9.798537958,,,,
+CPU rollout assessment,,C-s1741-w96,,6.3933882500000045,,,,
+CPU rollout assessment,,C-s2647-w96,,5.873502082999998,,,,
+CPU rollout assessment,,C-s3571-w96,,6.705067499999998,,,,
+CPU rollout assessment,,D-s1741-w96,,18.046695125000006,,,,
+CPU rollout assessment,,D-s2647-w96,,17.954451167000002,,,,
+CPU rollout assessment,,D-s3571-w96,,20.79163287499999,,,,
+CPU rollout assessment,,E-s1741-w96,,8.989912125000004,,,,
+CPU rollout assessment,,E-s2647-w96,,8.252460624999998,,,,
+CPU rollout assessment,,E-s3571-w96,,7.7621449580000075,,,,
+CPU rollout assessment,,F-s1741-w64,,16.972462542,,,,
+CPU rollout assessment,,expert,,0.4708205,,,,
+CPU rollout assessment,,gradient,,0.37658112499999996,,,,
+CPU rollout assessment,,v5_estimator,,0.40053274999999977,,,,

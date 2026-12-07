@@ -1,0 +1,344 @@
+{
+  "checkpoints": [
+    {
+      "file": "checkpoints/A-s1741-w96.pt",
+      "bytes": 702240,
+      "sha256": "9cfe41e40c8abc270bcb8c3843b014f6a98b06c78c56aa4f5d76b0f31af46571",
+      "config": {
+        "architecture": "A",
+        "width": 96,
+        "seed": 1741,
+        "parameters": 174146,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582344",
+        "label": "A-s1741-w96",
+        "stage": "pilot",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "60b8ba51f5672c310f16ac31232b0b8a068fc19e47541ce5d80a097705f6b80e"
+    },
+    {
+      "file": "checkpoints/A-s2647-w96.pt",
+      "bytes": 702240,
+      "sha256": "7b59326315cd7c7c78b4ef2bdfb343448a871b621bec02422b43895155a21f4a",
+      "config": {
+        "architecture": "A",
+        "width": 96,
+        "seed": 2647,
+        "parameters": 174146,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "A-s2647-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "2772547ee4fad3f2622c099cfd5d67948372575be4260b3d687b1754eb4e1063"
+    },
+    {
+      "file": "checkpoints/A-s3571-w96.pt",
+      "bytes": 702240,
+      "sha256": "7daac01f76599cb07d2e693d2aab604e26e934b8b34b9d5a5493c57d705b07e1",
+      "config": {
+        "architecture": "A",
+        "width": 96,
+        "seed": 3571,
+        "parameters": 174146,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "A-s3571-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "59b374419e28298e2844790289e89ad9e949bf4615c1361caee85a135e815ba4"
+    },
+    {
+      "file": "checkpoints/B-s1741-w96.pt",
+      "bytes": 709116,
+      "sha256": "6491a0f76d53cca6afb3da9c4e17b3799b91e462f64cce14cc5732d5564bfd6f",
+      "config": {
+        "architecture": "B",
+        "width": 96,
+        "seed": 1741,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582344",
+        "label": "B-s1741-w96",
+        "stage": "pilot",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "b6b760890ff681340b9b4c18b20d1774828b8da942716dfb1f330531127646cb"
+    },
+    {
+      "file": "checkpoints/B-s2647-w96.pt",
+      "bytes": 709116,
+      "sha256": "dcd61d02415c4ab12c5044eaa795a0679126d7b7ca34c7d1819bae3cca7780c2",
+      "config": {
+        "architecture": "B",
+        "width": 96,
+        "seed": 2647,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "B-s2647-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "0e7f6e8c4eda8164c83a684b95a9babf985bd866905fa039e14aa4244b270731"
+    },
+    {
+      "file": "checkpoints/B-s3571-w96.pt",
+      "bytes": 709116,
+      "sha256": "1f5e6e6618af836f263eb713549e9729e9f9df19cc3254e92be9cb04e77008ed",
+      "config": {
+        "architecture": "B",
+        "width": 96,
+        "seed": 3571,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "B-s3571-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "ba0be76d910022833606af7fee558b02b8228858b20fb0b35bc6d045ea635d17"
+    },
+    {
+      "file": "checkpoints/C-s1741-w96.pt",
+      "bytes": 709116,
+      "sha256": "8e50eea895b78c211da3a060703a0a36d0fb705ce805acf457717e0b3c25e670",
+      "config": {
+        "architecture": "C",
+        "width": 96,
+        "seed": 1741,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582344",
+        "label": "C-s1741-w96",
+        "stage": "pilot",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "a691667399ecb2631576d99f88ef31cbc9d2aeaa0f6e3406fb8f3336b38c6339"
+    },
+    {
+      "file": "checkpoints/C-s2647-w96.pt",
+      "bytes": 709116,
+      "sha256": "5041fb468b14139c6f8b8537aa676258af1e1b8c9a9920e6de9bc93b225926a9",
+      "config": {
+        "architecture": "C",
+        "width": 96,
+        "seed": 2647,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "C-s2647-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "122e9e477613c756950f6b1b81c81cc95349db00bf56ccfff145890c23981439"
+    },
+    {
+      "file": "checkpoints/C-s3571-w96.pt",
+      "bytes": 709116,
+      "sha256": "e46f359f1529c07790654f1b56a991977b4e4dca08faf6703cdc1271b49af23f",
+      "config": {
+        "architecture": "C",
+        "width": 96,
+        "seed": 3571,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "C-s3571-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "b7f978e68d5d7d0aff7f43d45bd5ec3dca654d51ecf7d0bc60e707c967b75f35"
+    },
+    {
+      "file": "checkpoints/D-s1741-w96.pt",
+      "bytes": 709116,
+      "sha256": "23d0fa82d00115478f32c0f39cd498f76b2e091c31f540fead39679c71320fa1",
+      "config": {
+        "architecture": "D",
+        "width": 96,
+        "seed": 1741,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582344",
+        "label": "D-s1741-w96",
+        "stage": "pilot",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "bbad3ff1889c9bd5aa356143fd700e1a2229cf44e368a7de9c154faf9936b92d"
+    },
+    {
+      "file": "checkpoints/D-s2647-w96.pt",
+      "bytes": 709116,
+      "sha256": "f7eafca1cb7eb366b435f7229cc62a2de934b78ff3f618846bf4adefbcedf623",
+      "config": {
+        "architecture": "D",
+        "width": 96,
+        "seed": 2647,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "D-s2647-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "dd75b3f5f13b579b82b44029093972f19e43d292081e553c4db4ac0d96b4123c"
+    },
+    {
+      "file": "checkpoints/D-s3571-w96.pt",
+      "bytes": 709116,
+      "sha256": "50a9b0240f6fb615b49dfb646c6bfa799b8bd45637d5e503ac453a6288bd0395",
+      "config": {
+        "architecture": "D",
+        "width": 96,
+        "seed": 3571,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "D-s3571-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "1bce87e9782dbe3e2e97239624111f8d10e4883ff58c40dbf10c73a808ce3761"
+    },
+    {
+      "file": "checkpoints/E-s1741-w96.pt",
+      "bytes": 709116,
+      "sha256": "75cbd30148e7269a7f7e9445c1d006066604eb2e4eef4ebab5cc1420207db696",
+      "config": {
+        "architecture": "E",
+        "width": 96,
+        "seed": 1741,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582344",
+        "label": "E-s1741-w96",
+        "stage": "pilot",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "b27050d2e0b51b746fe4eaaf9c5d689b144559780baa9fd3e071f380352eef0b"
+    },
+    {
+      "file": "checkpoints/E-s2647-w96.pt",
+      "bytes": 709116,
+      "sha256": "c03dd829d96bbcaccf965693e0ee1e267dcd24f33928028cdffc693b99422195",
+      "config": {
+        "architecture": "E",
+        "width": 96,
+        "seed": 2647,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "E-s2647-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "01e7d895157012fcadd40bd7781a59be6d5e37719b569fa0af22a7f7fc86f15d"
+    },
+    {
+      "file": "checkpoints/E-s3571-w96.pt",
+      "bytes": 709116,
+      "sha256": "4b8a0aaa238f14875f81cc87e8620caf3dd5ae5a79be486ee56931cead613918",
+      "config": {
+        "architecture": "E",
+        "width": 96,
+        "seed": 3571,
+        "parameters": 175074,
+        "batch": 384,
+        "total_updates": 16000,
+        "available_transitions": 1440000,
+        "job": "582367",
+        "label": "E-s3571-w96",
+        "stage": "replica",
+        "loss": "mean squared error on normalized V5 expert actions",
+        "selection": "final fixed-budget checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "07c059bdcd0ce82ab3c505b97811b35167b427232001ed896126188679506546"
+    },
+    {
+      "file": "checkpoints/F-s1741-w64.pt",
+      "bytes": 1133453,
+      "sha256": "dc61b01b3c0eaa8f3e8a901396ff7024eb9fc196f6482f8f16ae6739512c4694",
+      "config": {
+        "id": "F-s1741-w64",
+        "architecture": "F",
+        "width": 64,
+        "seed": 1741,
+        "total_updates": 10500,
+        "batch": 384,
+        "available_transitions": 1440000,
+        "parameters": 278344,
+        "adapted_parameters": 278344,
+        "base_architecture": "E",
+        "base_width": 96,
+        "base_checkpoint_hash": "b27050d2e0b51b746fe4eaaf9c5d689b144559780baa9fd3e071f380352eef0b",
+        "job": "582447",
+        "stage": "interleaved",
+        "loss": "generic action MSE plus 0.35 generic normalized one-step transition MSE",
+        "selection": "final checkpoint",
+        "device": "cuda"
+      },
+      "frozen_weight_sha256": "c4b6526d8cda31b4c50dc3ab76325af0bc3b006fa2209e045eb44e52323bd976"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "primary": ["v5_topology","novel_static","novel_mid_episode"],
+  "mandatory_satisfaction": "at least 95% of scored phase steps within every exact TRACK tolerance",
+  "phase_warmup": "V5 50 steps for static; half of a segment for scheduled edits",
+  "numeric_tolerance": "V5 archived test tolerances for original fixtures; 0.13 linear and 0.16 nonlinear for new fixtures",
+  "planning": false,
+  "seed_pilot": 1741,
+  "other_seeds": [2647,3571],
+  "pilot_meaningful_improvement": "at least one populated model improves V5 topology or novel static success by five percentage points over raw graph under the same episodes",
+  "interleaved_gate": "the best populated model reaches 70% familiar and 50% novel static success among confirmed-feasible episodes",
+  "scope": "No multi-object simulator. Archived V5 force environment and demonstrations."
+}

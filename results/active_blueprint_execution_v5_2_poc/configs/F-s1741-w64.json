@@ -1,0 +1,19 @@
+{
+  "id": "F-s1741-w64",
+  "architecture": "F",
+  "width": 64,
+  "seed": 1741,
+  "total_updates": 10500,
+  "batch": 384,
+  "available_transitions": 1440000,
+  "parameters": 278344,
+  "adapted_parameters": 278344,
+  "base_architecture": "E",
+  "base_width": 96,
+  "base_checkpoint_hash": "b27050d2e0b51b746fe4eaaf9c5d689b144559780baa9fd3e071f380352eef0b",
+  "job": "582447",
+  "stage": "interleaved",
+  "loss": "generic action MSE plus 0.35 generic normalized one-step transition MSE",
+  "selection": "final checkpoint",
+  "device": "cuda"
+}

@@ -1,0 +1,136 @@
+{
+  "datasets": {
+    "train": {
+      "trajectories": 12000,
+      "transitions": 1440000,
+      "sha256": "ea87ca1d9a33fc084f97596c93eea5cb0e41fe3f9240f86e596613323ff532df"
+    },
+    "validation": {
+      "trajectories": 300,
+      "transitions": 36000,
+      "sha256": "e33809ffd3715d23b83864c908371b2967610cdcb59c8b59374061f4d08ba540"
+    }
+  },
+  "only_loaded_fields": [
+    "states",
+    "executed",
+    "expert"
+  ],
+  "history_steps": 8,
+  "applied_history_includes_only_past_actions": true,
+  "v5_seed_families": {
+    "train": 5012,
+    "validation": 2710013,
+    "test": 7199301,
+    "pilot": 3311
+  },
+  "train_validation_row_ids_disjoint": true,
+  "training_objective_tree_signatures": 4,
+  "training_operators": [
+    "ABS",
+    "ADD",
+    "BIND",
+    "CALL",
+    "CLAMP",
+    "CONST",
+    "DELEGATE",
+    "DESCRIBE",
+    "DIV",
+    "DOT",
+    "FIX",
+    "FORCE",
+    "GE",
+    "IF",
+    "LET",
+    "MAX",
+    "MINIMIZE",
+    "MUL",
+    "NEG",
+    "NORM",
+    "PAD",
+    "PARAM",
+    "POSITION",
+    "PREFERENCE",
+    "REF",
+    "REQUIRE",
+    "SIN",
+    "SQUARE",
+    "SUB",
+    "TIME",
+    "VEC",
+    "VELOCITY",
+    "X",
+    "Y"
+  ],
+  "suites": {
+    "familiar": {
+      "cases": 24,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 0,
+      "new_primitives": []
+    },
+    "v5_topology": {
+      "cases": 72,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 72,
+      "new_primitives": []
+    },
+    "numerical": {
+      "cases": 48,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 0,
+      "new_primitives": []
+    },
+    "v5_fixed": {
+      "cases": 48,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 0,
+      "new_primitives": []
+    },
+    "v5_equivalence": {
+      "cases": 96,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 18,
+      "new_primitives": []
+    },
+    "robustness": {
+      "cases": 120,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 0,
+      "new_primitives": []
+    },
+    "resistance": {
+      "cases": 72,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 0,
+      "new_primitives": []
+    },
+    "novel_static": {
+      "cases": 144,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 120,
+      "new_primitives": []
+    },
+    "novel_mid_episode": {
+      "cases": 24,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 24,
+      "new_primitives": []
+    },
+    "axis_swap": {
+      "cases": 24,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 24,
+      "new_primitives": []
+    },
+    "novel_equivalence": {
+      "cases": 144,
+      "all_trajectories_disjoint": true,
+      "at_least_one_unseen_objective_tree": 144,
+      "new_primitives": []
+    }
+  },
+  "annotation": "Every third source has one semantics-neutral public-observation probe; actions and targets are unchanged.",
+  "read_compile_seconds": 4.051378250000001,
+  "archive_regenerated_exactly_trajectories": 12300
+}

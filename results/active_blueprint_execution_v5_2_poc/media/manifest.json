@@ -1,0 +1,51 @@
+{
+  "raw-versus-populated": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/raw-versus-populated.gif",
+    "mp4": "media/raw-versus-populated.mp4"
+  },
+  "final-versus-populated": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/final-versus-populated.gif",
+    "mp4": "media/final-versus-populated.mp4"
+  },
+  "original-versus-edited": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/original-versus-edited.gif",
+    "mp4": "media/original-versus-edited.mp4"
+  },
+  "correct-versus-incorrect": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/correct-versus-incorrect.gif",
+    "mp4": "media/correct-versus-incorrect.mp4"
+  },
+  "sensitivities-intervention": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/sensitivities-intervention.gif",
+    "mp4": "media/sensitivities-intervention.mp4"
+  },
+  "dynamic-delegation": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/dynamic-delegation.gif",
+    "mp4": "media/dynamic-delegation.mp4"
+  },
+  "initial-versus-refined": {
+    "frames": 60,
+    "actual_simulator": true,
+    "seconds": 6.0,
+    "gif": "media/initial-versus-refined.gif",
+    "mp4": "media/initial-versus-refined.mp4"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "programs": 4096,
+  "velocity_gradient_autodiff_crosschecks": 1366,
+  "worst_numeric_error": 3.603316542921675e-07,
+  "worst_gradient_error": 1.780412834939682e-07,
+  "unknown_masks_verified": true,
+  "axis_signatures_distinct": true,
+  "elapsed_seconds": 1.707711791
+}

@@ -1,0 +1,65 @@
+{
+  "protocol": {
+    "primary": [
+      "v5_topology",
+      "novel_static",
+      "novel_mid_episode"
+    ],
+    "mandatory_satisfaction": "at least 95% of scored phase steps within every exact TRACK tolerance",
+    "phase_warmup": "V5 50 steps for static; half of a segment for scheduled edits",
+    "numeric_tolerance": "V5 archived test tolerances for original fixtures; 0.13 linear and 0.16 nonlinear for new fixtures",
+    "planning": false,
+    "seed_pilot": 1741,
+    "other_seeds": [
+      2647,
+      3571
+    ],
+    "pilot_meaningful_improvement": "at least one populated model improves V5 topology or novel static success by five percentage points over raw graph under the same episodes",
+    "interleaved_gate": "the best populated model reaches 70% familiar and 50% novel static success among confirmed-feasible episodes",
+    "scope": "No multi-object simulator. Archived V5 force environment and demonstrations."
+  },
+  "seed": 1741,
+  "confirmed_cases": 288,
+  "pilot_success": {
+    "A": {
+      "familiar": 1.0,
+      "v5_topology": 0.6805555555555556,
+      "novel_static": 0.7638888888888888,
+      "novel_mid_episode": 0.9166666666666666,
+      "axis_swap": 0.0
+    },
+    "B": {
+      "familiar": 0.375,
+      "v5_topology": 0.06944444444444445,
+      "novel_static": 0.10416666666666667,
+      "novel_mid_episode": 0.0,
+      "axis_swap": 0.0
+    },
+    "C": {
+      "familiar": 0.9583333333333334,
+      "v5_topology": 0.9444444444444444,
+      "novel_static": 0.75,
+      "novel_mid_episode": 0.08333333333333333,
+      "axis_swap": 0.7083333333333334
+    },
+    "D": {
+      "familiar": 0.9583333333333334,
+      "v5_topology": 0.875,
+      "novel_static": 0.5069444444444444,
+      "novel_mid_episode": 0.041666666666666664,
+      "axis_swap": 0.0
+    },
+    "E": {
+      "familiar": 1.0,
+      "v5_topology": 0.8888888888888888,
+      "novel_static": 0.7986111111111112,
+      "novel_mid_episode": 0.7916666666666666,
+      "axis_swap": 0.0
+    }
+  },
+  "replicate": true,
+  "replication_architectures": "ABCDE",
+  "interleaved": true,
+  "interleaved_base": "E",
+  "interleaved_reason": "At least one populated model crossed the preregistered competence gate."
+}

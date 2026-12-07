@@ -1,0 +1,8 @@
+{
+  "required_paths": 23,
+  "frozen_checkpoints": 16,
+  "decodable_simulator_videos": 7,
+  "verified_figures": 9,
+  "verified_report_links": 15,
+  "offline_wandb_runs": 17
+}
