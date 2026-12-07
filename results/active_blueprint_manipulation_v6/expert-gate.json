@@ -1,0 +1,28 @@
+{
+  "expert_gate_passed": true,
+  "family_success": {
+    "place_a": 1.0,
+    "place_b": 1.0,
+    "place_c": 1.0,
+    "dual": 0.95,
+    "separate": 1.0,
+    "relative": 1.0,
+    "avoid": 1.0,
+    "ordered": 1.0
+  },
+  "simulation_checks": {
+    "fixed_seed_deterministic": true,
+    "contact_chain_validated": true,
+    "off_center_rotation_validated": true,
+    "first_object_displacement": [
+      0.48606976866722107,
+      0.5128257274627686,
+      0.5244251489639282,
+      0.5024850964546204
+    ],
+    "largest_angle_change": 1.1755608320236206,
+    "seconds": 0.001028666999999997
+  },
+  "cpu_wall_seconds": 5.9114065,
+  "classical_portfolio": true
+}

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V6 tabletop manipulation</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 66em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v6-active-formal-blueprints-for-robotic-manipulation">V6 ·
+Active formal blueprints for robotic manipulation</h1>
+<p>The three-seed compiled policy achieved <strong>94.8% on familiar
+manipulation</strong> and <strong>16.9% on held-out mathematical
+expressions</strong>. The information-matched numerical controller
+scored 95.3% and 0.6%. The contact-aware classical controller scored
+97.4% and 87.5%.</p>
+<p>The main dataset contains 5,162 successful demonstrations, 536,848
+transitions and 448,169 unique state/action pairs. Any contact occurred
+in 7.7% of training steps and object-object contact in 1.3%. The fitted
+study consumed 0.519 aggregate H200-hours, including pilot and optional
+fits recorded in Slurm.</p>
+<p>The pretraining compiler gate matched 848 independent values and
+6,656 finite-difference components. The largest derivative discrepancy
+was 0.00013. The familiar expert gate ranged from 95.0% to 100.0% by
+task. Expert failures remain in the episode ledger.</p>
+<h2 id="frozen-closed-loop-success">Frozen closed-loop success</h2>
+<p>Every phase must satisfy all mandatory clauses in at least seven of
+its last eight observations. Temporal safety failures are persistent
+within each phase. The same physical scenes, disturbances and blueprints
+serve each controller. These percentages include the full task sets.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Neural parameters</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edits</th>
+<th style="text-align: right;">Numerical edits</th>
+<th style="text-align: right;">Feasible axis swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numerical relations</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">95.3%</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">69.4%</td>
+<td style="text-align: right;">18.1%</td>
+</tr>
+<tr>
+<td>Executed final values + errors</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">77.8%</td>
+<td style="text-align: right;">17.2%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">23.6%</td>
+<td style="text-align: right;">1.4%</td>
+</tr>
+<tr>
+<td>Compiled semantics + sensitivities</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">94.8%</td>
+<td style="text-align: right;">16.9%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">75.0%</td>
+</tr>
+<tr>
+<td>Raw formal structure</td>
+<td style="text-align: right;">275,274</td>
+<td style="text-align: right;">50.0%</td>
+<td style="text-align: right;">20.8%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Complete execution trace</td>
+<td style="text-align: right;">275,274</td>
+<td style="text-align: right;">96.9%</td>
+<td style="text-align: right;">16.7%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">29.2%</td>
+</tr>
+<tr>
+<td>Evaluated final values without signed error</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">77.1%</td>
+<td style="text-align: right;">13.3%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">33.3%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Sensitivity interface without dependency flags</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">32.5%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">95.8%</td>
+</tr>
+<tr>
+<td>Interleaved refinement</td>
+<td style="text-align: right;">409,420</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">45.8%</td>
+</tr>
+<tr>
+<td>Matched-capacity deeper direct</td>
+<td style="text-align: right;">405,354</td>
+<td style="text-align: right;">97.9%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Learned-model formal MPC</td>
+<td style="text-align: right;">288,888</td>
+<td style="text-align: right;">56.8%</td>
+<td style="text-align: right;">6.7%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">37.5%</td>
+<td style="text-align: right;">45.8%</td>
+</tr>
+<tr>
+<td>Random neural weights</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">1.7%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Geometric pushing</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">49.5%</td>
+<td style="text-align: right;">50.0%</td>
+<td style="text-align: right;">66.7%</td>
+<td style="text-align: right;">8.3%</td>
+<td style="text-align: right;">4.2%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">97.4%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>Direct objective gradient</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">8.3%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">79.2%</td>
+</tr>
+<tr>
+<td>Analytical contact MPC</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">42.7%</td>
+<td style="text-align: right;">66.7%</td>
+<td style="text-align: right;">58.3%</td>
+<td style="text-align: right;">29.2%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>Privileged expert portfolio</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">97.9%</td>
+<td style="text-align: right;">90.8%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+</tbody>
+</table>
+<p>A, C and D use three independent training seeds. B, E, Y, Z, F and H
+are single-seed diagnostics. G shares F’s learned forecast and D action
+proposal. Bootstrap intervals resample paired physical scene clusters
+and training seeds.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Paired effect</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D minus A</td>
+<td style="text-align: right;">-0.3 pp (-2.1 to +1.4)</td>
+<td style="text-align: right;">+16.4 pp (+9.7 to +23.3)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>D minus C</td>
+<td style="text-align: right;">+12.1 pp (+7.2 to +17.9)</td>
+<td style="text-align: right;">-0.3 pp (-4.7 to +4.4)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>D minus B</td>
+<td style="text-align: right;">+34.5 pp (+25.3 to +43.8)</td>
+<td style="text-align: right;">-5.0 pp (-12.5 to +2.5)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>D minus E</td>
+<td style="text-align: right;">-1.2 pp (-2.4 to -0.3)</td>
+<td style="text-align: right;">-0.8 pp (-2.5 to +0.0)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>D minus Y</td>
+<td style="text-align: right;">-0.6 pp (-2.4 to +1.2)</td>
+<td style="text-align: right;">-16.7 pp (-24.2 to -10.0)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>D minus Z</td>
+<td style="text-align: right;">+10.1 pp (+5.4 to +15.2)</td>
+<td style="text-align: right;">+2.5 pp (-4.2 to +9.2)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>F minus H</td>
+<td style="text-align: right;">-1.2 pp (-3.0 to +0.6)</td>
+<td style="text-align: right;">+0.0 pp (-2.5 to +2.5)</td>
+<td style="text-align: right;">+0.0 pp (+0.0 to +0.0)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="research-questions">Research questions</h2>
+<ol type="1">
+<li><strong>Contact-rich direct execution.</strong> The compact D policy
+has 261,170 parameters and scores 94.8% on familiar tasks. The pilot
+scored 85.0% and triggered the matched larger-data replication.</li>
+<li><strong>New mathematical objectives.</strong> Frozen D scores 16.9%
+across midpoint, weighted position, formation, alignment and conditional
+specifications. The new three-event ordering suite scores 40.3%.</li>
+<li><strong>Sensitivity information.</strong> D minus C on held-out
+expressions is -0.3 pp (-4.7 to +4.4). The frozen intervention rates are
+bad gradient 4.2%, incorrect 0.0%, missing 0.8%, no gradient 0.6%,
+swapped dependencies 0.0%.</li>
+<li><strong>Compact records and complete traces.</strong> At the common
+diagnostic seed, D minus E on held-out expressions is -0.8 pp (-2.5 to
++0.0). E has 275,274 parameters. Matched-capacity Y removes dependency
+flags and Z removes signed errors and violation features.</li>
+<li><strong>Neural contribution.</strong> Random weights score 2.1% on
+familiar scenes. Contact-aware classical control scores 97.4% and direct
+goal-gradient control scores 0.0%. The interaction and history ablations
+share the learned weights and physical scenes.</li>
+<li><strong>Blueprint contribution.</strong> The matched relational
+baseline A receives the same numerical fields, sensitivities and object
+associations. D minus A on new expressions is +16.4 pp (+9.7 to +23.3).
+Values corrupted in the network input leave the executable scoring
+program unchanged.</li>
+<li><strong>Frozen edits.</strong> D achieves 0.0% on the
+midpoint-to-weighted edit and 58.3% on the object-dependency swap.
+Recorded values, thresholds, settling, overshoot and unaffected-object
+motion are in the edit tables.</li>
+<li><strong>Dynamic delegation.</strong> Feasible-axis episodes score
+75.0%; deliberately misaligned restrictions score 0.0%. Raw fixed-axis
+MAE is 0.0982 and executable assignment MAE is 0 in command units.
+Enforcement is deterministic.</li>
+<li><strong>Unknown physics.</strong> D scores 93.1% under unfamiliar
+physical properties, 79.2% with impulses, 94.4% with observation noise,
+and 84.7% with imperfect motor execution.</li>
+<li><strong>Interleaving.</strong> On frozen structural edits,
+initial-only success was 0.0%, current-only 0.0%, predicted physical
+state only 0.0%, with a re-executed forecast 0.0%, and with a shuffled
+forecast 0.0%. These are single-seed results.</li>
+<li><strong>Capacity.</strong> Preregistered efficiency gate requires
+85% familiar and 70% held-out expression success. The main D fit
+averaged 94.8% and 16.9%. The matched comparisons use the same pool and
+optimization budget within each architecture comparison.</li>
+<li><strong>Demonstration efficiency.</strong> Nested data experiments
+follow the preregistered competence threshold. The report makes a
+sample-efficiency claim only if a smaller training pool reaches the same
+measured threshold.</li>
+<li><strong>Latency.</strong> D uses 0.476 ms per single control forward
+on the local CPU, including 0.089 ms for dynamic execution. The
+simulator has an 80 ms control step.</li>
+<li><strong>Transfer.</strong> Contact geometry, frozen mathematical
+edits and the ablations establish capabilities for the two-dimensional
+system. The measured manipulation failures, uncertainty under physics
+changes and classical reference results govern the next transfer
+decision.</li>
+</ol>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="paired_differences.csv">Paired comparisons</a>, <a
+href="per_seed.csv">per-seed results</a>, <a
+href="physical_metrics.csv">all physical episodes</a> and <a
+href="compute_accounting.csv">compute accounting</a></li>
+<li><a href="compiler_audit.md">Compiler audit</a>, <a
+href="environment_spec.md">environment</a>, <a
+href="semantic_interface_spec.md">semantic interface</a> and <a
+href="reproduce.md">reproduction commands</a></li>
+<li><a href="main_data/dataset_manifest.json">Main dataset manifest</a>,
+<a href="checkpoint_manifest.json">checkpoints</a>, <a
+href="plots/">figures</a> and <a href="media/">simulator videos</a></li>
+<li><a href="wandb/offline.tar.gz">Verified W&amp;B offline
+archive</a></li>
+</ul>
+</body>
+</html>

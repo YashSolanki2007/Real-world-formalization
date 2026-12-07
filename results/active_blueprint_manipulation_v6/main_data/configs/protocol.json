@@ -1,0 +1,14 @@
+{
+  "environment": "v52 C++ five-substep contact solver, 104 control steps at 12.5 Hz, .72 m/s unit-disk commands",
+  "success": "all mandatory temporal, safety and terminal requirements satisfied in at least 7 of the last 8 samples of every active program phase",
+  "expert_gate": {"pooled_familiar": 0.86, "every_familiar_family": 0.70},
+  "neural_familiar_gate": {"minimum_pilot_pooled": 0.60, "minimum_placement_family": 0.65},
+  "main_primary_suites": ["familiar", "structural", "structural_edit"],
+  "pilot_seed": 1741,
+  "replication_seeds": [2647, 3571],
+  "replication_trigger": "at least one A/C/D pilot reaches familiar gate; measure locked final suites only on checkpoints selected by fixed update count",
+  "refinement_trigger": "main D recovers at least 60% familiar successes",
+  "efficiency_trigger": "at least 85% familiar and 70% held-out structural success with D before scaling",
+  "test_episodes_per_group": 24,
+  "preferences": "report separately from mandatory metrics"
+}

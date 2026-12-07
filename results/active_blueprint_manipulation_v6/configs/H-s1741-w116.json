@@ -1,0 +1,15 @@
+{
+  "id": "H-s1741-w116",
+  "architecture": "H",
+  "parameters": 405354,
+  "seed": 1741,
+  "width": 116,
+  "steps": 10000,
+  "batch": 384,
+  "available_trajectories": 5162,
+  "job": "584836",
+  "stage": "deeper",
+  "lr": 0.00125,
+  "training_loss": "mean squared error on normalized pusher command",
+  "model_observations": "public observations, geometry, compiled blueprint and recent commands"
+}

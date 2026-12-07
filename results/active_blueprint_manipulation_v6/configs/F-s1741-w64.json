@@ -1,0 +1,17 @@
+{
+  "id": "F-s1741-w64",
+  "seed": 1741,
+  "architecture": "F",
+  "width": 64,
+  "parameters": 409420,
+  "adapted_parameters": 148250,
+  "base_width": 96,
+  "base_hash": "7bbf34c42bfe04d8c1df2dcb2b2bc241a5161fb6decae7cd658835c6a9f3f107",
+  "job": "584827",
+  "steps": 7500,
+  "batch": 320,
+  "stage": "refine",
+  "training_loss": "generic action cloning + normalized one-/three-step state prediction",
+  "available_trajectories": 5162,
+  "horizon": 3
+}

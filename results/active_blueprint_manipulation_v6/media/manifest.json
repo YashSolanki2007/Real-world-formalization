@@ -1,0 +1,79 @@
+{
+  "numerical-versus-compiled": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/numerical-versus-compiled.gif",
+    "mp4": "media/numerical-versus-compiled.mp4"
+  },
+  "final-values-versus-sensitivities": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/final-values-versus-sensitivities.gif",
+    "mp4": "media/final-values-versus-sensitivities.mp4"
+  },
+  "raw-graph-versus-compiled": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/raw-graph-versus-compiled.gif",
+    "mp4": "media/raw-graph-versus-compiled.mp4"
+  },
+  "complete-traces-versus-compiled": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/complete-traces-versus-compiled.gif",
+    "mp4": "media/complete-traces-versus-compiled.mp4"
+  },
+  "correct-versus-corrupted": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/correct-versus-corrupted.gif",
+    "mp4": "media/correct-versus-corrupted.mp4"
+  },
+  "frozen-structural-edit": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/frozen-structural-edit.gif",
+    "mp4": "media/frozen-structural-edit.mp4"
+  },
+  "familiar-versus-unfamiliar": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/familiar-versus-unfamiliar.gif",
+    "mp4": "media/familiar-versus-unfamiliar.mp4"
+  },
+  "neural-versus-classical": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/neural-versus-classical.gif",
+    "mp4": "media/neural-versus-classical.mp4"
+  },
+  "initial-versus-refined": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/initial-versus-refined.gif",
+    "mp4": "media/initial-versus-refined.mp4"
+  },
+  "fixed-versus-dynamic-delegation": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/fixed-versus-dynamic-delegation.gif",
+    "mp4": "media/fixed-versus-dynamic-delegation.mp4"
+  },
+  "recovery-example": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "gif": "media/recovery-example.gif",
+    "mp4": "media/recovery-example.mp4"
+  }
+}

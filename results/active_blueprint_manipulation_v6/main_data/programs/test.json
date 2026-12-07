@@ -1,0 +1,356 @@
+[
+  {
+    "suite": "familiar",
+    "family": "place_a",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "place_b",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "place_c",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "dual",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "separate",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .47\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "relative",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "avoid",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "familiar",
+    "family": "ordered",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n    REQUIRE NOT INSIDE(object_B, region_2)\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural",
+    "family": "midpoint",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: (POSITION(object_A)+POSITION(object_B))/2\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural",
+    "family": "weighted",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: .8*POSITION(object_A)+.2*POSITION(object_B)\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural",
+    "family": "formation",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE ab: DISTANCE(object_A, object_B)\nDEFINE bc: DISTANCE(object_B, object_C)\nREQUIRE ABS(ab-bc) <= .035\nREQUIRE ab >= .20\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural",
+    "family": "alignment",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE error: ABS(POSITION(object_A).y-POSITION(object_B).y)\nREQUIRE error <= .045\nREQUIRE DISTANCE(object_A, object_B) >= .22\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural",
+    "family": "conditional",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n    REQUIRE INSIDE(object_B, region_2)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "numerical_edit",
+    "family": "place_a",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "structural_edit",
+    "family": "midpoint",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: (POSITION(object_A)+POSITION(object_B))/2\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: .8*POSITION(object_A)+.2*POSITION(object_B)\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "dependency_edit",
+    "family": "place_a",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "axis_swap",
+    "family": "feasible",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.x = 0\nDELEGATE action.y"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nFIX action.y = 0\nDELEGATE action.x"
+      ]
+    ]
+  },
+  {
+    "suite": "axis_swap",
+    "family": "infeasible",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.x = 0\nDELEGATE action.y"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE action.y"
+      ]
+    ]
+  },
+  {
+    "suite": "preference_edit",
+    "family": "place_a",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPREFER MINIMIZE(NORM(VELOCITY(pusher)))"
+      ],
+      [
+        52,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPREFER MINIMIZE(DISTANCE(POSITION(pusher), CENTER(region_3)))"
+      ]
+    ]
+  },
+  {
+    "suite": "robustness",
+    "family": "place_a",
+    "physics": "unfamiliar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "robustness",
+    "family": "place_a",
+    "physics": "disturbance",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "robustness",
+    "family": "place_a",
+    "physics": "noise",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "robustness",
+    "family": "place_a",
+    "physics": "motor_noise",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "robustness",
+    "family": "extrapolate",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "original",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: (POSITION(object_A)+POSITION(object_B))/2\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "rewrite",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: .5*POSITION(object_A)+.5*POSITION(object_B)\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "rename",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE geometric_meanpoint: (POSITION(object_A)+POSITION(object_B))/2\nREQUIRE DISTANCE(geometric_meanpoint, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "unused",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: (POSITION(object_A)+POSITION(object_B))/2\nDEFINE unused: ORIENTATION(object_C)\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "inline",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\n\nREQUIRE DISTANCE((POSITION(object_A)+POSITION(object_B))/2, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+      ]
+    ]
+  },
+  {
+    "suite": "equivalence",
+    "family": "reorder",
+    "physics": "familiar",
+    "phases": [
+      [
+        0,
+        "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE mid: (POSITION(object_A)+POSITION(object_B))/2\nREQUIRE DISTANCE(mid, CENTER(region_1)) <= .045\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action"
+      ]
+    ]
+  }
+]

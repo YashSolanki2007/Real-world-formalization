@@ -1,0 +1,15 @@
+{
+  "id": "A-s2647-w96",
+  "architecture": "A",
+  "parameters": 261170,
+  "seed": 2647,
+  "width": 96,
+  "steps": 10000,
+  "batch": 384,
+  "available_trajectories": 5162,
+  "job": "584742",
+  "stage": "primary",
+  "lr": 0.00125,
+  "training_loss": "mean squared error on normalized pusher command",
+  "model_observations": "public observations, geometry, compiled blueprint and recent commands"
+}

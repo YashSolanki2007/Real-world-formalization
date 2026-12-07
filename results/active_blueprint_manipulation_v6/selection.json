@@ -1,0 +1,58 @@
+{
+  "pilot": {
+    "A": {
+      "pooled": 0.85625,
+      "per_family": {
+        "place_a": 0.85,
+        "place_b": 0.95,
+        "place_c": 0.95,
+        "dual": 0.5,
+        "separate": 1.0,
+        "relative": 1.0,
+        "avoid": 0.8,
+        "ordered": 0.8
+      }
+    },
+    "C": {
+      "pooled": 0.68125,
+      "per_family": {
+        "place_a": 0.7,
+        "place_b": 0.5,
+        "place_c": 0.7,
+        "dual": 0.2,
+        "separate": 1.0,
+        "relative": 1.0,
+        "avoid": 0.6,
+        "ordered": 0.75
+      }
+    },
+    "D": {
+      "pooled": 0.85,
+      "per_family": {
+        "place_a": 0.8,
+        "place_b": 0.9,
+        "place_c": 0.85,
+        "dual": 0.4,
+        "separate": 1.0,
+        "relative": 1.0,
+        "avoid": 0.9,
+        "ordered": 0.95
+      }
+    }
+  },
+  "eligible": [
+    "A",
+    "D"
+  ],
+  "replicate": true,
+  "main_examples_per_cohort": 505,
+  "main_updates_per_fit": 10000,
+  "main_batch": 384,
+  "direct_diagnostics": [
+    "B",
+    "E",
+    "Y",
+    "Z"
+  ],
+  "decision": "expand the shared demonstration pool and retrain the initial seed alongside the two replicas"
+}

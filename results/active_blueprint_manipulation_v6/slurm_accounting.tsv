@@ -1,0 +1,5 @@
+584716	v6-pilot	COMPLETED	161	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1	2026-12-07T09:50:30	2026-12-07T09:53:11	0:0
+584742	v6-primary	COMPLETED	908	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1	2026-12-07T09:54:33	2026-12-07T10:09:41	0:0
+584743	v6-diagnostics	COMPLETED	501	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1	2026-12-07T09:54:36	2026-12-07T10:02:57	0:0
+584827	v6-refine	COMPLETED	177	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1	2026-12-07T10:05:01	2026-12-07T10:07:58	0:0
+584836	v6-deeper	COMPLETED	122	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1	2026-12-07T10:07:58	2026-12-07T10:10:00	0:0

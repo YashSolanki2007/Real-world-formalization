@@ -1,0 +1,24 @@
+{
+  "independent_v52_oracle_values": 848,
+  "finite_difference_components": 6656,
+  "max_numeric_discrepancy": 5.960464477539063e-08,
+  "max_gradient_discrepancy": 0.00013238191604614258,
+  "syntax_equivalence": true,
+  "explicit_unknown_masked": true,
+  "identities_and_axis_masks": true,
+  "input_has_no_hidden_state_parameters": true,
+  "simulator": {
+    "fixed_seed_deterministic": true,
+    "contact_chain_validated": true,
+    "off_center_rotation_validated": true,
+    "first_object_displacement": [
+      0.48606976866722107,
+      0.5128257274627686,
+      0.5244251489639282,
+      0.5024850964546204
+    ],
+    "largest_angle_change": 1.1755608320236206,
+    "seconds": 0.0006303340000000102
+  },
+  "elapsed": 0.10515483400000002
+}

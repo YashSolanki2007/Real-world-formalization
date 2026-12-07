@@ -12,6 +12,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V5.1 | Compositional formal language semantics | [Report](results/semantic_learning_v5_1/REPORT.md) |
 | V5.2 | Multi-object manipulation simulator and formal programs | [Source](v52/) |
 | V5.2-PoC | Dynamic blueprint execution inside neural forward passes | [Report](results/active_blueprint_execution_v5_2_poc/REPORT.md) |
+| V6 | Active formal blueprints for tabletop manipulation | [Report](results/active_blueprint_manipulation_v6/REPORT.md) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

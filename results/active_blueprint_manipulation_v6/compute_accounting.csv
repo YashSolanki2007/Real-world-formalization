@@ -1,0 +1,97 @@
+scope,job,name,state,wall_seconds,h200_hours,draws,unique_indices,elapsed_seconds,trajectory_wall_seconds,simulator_steps,learned_candidate_transitions,attempts,accepted
+GPU allocation,584716,v6-pilot,COMPLETED,161,0.04472222222222222,,,,,,,,
+GPU allocation,584742,v6-primary,COMPLETED,908,0.25222222222222224,,,,,,,,
+GPU allocation,584743,v6-diagnostics,COMPLETED,501,0.13916666666666666,,,,,,,,
+GPU allocation,584827,v6-refine,COMPLETED,177,0.049166666666666664,,,,,,,,
+GPU allocation,584836,v6-deeper,COMPLETED,122,0.03388888888888889,,,,,,,,
+training intervals,584716,A-s1741-w96,,50.390750613994896,,1996800,184799,,,,,,
+training intervals,584716,C-s1741-w96,,49.43817034969106,,1996800,184799,,,,,,
+training intervals,584716,D-s1741-w96,,50.52871142933145,,1996800,184799,,,,,,
+training intervals,584742,A-s1741-w96,,101.53363834740594,,3840000,525686,,,,,,
+training intervals,584742,A-s2647-w96,,99.9453474082984,,3840000,525709,,,,,,
+training intervals,584742,A-s3571-w96,,100.11052030464634,,3840000,525545,,,,,,
+training intervals,584743,B-s1741-w96,,134.35898637305945,,3840000,525686,,,,,,
+training intervals,584742,C-s1741-w96,,98.81424967991188,,3840000,525686,,,,,,
+training intervals,584742,C-s2647-w96,,97.84788071224466,,3840000,525709,,,,,,
+training intervals,584742,C-s3571-w96,,98.22194190276787,,3840000,525545,,,,,,
+training intervals,584742,D-s1741-w96,,99.86675009410828,,3840000,525686,,,,,,
+training intervals,584742,D-s2647-w96,,100.33033966831863,,3840000,525709,,,,,,
+training intervals,584742,D-s3571-w96,,100.20414908370003,,3840000,525545,,,,,,
+training intervals,584743,E-s1741-w96,,131.10176631249487,,3840000,525686,,,,,,
+training intervals,584827,F-s1741-w64,,166.02787964930758,,2400000,484977,,,,,,
+training intervals,584836,H-s1741-w116,,110.67601004103199,,3840000,525686,,,,,,
+training intervals,584743,Y-s1741-w96,,110.0945727834478,,3840000,525686,,,,,,
+training intervals,584743,Z-s1741-w96,,113.53568043094128,,3840000,525686,,,,,,
+real simulator and evaluation,,A-s1741-w96,,,,,,4.804424084000001,4.517593875999996,77376,0,,
+real simulator and evaluation,,A-s2647-w96,,,,,,4.614257334000001,4.412263084999999,77376,0,,
+real simulator and evaluation,,A-s3571-w96,,,,,,4.806128083,4.421203918999999,77376,0,,
+real simulator and evaluation,,B-s1741-w96,,,,,,7.859922125000004,7.513245831999999,77376,0,,
+real simulator and evaluation,,C-s1741-w96,,,,,,4.834834749999999,4.517752999999971,77376,0,,
+real simulator and evaluation,,C-s2647-w96,,,,,,5.205845542000006,4.97396804400001,77376,0,,
+real simulator and evaluation,,C-s3571-w96,,,,,,4.163869875,3.9688064969999974,77376,0,,
+real simulator and evaluation,,D-s1741-w96,,,,,,30.341146041000002,29.581958049000022,531648,0,,
+real simulator and evaluation,,D-s2647-w96,,,,,,10.38918629199999,10.11192237900002,182208,0,,
+real simulator and evaluation,,D-s3571-w96,,,,,,10.012344417,9.753929626000005,182208,0,,
+real simulator and evaluation,,E-s1741-w96,,,,,,7.973298082999989,7.625700750999968,77376,0,,
+real simulator and evaluation,,F-s1741-w64,,,,,,31.382957082999997,30.83108454199998,217152,0,,
+real simulator and evaluation,,G,,,,,,17.14623625,16.294316955999996,77376,1665216,,
+real simulator and evaluation,,H-s1741-w116,,,,,,4.757066958999999,4.535235748999991,77376,0,,
+real simulator and evaluation,,Y-s1741-w96,,,,,,4.586840250000009,4.338826495999967,77376,0,,
+real simulator and evaluation,,Z-s1741-w96,,,,,,5.0715539579999955,4.820604247999981,77376,0,,
+real simulator and evaluation,,analytical,,,,,,2.8162497500000008,2.7415541290000043,1814592,0,,
+real simulator and evaluation,,contact,,,,,,1.509518333,1.431763793,77376,0,,
+real simulator and evaluation,,expert,,,,,,2.491376792,1.3611844550000005,220376,0,,
+real simulator and evaluation,,geometric,,,,,,1.2182062089999994,1.1461333320000011,77376,0,,
+real simulator and evaluation,,gradient,,,,,,1.1373000409999996,1.0444792489999974,77376,0,,
+real simulator and evaluation,,random,,,,,,4.810157083,4.602910956999999,77376,0,,
+"CPU generation, simulation, compilation and serialization",,pilot,,8.682688125,,,,,,,,,
+CPU expert generation,,pilot/train/place_a,,0.12906083300000049,,,,,,28600,,175,175
+CPU expert generation,,pilot/train/place_b,,0.13304474999999982,,,,,,36400,,175,172
+CPU expert generation,,pilot/train/place_c,,0.12379087500000008,,,,,,20800,,175,174
+CPU expert generation,,pilot/train/dual,,0.18699787499999942,,,,,,83200,,175,158
+CPU expert generation,,pilot/train/separate,,0.060482833000000014,,,,,,18200,,175,175
+CPU expert generation,,pilot/train/relative,,0.06411266699999985,,,,,,18200,,175,175
+CPU expert generation,,pilot/train/avoid,,0.16628737500000046,,,,,,41600,,175,170
+CPU expert generation,,pilot/train/ordered,,0.1575092499999995,,,,,,20800,,175,175
+CPU expert generation,,pilot/train/place_a,,0.17981254200000052,,,,,,114400,,175,154
+CPU expert generation,,pilot/train/fixed_x,,0.04891795800000054,,,,,,9048,,87,85
+CPU expert generation,,pilot/train/fixed_y,,0.04754487500000071,,,,,,9048,,87,86
+CPU expert generation,,pilot/train/parking,,0.13887579200000033,,,,,,24648,,87,84
+CPU expert generation,,pilot/validation/place_a,,0.03562854100000035,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/place_b,,0.03506070799999961,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/place_c,,0.03591004100000017,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/dual,,0.12062900100000107,,,,,,7592,,23,22
+CPU expert generation,,pilot/validation/separate,,0.035054999999999836,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/relative,,0.0386819169999999,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/avoid,,0.04487466600000012,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/ordered,,0.047440292000000994,,,,,,2392,,23,23
+CPU expert generation,,pilot/validation/place_a,,0.2325353329999995,,,,,,7592,,23,22
+CPU expert generation,,pilot/validation/fixed_x,,0.04118795800000008,,,,,,3120,,30,30
+CPU expert generation,,pilot/validation/fixed_y,,0.040508958000000206,,,,,,3120,,30,30
+CPU expert generation,,pilot/validation/parking,,0.13740675000000024,,,,,,8112,,28,28
+"CPU generation, simulation, compilation and serialization",,main,,11.438732333,,,,,,,,,
+CPU expert generation,,main/train/place_a,,0.19015575000000062,,,,,,70720,,505,504
+CPU expert generation,,main/train/place_b,,0.205954792,,,,,,86320,,505,502
+CPU expert generation,,main/train/place_c,,0.1909978739999998,,,,,,65520,,505,505
+CPU expert generation,,main/train/dual,,0.3255902079999995,,,,,,234520,,505,460
+CPU expert generation,,main/train/separate,,0.11689249999999962,,,,,,52520,,505,505
+CPU expert generation,,main/train/relative,,0.12308729199999924,,,,,,52520,,505,505
+CPU expert generation,,main/train/avoid,,0.24091679199999838,,,,,,96720,,505,497
+CPU expert generation,,main/train/ordered,,0.23948820700000084,,,,,,78520,,505,502
+CPU expert generation,,main/train/place_a,,0.35515333199999866,,,,,,343720,,505,437
+CPU expert generation,,main/train/fixed_x,,0.07415724999999895,,,,,,26208,,252,249
+CPU expert generation,,main/train/fixed_y,,0.0792332499999997,,,,,,26208,,252,249
+CPU expert generation,,main/train/parking,,0.18059187599999937,,,,,,52208,,252,247
+CPU expert generation,,main/validation/place_a,,0.038888082999999796,,,,,,4992,,48,48
+CPU expert generation,,main/validation/place_b,,0.04347562500000102,,,,,,4992,,48,48
+CPU expert generation,,main/validation/place_c,,0.040115082999999885,,,,,,4992,,48,48
+CPU expert generation,,main/validation/dual,,0.16448954300000018,,,,,,30992,,48,42
+CPU expert generation,,main/validation/separate,,0.03968074999999871,,,,,,4992,,48,48
+CPU expert generation,,main/validation/relative,,0.044292750000000325,,,,,,4992,,48,48
+CPU expert generation,,main/validation/avoid,,0.05001383299999951,,,,,,4992,,48,48
+CPU expert generation,,main/validation/ordered,,0.06092012500000088,,,,,,4992,,48,48
+CPU expert generation,,main/validation/place_a,,0.19827716700000053,,,,,,38792,,48,37
+CPU expert generation,,main/validation/fixed_x,,0.04974070899999994,,,,,,3120,,30,30
+CPU expert generation,,main/validation/fixed_y,,0.14198737500000114,,,,,,3120,,30,30
+CPU expert generation,,main/validation/parking,,0.14445279200000094,,,,,,8112,,28,28
+compiler validation,,,,0.10515483400000002,,,,,,,,,

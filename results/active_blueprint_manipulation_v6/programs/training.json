@@ -1,0 +1,254 @@
+{
+  "train": [
+    {
+      "name": "place_a",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_b",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_c",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "dual",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "separate",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .47\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "relative",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "avoid",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "ordered",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n    REQUIRE NOT INSIDE(object_B, region_2)\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_a",
+      "suite": "training_edit",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+        ],
+        [
+          52,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "fixed_x",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.x = 0\nDELEGATE action.y"
+        ]
+      ]
+    },
+    {
+      "name": "fixed_y",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.y = 0\nDELEGATE action.x"
+        ]
+      ]
+    },
+    {
+      "name": "parking",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPREFER MINIMIZE(DISTANCE(POSITION(pusher), CENTER(region_3)))"
+        ]
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "name": "place_a",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_b",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_c",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "dual",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "separate",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .47\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "relative",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "avoid",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "ordered",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n    REQUIRE NOT INSIDE(object_B, region_2)\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "place_a",
+      "suite": "training_edit",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action"
+        ],
+        [
+          52,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action"
+        ]
+      ]
+    },
+    {
+      "name": "fixed_x",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.x = 0\nDELEGATE action.y"
+        ]
+      ]
+    },
+    {
+      "name": "fixed_y",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nFIX action.y = 0\nDELEGATE action.x"
+        ]
+      ]
+    },
+    {
+      "name": "parking",
+      "suite": "familiar",
+      "phases": [
+        [
+          0,
+          "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPREFER MINIMIZE(DISTANCE(POSITION(pusher), CENTER(region_3)))"
+        ]
+      ]
+    }
+  ]
+}

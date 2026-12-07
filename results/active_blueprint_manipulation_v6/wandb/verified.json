@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "group": "v6-active-blueprint-manipulation",
+  "project": "formal-strategy-world-models",
+  "native_runs": 19,
+  "training_timelines": 18,
+  "verified_media": 80,
+  "checksummed_checkpoint_and_media_items": 158,
+  "file": "wandb/offline.tar.gz",
+  "sha256": "c3bb305011c2fe33593520fe84e95a94ac048b5b74e9103c2d5c045e89d611fa",
+  "bytes": 88460515
+}

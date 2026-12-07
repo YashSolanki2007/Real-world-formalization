@@ -1,0 +1,909 @@
+{
+  "engine": {
+    "fixed_seed_deterministic": true,
+    "contact_chain_validated": true,
+    "off_center_rotation_validated": true,
+    "first_object_displacement": [
+      0.48606976866722107,
+      0.5128257274627686,
+      0.5244251489639282,
+      0.5024850964546204
+    ],
+    "largest_angle_change": 1.1755608320236206,
+    "seconds": 0.001028666999999997
+  },
+  "expert_gate": {
+    "expert_gate_passed": true,
+    "family_success": {
+      "place_a": 1.0,
+      "place_b": 1.0,
+      "place_c": 1.0,
+      "dual": 0.95,
+      "separate": 1.0,
+      "relative": 1.0,
+      "avoid": 1.0,
+      "ordered": 1.0
+    },
+    "simulation_checks": {
+      "fixed_seed_deterministic": true,
+      "contact_chain_validated": true,
+      "off_center_rotation_validated": true,
+      "first_object_displacement": [
+        0.48606976866722107,
+        0.5128257274627686,
+        0.5244251489639282,
+        0.5024850964546204
+      ],
+      "largest_angle_change": 1.1755608320236206,
+      "seconds": 0.001028666999999997
+    },
+    "cpu_wall_seconds": 5.9114065,
+    "classical_portfolio": true
+  },
+  "splits": {
+    "train": {
+      "file": "datasets/train.npz",
+      "sha256": "d7080135ba7e496a80a109d474e7efab191a64d44fe90ffc6bd86c62c4b2110f",
+      "bytes": 7910954,
+      "accepted_trajectories": 1783,
+      "unique_physical_states_and_actions": 154525,
+      "transitions": 185432,
+      "accounts": [
+        {
+          "group": 0,
+          "family": "place_a",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 175,
+          "success": 1.0,
+          "contact_failures": 4,
+          "rescued": 4,
+          "cpu_wall_seconds": 0.12906083300000049,
+          "simulator_transitions": 28600,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 1,
+          "family": "place_b",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 172,
+          "success": 0.9828571428571429,
+          "contact_failures": 7,
+          "rescued": 4,
+          "cpu_wall_seconds": 0.13304474999999982,
+          "simulator_transitions": 36400,
+          "failed_scene_hashes": [
+            "b28cf4ebf3121a8a9389",
+            "cb53d1f3dd33ef56fa52",
+            "f7190e70b579d63f8a6b"
+          ]
+        },
+        {
+          "group": 2,
+          "family": "place_c",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 174,
+          "success": 0.9942857142857143,
+          "contact_failures": 1,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.12379087500000008,
+          "simulator_transitions": 20800,
+          "failed_scene_hashes": [
+            "07748ccc70797d021935"
+          ]
+        },
+        {
+          "group": 3,
+          "family": "dual",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 158,
+          "success": 0.9028571428571428,
+          "contact_failures": 25,
+          "rescued": 8,
+          "cpu_wall_seconds": 0.18699787499999942,
+          "simulator_transitions": 83200,
+          "failed_scene_hashes": [
+            "bef5560762f0fcfe5b5b",
+            "4b3d3bf892b786cefb4a",
+            "5d707c6f69685e9f32ff",
+            "b28cf4ebf3121a8a9389",
+            "33019a7b763180b029a2",
+            "a41f13ce7d27ea42ea68",
+            "1f2ee22efd8ce5290090",
+            "d5fded54848bccba1bc2",
+            "69072a0c1eead593376d",
+            "8882a8c0f6517577cd48",
+            "c4a3f183703181cb9178",
+            "915d11ce797bece808a1",
+            "c3a13baa5918033a2b19",
+            "10e3b8bb96bc54d58a0a",
+            "aa927fd93ecec27aa3c5",
+            "bee830783718d80539ba",
+            "a4bb0abbef7019064b41"
+          ]
+        },
+        {
+          "group": 4,
+          "family": "separate",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 175,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.060482833000000014,
+          "simulator_transitions": 18200,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 5,
+          "family": "relative",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 175,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.06411266699999985,
+          "simulator_transitions": 18200,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 6,
+          "family": "avoid",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 170,
+          "success": 0.9714285714285714,
+          "contact_failures": 9,
+          "rescued": 4,
+          "cpu_wall_seconds": 0.16628737500000046,
+          "simulator_transitions": 41600,
+          "failed_scene_hashes": [
+            "4b3d3bf892b786cefb4a",
+            "a41f13ce7d27ea42ea68",
+            "1f2ee22efd8ce5290090",
+            "f1ba0c12f0cc4ca9c946",
+            "aa927fd93ecec27aa3c5"
+          ]
+        },
+        {
+          "group": 7,
+          "family": "ordered",
+          "test_group": "familiar",
+          "attempts": 175,
+          "accepted": 175,
+          "success": 1.0,
+          "contact_failures": 1,
+          "rescued": 1,
+          "cpu_wall_seconds": 0.1575092499999995,
+          "simulator_transitions": 20800,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 8,
+          "family": "place_a",
+          "test_group": "training_edit",
+          "attempts": 175,
+          "accepted": 154,
+          "success": 0.88,
+          "contact_failures": 37,
+          "rescued": 16,
+          "cpu_wall_seconds": 0.17981254200000052,
+          "simulator_transitions": 114400,
+          "failed_scene_hashes": [
+            "0de5958c7548ed8e659b",
+            "4b3d3bf892b786cefb4a",
+            "d5001e3408427696e869",
+            "b28cf4ebf3121a8a9389",
+            "99795a4e53cab483dcdf",
+            "0c4bbfd2d11969a01395",
+            "a41f13ce7d27ea42ea68",
+            "1f2ee22efd8ce5290090",
+            "69072a0c1eead593376d",
+            "151073513e6d457d2694",
+            "2bd39deb9ebe005f4729",
+            "2f6dc45b715ee7efd9fc",
+            "e5f56be77499e41d48b0",
+            "7b90b5f8f0745a469b36",
+            "4e0098bc2e3ab039ffaa",
+            "8f951ef62752f7343678",
+            "c4a3f183703181cb9178",
+            "c3a13baa5918033a2b19",
+            "cb53d1f3dd33ef56fa52",
+            "aa927fd93ecec27aa3c5",
+            "a4bb0abbef7019064b41"
+          ]
+        },
+        {
+          "group": 9,
+          "family": "fixed_x",
+          "test_group": "familiar",
+          "attempts": 87,
+          "accepted": 85,
+          "success": 0.9770114942528736,
+          "contact_failures": 2,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04891795800000054,
+          "simulator_transitions": 9048,
+          "failed_scene_hashes": [
+            "a13a2a505d1b9499ae16",
+            "567bc69804b1b72b13be"
+          ]
+        },
+        {
+          "group": 10,
+          "family": "fixed_y",
+          "test_group": "familiar",
+          "attempts": 87,
+          "accepted": 86,
+          "success": 0.9885057471264368,
+          "contact_failures": 1,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04754487500000071,
+          "simulator_transitions": 9048,
+          "failed_scene_hashes": [
+            "fa6ed1457493e985f916"
+          ]
+        },
+        {
+          "group": 11,
+          "family": "parking",
+          "test_group": "familiar",
+          "attempts": 87,
+          "accepted": 84,
+          "success": 0.9655172413793104,
+          "contact_failures": 6,
+          "rescued": 3,
+          "cpu_wall_seconds": 0.13887579200000033,
+          "simulator_transitions": 24648,
+          "failed_scene_hashes": [
+            "cb8e02caf71563ddaf15",
+            "fa48e2d51e9b0e6eeb1b",
+            "45b1d28c854a89112798"
+          ]
+        }
+      ],
+      "contact_fraction": 0.07938759221709306,
+      "object_object_contact_fraction": 0.014857198326071012,
+      "distinct_physical_scene_hashes": 605,
+      "object_obstacle_contact_fraction": 0.0,
+      "pusher_object_contact_fraction": 0.0646652142025109
+    },
+    "validation": {
+      "file": "datasets/validation.npz",
+      "sha256": "c5de41ce06d17e7b9ca065204d764d6e29a31485c6bb8665f18797dc0581446a",
+      "bytes": 989246,
+      "accepted_trajectories": 293,
+      "unique_physical_states_and_actions": 26326,
+      "transitions": 30472,
+      "accounts": [
+        {
+          "group": 0,
+          "family": "place_a",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.03562854100000035,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 1,
+          "family": "place_b",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.03506070799999961,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 2,
+          "family": "place_c",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.03591004100000017,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 3,
+          "family": "dual",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 22,
+          "success": 0.9565217391304348,
+          "contact_failures": 2,
+          "rescued": 1,
+          "cpu_wall_seconds": 0.12062900100000107,
+          "simulator_transitions": 7592,
+          "failed_scene_hashes": [
+            "114ba7e58fd0d9256429"
+          ]
+        },
+        {
+          "group": 4,
+          "family": "separate",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.035054999999999836,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 5,
+          "family": "relative",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.0386819169999999,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 6,
+          "family": "avoid",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04487466600000012,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 7,
+          "family": "ordered",
+          "test_group": "familiar",
+          "attempts": 23,
+          "accepted": 23,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.047440292000000994,
+          "simulator_transitions": 2392,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 8,
+          "family": "place_a",
+          "test_group": "training_edit",
+          "attempts": 23,
+          "accepted": 22,
+          "success": 0.9565217391304348,
+          "contact_failures": 2,
+          "rescued": 1,
+          "cpu_wall_seconds": 0.2325353329999995,
+          "simulator_transitions": 7592,
+          "failed_scene_hashes": [
+            "3dddb581989e0d2ed364"
+          ]
+        },
+        {
+          "group": 9,
+          "family": "fixed_x",
+          "test_group": "familiar",
+          "attempts": 30,
+          "accepted": 30,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04118795800000008,
+          "simulator_transitions": 3120,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 10,
+          "family": "fixed_y",
+          "test_group": "familiar",
+          "attempts": 30,
+          "accepted": 30,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.040508958000000206,
+          "simulator_transitions": 3120,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 11,
+          "family": "parking",
+          "test_group": "familiar",
+          "attempts": 28,
+          "accepted": 28,
+          "success": 1.0,
+          "contact_failures": 2,
+          "rescued": 2,
+          "cpu_wall_seconds": 0.13740675000000024,
+          "simulator_transitions": 8112,
+          "failed_scene_hashes": []
+        }
+      ],
+      "contact_fraction": 0.07291940141769493,
+      "object_object_contact_fraction": 0.009090312417957469,
+      "distinct_physical_scene_hashes": 134,
+      "object_obstacle_contact_fraction": 0.0,
+      "pusher_object_contact_fraction": 0.06389472302441586
+    }
+  },
+  "samples_per_trajectory": 104,
+  "training_source_features": [
+    "positions",
+    "orientations",
+    "velocities",
+    "geometry",
+    "regions",
+    "past actions",
+    "temporal latches"
+  ],
+  "action_label_is_teacher_only": true,
+  "heldout_objective_training_used": false,
+  "exact_scene_split_overlap": 0,
+  "heldout_signatures": [
+    {
+      "suite": "familiar",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "place_b",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "433ad9355ff8fd86fcb7ef5ec7f1b6496c4bebbcddb2758af00542102b65f6b9"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "place_c",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "719d243387669dbe3545c225f6187231ef8ff34df15a277bfe044df1cab884fd"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "dual",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "8dbe6f554578a4e2bfb27f6cd1be67ec32324811c9c4097227349df3eaf99323"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "separate",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "4457476b587cf4d108996db0ea1a074e0157862a5c796740ab10d51e74dfd2f6"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "relative",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "f5dfe739309a37143246658913e960e8eafd3522c76508a0ee57e8ead9f4420d"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "avoid",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "2b06b27dd210cf7389777db39dde00f01c12ec406dc09a9a8b2f595fa3d3d8d5"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "ordered",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "364be18f2f8a65fdf8cdb1e2adc440531f2836d40e1d50777d069ba1021166b9"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "midpoint",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "7c1e6c2cd9d3cc3d30a9132ea8d6e28f3f035658664570a9e6bae297b844fc2e"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "weighted",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "43b5842499ba30266558da6bb77b32f49c4efeb7edaaece37ef51f4e6035d956"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "formation",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "6787f110d7de84478ce5bb80bda4a435938c0ad5bbf5c3413642995b7e1a4b9a"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "alignment",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "ea47936a95d8e1c70d78ae2e2ba93272d5b801e2d8be6b785e5aaa635e207484"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "conditional",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "70548966d73fbea37ebacca32a75d59f43d856352be2c72f6f3cab6f47f3efea"
+      ]
+    },
+    {
+      "suite": "numerical_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd",
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "structural_edit",
+      "family": "midpoint",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false,
+        false
+      ],
+      "contains_novel_ast": [
+        true,
+        true
+      ],
+      "signature": [
+        "7c1e6c2cd9d3cc3d30a9132ea8d6e28f3f035658664570a9e6bae297b844fc2e",
+        "43b5842499ba30266558da6bb77b32f49c4efeb7edaaece37ef51f4e6035d956"
+      ]
+    },
+    {
+      "suite": "dependency_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "2b06b27dd210cf7389777db39dde00f01c12ec406dc09a9a8b2f595fa3d3d8d5",
+        "de6867caaed77cc46bbdffc32e97c8195023c69a716bd289f97de024520b9920"
+      ]
+    },
+    {
+      "suite": "axis_swap",
+      "family": "feasible",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "823bf57b51e3493f9c5473b4929f7da06ed8150a13cae380716504e044bad291",
+        "b6d63f052fa5b43750ba177e48a2041191752b0f9e4687f5c609bfb68591e057"
+      ]
+    },
+    {
+      "suite": "axis_swap",
+      "family": "infeasible",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "823bf57b51e3493f9c5473b4929f7da06ed8150a13cae380716504e044bad291",
+        "b74ee73bf0670d250cf896fd48a5cac712053817feaaed8d019f9c261ad131e6"
+      ]
+    },
+    {
+      "suite": "preference_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        true,
+        false
+      ],
+      "signature": [
+        "2ef25a1a5788e94b9d684d570718df6bc2857223237230f63762952adfde74b7",
+        "adcff9a01708076061ed05f1521de6edf3e0298cacbf76824f875d480bd820a6"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "unfamiliar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "disturbance",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "noise",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "motor_noise",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "extrapolate",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "original",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "rewrite",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "ab1315866a26cd4c99ef9f0d6649e835746c67c668894a581cd8fb4d40e7d2ff"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "rename",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "unused",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "inline",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "reorder",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    }
+  ],
+  "train_rule_shapes": 7,
+  "cpu_wall_seconds": 8.682688125,
+  "role": "pilot",
+  "main_dataset_manifest": "main_data/dataset_manifest.json"
+}
