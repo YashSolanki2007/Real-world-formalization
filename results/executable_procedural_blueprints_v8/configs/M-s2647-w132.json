@@ -1,0 +1,17 @@
+{
+  "id": "M-s2647-w132",
+  "architecture": "M",
+  "parameters": 497030,
+  "seed": 2647,
+  "width": 132,
+  "steps": 10000,
+  "batch": 384,
+  "available_trajectories": 5162,
+  "job": "586059",
+  "stage": "v8",
+  "lr": 0.00125,
+  "training_loss": "mean squared error on normalized pusher command",
+  "model_observations": "V7 environmental fields, original observations and one executable instruction",
+  "design": "shared instruction-conditioned motor",
+  "procedure_sha256": "2dc0b17565340883ffa20aa09fae23ff199998b8734df3727081b254919dc526"
+}

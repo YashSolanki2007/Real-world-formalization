@@ -1,0 +1,15 @@
+{
+  "typed_negative_cases_rejected": 8,
+  "cached_program": true,
+  "motor_parameters": 497030,
+  "max_loop_bound": 24,
+  "max_instruction_timeout": 40,
+  "default_loop_count": 1,
+  "validation_classical_place_a": 6,
+  "observed_operations": [
+    "APPROACH",
+    "CONTACT",
+    "PUSH",
+    "WAIT"
+  ]
+}

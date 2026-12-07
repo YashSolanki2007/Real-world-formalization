@@ -1,0 +1,429 @@
+{
+  "model": "qwen3:8b",
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "8.2B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 4096
+  },
+  "parameter_count": 8190735360,
+  "backend": "local Ollama quantized Qwen3 causal generation",
+  "runtime_device": {
+    "size": 5569815510,
+    "size_vram": 5569815510,
+    "context_length": 4096
+  },
+  "runtime_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       2 minutes from now    \n",
+  "repair_budget_per_task": 2,
+  "scene_count_per_description": 6,
+  "descriptions": 9,
+  "language_model_calls": 13,
+  "repairs": 4,
+  "max_generated_tokens_per_call": 700,
+  "initial_compiler_valid": 9,
+  "initial_executable": 7,
+  "eventual_compiler_valid": 9,
+  "eventual_executable": 7,
+  "generation_wall_seconds": 186.76137204099993,
+  "model_prompt_and_decode_seconds": 176.958560999,
+  "records": [
+    {
+      "id": "familiar/place_a",
+      "suite": "familiar",
+      "family": "place_a",
+      "description": "Move object A inside region 1.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move object A inside region 1.\nReturn the complete program.",
+          "prompt_sha256": "98640566ad0fedf6b7ea673314f1c56d77e67e3a162db2664c03b9a6247077c8",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 192,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 25.16785325,
+          "total_duration": 25120620250,
+          "load_duration": 8958772000,
+          "prompt_eval_count": 957,
+          "prompt_eval_duration": 5398203000,
+          "eval_count": 160,
+          "eval_duration": 10715618000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/familiar-place_a.blueprint"
+    },
+    {
+      "id": "familiar/avoid",
+      "suite": "familiar",
+      "family": "avoid",
+      "description": "Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.\nReturn the complete program.",
+          "prompt_sha256": "0a8c097541b94b0445538c94e51cd3169cceb0afee2858e6856572a200222e44",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": false,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 192,
+            "feedback": "The program changes a required safety constraint or fixed command. Preserve the requested mandatory constraints."
+          },
+          "wall_seconds": 10.477839207999999,
+          "total_duration": 10462959625,
+          "load_duration": 6902250,
+          "prompt_eval_count": 969,
+          "prompt_eval_duration": 209527000,
+          "eval_count": 171,
+          "eval_duration": 10237634000,
+          "done_reason": "stop"
+        },
+        {
+          "attempt": 1,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.\nReturn the complete program.\nPrevious program:\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\nValidation feedback: The program changes a required safety constraint or fixed command. Preserve the requested mandatory constraints.\nRepair the program and return it in full.",
+          "prompt_sha256": "9cf62eb68b5debdacbbf5e853fce05569fb9eb12dc74dbf3835ada2d951cfc11",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": false,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 192,
+            "feedback": "The program changes a required safety constraint or fixed command. Preserve the requested mandatory constraints."
+          },
+          "wall_seconds": 12.311778707999999,
+          "total_duration": 12298294875,
+          "load_duration": 1957209,
+          "prompt_eval_count": 1172,
+          "prompt_eval_duration": 1309944000,
+          "eval_count": 171,
+          "eval_duration": 10977916000,
+          "done_reason": "stop"
+        },
+        {
+          "attempt": 2,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.\nReturn the complete program.\nPrevious program:\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\nValidation feedback: The program changes a required safety constraint or fixed command. Preserve the requested mandatory constraints.\nRepair the program and return it in full.",
+          "prompt_sha256": "9cf62eb68b5debdacbbf5e853fce05569fb9eb12dc74dbf3835ada2d951cfc11",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": false,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 192,
+            "feedback": "The program changes a required safety constraint or fixed command. Preserve the requested mandatory constraints."
+          },
+          "wall_seconds": 11.00095425,
+          "total_duration": 10986446042,
+          "load_duration": 2365500,
+          "prompt_eval_count": 1172,
+          "prompt_eval_duration": 69845000,
+          "eval_count": 171,
+          "eval_duration": 10905910000,
+          "done_reason": "stop"
+        }
+      ]
+    },
+    {
+      "id": "familiar/separate",
+      "suite": "familiar",
+      "family": "separate",
+      "description": "Move objects A and B until their centers are at least 0.47 metres apart.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move objects A and B until their centers are at least 0.47 metres apart.\nReturn the complete program.",
+          "prompt_sha256": "408c291482eff58adef5add036d35aa1bafa2463d1c35aef581d06fb4630bb3e",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_A) - POSITION(object_B)\nREQUIRE NORM(d) >= .47\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 112,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 10.639634291999997,
+          "total_duration": 10619600708,
+          "load_duration": 1925542,
+          "prompt_eval_count": 968,
+          "prompt_eval_duration": 403497000,
+          "eval_count": 172,
+          "eval_duration": 10208366000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/familiar-separate.blueprint"
+    },
+    {
+      "id": "numerical_edit/place_a",
+      "suite": "numerical_edit",
+      "family": "place_a",
+      "description": "Move object A inside region 1, including when region 1 moves at runtime. Read the region from current observations.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Move object A inside region 1, including when region 1 moves at runtime. Read the region from current observations.\nReturn the complete program.",
+          "prompt_sha256": "7f630c1d0e1d5486d4e8d40810773dca60ba2919b4d51929ac0b668cd9046090",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE region_center: CENTER(region_1)\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 432,
+            "initial_physical_instructions": 384,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 11.980638499999998,
+          "total_duration": 11965644500,
+          "load_duration": 1392875,
+          "prompt_eval_count": 973,
+          "prompt_eval_duration": 408644000,
+          "eval_count": 169,
+          "eval_duration": 11550427000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/numerical_edit-place_a.blueprint"
+    },
+    {
+      "id": "structural/midpoint",
+      "suite": "structural",
+      "family": "midpoint",
+      "description": "Bring the midpoint of the center positions of objects A and B within 0.045 metres of the center of region 1.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Bring the midpoint of the center positions of objects A and B within 0.045 metres of the center of region 1.\nReturn the complete program.",
+          "prompt_sha256": "6f8d38e8668a3c134418f3912a86307e8cee6011362e1207b2079dbca7012cad",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE midpoint: (POSITION(object_A) + POSITION(object_B)) / 2\nDEFINE region_center: CENTER(region_1)\nREQUIRE DISTANCE(midpoint, region_center) <= .045\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 212,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 12.880874333000008,
+          "total_duration": 12869688792,
+          "load_duration": 2683292,
+          "prompt_eval_count": 977,
+          "prompt_eval_duration": 455864000,
+          "eval_count": 191,
+          "eval_duration": 12402378000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/structural-midpoint.blueprint"
+    },
+    {
+      "id": "structural/weighted",
+      "suite": "structural",
+      "family": "weighted",
+      "description": "Bring the weighted center of objects A and B within 0.045 metres of the center of region 1. A contributes 80 percent and B 20 percent.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Bring the weighted center of objects A and B within 0.045 metres of the center of region 1. A contributes 80 percent and B 20 percent.\nReturn the complete program.",
+          "prompt_sha256": "1e9dd9dc6c684fda5232a391fb41c55e4bf4b3e9dfcc108d4d2113dd3c39dac1",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted_center: (POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2)\nREQUIRE DISTANCE(weighted_center, CENTER(region_1)) <= .045\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 209,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 15.125098499999993,
+          "total_duration": 15077930542,
+          "load_duration": 1476500,
+          "prompt_eval_count": 987,
+          "prompt_eval_duration": 446637000,
+          "eval_count": 193,
+          "eval_duration": 14622673000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/structural-weighted.blueprint"
+    },
+    {
+      "id": "structural/formation",
+      "suite": "structural",
+      "family": "formation",
+      "description": "Make the distance between A and B within 0.035 metres of the distance between B and C. Keep the distance between A and B at least 0.20 metres.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Make the distance between A and B within 0.035 metres of the distance between B and C. Keep the distance between A and B at least 0.20 metres.\nReturn the complete program.",
+          "prompt_sha256": "03d0f11b082a214d6f8329a0cc1a8750cdf2bb7ace4453f0f59cd1f1c4ca8a69",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d_AB: DISTANCE(POSITION(object_A), POSITION(object_B))\nDEFINE d_BC: DISTANCE(POSITION(object_B), POSITION(object_C))\nREQUIRE ABS(d_AB - d_BC) <= .035\nREQUIRE d_AB >= .20\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 204,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 15.597552875000005,
+          "total_duration": 15579467583,
+          "load_duration": 8032041,
+          "prompt_eval_count": 988,
+          "prompt_eval_duration": 505854000,
+          "eval_count": 203,
+          "eval_duration": 15050812000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/structural-formation.blueprint"
+    },
+    {
+      "id": "structural/alignment",
+      "suite": "structural",
+      "family": "alignment",
+      "description": "Make the y coordinates of A and B differ by at most 0.045 metres, while keeping their centers at least 0.22 metres apart.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: Make the y coordinates of A and B differ by at most 0.045 metres, while keeping their centers at least 0.22 metres apart.\nReturn the complete program.",
+          "prompt_sha256": "83d6b28357fea20daac67de88b9dea511348fee9e486fb0c3f324a1f6058bfc7",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE ABS(d.y) <= .045\nREQUIRE NORM(d) >= .22\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": true,
+            "procedure_live": true,
+            "executable": true,
+            "probe_states": 216,
+            "initial_physical_instructions": 204,
+            "feedback": "Validated"
+          },
+          "wall_seconds": 12.856927457999987,
+          "total_duration": 12835547000,
+          "load_duration": 2845375,
+          "prompt_eval_count": 983,
+          "prompt_eval_duration": 459696000,
+          "eval_count": 184,
+          "eval_duration": 12369896000,
+          "done_reason": "stop"
+        }
+      ],
+      "file": "programs/qwen/structural-alignment.blueprint"
+    },
+    {
+      "id": "structural/conditional",
+      "suite": "structural",
+      "family": "conditional",
+      "description": "If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.",
+      "attempts": [
+        {
+          "attempt": 0,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.\nReturn the complete program.",
+          "prompt_sha256": "8fe382bd7c2ca461c898b9eb4c920bcfcb54593abdd0aa0fe99fa5c689fc3dce",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE in_region_1: INSIDE(object_A, region_1)\nDEFINE in_region_2: INSIDE(object_B, region_2)\nREQUIRE (in_region_1 AND in_region_2) OR (NOT in_region_1 AND in_region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 80,
+            "feedback": "The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type."
+          },
+          "wall_seconds": 13.849860249999978,
+          "total_duration": 13830087208,
+          "load_duration": 2131208,
+          "prompt_eval_count": 982,
+          "prompt_eval_duration": 464778000,
+          "eval_count": 205,
+          "eval_duration": 13365522000,
+          "done_reason": "stop"
+        },
+        {
+          "attempt": 1,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.\nReturn the complete program.\nPrevious program:\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE in_region_1: INSIDE(object_A, region_1)\nDEFINE in_region_2: INSIDE(object_B, region_2)\nREQUIRE (in_region_1 AND in_region_2) OR (NOT in_region_1 AND in_region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\nValidation feedback: The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type.\nRepair the program and return it in full.",
+          "prompt_sha256": "8093ceff2390f853e3d4a550334968ce78c0892993ae554742350d7de600f0d1",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE in_region_1: INSIDE(object_A, region_1)\nDEFINE in_region_2: INSIDE(object_B, region_2)\nREQUIRE (in_region_1 AND in_region_2) OR (NOT in_region_1 AND in_region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 80,
+            "feedback": "The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type."
+          },
+          "wall_seconds": 16.057897708999974,
+          "total_duration": 16038973875,
+          "load_duration": 3350833,
+          "prompt_eval_count": 1223,
+          "prompt_eval_duration": 2069181999,
+          "eval_count": 205,
+          "eval_duration": 13950685000,
+          "done_reason": "stop"
+        },
+        {
+          "attempt": 2,
+          "prompt": "Return one complete executable tabletop program and no prose. Output a behavior section,\na line containing PROCEDURE, then an executable procedure ending in STOP. Indentation is optional in PROCEDURE.\nPublic observations: positions, velocities, orientations, known body shapes, named regions, time. No hidden dynamics or future states.\nBehavior section: use OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time.\nDEFINE name: expression (one line); REQUIRE boolean; REQUIRE EVENTUALLY boolean;\nALWAYS REQUIRE boolean; UNTIL condition: followed by REQUIRE boolean;\nIF condition: followed by REQUIRE, ELSE:, REQUIRE for a conditional goal;\nPREFER MINIMIZE(scalar); DELEGATE pusher_action (or FIX action.x = 0 and DELEGATE action.y when requested).\nEntity IDs are object_A, object_B, object_C, pusher and obstacle_1. Regions are region_1, region_2, region_3.\nPOSITION(entity) is a 2-vector with .x and .y; CENTER(region) is a 2-vector. Also available: DISTANCE(vector, vector),\nNORM(vector), DOT(vector, vector), INSIDE(entity, region), CONTACT(entity, entity), ABS(scalar), + - * /, <= >=, NOT AND OR.\nPROCEDURE allows these exact, case-sensitive forms, each on its own line:\nWHILE PREDICATE LIMIT n (1..24), body, END; IF PREDICATE, then body, optional ELSE and else body, END; SEQ, body, END.\nPredicates are ACTIVE, SATISFIED, HAS_TARGET, FAILED, ALIGNED, TOUCHING, TRUE.\nLET corrections = LOCAL_CORRECTIONS() computes generic bounded positional corrections from current mandatory errors and gradients.\nLET target = SELECT(corrections) binds a movable body using those corrections, distance and axis geometry.\nAPPROACH(target, DIRECTION) TIMEOUT n; CONTACT(target, DIRECTION) TIMEOUT n;\nPUSH(target, DISPLACEMENT) TIMEOUT n; REPOSITION(target, DIRECTION) TIMEOUT n; WAIT(PREDICATE) TIMEOUT n (1..40).\nAPPROACH seeks the back-side contact corridor, CONTACT seeks near surface alignment, PUSH seeks measured progress,\nREPOSITION releases an ineffective approach, WAIT observes until its condition. Expired or failed physical operations set FAILED.\nPhysical instructions accept a bound object, or the literal movable object ID, and the named dynamic vector argument shown above.\nSTOP is terminal. You can compose and reuse the same generic bounded strategy across mathematical goals.\nThe procedure does not express motor commands. Always preserve each user-required goal and constraint.\n\nTraining-family task: put object B inside region 2\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nTraining-family task: make B at least 0.18 m right of A with a y difference at most 0.12 m\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE d: POSITION(object_B) - POSITION(object_A)\nREQUIRE d.x >= .18\nREQUIRE ABS(d.y) <= .12\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\n\nNew task: If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.\nReturn the complete program.\nPrevious program:\nOBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE in_region_1: INSIDE(object_A, region_1)\nDEFINE in_region_2: INSIDE(object_B, region_2)\nREQUIRE (in_region_1 AND in_region_2) OR (NOT in_region_1 AND in_region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP\nValidation feedback: The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type.\nRepair the program and return it in full.",
+          "prompt_sha256": "8093ceff2390f853e3d4a550334968ce78c0892993ae554742350d7de600f0d1",
+          "raw_program": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE in_region_1: INSIDE(object_A, region_1)\nDEFINE in_region_2: INSIDE(object_B, region_2)\nREQUIRE (in_region_1 AND in_region_2) OR (NOT in_region_1 AND in_region_2)\nDELEGATE pusher_action\nPROCEDURE\nWHILE TRUE LIMIT 24\nIF ACTIVE\nLET corrections = LOCAL_CORRECTIONS()\nLET target = SELECT(corrections)\nIF HAS_TARGET\nSEQ\nAPPROACH(target, DIRECTION) TIMEOUT 24\nCONTACT(target, DIRECTION) TIMEOUT 14\nPUSH(target, DISPLACEMENT) TIMEOUT 22\nEND\nIF FAILED\nREPOSITION(target, DIRECTION) TIMEOUT 9\nEND\nELSE\nWAIT(HAS_TARGET) TIMEOUT 5\nEND\nELSE\nWAIT(ACTIVE) TIMEOUT 32\nEND\nEND\nSTOP",
+          "validation": {
+            "compiler_valid": true,
+            "mandatory_valid": true,
+            "objective_correct": false,
+            "procedure_live": true,
+            "executable": false,
+            "probe_states": 216,
+            "initial_physical_instructions": 80,
+            "feedback": "The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type."
+          },
+          "wall_seconds": 18.814462708000008,
+          "total_duration": 18492026791,
+          "load_duration": 1113833,
+          "prompt_eval_count": 1223,
+          "prompt_eval_duration": 71016000,
+          "eval_count": 205,
+          "eval_duration": 18328037000,
+          "done_reason": "stop"
+        }
+      ]
+    }
+  ]
+}

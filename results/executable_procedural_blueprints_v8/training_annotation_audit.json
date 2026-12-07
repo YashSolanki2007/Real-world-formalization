@@ -1,0 +1,30 @@
+{
+  "seconds": 2.217809625,
+  "episodes": 5162,
+  "counts": {
+    "transitions": 536848,
+    "bounded_commands": 536848,
+    "direct_reference_label_close": 533588,
+    "nonfixed_active_moving": 109330,
+    "interpreted_active_moving": 109330,
+    "same_object_as_direct_reference": 108235,
+    "same_object_and_direction_cosine_ge_0_9": 108235
+  },
+  "phase_proxy": {
+    "teacher_push_cells": 33854,
+    "instructed_push_cells": 29677,
+    "both_push_cells": 28164,
+    "same_push_versus_approach": 102127
+  },
+  "instruction_frequency": {
+    "STOP": 0,
+    "APPROACH": 66294,
+    "CONTACT": 16236,
+    "PUSH": 34203,
+    "REPOSITION": 437,
+    "WAIT": 419678
+  },
+  "annotation_source": "current and past public observations plus eligible V6 safety monitor",
+  "archived_teacher_has_no_instruction_ids": true,
+  "training_target_changed": false
+}

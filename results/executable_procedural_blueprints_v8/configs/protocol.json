@@ -1,0 +1,19 @@
+{
+  "parameter_count": 497030,
+  "width": 132,
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "optimizer_updates": 10000,
+  "batch": 384,
+  "training_trajectories": 5162,
+  "training_transitions": 536848,
+  "motor_maximum_gpu_minutes": 60,
+  "raw_replay": "results/active_blueprint_manipulation_v6/main_data/datasets",
+  "selection": "fixed matched update budget",
+  "qwen_generation_max_repair_attempts_per_description": 2,
+  "qwen_token_limit_per_call": 700,
+  "training_only": "verified generic procedure and archived behavioral cloning targets"
+}

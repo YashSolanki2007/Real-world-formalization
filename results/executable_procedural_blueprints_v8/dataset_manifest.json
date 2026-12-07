@@ -1,0 +1,1009 @@
+{
+  "engine": {
+    "fixed_seed_deterministic": true,
+    "contact_chain_validated": true,
+    "off_center_rotation_validated": true,
+    "first_object_displacement": [
+      0.48606976866722107,
+      0.5128257274627686,
+      0.5244251489639282,
+      0.5024850964546204
+    ],
+    "largest_angle_change": 1.1755608320236206,
+    "seconds": 0.0014027910000000005
+  },
+  "expert_gate": {
+    "expert_gate_passed": true,
+    "family_success": {
+      "place_a": 1.0,
+      "place_b": 1.0,
+      "place_c": 1.0,
+      "dual": 0.95,
+      "separate": 1.0,
+      "relative": 1.0,
+      "avoid": 1.0,
+      "ordered": 1.0
+    },
+    "simulation_checks": {
+      "fixed_seed_deterministic": true,
+      "contact_chain_validated": true,
+      "off_center_rotation_validated": true,
+      "first_object_displacement": [
+        0.48606976866722107,
+        0.5128257274627686,
+        0.5244251489639282,
+        0.5024850964546204
+      ],
+      "largest_angle_change": 1.1755608320236206,
+      "seconds": 0.0014027910000000005
+    },
+    "cpu_wall_seconds": 6.731932958,
+    "classical_portfolio": true
+  },
+  "splits": {
+    "train": {
+      "file": "datasets/train.npz",
+      "sha256": "dc1089dfa8b3b92ec5f6afb8e114600265b08d9c0178e9d4c91ca5280d975b5a",
+      "bytes": 22820633,
+      "accepted_trajectories": 5162,
+      "unique_physical_states_and_actions": 448169,
+      "transitions": 536848,
+      "accounts": [
+        {
+          "group": 0,
+          "family": "place_a",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 504,
+          "success": 0.998019801980198,
+          "contact_failures": 7,
+          "rescued": 6,
+          "cpu_wall_seconds": 0.19015575000000062,
+          "simulator_transitions": 70720,
+          "failed_scene_hashes": [
+            "adb61c89385a43d3c467"
+          ]
+        },
+        {
+          "group": 1,
+          "family": "place_b",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 502,
+          "success": 0.994059405940594,
+          "contact_failures": 13,
+          "rescued": 10,
+          "cpu_wall_seconds": 0.205954792,
+          "simulator_transitions": 86320,
+          "failed_scene_hashes": [
+            "58260da0fec7d80cad60",
+            "9340aa75a93ee20455d5",
+            "9ddb8053bf4399a59ee2"
+          ]
+        },
+        {
+          "group": 2,
+          "family": "place_c",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 505,
+          "success": 1.0,
+          "contact_failures": 5,
+          "rescued": 5,
+          "cpu_wall_seconds": 0.1909978739999998,
+          "simulator_transitions": 65520,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 3,
+          "family": "dual",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 460,
+          "success": 0.9108910891089109,
+          "contact_failures": 70,
+          "rescued": 25,
+          "cpu_wall_seconds": 0.3255902079999995,
+          "simulator_transitions": 234520,
+          "failed_scene_hashes": [
+            "64f45acb821878b2573f",
+            "13a8832ae3df95d058f3",
+            "3ddbfc9207d5d8d3de81",
+            "46f40feee426f83c28c1",
+            "da96486d7fd72963509e",
+            "2b50ba07e2fabd69373c",
+            "c902fa271a43d3b02994",
+            "753056e573ea29400493",
+            "f5d4a124e673b830b4d6",
+            "01307ee80af6f71b75cd",
+            "409c112bd21f48b76dc1",
+            "8c7e048b70244ab7e1ab",
+            "f41d8334961a916094c6",
+            "4fe40b12c12f843c3fc3",
+            "875c5815673bc3174239",
+            "125b9432493fe45c3a91",
+            "23d2474b923ab1506221",
+            "cd2e64f8a9ac789d7b09",
+            "e977f92283718b111140",
+            "730cc78df344fab92c7d",
+            "9643170eacf672c5d674",
+            "25289c9c990b6e1d7bdf",
+            "876037f3d6b96c0cb9e4",
+            "ca1926ef10fc893bad7b",
+            "489bd326cc4f0fa611ed",
+            "447083103ca36523323b",
+            "b810f12c982f740aa32c",
+            "bcf1f74b6796780fd334",
+            "adda0e973f94c23a86b0",
+            "132a7233a4859538fe8c",
+            "5ba03a6129627d670dd7",
+            "9340aa75a93ee20455d5",
+            "409737dfb3f4086fb4da",
+            "adb61c89385a43d3c467",
+            "16a44423493f7c2e2f9b",
+            "35636d230aad4ba870d3",
+            "d0950a1d2e4496a10166",
+            "3b60c9b1d7ccc3cd7948",
+            "974229587f7faf45a61c",
+            "215abb31ad655edb5bf7",
+            "a88bf92364dee25c091d",
+            "afd39314167c068112c5",
+            "7d6f0c60818daaeee44b",
+            "509809a585ffc08dbda9",
+            "4472fa9ca899c4b301c3"
+          ]
+        },
+        {
+          "group": 4,
+          "family": "separate",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 505,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.11689249999999962,
+          "simulator_transitions": 52520,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 5,
+          "family": "relative",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 505,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.12308729199999924,
+          "simulator_transitions": 52520,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 6,
+          "family": "avoid",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 497,
+          "success": 0.9841584158415841,
+          "contact_failures": 17,
+          "rescued": 9,
+          "cpu_wall_seconds": 0.24091679199999838,
+          "simulator_transitions": 96720,
+          "failed_scene_hashes": [
+            "f41d8334961a916094c6",
+            "5395693fbd4594059844",
+            "2c4a153fe625642d837b",
+            "7a27b5c3e535be826266",
+            "132a7233a4859538fe8c",
+            "9ddb8053bf4399a59ee2",
+            "3d7a8e880319fad59b5d",
+            "fe8c75f4a3228d276ef5"
+          ]
+        },
+        {
+          "group": 7,
+          "family": "ordered",
+          "test_group": "familiar",
+          "attempts": 505,
+          "accepted": 502,
+          "success": 0.994059405940594,
+          "contact_failures": 10,
+          "rescued": 7,
+          "cpu_wall_seconds": 0.23948820700000084,
+          "simulator_transitions": 78520,
+          "failed_scene_hashes": [
+            "148f3f771fe3424e5673",
+            "3844af14400103ed81b4",
+            "a8a63a0750d5d0ac1f77"
+          ]
+        },
+        {
+          "group": 8,
+          "family": "place_a",
+          "test_group": "training_edit",
+          "attempts": 505,
+          "accepted": 437,
+          "success": 0.8653465346534653,
+          "contact_failures": 112,
+          "rescued": 44,
+          "cpu_wall_seconds": 0.35515333199999866,
+          "simulator_transitions": 343720,
+          "failed_scene_hashes": [
+            "64f45acb821878b2573f",
+            "33da57d2c06bdf791143",
+            "3ddbfc9207d5d8d3de81",
+            "5a290755727226ed21d6",
+            "c94d429227242eb9d41f",
+            "21c2ea58d58e2bbad275",
+            "b7ee2699d8a772278689",
+            "d7d7bae1e16f566943ac",
+            "753056e573ea29400493",
+            "f5d4a124e673b830b4d6",
+            "01307ee80af6f71b75cd",
+            "5395693fbd4594059844",
+            "33b7fac20cca14e5ecb2",
+            "d5f8174bbc0cffe6411a",
+            "39a36d1da8d74dd38584",
+            "cd2e64f8a9ac789d7b09",
+            "730cc78df344fab92c7d",
+            "2cd0ee035d80181905be",
+            "572b323cae1364dbd8cd",
+            "9643170eacf672c5d674",
+            "86c52924c9dbc990b38d",
+            "3ff4d052de52da569ded",
+            "b7b77ad1be75f4de593c",
+            "27ba53c2929efc395233",
+            "cdb6823713e11df68ff0",
+            "8b612ba6c97de0555510",
+            "5648d0a3233da95e3131",
+            "1f47cb8059497f809649",
+            "b810f12c982f740aa32c",
+            "e2ad8042ff5eac410452",
+            "cbdfe0442ef18b0babf3",
+            "ef285873e4ec2fdb9c36",
+            "adda0e973f94c23a86b0",
+            "132a7233a4859538fe8c",
+            "7746495527a2e789fd01",
+            "e5a51d460f99670721d8",
+            "5ba03a6129627d670dd7",
+            "9340aa75a93ee20455d5",
+            "da1b9072ca0debb4b326",
+            "adb61c89385a43d3c467",
+            "41575c1d2305a3393206",
+            "f0f8c94e558c9d3d5084",
+            "fb3635b891603ede8d07",
+            "c43d9efe2eecd4c779df",
+            "fe4218f5dfd1e8eef832",
+            "8bd81c77151bd8bbd57b",
+            "5f191f5a68b5e1a5971e",
+            "ad31ff60cec7a996719e",
+            "e2a3709a36d86daef04a",
+            "35636d230aad4ba870d3",
+            "d20c2eaf86defc73f5fe",
+            "d0950a1d2e4496a10166",
+            "3b60c9b1d7ccc3cd7948",
+            "f0179da861abadf89125",
+            "974229587f7faf45a61c",
+            "263d1e4a5e3a92be2ff4",
+            "80346785bad23c354a51",
+            "5472c36c6417239f4fcc",
+            "76ab7035ae3e5a62d7c9",
+            "f9e93fc6103dda757edd",
+            "7d6f0c60818daaeee44b",
+            "12acc47e139414b5ac78",
+            "c2139c420706901be565",
+            "73e52803cc508f35c3fb",
+            "9be5844d4dff7fa5084e",
+            "74cb02f01672b30246c0",
+            "74ef9b5a777a628e85f3",
+            "50260850d32fecfb7082"
+          ]
+        },
+        {
+          "group": 9,
+          "family": "fixed_x",
+          "test_group": "familiar",
+          "attempts": 252,
+          "accepted": 249,
+          "success": 0.9880952380952381,
+          "contact_failures": 3,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.07415724999999895,
+          "simulator_transitions": 26208,
+          "failed_scene_hashes": [
+            "55a8401e8e4b11515b66",
+            "10993571a1ab0c1fdff9",
+            "e6b697d8ee75c04b55dd"
+          ]
+        },
+        {
+          "group": 10,
+          "family": "fixed_y",
+          "test_group": "familiar",
+          "attempts": 252,
+          "accepted": 249,
+          "success": 0.9880952380952381,
+          "contact_failures": 3,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.0792332499999997,
+          "simulator_transitions": 26208,
+          "failed_scene_hashes": [
+            "70158fc41c206ac27e43",
+            "9d1377010b275e0c16d2",
+            "24333f17158551789ec3"
+          ]
+        },
+        {
+          "group": 11,
+          "family": "parking",
+          "test_group": "familiar",
+          "attempts": 252,
+          "accepted": 247,
+          "success": 0.9801587301587301,
+          "contact_failures": 10,
+          "rescued": 5,
+          "cpu_wall_seconds": 0.18059187599999937,
+          "simulator_transitions": 52208,
+          "failed_scene_hashes": [
+            "e0f317f7f8d7a0326923",
+            "d8aff08b3c6b367582d9",
+            "e6429ddede9cea6402d3",
+            "94dcc8ffc652b49a5833",
+            "03873595ef03d94c48cd"
+          ]
+        }
+      ],
+      "contact_fraction": 0.07662690370458677,
+      "object_object_contact_fraction": 0.012696331177540012,
+      "distinct_physical_scene_hashes": 1755,
+      "object_obstacle_contact_fraction": 0.0,
+      "pusher_object_contact_fraction": 0.064157824933687
+    },
+    "validation": {
+      "file": "datasets/validation.npz",
+      "sha256": "1a8e9f21f6d35020309e11364bd19f4befab612bd4b07732cb595db9dbe7aa7f",
+      "bytes": 1820178,
+      "accepted_trajectories": 503,
+      "unique_physical_states_and_actions": 44063,
+      "transitions": 52312,
+      "accounts": [
+        {
+          "group": 0,
+          "family": "place_a",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.038888082999999796,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 1,
+          "family": "place_b",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04347562500000102,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 2,
+          "family": "place_c",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.040115082999999885,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 3,
+          "family": "dual",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 42,
+          "success": 0.875,
+          "contact_failures": 10,
+          "rescued": 4,
+          "cpu_wall_seconds": 0.16448954300000018,
+          "simulator_transitions": 30992,
+          "failed_scene_hashes": [
+            "33797930b4039be190e9",
+            "72871d8117d194f63dbf",
+            "04b32a3bf25a4bef46ec",
+            "3f05d7db769334271362",
+            "1e4d8b01411fc0892cb2",
+            "da9713fc54f7009dfa74"
+          ]
+        },
+        {
+          "group": 4,
+          "family": "separate",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.03968074999999871,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 5,
+          "family": "relative",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.044292750000000325,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 6,
+          "family": "avoid",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.05001383299999951,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 7,
+          "family": "ordered",
+          "test_group": "familiar",
+          "attempts": 48,
+          "accepted": 48,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.06092012500000088,
+          "simulator_transitions": 4992,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 8,
+          "family": "place_a",
+          "test_group": "training_edit",
+          "attempts": 48,
+          "accepted": 37,
+          "success": 0.7708333333333334,
+          "contact_failures": 13,
+          "rescued": 2,
+          "cpu_wall_seconds": 0.19827716700000053,
+          "simulator_transitions": 38792,
+          "failed_scene_hashes": [
+            "33797930b4039be190e9",
+            "72871d8117d194f63dbf",
+            "04b32a3bf25a4bef46ec",
+            "62bafb3ccdd511e82525",
+            "dfa78d52b0a77e768a13",
+            "8487bb1a5ca37f4585e4",
+            "55764b34505772184419",
+            "1e4d8b01411fc0892cb2",
+            "a9738585f0d64941fe8d",
+            "615dde7dd9c7900da132",
+            "7da149fab9c4b305df95"
+          ]
+        },
+        {
+          "group": 9,
+          "family": "fixed_x",
+          "test_group": "familiar",
+          "attempts": 30,
+          "accepted": 30,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.04974070899999994,
+          "simulator_transitions": 3120,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 10,
+          "family": "fixed_y",
+          "test_group": "familiar",
+          "attempts": 30,
+          "accepted": 30,
+          "success": 1.0,
+          "contact_failures": 0,
+          "rescued": 0,
+          "cpu_wall_seconds": 0.14198737500000114,
+          "simulator_transitions": 3120,
+          "failed_scene_hashes": []
+        },
+        {
+          "group": 11,
+          "family": "parking",
+          "test_group": "familiar",
+          "attempts": 28,
+          "accepted": 28,
+          "success": 1.0,
+          "contact_failures": 2,
+          "rescued": 2,
+          "cpu_wall_seconds": 0.14445279200000094,
+          "simulator_transitions": 8112,
+          "failed_scene_hashes": []
+        }
+      ],
+      "contact_fraction": 0.07334837131059795,
+      "object_object_contact_fraction": 0.009787429270530662,
+      "distinct_physical_scene_hashes": 184,
+      "object_obstacle_contact_fraction": 0.0,
+      "pusher_object_contact_fraction": 0.06373298669521334
+    }
+  },
+  "samples_per_trajectory": 104,
+  "training_source_features": [
+    "positions",
+    "orientations",
+    "velocities",
+    "geometry",
+    "regions",
+    "past actions",
+    "temporal latches"
+  ],
+  "action_label_is_teacher_only": true,
+  "heldout_objective_training_used": false,
+  "exact_scene_split_overlap": 0,
+  "heldout_signatures": [
+    {
+      "suite": "familiar",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "place_b",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "433ad9355ff8fd86fcb7ef5ec7f1b6496c4bebbcddb2758af00542102b65f6b9"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "place_c",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "719d243387669dbe3545c225f6187231ef8ff34df15a277bfe044df1cab884fd"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "dual",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "8dbe6f554578a4e2bfb27f6cd1be67ec32324811c9c4097227349df3eaf99323"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "separate",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "4457476b587cf4d108996db0ea1a074e0157862a5c796740ab10d51e74dfd2f6"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "relative",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "f5dfe739309a37143246658913e960e8eafd3522c76508a0ee57e8ead9f4420d"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "avoid",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "2b06b27dd210cf7389777db39dde00f01c12ec406dc09a9a8b2f595fa3d3d8d5"
+      ]
+    },
+    {
+      "suite": "familiar",
+      "family": "ordered",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "364be18f2f8a65fdf8cdb1e2adc440531f2836d40e1d50777d069ba1021166b9"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "midpoint",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "7c1e6c2cd9d3cc3d30a9132ea8d6e28f3f035658664570a9e6bae297b844fc2e"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "weighted",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "43b5842499ba30266558da6bb77b32f49c4efeb7edaaece37ef51f4e6035d956"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "formation",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "6787f110d7de84478ce5bb80bda4a435938c0ad5bbf5c3413642995b7e1a4b9a"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "alignment",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "ea47936a95d8e1c70d78ae2e2ba93272d5b801e2d8be6b785e5aaa635e207484"
+      ]
+    },
+    {
+      "suite": "structural",
+      "family": "conditional",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "70548966d73fbea37ebacca32a75d59f43d856352be2c72f6f3cab6f47f3efea"
+      ]
+    },
+    {
+      "suite": "numerical_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd",
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "structural_edit",
+      "family": "midpoint",
+      "physics": "familiar",
+      "known_terminal_component": [
+        false,
+        false
+      ],
+      "contains_novel_ast": [
+        true,
+        true
+      ],
+      "signature": [
+        "7c1e6c2cd9d3cc3d30a9132ea8d6e28f3f035658664570a9e6bae297b844fc2e",
+        "43b5842499ba30266558da6bb77b32f49c4efeb7edaaece37ef51f4e6035d956"
+      ]
+    },
+    {
+      "suite": "dependency_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "2b06b27dd210cf7389777db39dde00f01c12ec406dc09a9a8b2f595fa3d3d8d5",
+        "de6867caaed77cc46bbdffc32e97c8195023c69a716bd289f97de024520b9920"
+      ]
+    },
+    {
+      "suite": "axis_swap",
+      "family": "feasible",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "823bf57b51e3493f9c5473b4929f7da06ed8150a13cae380716504e044bad291",
+        "b6d63f052fa5b43750ba177e48a2041191752b0f9e4687f5c609bfb68591e057"
+      ]
+    },
+    {
+      "suite": "axis_swap",
+      "family": "infeasible",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        false,
+        false
+      ],
+      "signature": [
+        "823bf57b51e3493f9c5473b4929f7da06ed8150a13cae380716504e044bad291",
+        "b74ee73bf0670d250cf896fd48a5cac712053817feaaed8d019f9c261ad131e6"
+      ]
+    },
+    {
+      "suite": "preference_edit",
+      "family": "place_a",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true,
+        true
+      ],
+      "contains_novel_ast": [
+        true,
+        false
+      ],
+      "signature": [
+        "2ef25a1a5788e94b9d684d570718df6bc2857223237230f63762952adfde74b7",
+        "adcff9a01708076061ed05f1521de6edf3e0298cacbf76824f875d480bd820a6"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "unfamiliar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "disturbance",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "noise",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "place_a",
+      "physics": "motor_noise",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "robustness",
+      "family": "extrapolate",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        false
+      ],
+      "signature": [
+        "988b73044687e4caccb515518ba27c7330666539f245a21d245e5cb91e4382dd"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "original",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "rewrite",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "ab1315866a26cd4c99ef9f0d6649e835746c67c668894a581cd8fb4d40e7d2ff"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "rename",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "unused",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "inline",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    },
+    {
+      "suite": "equivalence",
+      "family": "reorder",
+      "physics": "familiar",
+      "known_terminal_component": [
+        true
+      ],
+      "contains_novel_ast": [
+        true
+      ],
+      "signature": [
+        "865ba97092f527b72dac5b2694a4fe708f776026cdc935e9ba7f5fe49a6a6a3e"
+      ]
+    }
+  ],
+  "train_rule_shapes": 7,
+  "cpu_wall_seconds": 11.438732333
+}

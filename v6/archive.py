@@ -18,6 +18,7 @@ def main():
     variants=p.add_mutually_exclusive_group()
     variants.add_argument("--scaling",action="store_true")
     variants.add_argument("--v7",action="store_true")
+    variants.add_argument("--v8",action="store_true")
     a=p.parse_args()
     root=a.out.resolve()
     dest=root/"wandb";dest.mkdir(exist_ok=True)
@@ -29,14 +30,14 @@ def main():
     sys.modules.setdefault("pyarrow",None)
     import wandb
     project="formal-strategy-world-models"
-    group="v7-environment-procedural-formalization" if a.v7 else (
-           "v6.1-targeted-capacity-scaling" if a.scaling else "v6-active-blueprint-manipulation")
+    group="v8-executable-procedural-blueprints" if a.v8 else ("v7-environment-procedural-formalization" if a.v7 else (
+           "v6.1-targeted-capacity-scaling" if a.scaling else "v6-active-blueprint-manipulation"))
     def new(label,config):
         return wandb.init(project=project,group=group,name=label,dir=str(runtime),mode="offline",config=config,
                           settings=wandb.Settings(disable_git=True,console="off",x_disable_stats=True))
     def bind(path):
         return wandb.Video(str(path),format="mp4") if path.suffix==".mp4" else wandb.Image(str(path))
-    targeted=a.scaling or a.v7
+    targeted=a.scaling or a.v7 or a.v8
     sources=[root] if targeted else [root/"pilot",root]
     if not targeted:
         sources.extend(p for p in (root/"efficiency"/"capacity",root/"efficiency"/"subset") if p.exists())
@@ -74,10 +75,12 @@ def main():
             run.summary["dataset_trajectories"]=cfg["available_trajectories"]
             run.summary["checkpoint"]=r["checkpoint"]
             run.summary["environment"]="V52 tabletop contact solver, 80 ms"
-            if a.v7: run.summary["compiler_gate"]=read(root/"compiler_verification.json")
+            if a.v8: run.summary["compiler_gate"]=read(root/"program_verification.json")
+            elif a.v7: run.summary["compiler_gate"]=read(root/"compiler_verification.json")
             elif not a.scaling: run.summary["compiler_gate"]=read(root/"compiler_audit.json")
             metrics=(root/"evaluation"/f"pilot-{label}.json" if src==root/"pilot" else
                      src/"evaluation"/f"full-{label}.json")
+            if a.v8: metrics=root/"evaluation"/f"verified-{cfg['seed']}.json"
             extension_file=root/"continuation"/"runs"/file.name
             extension=read(extension_file) if a.scaling and extension_file.exists() else None
             continuation_metrics=root/"continuation"/"evaluation"/f"full-{label}.json"
@@ -123,7 +126,11 @@ def main():
                   else {"selection":study_cfg})
         if targeted:
             study.summary["dataset"]=read(root/"dataset_manifest.json")["splits"]["train"]["sha256"]
-            study.summary["allocation"]=read(root/("completion-v7.json" if a.v7 else "completion-scaling.json"))
+            if a.v8:
+                study.summary["allocation"]=(root/"slurm_accounting.tsv").read_text()
+                qwen=read(root/"qwen/generation_records.json")
+                study.summary["qwen"]={k:v for k,v in qwen.items() if k!="records"}
+            else: study.summary["allocation"]=read(root/("completion-v7.json" if a.v7 else "completion-scaling.json"))
         expected={}
         for step,path in enumerate(sorted((root/"plots").glob("*.png"))+sorted((root/"media").glob("*.mp4"))):
             key=path.parent.name+"/"+path.stem
@@ -140,6 +147,15 @@ def main():
             if a.v7:
                 for relative in ("programs", "compiler_verification.json", "plots/learning-curves.pdf"):
                     tar.add(root/relative,arcname=f"results/{relative}")
+            if a.v8:
+                for relative in ("programs","program_verification.json","qwen/generation_records.json","instruction_traces",
+                                 "plots/learning-curves.pdf","interpreter_source"):
+                    path=root/relative
+                    for item in ([path] if path.is_file() else sorted(path.rglob("*"))):
+                        if item.is_file():
+                            key=f"results/{item.relative_to(root)}"
+                            inventory[key]=checksum(item)
+                            tar.add(item,arcname=key)
         else: tar.add(root/"main_data"/"dataset_manifest.json",arcname="results/main_dataset_manifest.json")
         file=dest/"inventory.json"
         file.write_text(json.dumps({"timelines":timelines,"checksums":inventory},indent=2)+"\n")

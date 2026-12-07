@@ -25,7 +25,7 @@ from pathlib import Path
 import os,sys,zipfile
 buf=BytesIO()
 with zipfile.ZipFile(buf,"w",zipfile.ZIP_DEFLATED) as z:
-    for key in ("v5","v52","v6","v7"):
+    for key in ("v5","v52","v6","v7","v8"):
         for p in (*Path(key).glob("*.py"),*Path(key).glob("*.cpp")): z.write(p,str(p))
 def send(b):
     sys.stdout.buffer.write(str(len(b)).encode()+b"\n")
