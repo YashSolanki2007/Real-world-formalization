@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 1128.757303561084,
+  "study": "full",
+  "device": "cuda",
+  "job": "580983",
+  "architectures": "ABCFD",
+  "seeds": "1741,2647,3571"
+}

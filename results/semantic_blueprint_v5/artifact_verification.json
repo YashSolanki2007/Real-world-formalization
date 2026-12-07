@@ -1,0 +1,11 @@
+{
+  "fits": 18,
+  "reference_controllers": 3,
+  "checkpoints_strict_loaded": 183,
+  "training_gif_decodes": 531,
+  "comparison_videos": 43,
+  "scientific_plots": 16,
+  "native_wandb_archive_verified": true,
+  "dataset_checksums_verified": true,
+  "all_frozen_neural_checksums_verified": true
+}

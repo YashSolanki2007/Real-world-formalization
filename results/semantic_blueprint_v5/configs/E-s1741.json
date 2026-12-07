@@ -1,0 +1,21 @@
+{
+  "parameters": 1667524,
+  "architecture": "E",
+  "seed": 1741,
+  "width": 160,
+  "layers": 4,
+  "semantic_examples": 250000,
+  "semantic_teacher_examples": 7000,
+  "semantic_iterations": 5000,
+  "semantic_batch": 160,
+  "physical_episodes": 12000,
+  "physical_transitions": 1440000,
+  "epochs": 20,
+  "updates_per_epoch": 160,
+  "batch": 176,
+  "physical_learning_rate": 0.001,
+  "semantic_learning_rate": 0.00048,
+  "render_every_epochs": 5,
+  "loss": "action-only MSE",
+  "sampler": "half early trajectory, half uniform; paired indices across variants"
+}

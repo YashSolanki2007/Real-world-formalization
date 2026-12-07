@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V5 semantic blueprint execution</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v5-semantic-blueprint-execution">V5 semantic blueprint
+execution</h1>
+<p>18 trained fits and 3 classical references were evaluated in the
+two-dimensional force-control simulator. The primary matrix contains
+three independent training seeds for every variant.</p>
+<p>D and E reached 0.381 and 0.384 held-out structural semantic accuracy
+before physical training. Their frozen structural tracking-success rates
+were 0.000 and 0.000, versus 0.000 for C.</p>
+<p>The models shared 12,000 demonstrations with 1,440,000 transitions. D
+and E each had 250,000 semantic examples per fit. Accounted Slurm
+allocations totaled 0.577 H200-hours, including the pilot, teacher runs
+and retries.</p>
+<h2 id="measurements">Measurements</h2>
+<p>Rates are fractions. T1 and T2 score mandatory specification
+satisfaction after settling. Structural success averages T3, T4 and T7.
+The table uses raw neural actions.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 11%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Seeds</th>
+<th style="text-align: right;">Parameters</th>
+<th>Semantic structure pre → post</th>
+<th style="text-align: right;">T1 satisfaction</th>
+<th style="text-align: right;">T2 satisfaction</th>
+<th style="text-align: right;">Structural success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A Observation only</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,711,826</td>
+<td>— → —</td>
+<td style="text-align: right;">0.003</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>B Numeric conditioning</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,741,010</td>
+<td>— → —</td>
+<td style="text-align: right;">0.985</td>
+<td style="text-align: right;">0.733</td>
+<td style="text-align: right;">0.599</td>
+</tr>
+<tr>
+<td>C Formal scratch</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,667,524</td>
+<td>0.229 → 0.220</td>
+<td style="text-align: right;">0.081</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>D Interpreter pretraining</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,667,524</td>
+<td>0.381 → 0.232</td>
+<td style="text-align: right;">0.080</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>E Qwen distillation</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,667,524</td>
+<td>0.384 → 0.242</td>
+<td style="text-align: right;">0.068</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>F Executed conditioning</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,741,010</td>
+<td>— → —</td>
+<td style="text-align: right;">0.952</td>
+<td style="text-align: right;">0.714</td>
+<td style="text-align: right;">0.742</td>
+</tr>
+<tr>
+<td>expert</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0</td>
+<td>— → —</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr>
+<td>feedback</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0</td>
+<td>— → —</td>
+<td style="text-align: right;">0.841</td>
+<td style="text-align: right;">0.664</td>
+<td style="text-align: right;">0.631</td>
+</tr>
+<tr>
+<td>estimator</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">0</td>
+<td>— → —</td>
+<td style="text-align: right;">0.965</td>
+<td style="text-align: right;">0.871</td>
+<td style="text-align: right;">0.952</td>
+</tr>
+</tbody>
+</table>
+<h2 id="numerical-and-frozen-edit-targets">Numerical and frozen-edit
+targets</h2>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Familiar axes within 5%</th>
+<th style="text-align: right;">Extrapolated axes within 10%</th>
+<th style="text-align: right;">T10 correct</th>
+<th style="text-align: right;">T10 absent</th>
+<th style="text-align: right;">T10 wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B</td>
+<td style="text-align: right;">0.601</td>
+<td style="text-align: right;">0.810</td>
+<td style="text-align: right;">0.951</td>
+<td style="text-align: right;">0.951</td>
+<td style="text-align: right;">0.951</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">0.089</td>
+<td style="text-align: right;">0.060</td>
+<td style="text-align: right;">0.055</td>
+<td style="text-align: right;">0.078</td>
+<td style="text-align: right;">0.033</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">0.083</td>
+<td style="text-align: right;">0.048</td>
+<td style="text-align: right;">0.019</td>
+<td style="text-align: right;">0.039</td>
+<td style="text-align: right;">0.018</td>
+</tr>
+<tr>
+<td>E</td>
+<td style="text-align: right;">0.060</td>
+<td style="text-align: right;">0.077</td>
+<td style="text-align: right;">0.014</td>
+<td style="text-align: right;">0.028</td>
+<td style="text-align: right;">0.014</td>
+</tr>
+<tr>
+<td>F</td>
+<td style="text-align: right;">0.619</td>
+<td style="text-align: right;">0.845</td>
+<td style="text-align: right;">0.913</td>
+<td style="text-align: right;">0.369</td>
+<td style="text-align: right;">0.659</td>
+</tr>
+</tbody>
+</table>
+<h2 id="predefined-criteria">Predefined criteria</h2>
+<p>A six-second episode uses 0.05 s control steps. Mandatory tracking
+tolerances are 0.13 m/s for most objectives. The composition suite uses
+0.16 in declared expression units. Main steady-state statistics use
+ticks 50–119. Three-stage edits use the second half of each segment. A
+tracking success requires at least 95% mandatory satisfaction after
+settling. Fixed-assignment success also requires at least 95% of actions
+within 0.05 N of the assigned value.</p>
+<p>The expert gate covered 416 episodes. Failed case IDs are recorded in
+the gate file. Performance is measured with the held-out simulator state
+and truly executed bounded commands.</p>
+<h2 id="research-questions">Research questions</h2>
+<ol type="1">
+<li><strong>Unseen semantics.</strong> D reached 0.381 and E 0.384 on
+held-out expression structures. The overall accuracy scores numeric
+outputs within 0.10 and Boolean outputs by exact class.</li>
+<li><strong>Retention after behavioral cloning.</strong> D ended at
+0.232 and E at 0.242 on the same semantic benchmark. Semantic heads
+receive no rehearsal updates during action training.</li>
+<li><strong>Value of Qwen.</strong> Qwen/Qwen2.5-7B-Instruct provided
+7092 verified answers from 15000 attempts. E replaced 7,000 interpreter
+rows per fit. D and E used the same total semantic examples and
+optimizer draws. A statistically reliable structural-success gain over D
+remains unestablished.</li>
+<li><strong>Transfer into physical execution.</strong> The paired
+comparison yielded no established structural-success gain over C.</li>
+<li><strong>Quantitative attainment.</strong> D and E familiar velocity
+MAE were 0.636 and 0.636 m/s. The numeric tracking CSV includes
+requested and achieved quantities, steady-state absolute/relative
+errors, and per-segment settling and overshoot.</li>
+<li><strong>New definitions.</strong> T3 tracking success was 0.000 for
+C, 0.000 for D, and 0.000 for E. T10 changes the relationship statement
+while holding physics fixed.</li>
+<li><strong>Dynamic delegation.</strong> E raw fixed-command MAE was
+0.640 N. The deterministic assignment control scored E tracking
+satisfaction 0.141. Compare remaining-axis tracking and raw compliance
+separately.</li>
+<li><strong>Equivalent programs.</strong> E mean action discrepancy for
+equivalent mathematical rewrites was 0.749 N per step. Canonical
+identifier renaming is implemented in the tokenizer.</li>
+<li><strong>Information use.</strong> Blueprint and observation
+interventions retain common simulator initialization. For each
+intervention the report records both the initial same-state action delta
+and the closed-loop change.</li>
+<li><strong>Hidden dynamics.</strong> E unfamiliar-physics satisfaction
+was 0.012. The robustness tables also include observed, partially
+specified, hidden and disturbed variants.</li>
+<li><strong>Conventional numeric controller.</strong> Its familiar
+satisfaction was 0.985 and structural success was 0.599. The comparison
+has the same data and physical optimizer draws.</li>
+<li><strong>Executed blueprint controller.</strong> Its familiar
+satisfaction was 0.952 and structural success was 0.742. The audit
+documents its externally evaluated and nominal-physics information.</li>
+<li><strong>Training compute.</strong> Summed measured semantic
+pretraining time was 229.8 seconds. Physical optimization and
+evaluation, Qwen generation, data generation and Slurm allocations have
+separate records.</li>
+<li><strong>Efficiency.</strong> The primary study controls physical
+sample and optimizer budgets. Capacity or sample substitution would
+require a dedicated matched-performance sweep. Cached single-action CPU
+timing and one-time compilation costs are in
+inference_efficiency.csv.</li>
+<li><strong>Failure modes.</strong> The preserved rollouts show tracking
+errors and failures at new objectives. The CSVs distinguish raw failure
+to honor an assigned force, residual error after an assignment, and
+transfer under unseen physics.</li>
+<li><strong>Hypothesis assessment.</strong> The main evidence is the
+paired structural-success result in paired_statistics.csv. Interpret
+semantic exactness, physical success, and intervention behavior as
+separate outcomes.</li>
+</ol>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="media/">Recorded rollouts</a> and <a
+href="training_progress/">training progression</a></li>
+<li><a href="plots/">Study plots</a> and <a
+href="per_seed_metrics.csv">per-seed metrics</a></li>
+<li><a href="split_audit.json">Expanded-tree split audit</a>, <a
+href="inference_efficiency.csv">inference timing</a>, and <a
+href="slurm_accounting.tsv">Slurm allocations</a></li>
+<li><a href="dataset_manifest.json">Dataset manifest</a> and <a
+href="checkpoint_manifest.json">checkpoint manifest</a></li>
+<li><a href="semantic_metrics.csv">Semantic metrics</a>, <a
+href="paired_statistics.csv">paired results</a>, and <a
+href="compute_accounting.csv">compute accounting</a></li>
+<li><a href="fixed_assignment_counterfactuals.csv">Matched
+fixed-assignment counterfactuals</a> and <a
+href="infeasible_diagnostics.csv">infeasible action-limit
+diagnostics</a></li>
+<li><a href="architecture.md">Architecture</a>, <a
+href="formal_language_spec.md">language</a>, and <a
+href="information_access_audit.md">information access</a></li>
+<li><a href="structural_conditioning_ablations.csv">Frozen structural
+conditioning ablations</a></li>
+<li><a href="wandb/offline.tar.gz">Verified native W&amp;B
+archive</a></li>
+</ul>
+</body>
+</html>

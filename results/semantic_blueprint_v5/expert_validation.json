@@ -1,0 +1,200 @@
+{
+  "families": [
+    {
+      "family": "T1-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.959735389637899e-06,
+      "saturation": 0.005208333333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T2-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 1.0794813661618718e-05,
+      "saturation": 0.021614583333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T3-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.312485852864256e-06,
+      "saturation": 0.005989583333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T4-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 9.657314535616024e-06,
+      "saturation": 0.006510416666666667,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T5-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 3.0774356645224543e-06,
+      "saturation": 0.0005208333333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T5-changed",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 3.0774356645224543e-06,
+      "saturation": 0.0005208333333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T6-original",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.57567900116851e-06,
+      "saturation": 0.009114583333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T6-rename",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.57567900116851e-06,
+      "saturation": 0.009114583333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T6-rewrite",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.57567900116851e-06,
+      "saturation": 0.009114583333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T6-reorder",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.57567900116851e-06,
+      "saturation": 0.009114583333333334,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T7-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.359683678956117e-06,
+      "saturation": 0.005729166666666667,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T8-full",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.7932900574542145e-06,
+      "saturation": 0.005989583333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T8-partial",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.7932900574542145e-06,
+      "saturation": 0.005989583333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T8-hidden",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.7932900574542145e-06,
+      "saturation": 0.005989583333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T8-unfamiliar",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 7.696516419741783e-06,
+      "saturation": 0.02682291666666667,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T8-disturbed",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 5.793559893163547e-06,
+      "saturation": 0.005989583333333333,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T9-base",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 0.003617957016103901,
+      "saturation": 0.009375000000000001,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T10-absent",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.027613004886632e-06,
+      "saturation": 0.003125,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T10-correct",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.027613004886632e-06,
+      "saturation": 0.003125,
+      "failed_episodes": 0
+    },
+    {
+      "family": "T10-incorrect",
+      "episodes": 16,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.027613004886632e-06,
+      "saturation": 0.003125,
+      "failed_episodes": 0
+    },
+    {
+      "family": "validation-0",
+      "episodes": 32,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.217015287633075e-06,
+      "saturation": 0.0048177083333333336,
+      "failed_episodes": 0
+    },
+    {
+      "family": "validation-1",
+      "episodes": 32,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 3.761547042291369e-06,
+      "saturation": 0.002604166666666667,
+      "failed_episodes": 0
+    },
+    {
+      "family": "validation-2",
+      "episodes": 32,
+      "mean_satisfaction": 1.0,
+      "mean_mae": 4.5389153213726274e-06,
+      "saturation": 0.008723958333333334,
+      "failed_episodes": 0
+    }
+  ],
+  "passed": true,
+  "dt": 0.05,
+  "steps": 120,
+  "seed_families": {
+    "train": 5012,
+    "validation": 2710013,
+    "test": 7199301,
+    "pilot": 3311
+  },
+  "teacher_episodes": 416,
+  "control_steps": 49920,
+  "failure_ids": []
+}

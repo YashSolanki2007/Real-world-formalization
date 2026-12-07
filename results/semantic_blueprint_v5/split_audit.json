@@ -1,0 +1,34 @@
+{
+  "physical_seeds_separated": true,
+  "comparison": "Expanded required-expression or relationship shapes with all numbers erased",
+  "families": {
+    "T3": {
+      "test_programs": 28,
+      "seen_unrolled_expression_shapes": 0,
+      "unique_expression_shapes": 1
+    },
+    "T4": {
+      "test_programs": 28,
+      "seen_unrolled_expression_shapes": 0,
+      "unique_expression_shapes": 1
+    },
+    "T7": {
+      "test_programs": 28,
+      "seen_unrolled_expression_shapes": 0,
+      "unique_expression_shapes": 2
+    },
+    "T10": {
+      "test_programs": 28,
+      "seen_unrolled_expression_shapes": 0,
+      "unique_expression_shapes": 1
+    }
+  },
+  "primitives_commonly_seen_in_semantic_training": [
+    "abs",
+    "sin",
+    "clamp",
+    "multiplication",
+    "addition"
+  ],
+  "renaming_canonicalized": true
+}

@@ -1,0 +1,9 @@
+{
+  "native_records": 19,
+  "media": 1040,
+  "periodic_media": 531,
+  "sha256": "318a16227c06df2b819072ac8d1c5c7743a399684d1d066f79f98bd063aa1c5a",
+  "verified_media_and_optimizer_steps": true,
+  "bytes": 182215206,
+  "sdk": "0.19.11"
+}

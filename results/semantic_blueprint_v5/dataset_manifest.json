@@ -1,0 +1,43 @@
+{
+  "study": "full",
+  "semantic_examples": 250000,
+  "interpreter_dataset_seconds": 6.859293490182608,
+  "physical_trajectory_count": 12000,
+  "physical_transitions": 1440000,
+  "validation_trajectories": 300,
+  "validation_transition_count": 36000,
+  "episode_steps": 120,
+  "settle_steps": 50,
+  "training_seed_families": {
+    "train": 5012,
+    "validation": 2710013,
+    "test": 7199301,
+    "pilot": 3311
+  },
+  "heldout_semantic_generation_seeds": [
+    880301,
+    881651
+  ],
+  "heldout_physics_programs": 560,
+  "direct_control_force_bounds_n": [
+    -6.0,
+    6.0
+  ],
+  "scope": "V5 generated dataset with no neural use of hidden physics",
+  "physical_demo_wall_seconds": 0.3657819889485836,
+  "train": {
+    "file": "datasets/train.npz",
+    "bytes": 40389739,
+    "sha256": "ea87ca1d9a33fc084f97596c93eea5cb0e41fe3f9240f86e596613323ff532df"
+  },
+  "validation": {
+    "file": "datasets/validation.npz",
+    "bytes": 1013551,
+    "sha256": "e33809ffd3715d23b83864c908371b2967610cdcb59c8b59374061f4d08ba540"
+  },
+  "semantics": {
+    "file": "datasets/semantic_interpreter.npz",
+    "bytes": 3523344,
+    "sha256": "559fa2b3af9c6107ebaf5b07e4dd4a143ac2391bb6b6d0b45760312c9cb2a3b4"
+  }
+}

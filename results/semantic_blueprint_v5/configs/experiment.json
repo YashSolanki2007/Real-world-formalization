@@ -1,0 +1,31 @@
+{
+  "job": "580983",
+  "config": {
+    "output": "None",
+    "stream": true,
+    "teacher": "/gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v5_study/core-qwen.jsonl",
+    "study": "full",
+    "device": "cuda",
+    "architectures": "ABCFD",
+    "seeds": "1741,2647,3571",
+    "width": 160,
+    "layers": 4,
+    "epochs": 20,
+    "updates": 160,
+    "batch": 176,
+    "semantic_batch": 160,
+    "semantic_steps": 5000,
+    "semantic_examples": 250000,
+    "teacher_count": 96,
+    "trajectories": 12000,
+    "test_count": 28,
+    "render_every_epochs": 5,
+    "workers": 6,
+    "skip_dataset_artifacts": false,
+    "no_ablations": false,
+    "no_references": false
+  },
+  "torch": "2.6.0+cu124",
+  "setup_seconds": 10.87801526999101,
+  "rng_protocol": "matched order and separate physical/semantic seeding"
+}

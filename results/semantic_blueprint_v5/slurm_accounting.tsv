@@ -1,0 +1,7 @@
+580972	v5-pilot	COMPLETED	00:04:33	273	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=35G,node=1	g020	2026-12-06T21:40:35	2026-12-06T21:45:08	0:0
+580983	v5-core	COMPLETED	00:18:59	1139	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=35G,node=1	g020	2026-12-06T21:45:24	2026-12-06T22:04:23	0:0
+580992	v5-qwen7b	CANCELLED by 1517107	00:00:00	0		None assigned	None	2026-12-06T21:47:54	0:0
+580994	v5-qwen7b	FAILED	00:02:28	148	billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=40G,node=1	g011	2026-12-06T21:47:55	2026-12-06T21:50:23	1:0
+581007	v5-qwen7b	COMPLETED	00:04:13	253	billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=40G,node=1	g002	2026-12-06T21:50:50	2026-12-06T21:55:03	0:0
+581020	v5-E	FAILED	00:00:06	6	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=35G,node=1	g020	2026-12-06T21:55:18	2026-12-06T21:55:24	1:0
+581027	v5-E	COMPLETED	00:04:17	257	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=35G,node=1	g002	2026-12-06T21:55:57	2026-12-06T22:00:14	0:0

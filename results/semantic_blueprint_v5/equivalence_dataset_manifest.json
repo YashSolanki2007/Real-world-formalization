@@ -1,0 +1,9 @@
+{
+  "file": "datasets/equivalence_counterfactuals.npz",
+  "bytes": 185959,
+  "sha256": "6caf26dd15ecb5dc1890922f7da52d56d73e8a91be6fcd6527ccf3adc92adc6f",
+  "trajectories": 112,
+  "paired_seeds": 28,
+  "scope": "Held-out expert replays, excluded from neural training",
+  "exact_expert_action_and_state_equivalence": true
+}

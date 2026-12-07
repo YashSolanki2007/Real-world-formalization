@@ -1,0 +1,562 @@
+[
+  {
+    "id": 7204346,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u375958(s,t): s + -0.32 * t\nREQUIRE TRACK(u375958(velocity.x, velocity.y), 0.21894, 0.13)\nREQUIRE TRACK(velocity.y, -0.5167, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204393,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.13281\nDEFINE u581368(s,t): s + 0.49 * t\nREQUIRE TRACK(u581368(velocity.x, velocity.y), 0.39624, 0.13)\nREQUIRE TRACK(velocity.y, -0.7593, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204440,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.29952\nPARAMETER drag = 0.77616\nPARAMETER external_x = -0.21766\nPARAMETER external_y = -0.07044\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u492437(s,t): s + -0.32 * t\nREQUIRE TRACK(u492437(velocity.x, velocity.y), 1.31018, 0.13)\nREQUIRE TRACK(velocity.y, 0.5007, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204487,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u124524(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, 1.0612, 0.13)\nFIX force.y = 0.519\nPREDICT force.x"
+  },
+  {
+    "id": 7204534,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19995\nDEFINE u910974(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, 0.2585, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = -0.1845\nPREDICT force.y"
+  },
+  {
+    "id": 7204581,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.88781\nPARAMETER drag = 0.69796\nPARAMETER external_x = -0.0033\nPARAMETER external_y = 0.45267\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u289497(s,t): s + 0.49 * t\nREQUIRE TRACK(u289497(velocity.x, velocity.y), -0.36944, 0.13)\nREQUIRE TRACK(velocity.y, -0.606, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204628,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u164133(t): 0 * t\nDEFINE u725132(s,t): s + u164133(t)\nREQUIRE TRACK(u725132(velocity.x, velocity.y), 1.4684, 0.13)\nREQUIRE TRACK(velocity.y, -0.0136, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204675,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.67714\nDEFINE u510324(s,t): s + 0 * t\nREQUIRE TRACK(u510324(velocity.x, velocity.y), -1.5942, 0.13)\nREQUIRE TRACK(velocity.y, 1.4014, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204722,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.3968\nPARAMETER drag = 0.53874\nPARAMETER external_x = 0.38968\nPARAMETER external_y = -0.11929\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u271653(s,t): s + 0.49 * t\nREQUIRE TRACK(u271653(velocity.x, velocity.y), -1.66475, 0.13)\nREQUIRE TRACK(velocity.y, -0.1203, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204769,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u772101(s,t): s + -0.32 * t\nREQUIRE TRACK(u772101(velocity.x, velocity.y), 1.55064, 0.13)\nREQUIRE TRACK(velocity.y, -0.8492, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204816,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.62316\nDEFINE u403594(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.y, 0.8512, 0.13)\nFIX force.x = -0.0226\nPREDICT force.y"
+  },
+  {
+    "id": 7204863,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.50145\nPARAMETER drag = 0.65095\nPARAMETER external_x = 0.0764\nPARAMETER external_y = -0.00246\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u262531(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.x, 1.0735, 0.13)\nFIX force.y = 0.5156\nPREDICT force.x"
+  },
+  {
+    "id": 7204910,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u236707(s,t): s + 0.49 * t\nREQUIRE TRACK(u236707(velocity.x, velocity.y), -0.96247, 0.13)\nREQUIRE TRACK(velocity.y, -1.5885, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204957,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19\nDEFINE u442536(t): 0.49 * t\nDEFINE u198412(s,t): s + u442536(t)\nREQUIRE TRACK(u198412(velocity.x, velocity.y), -0.36933, 0.13)\nREQUIRE TRACK(velocity.y, 0.2034, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205004,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.15395\nPARAMETER drag = 0.46349\nPARAMETER external_x = 0.32698\nPARAMETER external_y = 0.0941\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u726016(s,t): s + 0 * t\nREQUIRE TRACK(u726016(velocity.x, velocity.y), 1.534, 0.13)\nREQUIRE TRACK(velocity.y, -1.0311, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205051,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u350601(s,t): s + 0.49 * t\nREQUIRE TRACK(u350601(velocity.x, velocity.y), -0.88075, 0.13)\nREQUIRE TRACK(velocity.y, -1.3746, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205098,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.02936\nDEFINE u941597(s,t): s + 0.24 * t\nREQUIRE TRACK(u941597(velocity.x, velocity.y), -0.19138, 0.13)\nREQUIRE TRACK(velocity.y, -0.2766, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205145,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.92046\nPARAMETER drag = 0.99947\nPARAMETER external_x = 0.38845\nPARAMETER external_y = -0.11918\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u446453(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.x, 1.2828, 0.13)\nFIX force.y = -0.0314\nPREDICT force.x"
+  },
+  {
+    "id": 7205192,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u311443(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, 0.0441, 0.13)\nFIX force.x = -0.5097\nPREDICT force.y"
+  },
+  {
+    "id": 7205239,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.38612\nDEFINE u510704(s,t): s + -0.32 * t\nREQUIRE TRACK(u510704(velocity.x, velocity.y), -0.79532, 0.13)\nREQUIRE TRACK(velocity.y, 0.6435, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205286,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.20915\nPARAMETER drag = 0.9876\nPARAMETER external_x = -0.05481\nPARAMETER external_y = -0.38277\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u384486(t): -0.32 * t\nDEFINE u921351(s,t): s + u384486(t)\nREQUIRE TRACK(u921351(velocity.x, velocity.y), 0.10221, 0.13)\nREQUIRE TRACK(velocity.y, 1.0981, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205333,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u179499(s,t): s + 0.49 * t\nREQUIRE TRACK(u179499(velocity.x, velocity.y), -1.88301, 0.13)\nREQUIRE TRACK(velocity.y, -1.1137, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205380,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.82463\nDEFINE u657850(s,t): s + 0 * t\nREQUIRE TRACK(u657850(velocity.x, velocity.y), -0.6575, 0.13)\nREQUIRE TRACK(velocity.y, 0.5132, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205427,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.40235\nPARAMETER drag = 0.83596\nPARAMETER external_x = 0.3995\nPARAMETER external_y = -0.43042\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u462529(s,t): s + 0.49 * t\nREQUIRE TRACK(u462529(velocity.x, velocity.y), -1.1758, 0.13)\nREQUIRE TRACK(velocity.y, 0.33, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205474,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u574707(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, -1.2468, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = 0.0736\nPREDICT force.y"
+  },
+  {
+    "id": 7205521,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.98311\nDEFINE u617842(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, -0.9903, 0.13)\nFIX force.y = 0.1633\nPREDICT force.x"
+  },
+  {
+    "id": 7205568,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.25034\nPARAMETER drag = 0.64978\nPARAMETER external_x = 0.39994\nPARAMETER external_y = -0.27168\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u476749(s,t): s + 0 * t\nREQUIRE TRACK(u476749(velocity.x, velocity.y), -0.0033, 0.13)\nREQUIRE TRACK(velocity.y, 1.4429, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205615,
+    "variant": "original",
+    "source": "OBSERVE position, velocity, time\nDEFINE u543116(t): 0.49 * t\nDEFINE u260591(s,t): s + u543116(t)\nREQUIRE TRACK(u260591(velocity.x, velocity.y), 0.76362, 0.13)\nREQUIRE TRACK(velocity.y, -0.7922, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204346,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u375958(s,t): s + -0.32 * t\nREQUIRE TRACK(rewritten_u375958(velocity.x, velocity.y), 0.21894, 0.13)\nREQUIRE TRACK(velocity.y, -0.5167, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204393,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.13281\nDEFINE rewritten_u581368(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u581368(velocity.x, velocity.y), 0.39624, 0.13)\nREQUIRE TRACK(velocity.y, -0.7593, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204440,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.29952\nPARAMETER drag = 0.77616\nPARAMETER external_x = -0.21766\nPARAMETER external_y = -0.07044\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u492437(s,t): s + -0.32 * t\nREQUIRE TRACK(rewritten_u492437(velocity.x, velocity.y), 1.31018, 0.13)\nREQUIRE TRACK(velocity.y, 0.5007, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204487,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u124524(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, 1.0612, 0.13)\nFIX force.y = 0.519\nPREDICT force.x"
+  },
+  {
+    "id": 7204534,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19995\nDEFINE rewritten_u910974(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, 0.2585, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = -0.1845\nPREDICT force.y"
+  },
+  {
+    "id": 7204581,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.88781\nPARAMETER drag = 0.69796\nPARAMETER external_x = -0.0033\nPARAMETER external_y = 0.45267\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u289497(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u289497(velocity.x, velocity.y), -0.36944, 0.13)\nREQUIRE TRACK(velocity.y, -0.606, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204628,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE u164133(t): 0 * t\nDEFINE rewritten_u725132(s,t): s + u164133(t)\nREQUIRE TRACK(rewritten_u725132(velocity.x, velocity.y), 1.4684, 0.13)\nREQUIRE TRACK(velocity.y, -0.0136, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204675,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.67714\nDEFINE rewritten_u510324(s,t): s + 0 * t\nREQUIRE TRACK(rewritten_u510324(velocity.x, velocity.y), -1.5942, 0.13)\nREQUIRE TRACK(velocity.y, 1.4014, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204722,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.3968\nPARAMETER drag = 0.53874\nPARAMETER external_x = 0.38968\nPARAMETER external_y = -0.11929\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u271653(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u271653(velocity.x, velocity.y), -1.66475, 0.13)\nREQUIRE TRACK(velocity.y, -0.1203, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204769,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u772101(s,t): s + -0.32 * t\nREQUIRE TRACK(rewritten_u772101(velocity.x, velocity.y), 1.55064, 0.13)\nREQUIRE TRACK(velocity.y, -0.8492, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204816,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.62316\nDEFINE rewritten_u403594(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.y, 0.8512, 0.13)\nFIX force.x = -0.0226\nPREDICT force.y"
+  },
+  {
+    "id": 7204863,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.50145\nPARAMETER drag = 0.65095\nPARAMETER external_x = 0.0764\nPARAMETER external_y = -0.00246\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u262531(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.x, 1.0735, 0.13)\nFIX force.y = 0.5156\nPREDICT force.x"
+  },
+  {
+    "id": 7204910,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u236707(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u236707(velocity.x, velocity.y), -0.96247, 0.13)\nREQUIRE TRACK(velocity.y, -1.5885, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204957,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19\nDEFINE u442536(t): 0.49 * t\nDEFINE rewritten_u198412(s,t): s + u442536(t)\nREQUIRE TRACK(rewritten_u198412(velocity.x, velocity.y), -0.36933, 0.13)\nREQUIRE TRACK(velocity.y, 0.2034, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205004,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.15395\nPARAMETER drag = 0.46349\nPARAMETER external_x = 0.32698\nPARAMETER external_y = 0.0941\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u726016(s,t): s + 0 * t\nREQUIRE TRACK(rewritten_u726016(velocity.x, velocity.y), 1.534, 0.13)\nREQUIRE TRACK(velocity.y, -1.0311, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205051,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u350601(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u350601(velocity.x, velocity.y), -0.88075, 0.13)\nREQUIRE TRACK(velocity.y, -1.3746, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205098,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.02936\nDEFINE rewritten_u941597(s,t): s + 0.24 * t\nREQUIRE TRACK(rewritten_u941597(velocity.x, velocity.y), -0.19138, 0.13)\nREQUIRE TRACK(velocity.y, -0.2766, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205145,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.92046\nPARAMETER drag = 0.99947\nPARAMETER external_x = 0.38845\nPARAMETER external_y = -0.11918\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u446453(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.x, 1.2828, 0.13)\nFIX force.y = -0.0314\nPREDICT force.x"
+  },
+  {
+    "id": 7205192,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u311443(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, 0.0441, 0.13)\nFIX force.x = -0.5097\nPREDICT force.y"
+  },
+  {
+    "id": 7205239,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.38612\nDEFINE rewritten_u510704(s,t): s + -0.32 * t\nREQUIRE TRACK(rewritten_u510704(velocity.x, velocity.y), -0.79532, 0.13)\nREQUIRE TRACK(velocity.y, 0.6435, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205286,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.20915\nPARAMETER drag = 0.9876\nPARAMETER external_x = -0.05481\nPARAMETER external_y = -0.38277\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u384486(t): -0.32 * t\nDEFINE rewritten_u921351(s,t): s + u384486(t)\nREQUIRE TRACK(rewritten_u921351(velocity.x, velocity.y), 0.10221, 0.13)\nREQUIRE TRACK(velocity.y, 1.0981, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205333,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u179499(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u179499(velocity.x, velocity.y), -1.88301, 0.13)\nREQUIRE TRACK(velocity.y, -1.1137, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205380,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.82463\nDEFINE rewritten_u657850(s,t): s + 0 * t\nREQUIRE TRACK(rewritten_u657850(velocity.x, velocity.y), -0.6575, 0.13)\nREQUIRE TRACK(velocity.y, 0.5132, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205427,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.40235\nPARAMETER drag = 0.83596\nPARAMETER external_x = 0.3995\nPARAMETER external_y = -0.43042\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u462529(s,t): s + 0.49 * t\nREQUIRE TRACK(rewritten_u462529(velocity.x, velocity.y), -1.1758, 0.13)\nREQUIRE TRACK(velocity.y, 0.33, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205474,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE rewritten_u574707(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, -1.2468, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = 0.0736\nPREDICT force.y"
+  },
+  {
+    "id": 7205521,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.98311\nDEFINE rewritten_u617842(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, -0.9903, 0.13)\nFIX force.y = 0.1633\nPREDICT force.x"
+  },
+  {
+    "id": 7205568,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.25034\nPARAMETER drag = 0.64978\nPARAMETER external_x = 0.39994\nPARAMETER external_y = -0.27168\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE rewritten_u476749(s,t): s + 0 * t\nREQUIRE TRACK(rewritten_u476749(velocity.x, velocity.y), -0.0033, 0.13)\nREQUIRE TRACK(velocity.y, 1.4429, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205615,
+    "variant": "rename",
+    "source": "OBSERVE position, velocity, time\nDEFINE u543116(t): 0.49 * t\nDEFINE rewritten_u260591(s,t): s + u543116(t)\nREQUIRE TRACK(rewritten_u260591(velocity.x, velocity.y), 0.76362, 0.13)\nREQUIRE TRACK(velocity.y, -0.7922, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204346,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u375958(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(u375958(velocity.x, velocity.y), 0.21894, 0.13)\nREQUIRE TRACK(velocity.y, -0.5167, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204393,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.13281\nDEFINE u581368(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u581368(velocity.x, velocity.y), 0.39624, 0.13)\nREQUIRE TRACK(velocity.y, -0.7593, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204440,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.29952\nPARAMETER drag = 0.77616\nPARAMETER external_x = -0.21766\nPARAMETER external_y = -0.07044\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u492437(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(u492437(velocity.x, velocity.y), 1.31018, 0.13)\nREQUIRE TRACK(velocity.y, 0.5007, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204487,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u124524(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(velocity.x, 1.0612, 0.13)\nFIX force.y = 0.519\nPREDICT force.x"
+  },
+  {
+    "id": 7204534,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19995\nDEFINE u910974(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(velocity.y, 0.2585, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = -0.1845\nPREDICT force.y"
+  },
+  {
+    "id": 7204581,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.88781\nPARAMETER drag = 0.69796\nPARAMETER external_x = -0.0033\nPARAMETER external_y = 0.45267\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u289497(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u289497(velocity.x, velocity.y), -0.36944, 0.13)\nREQUIRE TRACK(velocity.y, -0.606, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204628,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u725132(s,t): (0 * t + s) + 0\nREQUIRE TRACK(u725132(velocity.x, velocity.y), 1.4684, 0.13)\nREQUIRE TRACK(velocity.y, -0.0136, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204675,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.67714\nDEFINE u510324(s,t): (0 * t + s) + 0\nREQUIRE TRACK(u510324(velocity.x, velocity.y), -1.5942, 0.13)\nREQUIRE TRACK(velocity.y, 1.4014, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204722,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.3968\nPARAMETER drag = 0.53874\nPARAMETER external_x = 0.38968\nPARAMETER external_y = -0.11929\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u271653(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u271653(velocity.x, velocity.y), -1.66475, 0.13)\nREQUIRE TRACK(velocity.y, -0.1203, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204769,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u772101(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(u772101(velocity.x, velocity.y), 1.55064, 0.13)\nREQUIRE TRACK(velocity.y, -0.8492, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204816,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.62316\nDEFINE u403594(s,t): (0.24 * t + s) + 0\nREQUIRE TRACK(velocity.y, 0.8512, 0.13)\nFIX force.x = -0.0226\nPREDICT force.y"
+  },
+  {
+    "id": 7204863,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.50145\nPARAMETER drag = 0.65095\nPARAMETER external_x = 0.0764\nPARAMETER external_y = -0.00246\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u262531(s,t): (0.24 * t + s) + 0\nREQUIRE TRACK(velocity.x, 1.0735, 0.13)\nFIX force.y = 0.5156\nPREDICT force.x"
+  },
+  {
+    "id": 7204910,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u236707(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u236707(velocity.x, velocity.y), -0.96247, 0.13)\nREQUIRE TRACK(velocity.y, -1.5885, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204957,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19\nDEFINE u198412(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u198412(velocity.x, velocity.y), -0.36933, 0.13)\nREQUIRE TRACK(velocity.y, 0.2034, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205004,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.15395\nPARAMETER drag = 0.46349\nPARAMETER external_x = 0.32698\nPARAMETER external_y = 0.0941\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u726016(s,t): (0 * t + s) + 0\nREQUIRE TRACK(u726016(velocity.x, velocity.y), 1.534, 0.13)\nREQUIRE TRACK(velocity.y, -1.0311, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205051,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u350601(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u350601(velocity.x, velocity.y), -0.88075, 0.13)\nREQUIRE TRACK(velocity.y, -1.3746, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205098,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.02936\nDEFINE u941597(s,t): (0.24 * t + s) + 0\nREQUIRE TRACK(u941597(velocity.x, velocity.y), -0.19138, 0.13)\nREQUIRE TRACK(velocity.y, -0.2766, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205145,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.92046\nPARAMETER drag = 0.99947\nPARAMETER external_x = 0.38845\nPARAMETER external_y = -0.11918\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u446453(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(velocity.x, 1.2828, 0.13)\nFIX force.y = -0.0314\nPREDICT force.x"
+  },
+  {
+    "id": 7205192,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u311443(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(velocity.y, 0.0441, 0.13)\nFIX force.x = -0.5097\nPREDICT force.y"
+  },
+  {
+    "id": 7205239,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.38612\nDEFINE u510704(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(u510704(velocity.x, velocity.y), -0.79532, 0.13)\nREQUIRE TRACK(velocity.y, 0.6435, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205286,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.20915\nPARAMETER drag = 0.9876\nPARAMETER external_x = -0.05481\nPARAMETER external_y = -0.38277\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u921351(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(u921351(velocity.x, velocity.y), 0.10221, 0.13)\nREQUIRE TRACK(velocity.y, 1.0981, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205333,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u179499(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u179499(velocity.x, velocity.y), -1.88301, 0.13)\nREQUIRE TRACK(velocity.y, -1.1137, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205380,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.82463\nDEFINE u657850(s,t): (0 * t + s) + 0\nREQUIRE TRACK(u657850(velocity.x, velocity.y), -0.6575, 0.13)\nREQUIRE TRACK(velocity.y, 0.5132, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205427,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.40235\nPARAMETER drag = 0.83596\nPARAMETER external_x = 0.3995\nPARAMETER external_y = -0.43042\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u462529(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u462529(velocity.x, velocity.y), -1.1758, 0.13)\nREQUIRE TRACK(velocity.y, 0.33, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205474,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u574707(s,t): (0 * t + s) + 0\nREQUIRE TRACK(velocity.y, -1.2468, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = 0.0736\nPREDICT force.y"
+  },
+  {
+    "id": 7205521,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.98311\nDEFINE u617842(s,t): (-0.32 * t + s) + 0\nREQUIRE TRACK(velocity.x, -0.9903, 0.13)\nFIX force.y = 0.1633\nPREDICT force.x"
+  },
+  {
+    "id": 7205568,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.25034\nPARAMETER drag = 0.64978\nPARAMETER external_x = 0.39994\nPARAMETER external_y = -0.27168\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u476749(s,t): (0 * t + s) + 0\nREQUIRE TRACK(u476749(velocity.x, velocity.y), -0.0033, 0.13)\nREQUIRE TRACK(velocity.y, 1.4429, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205615,
+    "variant": "rewrite",
+    "source": "OBSERVE position, velocity, time\nDEFINE u260591(s,t): (0.49 * t + s) + 0\nREQUIRE TRACK(u260591(velocity.x, velocity.y), 0.76362, 0.13)\nREQUIRE TRACK(velocity.y, -0.7922, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204346,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u375958(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, -0.5167, 0.13)\nREQUIRE TRACK(u375958(velocity.x, velocity.y), 0.21894, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204393,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.13281\nDEFINE u581368(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -0.7593, 0.13)\nREQUIRE TRACK(u581368(velocity.x, velocity.y), 0.39624, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204440,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.29952\nPARAMETER drag = 0.77616\nPARAMETER external_x = -0.21766\nPARAMETER external_y = -0.07044\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u492437(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, 0.5007, 0.13)\nREQUIRE TRACK(u492437(velocity.x, velocity.y), 1.31018, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204487,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u124524(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, 1.0612, 0.13)\nFIX force.y = 0.519\nPREDICT force.x"
+  },
+  {
+    "id": 7204534,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19995\nDEFINE u910974(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, 0.2585, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = -0.1845\nPREDICT force.y"
+  },
+  {
+    "id": 7204581,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.88781\nPARAMETER drag = 0.69796\nPARAMETER external_x = -0.0033\nPARAMETER external_y = 0.45267\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u289497(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -0.606, 0.13)\nREQUIRE TRACK(u289497(velocity.x, velocity.y), -0.36944, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204628,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u164133(t): 0 * t\nDEFINE u725132(s,t): s + u164133(t)\nREQUIRE TRACK(velocity.y, -0.0136, 0.13)\nREQUIRE TRACK(u725132(velocity.x, velocity.y), 1.4684, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204675,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.67714\nDEFINE u510324(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, 1.4014, 0.13)\nREQUIRE TRACK(u510324(velocity.x, velocity.y), -1.5942, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204722,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.3968\nPARAMETER drag = 0.53874\nPARAMETER external_x = 0.38968\nPARAMETER external_y = -0.11929\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u271653(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -0.1203, 0.13)\nREQUIRE TRACK(u271653(velocity.x, velocity.y), -1.66475, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204769,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u772101(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, -0.8492, 0.13)\nREQUIRE TRACK(u772101(velocity.x, velocity.y), 1.55064, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204816,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.62316\nDEFINE u403594(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.y, 0.8512, 0.13)\nFIX force.x = -0.0226\nPREDICT force.y"
+  },
+  {
+    "id": 7204863,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.50145\nPARAMETER drag = 0.65095\nPARAMETER external_x = 0.0764\nPARAMETER external_y = -0.00246\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u262531(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.x, 1.0735, 0.13)\nFIX force.y = 0.5156\nPREDICT force.x"
+  },
+  {
+    "id": 7204910,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u236707(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -1.5885, 0.13)\nREQUIRE TRACK(u236707(velocity.x, velocity.y), -0.96247, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7204957,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.19\nDEFINE u442536(t): 0.49 * t\nDEFINE u198412(s,t): s + u442536(t)\nREQUIRE TRACK(velocity.y, 0.2034, 0.13)\nREQUIRE TRACK(u198412(velocity.x, velocity.y), -0.36933, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205004,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.15395\nPARAMETER drag = 0.46349\nPARAMETER external_x = 0.32698\nPARAMETER external_y = 0.0941\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u726016(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, -1.0311, 0.13)\nREQUIRE TRACK(u726016(velocity.x, velocity.y), 1.534, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205051,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u350601(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -1.3746, 0.13)\nREQUIRE TRACK(u350601(velocity.x, velocity.y), -0.88075, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205098,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.02936\nDEFINE u941597(s,t): s + 0.24 * t\nREQUIRE TRACK(velocity.y, -0.2766, 0.13)\nREQUIRE TRACK(u941597(velocity.x, velocity.y), -0.19138, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205145,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.92046\nPARAMETER drag = 0.99947\nPARAMETER external_x = 0.38845\nPARAMETER external_y = -0.11918\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u446453(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.x, 1.2828, 0.13)\nFIX force.y = -0.0314\nPREDICT force.x"
+  },
+  {
+    "id": 7205192,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u311443(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, 0.0441, 0.13)\nFIX force.x = -0.5097\nPREDICT force.y"
+  },
+  {
+    "id": 7205239,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.38612\nDEFINE u510704(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.y, 0.6435, 0.13)\nREQUIRE TRACK(u510704(velocity.x, velocity.y), -0.79532, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205286,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.20915\nPARAMETER drag = 0.9876\nPARAMETER external_x = -0.05481\nPARAMETER external_y = -0.38277\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u384486(t): -0.32 * t\nDEFINE u921351(s,t): s + u384486(t)\nREQUIRE TRACK(velocity.y, 1.0981, 0.13)\nREQUIRE TRACK(u921351(velocity.x, velocity.y), 0.10221, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205333,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u179499(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, -1.1137, 0.13)\nREQUIRE TRACK(u179499(velocity.x, velocity.y), -1.88301, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205380,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.82463\nDEFINE u657850(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, 0.5132, 0.13)\nREQUIRE TRACK(u657850(velocity.x, velocity.y), -0.6575, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205427,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.40235\nPARAMETER drag = 0.83596\nPARAMETER external_x = 0.3995\nPARAMETER external_y = -0.43042\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u462529(s,t): s + 0.49 * t\nREQUIRE TRACK(velocity.y, 0.33, 0.13)\nREQUIRE TRACK(u462529(velocity.x, velocity.y), -1.1758, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205474,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u574707(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, -1.2468, 0.13)\nPREFER MINIMIZE(norm(force), 0.025)\nFIX force.x = 0.0736\nPREDICT force.y"
+  },
+  {
+    "id": 7205521,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 0.98311\nDEFINE u617842(s,t): s + -0.32 * t\nREQUIRE TRACK(velocity.x, -0.9903, 0.13)\nFIX force.y = 0.1633\nPREDICT force.x"
+  },
+  {
+    "id": 7205568,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nPARAMETER mass = 1.25034\nPARAMETER drag = 0.64978\nPARAMETER external_x = 0.39994\nPARAMETER external_y = -0.27168\nDESCRIBE relation = -drag * velocity.x + external_x\nDEFINE u476749(s,t): s + 0 * t\nREQUIRE TRACK(velocity.y, 1.4429, 0.13)\nREQUIRE TRACK(u476749(velocity.x, velocity.y), -0.0033, 0.13)\nPREDICT force.x, force.y"
+  },
+  {
+    "id": 7205615,
+    "variant": "reorder",
+    "source": "OBSERVE position, velocity, time\nDEFINE u543116(t): 0.49 * t\nDEFINE u260591(s,t): s + u543116(t)\nREQUIRE TRACK(velocity.y, -0.7922, 0.13)\nREQUIRE TRACK(u260591(velocity.x, velocity.y), 0.76362, 0.13)\nPREDICT force.x, force.y"
+  }
+]

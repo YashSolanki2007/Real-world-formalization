@@ -1,0 +1,1817 @@
+[
+  {
+    "seed": 1741,
+    "architecture": "A",
+    "parameters": 1711826,
+    "best_epoch": 19,
+    "matched_training_protocol": {
+      "architecture": "A",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "74cfc67f962b303c3f18e9ff1423ce0d79b8de3cab86b9046a281a8b0129e939",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/A/s1741/epoch_000.pt",
+        "bytes": 6850368,
+        "sha256": "8101b5d4adcb0b982bdf9deb04cda8b35ae95468c088f080aab52b48aade7ade",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/epoch_001.pt",
+        "bytes": 6850368,
+        "sha256": "b27862a322ceda2c571cdbfd03e58ec3813f0dd8b3a6403b2532a5c4363b6995",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/best-epoch_004.pt",
+        "bytes": 6850368,
+        "sha256": "4ff06ac6acc7a3845faae9912816b74e32edbe7bad9c6e861be3a86c978f742c",
+        "epoch": 4,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/epoch_005.pt",
+        "bytes": 6850368,
+        "sha256": "7eb23e17119af44f5e7fa41d686f7cc289d845438407442239c445a2616f589a",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/epoch_010.pt",
+        "bytes": 6850368,
+        "sha256": "b3a835fb06fdc03425cc5ec48137f0b117e5920ac0de66d568374f832d44959b",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/epoch_015.pt",
+        "bytes": 6850368,
+        "sha256": "4d27a8426af34a2825454a42f811e4ec241a9de092a72bc2c3daa0cec52bef5a",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/best-epoch_019.pt",
+        "bytes": 6850368,
+        "sha256": "c7f2de0821341201a44321c2d8ab0bb3389a99fe25c464c32df6d12278aff888",
+        "epoch": 19,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s1741/epoch_020.pt",
+        "bytes": 6850368,
+        "sha256": "a54f3cfd11b6b009ad87668826197dd42cb9b0ab28feff1952fbf436c82a54d7",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 2647,
+    "architecture": "A",
+    "parameters": 1711826,
+    "best_epoch": 15,
+    "matched_training_protocol": {
+      "architecture": "A",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "82a8ff7fef1a672e8a32386cd327be98a01524a014b768b023e3d11fde20ed2a",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/A/s2647/epoch_000.pt",
+        "bytes": 6850368,
+        "sha256": "6f0e7d33bab126a35c864d03c3e01ac58bacb669f321df8e9103df1246331470",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/epoch_001.pt",
+        "bytes": 6850368,
+        "sha256": "91d7e386d78072057f34d278f4a7f9714a2f7e2e655a7b9891ca3686df6ae6e0",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/best-epoch_003.pt",
+        "bytes": 6850368,
+        "sha256": "e04b12647a63c728413e90036729cec1b4cf55c304c04a6070466a60b9221569",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/epoch_005.pt",
+        "bytes": 6850368,
+        "sha256": "08bbcc7f23f75801b592f4ac7b3083fc87877739b35ae937df7efb0665fd67a3",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/best-epoch_007.pt",
+        "bytes": 6850368,
+        "sha256": "8e3be5ad5b533072390f5fdf47196d22579efbf6a642c9e96f6bc41c813e5f3a",
+        "epoch": 7,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/best-epoch_008.pt",
+        "bytes": 6850368,
+        "sha256": "a05707828e442dc28ca1b7f61695d553dfd8665c638fe44a7c4dc06edaf57a3d",
+        "epoch": 8,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/epoch_010.pt",
+        "bytes": 6850368,
+        "sha256": "e3bf1d4d1276f88b8de8325bc0dd77b41c0fc30020f941aaf682a2a9d830a5bc",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/epoch_015.pt",
+        "bytes": 6850368,
+        "sha256": "f56284d62ba5f29a6c6d22c84083a7d0d35b4b2dd4df8b760c9b745b8472ae45",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s2647/epoch_020.pt",
+        "bytes": 6850368,
+        "sha256": "0b1688a57743f897daa295db3bd5c195189bc448cf9ca3248a4179230ed2a7e1",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 3571,
+    "architecture": "A",
+    "parameters": 1711826,
+    "best_epoch": 18,
+    "matched_training_protocol": {
+      "architecture": "A",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "ba194c5fe3c0123812b3b7b2c4c8f992f69fd4754968375cf976d7be6b7d6137",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/A/s3571/epoch_000.pt",
+        "bytes": 6850368,
+        "sha256": "43a1b33f5aa29516f92b78ebfbc31cadee4ac2d186f89426b5c0e9ee2ba05779",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/epoch_001.pt",
+        "bytes": 6850368,
+        "sha256": "d5ef03ef7b83edb5affbc8ea42fd2235c848a69ebace4ef1e9a9d5d52bd696e3",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/best-epoch_003.pt",
+        "bytes": 6850368,
+        "sha256": "abb8547c6e0f9fbc19af30772c4cf394c62afb0119a5a16d20da6f20d53ca522",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/epoch_005.pt",
+        "bytes": 6850368,
+        "sha256": "d6f78bcf2f171cdc9a3954ed772681eb6185d2500a68990541efd7d7caeac0f4",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/best-epoch_006.pt",
+        "bytes": 6850368,
+        "sha256": "c991637addf3284e210208c1f962f0b4fe84d1a3edcbb8770635cbc7cd8a3798",
+        "epoch": 6,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/epoch_010.pt",
+        "bytes": 6850368,
+        "sha256": "426a52c6ff92a93bfbe84ff2b3c105aba504212b9308a84b1950f51540a40048",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/best-epoch_013.pt",
+        "bytes": 6850368,
+        "sha256": "a34d89546903d3b5459d17631d89554c08afc1c6cdb16871165d7927c07a1ba5",
+        "epoch": 13,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/epoch_015.pt",
+        "bytes": 6850368,
+        "sha256": "3ed4897c2d3ebfb878e9133e56fc0a75705ba6cd802f29a89151eb27a13552c2",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/best-epoch_018.pt",
+        "bytes": 6850368,
+        "sha256": "cf91d0647ddfdb13a5e77421a3cf295b3b771f98bcd995640397f9c835fb517b",
+        "epoch": 18,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/A/s3571/epoch_020.pt",
+        "bytes": 6850368,
+        "sha256": "dfa29506a957c5e2c94413f265c4189601fbcbe44032c02d344bac3e6bcacc1d",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 1741,
+    "architecture": "B",
+    "parameters": 1741010,
+    "best_epoch": 18,
+    "matched_training_protocol": {
+      "architecture": "B",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "0ae9f24d049ea11165b70af29fb48c8a80f79fb614cdbeccf48f82a04dd1baee",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/B/s1741/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "87fff75de174142813fc25c37d4769f28b2667f44e6c5f3c9c95bf47549a962a",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "5786b1f6812215c179ffb53857f307bcce26f876f49b39d1ccfe610489adc2b5",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "37851ad7708a9bc1e00053ab94808f6497b4da4099c440831862c634b76ee908",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_003.pt",
+        "bytes": 6967104,
+        "sha256": "244eaa9ac1c6770ae921843ed3af09d4fdd35e1312f4dcb2011191e675f7e58b",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_004.pt",
+        "bytes": 6967104,
+        "sha256": "83007407e4a54ba1fbbd76aaefbf1a449f37f90340d776b34ee2583f86fae91b",
+        "epoch": 4,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "f161dae907dec5d7a7cef835bf99097c9c11394b8e65a55e30f3f19177befb7d",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_006.pt",
+        "bytes": 6967104,
+        "sha256": "edfd9d945d5becd1d336f5aaf32d5841f341a924f6665e20504e8828859283fb",
+        "epoch": 6,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "4a9ce2a185fcdaebce3b983d9697990e05d21c693fc168ee93a0b80c90c033d4",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "0bdc5c655f2b84dedb9c593bf1c802ab00a4c127aded3c4389fc3ce9cab3ed93",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_016.pt",
+        "bytes": 6967104,
+        "sha256": "411daff1cee4de0e390bd28fe96eacaf9cb60ec21641ccbe67832888449e62be",
+        "epoch": 16,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/best-epoch_018.pt",
+        "bytes": 6967104,
+        "sha256": "c5a8451edb3ac56194f7bf54255c7a7fe4660f22fc6b64449d29deee7fe2f9fc",
+        "epoch": 18,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s1741/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "8312cca666abb51059456b02542070a4f3b4b8f2ebdfce0978f0565ba59d8a7d",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 2647,
+    "architecture": "B",
+    "parameters": 1741010,
+    "best_epoch": 18,
+    "matched_training_protocol": {
+      "architecture": "B",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "1ddf08fe7b4943e2c35df874202426cc9072cc033c4d939776ee432811e36cce",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/B/s2647/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "a8c915407e474606b9e58b09996b0cb95ba8126bd171e47f3a55d48122fdb906",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "f2afe0cd029f762c9fbc036dd843ddf63b7d80391ca5f46af6561fbceb4599d0",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "22af62a06865e91e04213180f38e53e505943798c9998c95e80a429e8a2e919d",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "2a4a162ab991a05f45f5afdeb1c48a46fafa3a98e73787281a20c30884d4ee56",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_007.pt",
+        "bytes": 6967104,
+        "sha256": "5309a4062960e9855b5c68510c2131b925bd10d4e12de0677a7cd84d64b7f70b",
+        "epoch": 7,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "bb1fcdd219e334b8fc8c2c5856256d52c0259a2cdacdde714d7121a4f4f36071",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_012.pt",
+        "bytes": 6967104,
+        "sha256": "2335809fa07b02ab42cbc73e79954698a06a89b327d965b27aeb2d8d0e28c497",
+        "epoch": 12,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_013.pt",
+        "bytes": 6967104,
+        "sha256": "bbf0984dce39dc68aebb9f7688553ee4844c95a5ebbf4be7444f0e9c7c3dc9bc",
+        "epoch": 13,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "729c28ced53e878c8422df5a2d3856627fb61faa5f815f30ca21835c38d6196a",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_017.pt",
+        "bytes": 6967104,
+        "sha256": "65a69c52bd34ec5d9233b818f2ed2563a4fc092753d0272bede1aa92cddda18c",
+        "epoch": 17,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/best-epoch_018.pt",
+        "bytes": 6967104,
+        "sha256": "9525f3e2f50f8dc41fe557665a1659f0a5df393ed3a5334678e89986fcc5dd17",
+        "epoch": 18,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s2647/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "25b88ac7c8463c1a2186deaca5e8789ee2aae057c20fc7527b24a02db90eec9e",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 3571,
+    "architecture": "B",
+    "parameters": 1741010,
+    "best_epoch": 20,
+    "matched_training_protocol": {
+      "architecture": "B",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "e27d6182b975d7127a78c1642fd8ef6296010cd50fb5e39fefaef54934636d7e",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/B/s3571/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "00763b3e06fec1d8202d3d075886ee40db653f1055c4072af418df55110885fa",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "4bc31e6a4c93991e54dfee8c6941424d543542555c2264d4620550b522490a22",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "871f7e8da1eed30cda0af899db3328b7b528f20bcfbbfacc5dcfd6feb4d85f48",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_003.pt",
+        "bytes": 6967104,
+        "sha256": "a525ea5510cb53b1a65044574235622b94c3e2fe1a3de7143e3ba75cc6fa814b",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "7a83b785360052f91a233bdd7698286902a28324bb0330c24625b490b57cc36e",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_007.pt",
+        "bytes": 6967104,
+        "sha256": "e004336d012dc8bdca2a571740faec5bfaae47029e07d38fcb1a277ff4d6cd6f",
+        "epoch": 7,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_008.pt",
+        "bytes": 6967104,
+        "sha256": "28c94c63d27c88bbe1aa0a96fd88b00e2c76e0ed71f531ba4b9cb1b57fe014cf",
+        "epoch": 8,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "90c22836707715883af8cf10f9a1b2e986305363e44a4bfb91209db18192994b",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_014.pt",
+        "bytes": 6967104,
+        "sha256": "39b5c0c899796e5e203170d3873c5f8411696cc74257fb831d17641220096726",
+        "epoch": 14,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "70955a735d1767c48803ba793347f9a35c06dcb4cb44cd110e1496c42bf57b23",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_016.pt",
+        "bytes": 6967104,
+        "sha256": "797d97c635ba99250a16a21e7f1198c9e31e1d03a1aa5cffde18230402f22e36",
+        "epoch": 16,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/best-epoch_017.pt",
+        "bytes": 6967104,
+        "sha256": "32594d57bf7169a1334e01d16bd8ee26828cf1ba8f53b2364b426df2fc203547",
+        "epoch": 17,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/B/s3571/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "147a0b6cff5210d38f2916f78fdbc7e8039b9a58cd24f8e4c98463b341d026eb",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 1741,
+    "architecture": "C",
+    "parameters": 1667524,
+    "best_epoch": 17,
+    "matched_training_protocol": {
+      "architecture": "C",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "af4bccae56ef44425a408654477e137b91125a397b6de29627e85d19b0801fcb",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/C/s1741/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "60882fa805a46660b9e004f4764e027d8820acb86970508f20ac5624b369a0b9",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "f21d1c4b313f542cf51bdd3c78153ac6b7d099577de37e8b28fd1e29cb0408e6",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/best-epoch_002.pt",
+        "bytes": 6693993,
+        "sha256": "b0e00c78a5315ad4ba1d22506d5162dba285ede57626436183139538ebb73e7d",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/best-epoch_003.pt",
+        "bytes": 6693993,
+        "sha256": "eab1a8f9a287247793dae5e92abdc719fb9de645f304b2d6de2e94ae9f6c56ad",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "8b18bc9aec8c3584fa4ad306a63586793f142595ff019cc571f9bab742d4b482",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/best-epoch_006.pt",
+        "bytes": 6693993,
+        "sha256": "17407ef67d2a99277051b59a8fb9312fd4567882c78389bece4c36649235d056",
+        "epoch": 6,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "c5f23835989a714bc872b09c1f10ff19fcf182a1573a9cc9f0181d96e4a4296a",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "080e0fab76328e0504567ab997ac6cdcfe2017d43a507fc353cd9501491926d4",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/best-epoch_017.pt",
+        "bytes": 6693993,
+        "sha256": "16577eb79423462010c626f1df547acdeda780df4bcea66d8b99409c3f72c7f1",
+        "epoch": 17,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s1741/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "7c9786433de44fa7345c4ce4b1479cee282d8825c79d1313cf82357cf816bfb2",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 2647,
+    "architecture": "C",
+    "parameters": 1667524,
+    "best_epoch": 11,
+    "matched_training_protocol": {
+      "architecture": "C",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "ee8dd91bfc02a18362b365c5c881a46472fe1e45e97e8f0f37a0785497af350c",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/C/s2647/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "f3ffd1451311acf7099cca6bea4d5b3faf5f6101e6f3370d8edfad7e62dfb27a",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "98cfbd6afd8a475749a2319c2d9286472dd294388c6257997e19e1d02391ac4e",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/best-epoch_002.pt",
+        "bytes": 6693993,
+        "sha256": "0b9a4e73185ecefcfdefbf2fede02a5b38a270e3be4ee93d10df2a7595fa1815",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "b6781afd0801de29ba6b774c3c3c50d53d4b647c3114bf6c4a0a58bc5bd84651",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "e9eb7c795db07916875cf29021dd9f6a6d0674a736d948b4ca002da91be64fcc",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/best-epoch_011.pt",
+        "bytes": 6693993,
+        "sha256": "871cea0a9882aa21d17b8c956c6a808bc7d512cd85c7fc3b0fc07a066fae9a61",
+        "epoch": 11,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "c5a1151aaff14ae6330be0d2530f0ade226399bfd8d0fd91c64a63fad4e3445a",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s2647/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "60039446ebdb036ec9673e94eefab110c4f396d9e595ea2f9d26d1fe8e6b9b58",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 3571,
+    "architecture": "C",
+    "parameters": 1667524,
+    "best_epoch": 2,
+    "matched_training_protocol": {
+      "architecture": "C",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "b1a26e3808a2bd97b90a7a12916db86e9243bdb81d51092af1c6424e62298253",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/C/s3571/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "182a12539f2993c2d1df929328262ae8849e1f3b4c15694f5a58af8215cf9eb8",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "fabc3a13a9581840af0237336c79918ad44b9229ea2131a74f1c90133d441f4c",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/best-epoch_002.pt",
+        "bytes": 6693993,
+        "sha256": "bc989bfa0fd04d00ed4a136378a65864cc06207fa2d6217917e2cb62a6c5fbd2",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "fa40bba414eca066675118c1a991ef2da8220b0de43402145440e92f0f237300",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "f05f621416ebaa7c0ea06fa139411196263002f91811be6615ea55bb6522bb8d",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "1d2435348add0ee62f0eb2edc646ed4f5f1d658f16acb0b51f67b6fe9d5bd345",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/C/s3571/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "2e3fa01573b2e11f3c6a5d578166a2e0c618f6e79adee6b7bf03a9e31baf79e9",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 1741,
+    "architecture": "D",
+    "parameters": 1667524,
+    "best_epoch": 11,
+    "matched_training_protocol": {
+      "architecture": "D",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "152315a826e29fc4d485bfa5319a6ab02de1c9afc5a9b77511d70d4b15b37072",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/D/s1741/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "a2365698c2173a1bdedfdf3019f1276b9dbd307fb5c099bb0953bd9a444809e7",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "987ff67d95beb5abe97ace95542e564018743f7d707ac2b9d19bdf3975f7d730",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/best-epoch_003.pt",
+        "bytes": 6693993,
+        "sha256": "f4db826349c3258559e55cdcc0a2b00a9416844133fd4e147a595cf546178cfe",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "3d361a998fbacc8c473cb705520785a6231998c07ef32fbf1db2d35a6ce7ae01",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "75bba2368fe0cd22ab7a9e20039e3bc773bd5e0a873cef2895974ae4b9fe5a01",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/best-epoch_011.pt",
+        "bytes": 6693993,
+        "sha256": "fd0090ffe2dc6773dbce8f05a82abec838e192709dd4e02bc5316ab8af5691f0",
+        "epoch": 11,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "73de936359e5c5a7ec322e80184280bab3b1c2364cde9d332b33fb4c1edeb0cb",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s1741/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "9c56660ecc9d8be7ca87f2e8d1f9672508aed7b6b0ee26763420cb7e0f1ddc29",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/D/s1741/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "a2365698c2173a1bdedfdf3019f1276b9dbd307fb5c099bb0953bd9a444809e7",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 2647,
+    "architecture": "D",
+    "parameters": 1667524,
+    "best_epoch": 16,
+    "matched_training_protocol": {
+      "architecture": "D",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "22668b0ade406e0ae653ad7fec82f5f3f798444ade49275d1d6111514dd4c7cb",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/D/s2647/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "b6f30cc0bed2a4e2733df0cae3686e6d62387f8a41086a369a01a6bd1d545466",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "7802cd86854c60f369b79692c8e51da9fe50150aede873f2145eb5f22bf8b4f0",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "fd7f70247b21d6b29af60c41bcd59eb9733ced940656d0d6171ae87b476552d7",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "d8fce3c261e4c86230af7b50ba601c49aa1b33aeb9a8009e44e0708c542325ff",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/best-epoch_011.pt",
+        "bytes": 6693993,
+        "sha256": "d679ca32bdc5de4703284a40bebf95b1f3c6bf57f594395602ec5d90f5272621",
+        "epoch": 11,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/best-epoch_014.pt",
+        "bytes": 6693993,
+        "sha256": "451c140cdb108f81f95f04bd5198402f3f16401707b2f772b1942828d97f7cf6",
+        "epoch": 14,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "b811f4ccd50e2d180cc3c4e6fa19fdbeeb2a5361b8078fbd654fb2fd85b786e4",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/best-epoch_016.pt",
+        "bytes": 6693993,
+        "sha256": "07b28dfb8e337af89c7e4cbaca5397643e22aa3db9c9d625f3fa66ef87ef65fb",
+        "epoch": 16,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s2647/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "a832348621f0fc5ef32b3e4159f1a1c61b3efdc1d1d26f82516d505f3bd708e3",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/D/s2647/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "b6f30cc0bed2a4e2733df0cae3686e6d62387f8a41086a369a01a6bd1d545466",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 3571,
+    "architecture": "D",
+    "parameters": 1667524,
+    "best_epoch": 19,
+    "matched_training_protocol": {
+      "architecture": "D",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "fd55c302e622864478a8b1f06bd7e79168929b4f0d23ad5621e659c888341f54",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/D/s3571/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "8af8aa447e22d2241036da3588240311178d62488f55c44db64462d98cf68136",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "0899bab3b4e0ca9f7ebcf7303d726191112967a38fcc5d0f2df187066ad0a3dc",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/best-epoch_002.pt",
+        "bytes": 6693993,
+        "sha256": "2058fcb74f5869fbe6f7d4b119c0bbcddb6201261fae03da55bc8bee63bd1358",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "91c044337047c54cb3be0bd101ef8362ef40c7c034631f44082dcf661a826641",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "85badf69bd1db539cf45e4d59d3badddde55585308f21560216d7814845c6c24",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/best-epoch_011.pt",
+        "bytes": 6693993,
+        "sha256": "fe24517da2ddb395a628a2df1afe18fcc5fb6e16b4bbc75d37fd28715aedbe67",
+        "epoch": 11,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/best-epoch_014.pt",
+        "bytes": 6693993,
+        "sha256": "a7aaadff06c8d649f1c75d7e7cb1299a2c47da1da3b815f791bcf8ba891efbd9",
+        "epoch": 14,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "3ab7408f7c3e92b408447556afda5f4ce409175c7165c019fc452f3ae4c416c4",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/best-epoch_019.pt",
+        "bytes": 6693993,
+        "sha256": "31ef62f79ad4f258e6ba3b25d248867cb9034738100dba0175f24d23eaef6a16",
+        "epoch": 19,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/D/s3571/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "98a2ecc841539790037b7abc1f42d4eff3a11370230d712dbce584b5ebc9d75e",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/D/s3571/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "8af8aa447e22d2241036da3588240311178d62488f55c44db64462d98cf68136",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 1741,
+    "architecture": "E",
+    "parameters": 1667524,
+    "best_epoch": 20,
+    "matched_training_protocol": {
+      "architecture": "E",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 7000,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "c7cea1302e63722ceaac1a5169393a9ed7eee59df01bb49147a672c257964e96",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/E/s1741/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "f1e6ad4d47a470f76e2cd7ce7cb0a4869a4bbcb177457e988cf55b9c4308876c",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "72292220eb326f25e8f9508986d0f76ba3f7459bd99c445e5e928f622694b4e8",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/best-epoch_002.pt",
+        "bytes": 6693993,
+        "sha256": "0c7fe3a723a88f468641db2d236c224fbbbd0f24c92086de655e6d4989fa971f",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/best-epoch_003.pt",
+        "bytes": 6693993,
+        "sha256": "f68413508149873a069e9892f80e3c0503ec8ab82c94578efa97e935a33a4a69",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "8d39fa2a8fa240fb31ab11b1f0d1353dbe0a9f2083f474543446db58861f8eb0",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "850212331a9e4c7415289662507ec10bd60618d89226e32ce8be6667afe2df5c",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "1f089ff7ab3f2021ba1f2eec38ddfc7235c2e7db9750ed6402436636fa92bac2",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/best-epoch_019.pt",
+        "bytes": 6693993,
+        "sha256": "04cc65aa107403814c295417f02e5a0ee4322fc8fe772d3dedb496b3c8a9b56c",
+        "epoch": 19,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s1741/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "a771bbbaca7ae32e4d0f19032863013a5f8c87bd0324257d4e5ad022f6237904",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/E/s1741/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "f1e6ad4d47a470f76e2cd7ce7cb0a4869a4bbcb177457e988cf55b9c4308876c",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 2647,
+    "architecture": "E",
+    "parameters": 1667524,
+    "best_epoch": 16,
+    "matched_training_protocol": {
+      "architecture": "E",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 7000,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "02ecd5bf7cc16a471a5c3606522474a4f6a9dfa8406e2393c6fcfe3dbed24f71",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/E/s2647/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "b0f07f52f117d83dd66e2396e9f651404d34ecbd8ab3177bec0e4b03f8e566fe",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "0ab92c0b2a0e2dd2ac892abff8178f1e63ec86aa9556520b59a8c738c0f09461",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/best-epoch_003.pt",
+        "bytes": 6693993,
+        "sha256": "abb8eef434c8e8c790b335747e6440fe9f0f4165ff659da66179cac88e726b8c",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "c6e24f83c4b38478f9dc9fa8b3791dd3d7f70d60cc47dad53e22ae777bceba3c",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/best-epoch_006.pt",
+        "bytes": 6693993,
+        "sha256": "273a2d891fd9977df2df79f5de99acc62da1414a002ebcaf87c49b7e8a6c703a",
+        "epoch": 6,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "7e3179864e48695209bc06efa4bb4233b1d967550d454ce34a76a334bb1ed1cc",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/best-epoch_014.pt",
+        "bytes": 6693993,
+        "sha256": "71c07f1034b914b15260bd65c37ac2eac5de02a8d49da2fd27f206d9623a777c",
+        "epoch": 14,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "6ea64446704cd796deeb66506b6745782cdf2939c3538792b765ba2019262937",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/best-epoch_016.pt",
+        "bytes": 6693993,
+        "sha256": "8d94746a1b87297bf6eeb12df4af002c04af82b79d402a3b1bf01fe79135337e",
+        "epoch": 16,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s2647/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "861667fc9c0455d82b29ff6be54a19989119a8d9ca268b3f78509d1f90a43d81",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/E/s2647/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "b0f07f52f117d83dd66e2396e9f651404d34ecbd8ab3177bec0e4b03f8e566fe",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 3571,
+    "architecture": "E",
+    "parameters": 1667524,
+    "best_epoch": 13,
+    "matched_training_protocol": {
+      "architecture": "E",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 250000,
+      "semantic_teacher_examples": 7000,
+      "semantic_iterations": 5000,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "afcd5c661a39a297c287c54496af6cf45b1d6126f449bf1dd813312f689a9c5b",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/E/s3571/epoch_000.pt",
+        "bytes": 6693993,
+        "sha256": "bdc9bf9eb33f41fdc07efbfc89076c7e83990f481e92e622f9f2a7587bc2dbf0",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/epoch_001.pt",
+        "bytes": 6693993,
+        "sha256": "8b5ee362f623bec310da7d88611893810c5e765ff2c72761fd9f3fc2be79d7bd",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/epoch_005.pt",
+        "bytes": 6693993,
+        "sha256": "fae547e5020f3c3452228d9e90b26d7191f69bfc81cabd4d849b2a88e61899a1",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/best-epoch_009.pt",
+        "bytes": 6693993,
+        "sha256": "798380c6fb0842bfb0af5fa7e78e51e57336b670f50542aa84f16bc1799efb8b",
+        "epoch": 9,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/epoch_010.pt",
+        "bytes": 6693993,
+        "sha256": "d494523caf88cb964831f6340fc54287a8cc697d5c6a1d6ca8a604de3f94f819",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/best-epoch_013.pt",
+        "bytes": 6693993,
+        "sha256": "0280d036e42dfa741725d9af3248eb497e9e48096c9e9092c1328ec6e43ccae8",
+        "epoch": 13,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/epoch_015.pt",
+        "bytes": 6693993,
+        "sha256": "11c37c3609a84a28c013219695c56a4d1aa72fe12592127b6d7eadddfa436841",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/E/s3571/epoch_020.pt",
+        "bytes": 6693993,
+        "sha256": "e124802e0db3c768009a21b08411a59b6373a1c1da52c75bce0e8e3ee54cc643",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": {
+      "file": "checkpoints/E/s3571/semantic-final.pt",
+      "bytes": 6693993,
+      "sha256": "bdc9bf9eb33f41fdc07efbfc89076c7e83990f481e92e622f9f2a7587bc2dbf0",
+      "epoch": 0,
+      "strict_state_dict_check": true
+    }
+  },
+  {
+    "seed": 1741,
+    "architecture": "F",
+    "parameters": 1741010,
+    "best_epoch": 18,
+    "matched_training_protocol": {
+      "architecture": "F",
+      "seed": 1741,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "4939577ffba2aab5e0d47325bffc6a3c5e4a88640b9c19891f1a11c712323233",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/F/s1741/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "10f81b17bdfb12694d3c895ac39a336256684d6b007871493f7a6bfa72ebf529",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "b75838c3815bb0a3e94cf37a92aa2701e7eca8382b069c9cde40995477ad7f16",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "d74b8931d5c972536c6d3137215e10129d431e4a724578bbb412ed00b1841c3f",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/best-epoch_003.pt",
+        "bytes": 6967104,
+        "sha256": "27d9fc5defa30f389d88947c9c7571bee8c6dea4d55770d837182db5f81122da",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "06791a36f07acf6661dfaf63733fcb5441aab23748f7f84543be3618a6eedaaa",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/best-epoch_006.pt",
+        "bytes": 6967104,
+        "sha256": "ced9f25d3141f711e880857cf8676f6067eb1fb1b3d75b0d6f715f0af78d2e6a",
+        "epoch": 6,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/best-epoch_009.pt",
+        "bytes": 6967104,
+        "sha256": "f948113417795b21cd5664111f1e8fca5e7552f89cacff3a4c67f2cba0ce9f80",
+        "epoch": 9,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "6c013625ce881f2eca9b0f18f5d405430d9b946fcead13bb567b18bad0044b69",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "cb123d4bba63a1bdee0877a3e96e1fd3e5d4427f9d762722f6f2591eb9584b3a",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/best-epoch_018.pt",
+        "bytes": 6967104,
+        "sha256": "01cce0f347ab583ca6c8f4111d90e8f00b85af4948402d7ac2e5cdd164c902b2",
+        "epoch": 18,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s1741/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "d97dce49d162c99860771dbdfeca7c7e75b38853103af370823b6d20f9281086",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 2647,
+    "architecture": "F",
+    "parameters": 1741010,
+    "best_epoch": 18,
+    "matched_training_protocol": {
+      "architecture": "F",
+      "seed": 2647,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "abd254ce961ea15919f779d3b2cad2896b508bf70c0872db9ed5ecf1328d864d",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/F/s2647/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "6dcacf28a528ee7b92ec7d614a3bbd0cc4be08ac22c00d379c24cfc135c3eb40",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "8c7a39faeb6f27b2bec78ad1acb6539e0e794be6df6af3000d2bfe904b4dd1cd",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "80844f81261aa187d1386f0ee3cc01a5923e0c4a867081397baa8dbcee6241ab",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/best-epoch_003.pt",
+        "bytes": 6967104,
+        "sha256": "4f814ddd45535b142d4de3edaeb625fe9cd1610a5bde6cba7f533e9f1fd2de51",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "86fecb3414bdfc8b80ddb2859843a854e5dc20d9353c052b1a68e25165ac8ed3",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "2724d137a08bf5a65f504a908e3f76e74dd06c98d1950d177b975441abfc37c1",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/best-epoch_012.pt",
+        "bytes": 6967104,
+        "sha256": "8ec280181ea9b70f7605c575c01b7d133f3c98f6ba5b432a209f265f6e8c6d3b",
+        "epoch": 12,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "932d8dde22d7846a35c20d0baa062045710f9c6d0275d5392c3c1d03de173b57",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/best-epoch_018.pt",
+        "bytes": 6967104,
+        "sha256": "3fe64f121755333db04fe8723fdea7ec82069e93adfce8adf1872cb73210432a",
+        "epoch": 18,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s2647/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "b5fe87528110a1b54fbceab2f851a4b006f1c6c8b9e85d38b57d5cfa6e13339e",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  },
+  {
+    "seed": 3571,
+    "architecture": "F",
+    "parameters": 1741010,
+    "best_epoch": 20,
+    "matched_training_protocol": {
+      "architecture": "F",
+      "seed": 3571,
+      "width": 160,
+      "layers": 4,
+      "semantic_examples": 0,
+      "semantic_teacher_examples": 0,
+      "semantic_iterations": 0,
+      "semantic_batch": 160,
+      "physical_episodes": 12000,
+      "physical_transitions": 1440000,
+      "epochs": 20,
+      "updates_per_epoch": 160,
+      "batch": 176,
+      "physical_learning_rate": 0.001,
+      "semantic_learning_rate": 0.00048,
+      "render_every_epochs": 5,
+      "loss": "action-only MSE"
+    },
+    "frozen_model_hash": "9dc3404a7e98035903b669d6dc1c2b242e73dbcdafca64070a5c8de870839810",
+    "verified": true,
+    "checkpoints": [
+      {
+        "file": "checkpoints/F/s3571/epoch_000.pt",
+        "bytes": 6967104,
+        "sha256": "efb0c3c252f67888782da75940c77a0d623866da68f5c57b6c036b29e96313a8",
+        "epoch": 0,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/epoch_001.pt",
+        "bytes": 6967104,
+        "sha256": "b67f228360ae42faf642d3952b1a51dec08e7b0da5b187b8de83ab3ccc4f40fc",
+        "epoch": 1,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_002.pt",
+        "bytes": 6967104,
+        "sha256": "4e1cde9f0f500e2073d0b47e83c2a6a5841f72cbc76dc783257618343e411889",
+        "epoch": 2,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_003.pt",
+        "bytes": 6967104,
+        "sha256": "e20680d38c5eee71adade850d07ee48d99e42a175d7c90f9bc6a8aa4b43f3edc",
+        "epoch": 3,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_004.pt",
+        "bytes": 6967104,
+        "sha256": "16999489d0e743bfbee5f916cd5d413c768a408153f66520969b24725f551a22",
+        "epoch": 4,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/epoch_005.pt",
+        "bytes": 6967104,
+        "sha256": "20939d9ce47b93179d409dedb112478d689370e16153dd34d99cf9a21f04d845",
+        "epoch": 5,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_007.pt",
+        "bytes": 6967104,
+        "sha256": "bd2c3ed1fc41f5531b26e10c1b5f2f5f438de240432118741c180b1a040e21b2",
+        "epoch": 7,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_008.pt",
+        "bytes": 6967104,
+        "sha256": "8bf0f786113840b374b960038eb353e38b9b7a2fa18456a087cfc46f13933def",
+        "epoch": 8,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/epoch_010.pt",
+        "bytes": 6967104,
+        "sha256": "0c3d129fe6796d04b35bdf74b5c6fd031290750b43972735e50769b0b6e242d4",
+        "epoch": 10,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_011.pt",
+        "bytes": 6967104,
+        "sha256": "6f257cd435a6b091efbe1a8f8c68c53975c61039e687dafe5a9a4aff60786a0c",
+        "epoch": 11,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/epoch_015.pt",
+        "bytes": 6967104,
+        "sha256": "94b3e8f56850b1733b1f11cf89d377873141c6da75d53f5b005eabcbc80fbd24",
+        "epoch": 15,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/best-epoch_017.pt",
+        "bytes": 6967104,
+        "sha256": "b3b485399dda321e2cc53a862295f99167ef6b5dce5773454df88ddd2902360a",
+        "epoch": 17,
+        "strict_state_dict_check": true
+      },
+      {
+        "file": "checkpoints/F/s3571/epoch_020.pt",
+        "bytes": 6967104,
+        "sha256": "4f012f141516370ad4f141c508f1737f43f0436b8c9b9af8a3bba4bafba1222c",
+        "epoch": 20,
+        "strict_state_dict_check": true
+      }
+    ],
+    "pretrained": null
+  }
+]

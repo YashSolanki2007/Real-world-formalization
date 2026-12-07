@@ -8,6 +8,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V2 | Neural-symbolic world models under environmental uncertainty | [Report](results/uncertain_dynamics_v2/REPORT.md) |
 | V3 | Executable formal program conditioning | [Report](results/formal_conditioning_v3/REPORT.md) |
 | V4 | Formal program-conditioned neural locomotion | [Report](results/formal_locomotion_v4/REPORT.md) |
+| V5 | Semantically pretrained neural execution | [Report](results/semantic_blueprint_v5/REPORT.md) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
