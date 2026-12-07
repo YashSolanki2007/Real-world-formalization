@@ -1,0 +1,14 @@
+{
+  "archive": "wandb-offline.tar.gz",
+  "bytes": 1433680833,
+  "sha256": "10238f6f44acfdb1993fc2a146e4c779e57eb5d546652c0226f65bec54fbf46c",
+  "runs": 133,
+  "periodic_media": 1026,
+  "rollout_and_comparison_media": 97,
+  "verified_native_step_mapping": true,
+  "verified_all_media_hashes": true,
+  "project": "formal-strategy-world-models",
+  "group": "v4-formal-conditioned-locomotion",
+  "media_index": "wandb-media-index.json",
+  "mode": "offline"
+}

@@ -1,0 +1,8 @@
+{
+  "allocation_job": 574977,
+  "allocation_start": "2026-12-06T15:32:15-08:00",
+  "validated_npz_closed": "2026-12-06T15:32:28.250345-08:00",
+  "setup_and_generation_upper_bound_seconds": 13.250345,
+  "note": "Upper bound includes Python initialization and teacher visualization before generation. Datasets were reused on resume.",
+  "smoke_train_validation_environment_steps": 5800
+}

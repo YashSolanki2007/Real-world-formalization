@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V4 HalfCheetah research report</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v4-formal-program-conditioned-halfcheetah">V4 formal
+program-conditioned HalfCheetah</h1>
+<p>At width 64, A averaged <strong>1.73 m/s</strong>, C <strong>1.68
+m/s</strong>, and D <strong>1.58 m/s</strong> on matched nominal tests.
+C minus A was <strong>-0.05 m/s</strong> (paired 95% bootstrap interval
+-0.61 to +0.41).</p>
+<p>The lower bound of every matched capacity and data comparison
+remained below the prespecified noninferiority margin. The smallest C
+size cleared the 1.6 m/s point-estimate target below A’s first passing
+size. Both trained from 1,000 demonstration transitions at the lowest
+tested data budget and had similar nominal speed. These are point
+estimates from three training seeds.</p>
+<p>Across 132 trained models, 1,026 periodic GIFs were recorded during
+training (1,259 MiB). All periodic recordings were verified against
+their epoch manifests. The synchronized progression videos use
+checkpoints 0, 1, 5, 15, and the final epoch. Matched A/C/D panels use
+the same width, demonstrations, optimizer draws, seeds and test ticket
+within each condition. Their neural parameter counts and estimated FLOPs
+differ.</p>
+<h2 id="width-64-primary-comparison-and-reference-controllers">Width-64
+primary comparison and reference controllers</h2>
+<p>Values are means over matched 10-second episodes. Neural rows show
+mean ± sample standard deviation across the three independent training
+seeds for nominal speed. Standard return uses four common 50-second
+episodes for each fitted controller and each reference.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Parameters</th>
+<th style="text-align: right;">Nominal m/s</th>
+<th style="text-align: right;">Unfamiliar m/s</th>
+<th style="text-align: right;">Nominal tracking MAE</th>
+<th style="text-align: right;">Unstable fraction</th>
+<th style="text-align: right;">Standard return</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A End-to-end</td>
+<td style="text-align: right;">9,542</td>
+<td style="text-align: right;">1.73 ± 0.21</td>
+<td style="text-align: right;">0.88</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">1656.2</td>
+</tr>
+<tr>
+<td>B Full program</td>
+<td style="text-align: right;">11,398</td>
+<td style="text-align: right;">1.92 ± 0.06</td>
+<td style="text-align: right;">0.94</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">1830.4</td>
+</tr>
+<tr>
+<td>C Executed</td>
+<td style="text-align: right;">14,662</td>
+<td style="text-align: right;">1.68 ± 0.24</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">0.06</td>
+<td style="text-align: right;">1700.3</td>
+</tr>
+<tr>
+<td>D Residual</td>
+<td style="text-align: right;">14,662</td>
+<td style="text-align: right;">1.58 ± 0.07</td>
+<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">0.89</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: right;">1689.2</td>
+</tr>
+<tr>
+<td>F Numeric</td>
+<td style="text-align: right;">14,662</td>
+<td style="text-align: right;">1.68 ± 0.24</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">0.06</td>
+<td style="text-align: right;">1700.3</td>
+</tr>
+<tr>
+<td>E Teacher</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.41</td>
+<td style="text-align: right;">0.93</td>
+<td style="text-align: right;">1.01</td>
+<td style="text-align: right;">0.09</td>
+<td style="text-align: right;">1213.8</td>
+</tr>
+<tr>
+<td>PD PD</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.97</td>
+<td style="text-align: right;">0.91</td>
+<td style="text-align: right;">0.57</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">2095.5</td>
+</tr>
+<tr>
+<td>CPG CPG</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.80</td>
+<td style="text-align: right;">1.03</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.05</td>
+<td style="text-align: right;">1418.0</td>
+</tr>
+<tr>
+<td>G SAC</td>
+<td style="text-align: right;">71,942</td>
+<td style="text-align: right;">8.05</td>
+<td style="text-align: right;">2.99</td>
+<td style="text-align: right;">6.07</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">9374.5</td>
+</tr>
+</tbody>
+</table>
+<h2 id="capacity-and-demonstrations">Capacity and demonstrations</h2>
+<p>Each threshold requires nominal speed at or above the stated value
+and instantaneous target-speed MAE ≤ 1.25 m/s. A factor is shown only
+when the lower bound of the paired 95% interval for C minus A is at
+least −0.25 m/s. Factors below 1 indicate that C used more
+resources.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 13%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr>
+<th>Resource</th>
+<th style="text-align: right;">Target m/s</th>
+<th style="text-align: right;">Minimum A</th>
+<th style="text-align: right;">Minimum C</th>
+<th>Velocity difference 95% interval</th>
+<th style="text-align: right;">A/C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>parameters</td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;">3750</td>
+<td style="text-align: right;">5286</td>
+<td>-0.46 to +0.53</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">3750</td>
+<td style="text-align: right;">5286</td>
+<td>-0.46 to +0.53</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">9542</td>
+<td style="text-align: right;">5286</td>
+<td>-0.62 to +0.35</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td style="text-align: right;">2.00</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>transitions</td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">1000</td>
+<td>-0.54 to +0.57</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>transitions</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">1000</td>
+<td>-0.54 to +0.57</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>transitions</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">1000</td>
+<td>-0.54 to +0.57</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>transitions</td>
+<td style="text-align: right;">2.00</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="frozen-edits-and-physical-uncertainty">Frozen edits and physical
+uncertainty</h2>
+<p>C averaged 1.09 m/s at the 1.15 m/s request and 1.87 m/s at the 3.15
+m/s request. Its slow → fast → moderate post-transition segment speeds
+were 1.11, 2.01, 1.29 m/s. The timing edit yielded 1.71 m/s and the
+reduced-stride edit 1.54 m/s. An edited frequency outside the
+demonstration range yielded 0.92 m/s. Energy proxies are in <a
+href="frozen_gait_edits.csv">frozen gait edits</a>. This experiment
+trained with no efficiency-preference command.</p>
+<p>C changed from 1.68 to 1.00 m/s with unfamiliar physics. C minus A on
+that shift was +0.12 m/s (95% interval -0.02 to +0.20). Remaining drift,
+fall criteria, perturbation recovery and actuator proxies are in <a
+href="physics_robustness.csv">physics robustness</a>.</p>
+<h2 id="sixteen-research-questions">Sixteen research questions</h2>
+<ol type="1">
+<li><strong>Deterministic locomotion.</strong> The optimized formal gait
+and feedback controller achieved 1.15, 2.21, 1.86 m/s on its three
+validation requests, 1.15, 2.15 and 3.15 m/s. The fast target was
+substantially undershot.</li>
+<li><strong>Supervised locomotion.</strong> C at width 32 used 5,286
+parameters and averaged 1.66 m/s. Its primary training used only
+teacher-action regression.</li>
+<li><strong>Executed conditioning vs compact goals.</strong> The
+width-64 paired nominal difference was -0.05 m/s. Seed-wise differences
+were -0.31, -0.26, 0.43 m/s.</li>
+<li><strong>Capacity substitution.</strong> The capacity table has 0
+threshold comparisons meeting the noninferiority criterion. The reported
+factors apply only to the observed model grid.</li>
+<li><strong>Demonstration substitution.</strong> The sample table has 0
+threshold comparisons meeting the noninferiority criterion. Its
+denominator counts unique available transitions while optimizer draws
+are held fixed.</li>
+<li><strong>Total training cost.</strong> The teacher search used
+4,387,400 simulated steps before 120,000 training and 10,000 validation
+demonstration steps. This shared cost dominates the data budget. The SAC
+reference reports 1,000,000 training steps. The two procedures use
+different objectives and training stacks.</li>
+<li><strong>Formalization levels.</strong> Width-64 nominal speed from
+levels 0 through 5 was 1.73, 1.96, 1.79, 1.71, 1.68, 1.58 m/s. The
+level-5 result includes a fixed nominal controller. Compare the
+fixed-width and sample grids alongside the conditioning mechanisms in
+the completeness table.</li>
+<li><strong>Frozen gait edits.</strong> C’s observed fast-minus-slow
+speed difference was +0.79 m/s. Timing and stride edits were performed
+with zero updates and zero additional demonstrations.</li>
+<li><strong>Mid-rollout edits.</strong> The continuous slow → fast →
+moderate footage and speed traces show acceleration after the fast
+switch and a slowdown after the second switch. The final segment
+remained below the 2.15 m/s target.</li>
+<li><strong>Physical compensation.</strong> On unfamiliar physics C
+retained 60% of nominal mean speed. The disturbance, noise and
+extrapolation tests measure whether that finding extends to different
+shifts.</li>
+<li><strong>Direct vs residual execution.</strong> C and D reached 1.68
+and 1.58 m/s on nominal physics. D minus C was -0.10 m/s (95% interval
+-0.53 to +0.29). Compare D to the zero-parameter PD reference to measure
+the correction on the same task.</li>
+<li><strong>DSL vs numeric scheduler.</strong> F reached 1.68 m/s on the
+same tests. C minus F was +0.00 m/s (95% interval +0.00 to +0.00). Their
+learned tensors were identical for each seed. The DSL adds bounded
+execution and static verification. Both variants use the same neural
+training signal.</li>
+<li><strong>Classical controls.</strong> PD averaged 1.97 m/s and the
+separately optimized open-loop CPG 1.80 m/s.</li>
+<li><strong>Competent RL reference.</strong> The pretrained SAC actor
+averaged 9374.5 standard return on v5 with the 17-state interface. Its
+published training environment was v3, and its optimization target was
+unconstrained forward reward.</li>
+<li><strong>Deployment cost.</strong> Batch-one CPU, synchronized
+batch-one H200 and batched H200 measurements are reported below. The
+benchmark includes observation packing and action clipping and separates
+simulator stepping.</li>
+<li><strong>Boundaries of the evidence.</strong> Three training seeds
+and one simulated robot constrain the statistical and physical scope. A
+fast-teacher tracking shortfall, a finite conditioning vocabulary and
+moderate perturbation ranges constrain the editing and robustness
+claims. This study used offline behavioral cloning throughout.</li>
+</ol>
+<h2 id="compute-and-deployment">Compute and deployment</h2>
+<p>Completed training processes took 27.3 minutes (Hyak job 575017).
+Frozen testing and comparison-video generation used 5.4 minutes (job
+575018). Teacher search recorded 32,953 candidate episodes. The separate
+tuned CPG search used 1,139,400 control steps. <a
+href="slurm_accounting.tsv">Slurm accounting</a> includes setup, the two
+interrupted training jobs and subsequent stages.</p>
+<p>Logged optimizer work was 217.4 seconds across 207,600 updates.
+Validation used 671.7 seconds. Training media contributed 205,200
+simulator steps, 572.5 seconds of frame capture, and 1396.4 summed
+encoder-worker seconds. Encoder work overlapped capture, so these
+categories are reported individually.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Model, width 64</th>
+<th style="text-align: right;">CPU µs/action</th>
+<th style="text-align: right;">H200 batch 1 µs/action</th>
+<th style="text-align: right;">H200 batch 64 µs/action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">19.06</td>
+<td style="text-align: right;">125.41</td>
+<td style="text-align: right;">9.87</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">19.13</td>
+<td style="text-align: right;">125.43</td>
+<td style="text-align: right;">9.71</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">46.26</td>
+<td style="text-align: right;">216.39</td>
+<td style="text-align: right;">22.36</td>
+</tr>
+<tr>
+<td>D</td>
+<td style="text-align: right;">54.86</td>
+<td style="text-align: right;">227.14</td>
+<td style="text-align: right;">28.64</td>
+</tr>
+<tr>
+<td>F</td>
+<td style="text-align: right;">47.29</td>
+<td style="text-align: right;">216.87</td>
+<td style="text-align: right;">22.61</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hypothesis-assessment">Hypothesis assessment</h2>
+<ul>
+<li><strong>H1 · Capacity substitution.</strong> The tested grid yielded
+no qualifying threshold at which C used fewer parameters.</li>
+<li><strong>H2 · Supervised locomotion.</strong> C produced 1.68 m/s at
+width 64 with teacher-action regression.</li>
+<li><strong>H3 · Sample substitution.</strong> The tested grid yielded
+no qualifying threshold at which C required fewer demonstration
+transitions.</li>
+<li><strong>H4 · Frozen customization.</strong> The continuous switch of
+formal target and gait parameters changed C’s measured segment speeds.
+Tracking fidelity is reported for each segment.</li>
+<li><strong>H5 · Physical robustness.</strong> Under unfamiliar dynamics
+C’s paired advantage over A was +0.12 m/s (-0.02 to +0.20).</li>
+<li><strong>H6 · Completeness.</strong> Mean speed was nonmonotone
+across direct-control levels.</li>
+<li><strong>H7 · Total compute.</strong> Measured batch-one latency and
+estimated training arithmetic are reported independently.
+Teacher-development interactions must be included in any end-to-end
+claim.</li>
+</ul>
+<p>The selected conditioning mechanism was <strong>film</strong>. The
+pilot used one training seed. Comparing the selected C/D/F architecture
+with the concatenation-based A, B and intermediate levels changes both
+the available condition and how the network consumes it. All primary
+controllers used 20 epochs, 80 AdamW updates per epoch and batch size
+256. The main study uses HalfCheetah-v5, Gymnasium 1.2.2, MuJoCo 3.3.7
+and 0.05 s per action. Physics randomization and full optimizer settings
+are in <a href="training_procedure.md">training procedure</a>.</p>
+<p>Failure means mean velocity below 0.30 m/s or stable postures on
+fewer than 60% of steps. Stable posture uses |pitch| &lt; 0.9 rad and
+root height above −0.50. The energy proxy is mean squared motor command.
+The mechanical-work proxy integrates absolute actuator joint power and
+has no motor efficiency model. Joint reference error compares each
+step’s declared reference with the resulting post-action joint
+positions. Small-sample intervals use crossed resampling of training
+seeds and matched test tickets.</p>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="training_progress/comparisons/">Primary comparison
+videos</a> and <a href="media/">closed-loop demonstrations</a></li>
+<li><a href="plots/">Plot collection</a> and <a
+href="training_progress/metrics.csv">per-epoch closed-loop
+metrics</a></li>
+<li><a href="metrics.csv">Episode-level metrics</a>, <a
+href="conditioning_ablations.csv">interventions</a>, <a
+href="compute_accounting.csv">compute accounting</a>, and <a
+href="inference_efficiency.csv">latency</a></li>
+<li><a href="formalization_completeness.csv">Completeness scaling</a>,
+<a href="formalization_thresholds.csv">completeness thresholds</a>, and
+<a href="paired_statistics.csv">paired seed statistics</a></li>
+<li><a href="dataset_manifest.json">Dataset manifest</a>, <a
+href="training_samples.json">training samples</a>, and <a
+href="checkpoint_manifest.json">checkpoint manifest</a></li>
+<li><a href="https://huggingface.co/sb3/sac-HalfCheetah-v3">Published
+SAC reference</a></li>
+<li><a href="wandb-offline.tar.gz">Verified native W&amp;B archive</a>
+with 133 runs and 1026 periodic GIF records</li>
+</ul>
+</body>
+</html>

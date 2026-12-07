@@ -1,0 +1,5054 @@
+{
+  "checkpoints": [
+    {
+      "id": "pilot-C-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "pilot",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 5,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11334,
+      "final": {
+        "file": "checkpoints/pilot-C-w64-concat-n120000-s1741-final.pt",
+        "sha256": "42952f6435441de99aee4512f1dd97db5cec48a7f3af323261dbea470071be44",
+        "bytes": 49944,
+        "epoch": 5,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "pilot-C-w64-structured-n120000-s1741",
+      "config": {
+        "regime": "pilot",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "structured",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 5,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 12550,
+      "final": {
+        "file": "checkpoints/pilot-C-w64-structured-n120000-s1741-final.pt",
+        "sha256": "11b4be06f61b7823825901205703f5d8a45cf9919daf617811e86bc7a593431a",
+        "bytes": 56082,
+        "epoch": 5,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "pilot-C-w64-film-n120000-s1741",
+      "config": {
+        "regime": "pilot",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 5,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/pilot-C-w64-film-n120000-s1741-final.pt",
+        "sha256": "4b9d52814895e5ac7421baa1be8508b2ff9d484097185b6d07cd32f0e39b87c1",
+        "bytes": 64434,
+        "epoch": 5,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "primary-A-w32-concat-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 3750,
+      "final": {
+        "file": "checkpoints/primary-A-w32-concat-n120000-s1741-final.pt",
+        "sha256": "44ebdbf9f0b7492bad07e23be225a4373af3113b8966c9f87501a67b5166710d",
+        "bytes": 19376,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "cdffd32f4753598b20e1def57056f1fa373df47ac4b8054dd403de57f0ca7eb8",
+          "bytes": 19672,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_001.pt",
+          "sha256": "9144e2e00cdfd5eba2503426f1f3f79156e7c54de50955cae2c0eb69d07eb644",
+          "bytes": 19488,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_002.pt",
+          "sha256": "034ef92868577c0a2fb12b058ccab58f9e60e6b1e21947bc839447dec567d9f4",
+          "bytes": 19488,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_005.pt",
+          "sha256": "557187bb56b6476f9edf76289331f8cecbbd3811dd5acde41d29cfc6c5c09dc3",
+          "bytes": 19488,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_010.pt",
+          "sha256": "52e1489019894c7f584132c64d9a2ad705e913a4802ce0dc9baf14e08f285d63",
+          "bytes": 19488,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s1741-epoch_015.pt",
+          "sha256": "6cbaf35fb000d612e70c04678b827b6a308f1fd1537c810046997b42f972164e",
+          "bytes": 19488,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w32-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-C-w32-film-n120000-s1741-final.pt",
+        "sha256": "a0d27df4e269c74c5b7f4e5ffdcf1aa89eed004e0a9948d5f8ec922e3d04b145",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "2c7bc941a914ae8b8b87a5310d6b58fdebdab6f4ac01d5a532a29e3c1946d1b5",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_001.pt",
+          "sha256": "cea83b6afda0dc5231b87ce5abbd9b3ce39a653a6d2c8315fc24900cba4f967f",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_004.pt",
+          "sha256": "10ebb59f28805f2f917f526b12c36ed2eb09ee481b4cf95d328cd41151217f10",
+          "bytes": 27026,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_005.pt",
+          "sha256": "13a49ecb7c1e425a7db3f1bc4b379092c67e4a02fc41cd121b13779e592d09c9",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_010.pt",
+          "sha256": "a27884e1325ffb3ec8a25ee1bc7bf1deb0e8f1de054090360b3a356981fcfcf7",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s1741-epoch_015.pt",
+          "sha256": "7b4ba68f737b2f7c07b692c8badab23e75260ef2ff0e7e26f0aafaa4d02cfddc",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w32-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-D-w32-film-n120000-s1741-final.pt",
+        "sha256": "ed658fd8bc03a0abfa1663497dd87629bcf9a48d18a309de1405b1ff9e1e7a47",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "96c19479526e9e7e64324bc16d97a4df81ba7a07798fa9be90576d72363a0937",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_001.pt",
+          "sha256": "6fc418ab2a8765023155c6912685e1810268fa676533de08a80c40e24e64d1bc",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_003.pt",
+          "sha256": "e7c39ef279b7996a96cdc39375dde296e39f5db5afa45633759806e2ff75a99a",
+          "bytes": 27026,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_005.pt",
+          "sha256": "1d29557e2592a58b44dcfa840e6af6c306ce4296c279cd0e0ae2ecfdd4635097",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_010.pt",
+          "sha256": "c0eae60357179e54d6f578176176135de4dc920f3087c2b222b787e9affbe829",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s1741-epoch_015.pt",
+          "sha256": "f31949d0784479e8583a5a338ecf31f215b235c1232a5516dca6520be903b797",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/primary-A-w64-concat-n120000-s1741-final.pt",
+        "sha256": "899d581807e1faf5a233c8433daead71fac772b8d3f75922b8a68841e04eb3c5",
+        "bytes": 42544,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "1310888f1bc860ca7b796b19d8e474f4fe2a30623a0a5e0fe8b52fc82e3d3622",
+          "bytes": 42840,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_001.pt",
+          "sha256": "913c7dd5895b50b77f15f59b60ed7bd37df87863a295b203303d3bc81eb12bcc",
+          "bytes": 42656,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_002.pt",
+          "sha256": "9588ece20617d0c953983c2ae29c18e4af783a855ef96fe23bdbe48dbc0703f0",
+          "bytes": 42656,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_005.pt",
+          "sha256": "763f169b02ea08b0a2d2587065d43a7e837e904970a48871bda54a7311bd85aa",
+          "bytes": 42656,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_010.pt",
+          "sha256": "ac4c5623a751744f0ff92a2e24a6c18f795470a1acbe14127a96ba2d3ea6ee4a",
+          "bytes": 42656,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s1741-epoch_015.pt",
+          "sha256": "6c65c32b944d1b6ae45912f2863a54039d8e393bbb4f03ab4463a6ec77bf4a0a",
+          "bytes": 42656,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w64-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-C-w64-film-n120000-s1741-final.pt",
+        "sha256": "05e31123fc8e0d2567ffe935373f1ec4270ca93e4e06b7e080c0acf1246bfa7c",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "5dfb8b5c2130f494f787d360e90d8a513aafede5f52707709fe87601462fa3ac",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s1741-epoch_001.pt",
+          "sha256": "9ba5d974601ce3763d5708390cfaf5a9bd9c09323ac13f450736683ceadec536",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s1741-epoch_005.pt",
+          "sha256": "9dcfaf9f8a5e91395a253eb06025b28181ae6056a682b2eaf714874fac6886e5",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s1741-epoch_010.pt",
+          "sha256": "a4c291114001a5f77e7e78cfcd074f6bacdcf04dece806b2ac54fef73fca1344",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s1741-epoch_015.pt",
+          "sha256": "9ca64d7304ae66fa652c6aee0290fdad972f6da40d9ee34cc00c538067df2696",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w64-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-D-w64-film-n120000-s1741-final.pt",
+        "sha256": "f4ea6a62645673c3b617ed99795acced65bf591d3a36f48d14f4ab68c0a612b9",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "0b856e2835b7429ae542c087cd504b354873e28613dc235d3dd1ccdc6b112a3c",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_001.pt",
+          "sha256": "2cf3a12b16b7ffcdbce3924c4c36bf98ab9c903d5ed0cd5603cdde11294162c1",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_002.pt",
+          "sha256": "1d9f32a47ac836adff1d26217e0adf28f3020e707d81abe932d767c244b8ca7a",
+          "bytes": 64530,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_003.pt",
+          "sha256": "7c6dc3b8d1bffcaebf700ed52b63ed502f65c351c5fae9cb9ed130cf0071697e",
+          "bytes": 64530,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_004.pt",
+          "sha256": "b05a93399e393c6924207464cf3325358c899751d44172399fc691146d4b5d1f",
+          "bytes": 64530,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_005.pt",
+          "sha256": "0908b4919f0d962517bfeb6a4a60cd855e22719a8959f6dcb60c6deefefc5d41",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_010.pt",
+          "sha256": "80cb67cc660545678615d38dc6b4245925167f0b61df9456679a637a21bbc4d7",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s1741-epoch_015.pt",
+          "sha256": "71383ac89ebd332be6a7049aa41368479d6fd32cfdb7a0b6becba31736dd8b24",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w128-concat-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 27270,
+      "final": {
+        "file": "checkpoints/primary-A-w128-concat-n120000-s1741-final.pt",
+        "sha256": "8f0eb8f855c17d34cc677372813c7e61529c5a3c413afa42000ecde2635ace06",
+        "bytes": 113468,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "ce703ca9bc1b4826cb98c864beebc23060cd6f6ec4e9ad976df1442d8cf50d7c",
+          "bytes": 113764,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s1741-epoch_001.pt",
+          "sha256": "b09e0cc224c4150b438dab2b248f7d5b34534b05b56c7b4ccdce8a861a7ae349",
+          "bytes": 113580,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s1741-epoch_005.pt",
+          "sha256": "fabfaccb172f10152ece33b218da2ed234fe1708f82c6981bc154adbb146e50c",
+          "bytes": 113580,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s1741-epoch_010.pt",
+          "sha256": "1caf64810511722dce3d1c9f762c93d24b53b099b64a33fad88521ac745691c3",
+          "bytes": 113580,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s1741-epoch_015.pt",
+          "sha256": "bbb4d1077ef56731ec887a65324e456b0f7f86c85f6e59cd1f737c244d560c4b",
+          "bytes": 113580,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w128-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-C-w128-film-n120000-s1741-final.pt",
+        "sha256": "165a549bbe485096d4bf7cbab29ccd2181a918d0be1947507148e6d63d8766c4",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "cd3c46a5768121173b2308743b079cbc55da14e134febe7728896541f8266b5d",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_001.pt",
+          "sha256": "7a6e94e7841961d35adfd43f989e5d2d3d06622e72dc6ffed4a16b19aa517457",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_002.pt",
+          "sha256": "d5c674a373367a1a2ea167fcdf9ef5e60e88959007d8be5b1c1f622bdfd760f1",
+          "bytes": 188706,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_005.pt",
+          "sha256": "85b261c2986d6133ebf83194825b6b0bb4a442fd98080c6a2a58b95fb220fcc9",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_010.pt",
+          "sha256": "5dedf24e7824d27eda0efdbce68a4f477b90246dcf295cba357bc64cd51a5ba7",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s1741-epoch_015.pt",
+          "sha256": "ee3388663121524438e98fbb5fe686896652f1c6a416ac2d637d6a45eaa427cc",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w128-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-D-w128-film-n120000-s1741-final.pt",
+        "sha256": "b25ac4e7aa6bfa6de9c40e3f68275e9c0a76ce0109a49e5f9adb62184f198558",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "2efc60720f45ce07f9276fc2a83ffae27729d4e5621c71511745f92dfc2c1d3d",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s1741-epoch_001.pt",
+          "sha256": "b19a01205620e897d746c3a52c2f0aa49af8e4ccc22fc8a540ee826beec91d49",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s1741-epoch_005.pt",
+          "sha256": "a0462392578a9c779709791828970f83a6c79fd5002e91dd51a04403de27aed4",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s1741-epoch_010.pt",
+          "sha256": "f39bfd1e1dc52a392a5567df75192df9adc91ab8a3fcea8ae40049e02d6e86a7",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s1741-epoch_015.pt",
+          "sha256": "c4bab9b5e4dd3e3346b790a58bc93d924cb04da23e14c03306ae4cc49ce8aab7",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w256-concat-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 256,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 87302,
+      "final": {
+        "file": "checkpoints/primary-A-w256-concat-n120000-s1741-final.pt",
+        "sha256": "164e74fef1fc3a1e43e6260fab24ea8b61d1a20a220b25ca7f0a33b76f72c10c",
+        "bytes": 353596,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "fe4e51d834e9e2257aaa127cc8e7a395c8dc7ec923f50f26956e6097f0c74e66",
+          "bytes": 353956,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_001.pt",
+          "sha256": "799b4ad8247677ab909a2df6741c81191ec5ea3d2ddbe449fb8a7388da347af3",
+          "bytes": 353772,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_004.pt",
+          "sha256": "a1d8a1992ebbfb7e047e5fa8eedee3248a42ff25d67f59f947b1ef57db70c7ec",
+          "bytes": 353772,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_005.pt",
+          "sha256": "c7c6f6ab93257b0ff3ebb7a069bfc1f0d811558d57a00ab31f972a62bcda4a70",
+          "bytes": 353772,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_010.pt",
+          "sha256": "7265d232b02cfc8ec8328a8760957f96e65d35b8084615d922a181e60ddef09e",
+          "bytes": 353772,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s1741-epoch_015.pt",
+          "sha256": "18840afb664ffd394386f166a2f1068b0efab754a72bc5543d1da588a128e57b",
+          "bytes": 353772,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w256-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-C-w256-film-n120000-s1741-final.pt",
+        "sha256": "f69a812c772daebf8fd147f8d28a2aa2ad4dd885245176e98108d1b107342eb2",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "2178824ad47d9a43c48219548d3b84a8bec0b90815bf34b9c9d6927a843606a8",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_001.pt",
+          "sha256": "9d94861f664162a4cb835e425c867785379e636f0b82203dee1b4959ba1a3ae2",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_002.pt",
+          "sha256": "535d3afbfab3a8a57845806c1fc249ff8760e7468d76ea1735034bef39ec9e3f",
+          "bytes": 633634,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_005.pt",
+          "sha256": "1c118ac26d4d05834c104cb5fc4d8d33a5ada36983aad3544ec9e98484ef5aea",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_010.pt",
+          "sha256": "b437f76cb92a0460d6c4961a21fa6768b9e1e44d5cb7fb8c24f98f135770beb0",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s1741-epoch_015.pt",
+          "sha256": "4d2ec428cc7a3bee2c2890a16a1b4c42f859af0280f12f5fbdf0ce641258b00d",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w256-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-D-w256-film-n120000-s1741-final.pt",
+        "sha256": "a524d3b1a658e2d483de76c94944cb8a5c6735965364a8fc9e3919323d7a2851",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "4b4c03de58e737ccad28ba503afd8bc3bfae7b0a52529b10df153ff5e14e64b3",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s1741-epoch_001.pt",
+          "sha256": "4e687d577ca9af837ef537afc7d73e24c0c8c42f37b0bf123da2a0f913f31f2c",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s1741-epoch_005.pt",
+          "sha256": "86ce819fd77d09a3c5bc7632495b237c524cde85e69e1c812a10e34c30032cdc",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s1741-epoch_010.pt",
+          "sha256": "fc710024f36f18f6392b0ed97edf54daaa61f256d65da2ac01c997d011712d61",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s1741-epoch_015.pt",
+          "sha256": "00607ef8d85cb951cf8485c887ec44422002e67401fa6cd4fd3d21136c0728ca",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-B-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "B",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 11398,
+      "final": {
+        "file": "checkpoints/primary-B-w64-concat-n120000-s1741-final.pt",
+        "sha256": "abba267bdf712dfea756dd64cc27a8c00b1b74aae2e18775ac64bd703ad0daa4",
+        "bytes": 50224,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "2b69bb3461e47b08820f155ba2843e4ffeeb0534ce18fb86c0b91fb393fc1945",
+          "bytes": 50520,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_001.pt",
+          "sha256": "205f91bc935be6895b3cef4563da9255d428e1fb7cef6dc4c446d9e6b49d28a5",
+          "bytes": 50336,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_002.pt",
+          "sha256": "16db223f0a5c38548718672b19b0e433d758364216cffa7fd3a6597eb18be1e5",
+          "bytes": 50336,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_003.pt",
+          "sha256": "e06831e4d997f5ce7975801d142fb5e026959af37c57e45a85ac7d840a79402d",
+          "bytes": 50336,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_004.pt",
+          "sha256": "b58d0afc22b2ece37d9ad27489397c58a529824c45b6463380724d4994141fbe",
+          "bytes": 50336,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_005.pt",
+          "sha256": "8abd09da25e3c7165b18cfd87e604b6d3303d98432677239307e4265c740b37e",
+          "bytes": 50336,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_010.pt",
+          "sha256": "a53a11be8ad97eff62a1757ba644238726dcc75a7578bbf219c1dd241492b54f",
+          "bytes": 50336,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s1741-epoch_015.pt",
+          "sha256": "a117834e3d94bf6475a4773dd287c9d03d899c0edbcb764d20af0abba88d9c6c",
+          "bytes": 50336,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-F-w64-film-n120000-s1741",
+      "config": {
+        "regime": "primary",
+        "arch": "F",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-F-w64-film-n120000-s1741-final.pt",
+        "sha256": "7fff741e2df54fc13683257cb14407ed76c31abc075d5b5e6c380132d3daab92",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s1741-epoch_000_untrained.pt",
+          "sha256": "5dde692ee979145ab50b8b0d338748c7a516997498041a8950f5201389701666",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s1741-epoch_001.pt",
+          "sha256": "963560d7aa7a9125415ea3863c460f067a208d179b7146308d6bb425d0a78e97",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s1741-epoch_005.pt",
+          "sha256": "075f2ba6d835ded1ebbf9fde89e0b2a00fb95bda1d1d601eb3841af9e76380a7",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s1741-epoch_010.pt",
+          "sha256": "dac4ccdda65595847112b3b8aeb4ae97c706445843e82e47df0188e2ff6c27e8",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s1741-epoch_015.pt",
+          "sha256": "d5aeece2384bcfe55bd30def44032321b6621a82dee83dd1dec63f7f8b1e68bc",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "completeness-L1-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness-L1-w64-concat-n120000-s1741-final.pt",
+        "sha256": "47fe1d6eaf492bc14e715328b54fb3abe7896cd7cbf2e7b6ca202fdce0683242",
+        "bytes": 43192,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L2-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness-L2-w64-concat-n120000-s1741-final.pt",
+        "sha256": "785933252de1d2cac36aec82965029440c744a0793e4191c2f1ded8502dc86e5",
+        "bytes": 50872,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L3-w64-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness-L3-w64-concat-n120000-s1741-final.pt",
+        "sha256": "f302c97e3591388228d645a77bbb7a2ee58d721c8ffb1299a7683a930833cc3c",
+        "bytes": 46648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n1000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n1000-s1741-final.pt",
+        "sha256": "ab3f327649c2b1ae24a7907d93e32d0a58d42dd7a01102398d8fc88e148d0468",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n1000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n1000-s1741-final.pt",
+        "sha256": "3c66ea8ce587a86360ee15c32ce28c55dfcf12c1aedca9f7b2ccbf30e0813508",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n5000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n5000-s1741-final.pt",
+        "sha256": "c7506819bc06a13fda7649b745ca4d2f9fb913bf0db9521d9b9ca0712ef82dba",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n5000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n5000-s1741-final.pt",
+        "sha256": "6a54960b82c57d8126fad74cb80102e5c526d6877409dabcf134a70c45f4fa5b",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n10000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n10000-s1741-final.pt",
+        "sha256": "7d75d76796c2b667f4fec7b263d7d9fb146a7674470ef750cf33a5948183eab8",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n10000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n10000-s1741-final.pt",
+        "sha256": "dc654d68e24b6904d7844f1c9a89d46793fcedb5b156487eaeba7027a5805943",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n25000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n25000-s1741-final.pt",
+        "sha256": "ede150ddc82a5f6ca49fc36fd1e363b89ec4a6beab0c3acd6feb5c24a2d74d50",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n25000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n25000-s1741-final.pt",
+        "sha256": "7a1fdd39573a4031735e24b8deea42affdb10a9032223f25dba2bd65375d41fb",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n50000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n50000-s1741-final.pt",
+        "sha256": "5ae31c8e6d74b89731aa640b356b38fcb26e939da7779b511acd0f50d67de6da",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n50000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n50000-s1741-final.pt",
+        "sha256": "90f583d84115cfdae5b855eeb4b9c3ead55f3b182099c0bcb9eba74590cdc92a",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n100000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n100000-s1741-final.pt",
+        "sha256": "1e9dc73b9c0300fa5058e7b5689869226adfae033178a97a2678d8e41a9c68f7",
+        "bytes": 42532,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n100000-s1741",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n100000-s1741-final.pt",
+        "sha256": "26a890751b92911c8dca8357b18363f22f6c78cd514080f16f5fcdc19a8708b6",
+        "bytes": 64450,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "primary-A-w32-concat-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 3750,
+      "final": {
+        "file": "checkpoints/primary-A-w32-concat-n120000-s2647-final.pt",
+        "sha256": "20fed96efc4f747cadb707e1f2e1944b9424f58879c01078957c11162cb1a66e",
+        "bytes": 19376,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "749fead52029fe94a638f1e8ade724961a18e1ca3f8cf2adc6d1e8722d5aedba",
+          "bytes": 19672,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_001.pt",
+          "sha256": "2145b6113e03f3019ef5befa57ac99fbeeded014e2368fabbaab93c92c22e5d2",
+          "bytes": 19488,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_002.pt",
+          "sha256": "a3bb5419b1d3eb990645ca6d5f168f02e480e599333b8a49f8acc5ff9f82914f",
+          "bytes": 19488,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_005.pt",
+          "sha256": "4a73be677df677978d5d0aa58cfd3464fd22b8453ff50482adf2157f1a664b7d",
+          "bytes": 19488,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_010.pt",
+          "sha256": "264928780d859d4b23ce254eb862c3cb911e40cb7986884e6d89a27f5241df6e",
+          "bytes": 19488,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s2647-epoch_015.pt",
+          "sha256": "fcc52527910d7f144e2a4e51fe1328289daa6bb00e4f2c1a0dc65a206133c74b",
+          "bytes": 19488,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w32-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-C-w32-film-n120000-s2647-final.pt",
+        "sha256": "592908b6d1a3236668cb7f46aabc88d10f0193909c15d9aa23582500ca93f1d7",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "b2484c961777901c3f3c07e006cf866be0ded34c150c2c3ca5ce94a4144ddb20",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s2647-epoch_001.pt",
+          "sha256": "ed5cd190d6d38fda80e31004b3893f60bd45bed9275372bb4210be7e5fb64a72",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s2647-epoch_005.pt",
+          "sha256": "7199f6c2b8e1aebc00180067036a7563162ca36329faf231091845906d020612",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s2647-epoch_010.pt",
+          "sha256": "c562ceb2cf24900104ef00330878637cdc44b7a1132ec5572665221f7b5e452e",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s2647-epoch_015.pt",
+          "sha256": "bea7c2b2a951b1f0499583f68af3e6607b9b6c2c23af5c13c07e85cb949992a4",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w32-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-D-w32-film-n120000-s2647-final.pt",
+        "sha256": "23400d1b4d3d910411d98094011ee4f31e92be1164a4106d0ee57182be39e997",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "32506e0d6c6d4e41dab08c00118dc41c34cfa8858afc93250bb5ba6358c9cfb8",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s2647-epoch_001.pt",
+          "sha256": "5be173e1e6539c0feea5cfe286eec17b54c7584eff4e7e8fb7b082195f45cb3d",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s2647-epoch_005.pt",
+          "sha256": "7bb02b1cfcc3cfc924db6fa697937f9f56a7789dba544f6542f3b165be0e149e",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s2647-epoch_010.pt",
+          "sha256": "a7b3386f2607570bdd464f74684b985861e6defb04b407cb7a6355d5a3a7c4f1",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s2647-epoch_015.pt",
+          "sha256": "be988fccf5f6a1f933ff921b5218203775be5b81f5059639e1f4b8e252a0c774",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w64-concat-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/primary-A-w64-concat-n120000-s2647-final.pt",
+        "sha256": "930caf8706c1f59466d8865e7ae27b247a33b7b86d5088f4b3752d48c1305bd0",
+        "bytes": 42544,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "695097bdf1b16ac0480ca4ca26c1b479bf7dcff834bf4e9fe726dea74c2dbbdb",
+          "bytes": 42840,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_001.pt",
+          "sha256": "d67806a9bba2d9048398fc0c52bb4b218dfe6a86a3f41102f5b1201323edc449",
+          "bytes": 42656,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_002.pt",
+          "sha256": "70e08ffcd539195c2afb714bad3c4b4ceeb98576a6f990897dd1752e43ed9f06",
+          "bytes": 42656,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_003.pt",
+          "sha256": "a99c2ac8aeebb4c123cc6890ba3183469d0d7b6f522a2c5f838593a89aafc7db",
+          "bytes": 42656,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_005.pt",
+          "sha256": "c61fd03ddbd997d7fd28482f0f00289ffedd03397529575ede474634e035c226",
+          "bytes": 42656,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_010.pt",
+          "sha256": "6d0052228c5468bee8df118712b833906c3cb1a9e0df53514639c485d32a0adf",
+          "bytes": 42656,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s2647-epoch_015.pt",
+          "sha256": "7481d1c3d58dce972901896fbe54053d7281390aedb61a9640a14d4be3fb236f",
+          "bytes": 42656,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w64-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-C-w64-film-n120000-s2647-final.pt",
+        "sha256": "ec64851d860a2ddf0cfb6f1bb459a6ce660da86d404f26136e3ade9fed5587a0",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "61c66ff9d61bdf0bcfed2cf5b5f3f2c7bc86db48084822f20064b72cceb62f08",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s2647-epoch_001.pt",
+          "sha256": "a7507bae409d1d42a656945deb4d9188c8f3c2481de43169c7d9fb11f738d161",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s2647-epoch_005.pt",
+          "sha256": "da8baea1745042b78e1ccde2fbec0e2988a1ba0d0915db29ccf5507c945c8404",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s2647-epoch_010.pt",
+          "sha256": "34d88bca4c22b0cd3cf21da4544cd55713682b30386a6f571612d22e9a083c50",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s2647-epoch_015.pt",
+          "sha256": "cd8f9a15cece7c73d0e6e740b5b59f6e1f31cda7698120b60cdef8b406af7357",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w64-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-D-w64-film-n120000-s2647-final.pt",
+        "sha256": "ca2e0357eca0afb37f95e97fddab9af4fdb6cb3fd3fde11ee7a789584f427d36",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "bae1a35a4819322b15d157b0bb71a96e89448abf90aae7e7e2c5d95a0bcd2901",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_001.pt",
+          "sha256": "673481238cc99debf78e0069bacf44a8b3bc75728dd7b5f61e73f6bb7a0b4951",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_002.pt",
+          "sha256": "706fe04d14a914d553bfd3ad0fcf7efb10ba8cf472a423a99457ddfc13dba1c9",
+          "bytes": 64530,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_005.pt",
+          "sha256": "45aea77d5ce8cb9282a48b0b739a6cfe201e0d42cf2407e2517b364c44dfd319",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_010.pt",
+          "sha256": "7823201ca5b26549f6aee996e31dbf5618841c2cf10afc262afa782e99488eac",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s2647-epoch_015.pt",
+          "sha256": "1a1baba3711baf082b37f698fafc0a41edeea98d55ae508cda0393ac1fdde43c",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w128-concat-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 27270,
+      "final": {
+        "file": "checkpoints/primary-A-w128-concat-n120000-s2647-final.pt",
+        "sha256": "7254dc1de335d85d0b746568a187ce5286f6225f1c4ed8c66e164632dc5109b5",
+        "bytes": 113468,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "4ee10d831383eb60492821e58589f0747d6b123be1e82a56572101e28e69ca77",
+          "bytes": 113764,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s2647-epoch_001.pt",
+          "sha256": "743d72b9fcabda0c04204bcd801862d59da3540ed1ccde2e875242e878ffbb8a",
+          "bytes": 113580,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s2647-epoch_005.pt",
+          "sha256": "86bb8f17b04b4a64d817cb6c458862cb028f2c84ec530dd76ec331df99f37800",
+          "bytes": 113580,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s2647-epoch_010.pt",
+          "sha256": "4c9b328b13e59c1578113b54b85df4c959922d3de865af115cdaa7e5093a8c81",
+          "bytes": 113580,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s2647-epoch_015.pt",
+          "sha256": "03be704ba9a788100d989b784002291b06b4b31f7cc13b1a58be7c2d8f25d2c5",
+          "bytes": 113580,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w128-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-C-w128-film-n120000-s2647-final.pt",
+        "sha256": "eb55c291864fb012ce56cbfe951268be53ba1d01d5bba66e0735acf7dcb703a1",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "3e08964d48a29a94077605a502ca4c455d95302bbbeee3b43760af6ed60009d9",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_001.pt",
+          "sha256": "beee440f80bbaaa9a66b733dbb016dcd8ed50bad6b229e32480f889c16efb849",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_003.pt",
+          "sha256": "2117ab9e91ed3100020158ddb65fa4c9b5136be11b15f010e8dc0bdcfbe464cb",
+          "bytes": 188706,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_004.pt",
+          "sha256": "08548cc476f318a579523916384e6414982a23aeca4fd566d2cb53784323a804",
+          "bytes": 188706,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_005.pt",
+          "sha256": "5310151d7f1c3545b8b178eca4bc9912046cc61bf1deb80e4d062b66180a907a",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_010.pt",
+          "sha256": "d09fa0edb760cd35fa98a62b141e9a6bee3e2d5503274c5820fec84c5fad7938",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s2647-epoch_015.pt",
+          "sha256": "77da40a2bfb46206aa9328a0e8fc4b0009e570fcc70b98939773718402cac41c",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w128-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-D-w128-film-n120000-s2647-final.pt",
+        "sha256": "49534ecd070339506812ae6c52b3e6e92fd6dc60ec95ffa8c17f94cdde660c20",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "ed887e5c1661f84f9651e2ec0593c921984f237a9a6509c22ff8ee7106414eb6",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_001.pt",
+          "sha256": "da7f1f22d451a53498e13b67535a9adb111d76388da8ec6bbfa0296374d14a78",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_004.pt",
+          "sha256": "7cfc5cbfea3f3232bb54d2fa8cde6c00994f38d30d0fdac6aa35539b11bc27d2",
+          "bytes": 188706,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_005.pt",
+          "sha256": "ff8c49a7aae4faef63f40d332e45e59e24427495eafe6ecef19a1211f845a661",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_010.pt",
+          "sha256": "c290700fd7e57fce278044505dbb8f585a33b53e8d6a552855ca5f2f4ea0ab50",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s2647-epoch_015.pt",
+          "sha256": "af6a29e7f2f10076cebdba7a12124d0d346e25ee7e144dc4b04c2cd394ead25d",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w256-concat-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 256,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 87302,
+      "final": {
+        "file": "checkpoints/primary-A-w256-concat-n120000-s2647-final.pt",
+        "sha256": "6fb3119edc1b156b9083817298022cadf7a960c292c2973a3c1d3d79637efd17",
+        "bytes": 353596,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "918b6cf0a001b6a4c1b2037da61adf16772e8917f8ffce603745e61b5efcddf6",
+          "bytes": 353956,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s2647-epoch_001.pt",
+          "sha256": "621a2269d2dea03277845df0fa92a883d655730b4adfd3f2edac32392380ac50",
+          "bytes": 353772,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s2647-epoch_005.pt",
+          "sha256": "0d31bb3f7384fb564e8fb07087e1f393dc9ea30938fd27b0e14650c7dfa10ec8",
+          "bytes": 353772,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s2647-epoch_010.pt",
+          "sha256": "63660e9b63ff77857c3b96ad30852817028c70267e3c681dfd8745f5b8de8eba",
+          "bytes": 353772,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s2647-epoch_015.pt",
+          "sha256": "68b8b862fe69aa2b1a4c1942a7f11b1575774cd3f4ba464b1e34e27e226e446a",
+          "bytes": 353772,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w256-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-C-w256-film-n120000-s2647-final.pt",
+        "sha256": "5e5e67209bf4945f30aa22993a1e9d1cb4466e8d0b2f138a762445568dfe432c",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "2a12ac8fd92a75e0aded40f6f49a814085413fe91bda586416a412b729a5ae89",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_001.pt",
+          "sha256": "e46965992ed260cee3a5237e87370af2e8198d00291b5f210d683811edb2e253",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_002.pt",
+          "sha256": "f0d7e43454f755fd06850783f7b4f3dec8197254dff058ae27ac441a61cb318c",
+          "bytes": 633634,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_005.pt",
+          "sha256": "058e42923dd5b30f9fa22a5035ea6f7ba92482a92b64ac5791e366c104e08562",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_010.pt",
+          "sha256": "db78297bd8b0063cdebcba036e283cbf0c83dfa85a9a2d3e7bad4b54db48adac",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s2647-epoch_015.pt",
+          "sha256": "3699274d06d64290b2ca0982d1d5d956d0acaeadf7b5f88e52407927af06308a",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w256-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-D-w256-film-n120000-s2647-final.pt",
+        "sha256": "2bf3ce2b9450e9cb5bcc94eef1f2162af8ea06e6bef3d1a34947fc0cb8fd0b67",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "472d51c88384253de55bea0d6965da0056e8e26b47419c9870fe5ff9681ded65",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_001.pt",
+          "sha256": "dabd100989996334fa592f8c8fe5383198cfc45f142d556d49289d0fa7694de2",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_003.pt",
+          "sha256": "96abc97b549bd956f56bb1eb8bd962b675cbb301915b4e88fd3ddc80f4379c28",
+          "bytes": 633634,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_005.pt",
+          "sha256": "a35869432a472fa8ebe9131b3106e53abd4888c1af6be4319fd70d0bb492c9d2",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_010.pt",
+          "sha256": "9a72048eead0d9b38c9e57623bc14518dbb29a09ea3a7d8200e555ddfc7e3842",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s2647-epoch_015.pt",
+          "sha256": "5d50e72190826e1eb9100428061946b55aa6d538b98e82df9f8306b4e20340fa",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-B-w64-concat-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "B",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 11398,
+      "final": {
+        "file": "checkpoints/primary-B-w64-concat-n120000-s2647-final.pt",
+        "sha256": "930c55e02df13f1503fe3c6ecc8a60f2e1e06071ff8d8c8d216b4c245af45f24",
+        "bytes": 50224,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "c001c156b6d7836704da06466afcc9ae403dacc49a044b2ddbc43a2a801c139f",
+          "bytes": 50520,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_001.pt",
+          "sha256": "a65b369167e12ac3761967cd2da3a6ac26d25849cb5cdb2375014759a33a4058",
+          "bytes": 50336,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_003.pt",
+          "sha256": "409ec4f71498ec2b5639d1c750f310ffb61eec14e7568f97a89ab01ea55f9a09",
+          "bytes": 50336,
+          "epoch": 3,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_004.pt",
+          "sha256": "869c932e2ca8407f25b36fe2703eac24c11e5620553fb646bff5584324174eb5",
+          "bytes": 50336,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_005.pt",
+          "sha256": "8f58a9a745e770305496353119f9561ddbb134e863a13ec52130de4b3f3a1d3d",
+          "bytes": 50336,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_010.pt",
+          "sha256": "17b174984f21c46070c795db7587a817829bb548a22df69a472ca923c2a0ad67",
+          "bytes": 50336,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s2647-epoch_015.pt",
+          "sha256": "d7cac6598953df6720cb2fa17906f5bf64a1a717e45e9aca4965115199ce3cc2",
+          "bytes": 50336,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-F-w64-film-n120000-s2647",
+      "config": {
+        "regime": "primary",
+        "arch": "F",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-F-w64-film-n120000-s2647-final.pt",
+        "sha256": "d3128c7dc33ff70d73a962faaa1e83456aef4d72b592747ef0d41a8d25008fea",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s2647-epoch_000_untrained.pt",
+          "sha256": "ff0e97fe56b6e3ea92723e75bf67eda04bfac26696f343eec1b3133d109e1a84",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s2647-epoch_001.pt",
+          "sha256": "ef3c726a3bb37f116f0a82572d60386192f1a7327c7763e5dc732276df228f4f",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s2647-epoch_005.pt",
+          "sha256": "416c443dd2496803f295584f6f70d1ee85782fbae6c2219876126ab5a6d51aab",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s2647-epoch_010.pt",
+          "sha256": "624b805e20524a244ba0156391effa81344ddb3b5168735b13e3c71a5161a8ab",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s2647-epoch_015.pt",
+          "sha256": "ddfacb6ecb35cc90ce00f6f28b4f46b68f0c0d99bc483c37d403e4c9d469a806",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "completeness-L1-w64-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness-L1-w64-concat-n120000-s2647-final.pt",
+        "sha256": "76d75b6d42fa552a925c79bc30281da7026c5e13030c257e3f5ecd660d705ccd",
+        "bytes": 43192,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L2-w64-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness-L2-w64-concat-n120000-s2647-final.pt",
+        "sha256": "9da3cff20963d21c328fc39702637004d33b0a77e122d5840b9ef1a2bf6633f7",
+        "bytes": 50872,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L3-w64-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness-L3-w64-concat-n120000-s2647-final.pt",
+        "sha256": "7f716cb86c1e1a6dfcdc055389610bd73cc6b345d71e260717dc2398bb6ba3d1",
+        "bytes": 46648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n1000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n1000-s2647-final.pt",
+        "sha256": "9ec90811b00a89174bd44f7873615e003fb2532897385b39ecf1d1eb741ab45f",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n1000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n1000-s2647-final.pt",
+        "sha256": "ae0522ab6f5ce5d006880c535664f31d82d937c0db9a3e618bcbb32bac6abd09",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n5000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n5000-s2647-final.pt",
+        "sha256": "1219516981a798d4509b033b14bd15fa8887c961558583f90e081c51aa7e3116",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n5000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n5000-s2647-final.pt",
+        "sha256": "bb3f84225f6d1d4e0a134ad40622e81ad4219a88300da4fb2c06b964ab526832",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n10000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n10000-s2647-final.pt",
+        "sha256": "ff2900d56d5815b6e1f41351669d1ab9ebb7aa27da8081b3a4fbe550c3b20d24",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n10000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n10000-s2647-final.pt",
+        "sha256": "59d956795d2c4d66b3b654c7d7cd5a41a485da8e89c1c7acfb047448a38a26b0",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n25000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n25000-s2647-final.pt",
+        "sha256": "98eb0a380da769103d235b8663d186314a6c3dab24c4e582d6e1be71683ca042",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n25000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n25000-s2647-final.pt",
+        "sha256": "7774ab25e0dca11170895d4d8f8296d095644d4c4455a9a6196581b937955ef8",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n50000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n50000-s2647-final.pt",
+        "sha256": "b89409f355ed42300297446744a6038485a4c84506d7b81720dbbf51cc351347",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n50000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n50000-s2647-final.pt",
+        "sha256": "6dfc762c73bd28e3a9e53a1b0c283789f45dd506ed425d908de89c61ac2bd189",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n100000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n100000-s2647-final.pt",
+        "sha256": "504b2d9647b4fc5112b9085be845948ad71b5f409b378177eb9e4d468db8fcf1",
+        "bytes": 42532,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n100000-s2647",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n100000-s2647-final.pt",
+        "sha256": "f66e0821f1b806526c6a5cae03d80883673b3d955abca79be25935188558e9f0",
+        "bytes": 64450,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "primary-A-w32-concat-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 3750,
+      "final": {
+        "file": "checkpoints/primary-A-w32-concat-n120000-s3571-final.pt",
+        "sha256": "631b1d03582389cba0cb620683469dba39d8f00215986ddb1b88b55249e2f5d9",
+        "bytes": 19376,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "fbe071fd00ef8aca25e9f449ec67ab3660ff3800b6a0f903a6bf7e500b665eab",
+          "bytes": 19672,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_001.pt",
+          "sha256": "b47edf6a524687d9cfb0bb1836646e5feaf2a5a865bd79b261f97e07b418b57e",
+          "bytes": 19488,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_002.pt",
+          "sha256": "1f7ae8343ea6b969e4e68649b755806bfee607e61d8fd5399a3ade42d6c4a509",
+          "bytes": 19488,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_005.pt",
+          "sha256": "5f34d51049aa23d7a478eaaaa54a586a140163a951940c2a8b1b3ce4838ceedb",
+          "bytes": 19488,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_010.pt",
+          "sha256": "33bccf710b8c915c08d55360237ecb3089ce3af75d970eee97d81aeb700ab6c1",
+          "bytes": 19488,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w32-concat-n120000-s3571-epoch_015.pt",
+          "sha256": "60bb7a5f798f56d6c513c97fa5936cb48b5d0bc1d6d503d4bdd8aaa10e122d15",
+          "bytes": 19488,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w32-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-C-w32-film-n120000-s3571-final.pt",
+        "sha256": "a8d65e7541d52aba6db134a2915c6ce95c4677131aed230b555cc9f8d1ca4eae",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "b3d5113d4c8628e051ec2d8233b97df062d2ada0dbb7ed6b46e6320a0a6f6e3e",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_001.pt",
+          "sha256": "2d07027e72bc540be5c030bb12448e8601a9d7aefdec273ba9e40571d5a4aa78",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_002.pt",
+          "sha256": "a65e7fcc8b1eeb718fd85725fdcce67a706d0ae337ae80638fffaab3211f9ca8",
+          "bytes": 27026,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_005.pt",
+          "sha256": "f285e08afa0246e9a8b94874e0a43f0650442254d1628ccad9a9757a5ebdc3f8",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_010.pt",
+          "sha256": "811b9416414cfdc119d628387c63181f7aa0acf1c12d97bde391f22f81f47ae9",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w32-film-n120000-s3571-epoch_015.pt",
+          "sha256": "603c3ba1e8319660aa6206fe1aa0e5e1343a1571fe6727b4db7cf3d8a72e1963",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w32-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 32,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 5286,
+      "final": {
+        "file": "checkpoints/primary-D-w32-film-n120000-s3571-final.pt",
+        "sha256": "20a7d63e864d1ed93f6942cda15248eeae2cae9639ea64513a699441a364ea4d",
+        "bytes": 26962,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "3c8471cf61ac50614a7eb6b1e30438cdf8b3dcb0f3ab3fe95b28569e601b8508",
+          "bytes": 27314,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s3571-epoch_001.pt",
+          "sha256": "d4e47631ed2d832b9a0099fa97dd2f74960954c49f87ccf1309d9e9b898f812b",
+          "bytes": 27026,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s3571-epoch_005.pt",
+          "sha256": "998d5efa8690cee3b64d656e75bf6986bd7c8ff9b4e6b70108b212653deffdff",
+          "bytes": 27026,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s3571-epoch_010.pt",
+          "sha256": "72c937e38e4c6ebd8a4803cde1fcedde37df4d0189f73c6be0e73311c8fa38cc",
+          "bytes": 27026,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w32-film-n120000-s3571-epoch_015.pt",
+          "sha256": "34dc25a9284bf727e1f89c65cf0f0be26b7548d954720abd04662bf72ddb1ebf",
+          "bytes": 27026,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w64-concat-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/primary-A-w64-concat-n120000-s3571-final.pt",
+        "sha256": "9033dbc873374ac9ac5480f172f5e199c52591bba93f98e64efce08a5016304c",
+        "bytes": 42544,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "393943017b0d66c667e868c7f434dd48167e0628c892fc8b29d354238ac27d6a",
+          "bytes": 42840,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_001.pt",
+          "sha256": "0e1e9b6d4e2f7b3047d4dd44186639d7e1bc14f3e050f82dcde3715f9c1e7c54",
+          "bytes": 42656,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_002.pt",
+          "sha256": "a3fc9206fb5e387d33b68685c5ddf28a2c34a910322a170c26abf6150bbb9d86",
+          "bytes": 42656,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_005.pt",
+          "sha256": "899fca20f6e5370953d79d8f87978f63e4a5196f1e33ecb573caadb6608efd18",
+          "bytes": 42656,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_010.pt",
+          "sha256": "080baca393fd5f45118ff7ae95b627d3d54ea6b8ab24de8eccd678b6b5598010",
+          "bytes": 42656,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w64-concat-n120000-s3571-epoch_015.pt",
+          "sha256": "d13c27a2aa2219baee58452041b6f021abc754939633a15e517876991ed46ed7",
+          "bytes": 42656,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w64-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-C-w64-film-n120000-s3571-final.pt",
+        "sha256": "707986cad34d3912831e3c2eeb137b13b90c48770c07d932be5e765de32c0704",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "2ae5ce3365903a207a9bec2204f258eedfa15790d41d6db42f058a0d9a1b73e7",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s3571-epoch_001.pt",
+          "sha256": "e3483da955c51dff64f28289d9fa0822a9d38995b489e53ada1beade9707eac7",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s3571-epoch_005.pt",
+          "sha256": "391e991a3330909ae6e65b5eb34a230503a8381a1bca4c013022627da4fdaae6",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s3571-epoch_010.pt",
+          "sha256": "ca420b1792521b02a8d943135522fe328b824835e70ced29ae7427e88914fec2",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w64-film-n120000-s3571-epoch_015.pt",
+          "sha256": "a0a6366e4026f8d8728357ba88d6a2cddc09d15aae4c8dbbd2a73c56b75b6b9e",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w64-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-D-w64-film-n120000-s3571-final.pt",
+        "sha256": "0287b777d8c240902273dc67899e890fd56815efbbb37920050071181c2e8e79",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "c11881ee0dd661378d75b51fa21e5ce72dade5223eb2a86b076b68abe11e0fd7",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_001.pt",
+          "sha256": "deba419b2b4a7c8fdf95a8e64f2dafc86caa987681eb74e5835f0c81f7a83b76",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_004.pt",
+          "sha256": "5c7e2adc03f263038ed08351b66d23df7fa84ae506ae053c0dd5e19a7c627d94",
+          "bytes": 64530,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_005.pt",
+          "sha256": "02bd0e310bf0474310d0c7b12b472ef63e117c82504ab4756d12fd2edf14adff",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_010.pt",
+          "sha256": "fe00b54eb713bf95c7d6d22964a7f3de80a66ac83dc4ab436f12129a283c9cd8",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w64-film-n120000-s3571-epoch_015.pt",
+          "sha256": "6117791712181d270d3b9b92751c8eedeea13537d02ceaf70fb4025e5da9caa0",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w128-concat-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 27270,
+      "final": {
+        "file": "checkpoints/primary-A-w128-concat-n120000-s3571-final.pt",
+        "sha256": "19a39c7eed1cf77f1582ebf3b3a025372d4baa0c93799a450c693be00a7a9d24",
+        "bytes": 113468,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "6cf4279365e107c134a364e4f4000f0d3905e8432465ffe52877c7dcd2867447",
+          "bytes": 113764,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_001.pt",
+          "sha256": "5994c33568e6543c07ac8f300e5f42c9cc5ecf8e03af33bb9ee8646e7a359960",
+          "bytes": 113580,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_002.pt",
+          "sha256": "fbca24e2c468eb1679cf880f4e816df3d344e054c44cd612771666d5ebb6af67",
+          "bytes": 113580,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_004.pt",
+          "sha256": "ca8a0deb208f5c1a2a03aa79b4234d8ec0bb8c74cfaf5263e59d2622a67f6ffb",
+          "bytes": 113580,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_005.pt",
+          "sha256": "f1a07cee4522f1cc8c512722b7051e81f1c9420076830cb31a01301aff8efa78",
+          "bytes": 113580,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_010.pt",
+          "sha256": "d00abf646226849582c0ba8facdd58c7f4f90f70a48aa58eae40a61f9d17886b",
+          "bytes": 113580,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w128-concat-n120000-s3571-epoch_015.pt",
+          "sha256": "239ce035595e7fe0050e5556455de0ec100648c58c342195f189247630ff8ea7",
+          "bytes": 113580,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w128-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-C-w128-film-n120000-s3571-final.pt",
+        "sha256": "d9b9459db77637fdebceae4d0fe0dc4acd3014b231342149ae19e1ce003f0020",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "c1fea8ec03e430f10318631e56f880cf0ec23d37edacbd77d9adb0b602f46386",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s3571-epoch_001.pt",
+          "sha256": "08173935f2306e6d6ae26a85ba9868aa898948b53e2dbe2c1ae6f407640a9d9e",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s3571-epoch_005.pt",
+          "sha256": "3ecc9c0fa97df7dc5c8ac9e6dab6e2b7bca810909c3840af156dc2bce6098bf7",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s3571-epoch_010.pt",
+          "sha256": "29ad5b5ab577f73d7dfb058fd8a37da0fd4205d8146f2fcd06db25b80dbf56a5",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w128-film-n120000-s3571-epoch_015.pt",
+          "sha256": "66ccb4e9b52d424cebb207d3ebf29badf9450fcc3a2cb7bb632dd47a18d1fb13",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w128-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 128,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 45702,
+      "final": {
+        "file": "checkpoints/primary-D-w128-film-n120000-s3571-final.pt",
+        "sha256": "7f05939d98e5abfbe13d0165ef77ccfa7b9d66c130f67d68cc6fb6079cb2db9d",
+        "bytes": 188642,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "48935534b9f3daf35e636cd98386e8c6873959d375787d8e6424d699208267d6",
+          "bytes": 188994,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s3571-epoch_001.pt",
+          "sha256": "1cc0b1bd3844f88e566c8adc41acc4852aa276b8d9f00af45a76252fe44739cd",
+          "bytes": 188706,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s3571-epoch_005.pt",
+          "sha256": "b6bf5b7d0f42af9eb171421e10d55f6ffd2e1745b3f9a30e2aa60abd0308ff00",
+          "bytes": 188706,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s3571-epoch_010.pt",
+          "sha256": "9615bd7d6fadbfcedfe3e71116acc31a5dfa96ae1c766e4b7c6aaac7d17f4c6d",
+          "bytes": 188706,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w128-film-n120000-s3571-epoch_015.pt",
+          "sha256": "e1f9fb7112691503e347b13fc3d50db3684942835d0a3ad6ad469530ae334b8c",
+          "bytes": 188706,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-A-w256-concat-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "A",
+        "width": 256,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 87302,
+      "final": {
+        "file": "checkpoints/primary-A-w256-concat-n120000-s3571-final.pt",
+        "sha256": "03f6e4388ba6f4e672ef5e8e66579e75840ab603b113c34b1ae947335a20fe16",
+        "bytes": 353596,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "3a3418b9b316fe0aae5c353f765c6ed03b8ec17312c3e3c42eb0bca26400d101",
+          "bytes": 353956,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s3571-epoch_001.pt",
+          "sha256": "222bc83bf0f28bfc07df866242d5f993dd854d58d7363de45de5fcca4ee44cc5",
+          "bytes": 353772,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s3571-epoch_005.pt",
+          "sha256": "f2a122bb6cf6f24536efae7a29f545f101ef9a3bbc9d78ddedb4a6d39f5058b5",
+          "bytes": 353772,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s3571-epoch_010.pt",
+          "sha256": "2d5c3530171672cd1e338ca9ecf794cb71ebd995ee6d8b066b6bdcb80c53a417",
+          "bytes": 353772,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-A-w256-concat-n120000-s3571-epoch_015.pt",
+          "sha256": "37d3cc29d0255a9a051e760c1087ac047f28e5a61eb8706457043c7060946758",
+          "bytes": 353772,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-C-w256-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "C",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-C-w256-film-n120000-s3571-final.pt",
+        "sha256": "c0ca432346e44b8bfa5d371f79ea5fbd9dd1359b55dc6a809013880b227046bf",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "c4679284bf0bc1df344abe8beb80d0e220100dd6e1fab6a0cf8957a211e4e2ad",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_001.pt",
+          "sha256": "3ef3d661a9d188e940cfc6a1a0cbb1ed166c9846221e230b339e462d6f74f1fb",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_002.pt",
+          "sha256": "9a90efc3bedd7106482d1b808d9b1554089b0e8010fadd35501ff4eb536199e8",
+          "bytes": 633634,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_004.pt",
+          "sha256": "c977d22c6125670fa48c3d26b1b4f72845ca8476e79288ab84a466d7f5666fdc",
+          "bytes": 633634,
+          "epoch": 4,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_005.pt",
+          "sha256": "9ec272c73c3fe18834dddda0a69acf1557dfee8805a23eece41f67ff6fe470c9",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_010.pt",
+          "sha256": "cc737700459de7ba7068e4b7836afb9de97a3b6b50a8cdc8fa1358dab90929ec",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-C-w256-film-n120000-s3571-epoch_015.pt",
+          "sha256": "54178f0b7bad8a7b50a4816285ca9b360dcbed91f2d0207467f9d3ef0508208f",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-D-w256-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "D",
+        "width": 256,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 156934,
+      "final": {
+        "file": "checkpoints/primary-D-w256-film-n120000-s3571-final.pt",
+        "sha256": "12bccf1417d1b085af551f986036592c5111d5806ddb962de27f1cc9d5694757",
+        "bytes": 633570,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "91fbcbf807802dcd71260ff0ad976bd6ac2c9dd1e2120de7ff5705352ed52f44",
+          "bytes": 633922,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_001.pt",
+          "sha256": "506c975609ce2df3b5f7a25e109a160eb5a03a210a906c3993b7ef958af88787",
+          "bytes": 633634,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_002.pt",
+          "sha256": "b71559df4b6bb6183129c052467319c825e1f01fb0d2e53a571b29d22fb3ebd3",
+          "bytes": 633634,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_005.pt",
+          "sha256": "7d302a5c3c8a0e5ad74c79b302013e90fd8228f3e11d6db4c6231d80db71f196",
+          "bytes": 633634,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_010.pt",
+          "sha256": "6ed62f7a1a480a0b116d1d2b5fafabdfd95dfa3c27f073f7b165d88171f231a6",
+          "bytes": 633634,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-D-w256-film-n120000-s3571-epoch_015.pt",
+          "sha256": "fa5d436ab9a4a944f40e13c0dd461e32cce7ed7a6aae9144b6ff679cdf1cf83f",
+          "bytes": 633634,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-B-w64-concat-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "B",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 11398,
+      "final": {
+        "file": "checkpoints/primary-B-w64-concat-n120000-s3571-final.pt",
+        "sha256": "63ab1679bc5d54972780f472fdc5be78e2c88daa3d42b0e49057dd7df799eb48",
+        "bytes": 50224,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "c19a787c609ba101a717fae50749b4aa0828b6882e45ba14ae3953fa62da9b5b",
+          "bytes": 50520,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_001.pt",
+          "sha256": "f9e688df0a7334fd24854edf5212d0dc166f5eb9af0197a1cc429981bd7ead37",
+          "bytes": 50336,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_002.pt",
+          "sha256": "c7c6e87564bf567f9bef754fd737f7b9b3ea79e2040bedffd31d054ec7573b93",
+          "bytes": 50336,
+          "epoch": 2,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_005.pt",
+          "sha256": "e869477504351e4a91c2260fd07a5faeafc7b027308732474a0c5b291f83116e",
+          "bytes": 50336,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_010.pt",
+          "sha256": "bb9d039fdb70b8946feb063e765d371edc0ab1c2d44ab487a6eef379b0f25fa6",
+          "bytes": 50336,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-B-w64-concat-n120000-s3571-epoch_015.pt",
+          "sha256": "687fae43286559a883360b7e731abd940313b9d99f05e6df5e1a40b141ee57e4",
+          "bytes": 50336,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "primary-F-w64-film-n120000-s3571",
+      "config": {
+        "regime": "primary",
+        "arch": "F",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": true,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/primary-F-w64-film-n120000-s3571-final.pt",
+        "sha256": "5ef108a62719a84f081ff4065a9d99d4d06ebffa4a8f373eeda4550e227baf46",
+        "bytes": 64466,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": [
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s3571-epoch_000_untrained.pt",
+          "sha256": "938a2ec19611150ccee8ce7d894e79611e4919656f89d710a67cd998f6bfa25a",
+          "bytes": 64818,
+          "epoch": 0,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s3571-epoch_001.pt",
+          "sha256": "ab16437a253a1b3ea54672aa7fd7a4622c6906aee46c012cd8551eed8dc4121c",
+          "bytes": 64530,
+          "epoch": 1,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s3571-epoch_005.pt",
+          "sha256": "b4c4e204340c239946dd2b56a8626d3c7bf8fababbdef67c0e062ec278ffdb49",
+          "bytes": 64530,
+          "epoch": 5,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s3571-epoch_010.pt",
+          "sha256": "2863c982ed3b5a6f497232209c06e1b61933fa1e8a2dd23d220cbd4b0015a23d",
+          "bytes": 64530,
+          "epoch": 10,
+          "strict_load_verified": true
+        },
+        {
+          "file": "checkpoints/primary-F-w64-film-n120000-s3571-epoch_015.pt",
+          "sha256": "e9466124ea58e62d6635e3f0f72980405e9351b8f87cefd2848efec3e03b237d",
+          "bytes": 64530,
+          "epoch": 15,
+          "strict_load_verified": true
+        }
+      ]
+    },
+    {
+      "id": "completeness-L1-w64-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness-L1-w64-concat-n120000-s3571-final.pt",
+        "sha256": "bbf4abd299222710cf99923ac7edbe326905f4bd77f4303e5a170fa478ca8983",
+        "bytes": 43192,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L2-w64-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness-L2-w64-concat-n120000-s3571-final.pt",
+        "sha256": "5a66dd99ced73bfba8905670f6d7e02b61219bca769a8fd9e21012d001c7bd4a",
+        "bytes": 50872,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness-L3-w64-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness-L3-w64-concat-n120000-s3571-final.pt",
+        "sha256": "debfcf34c6f7a4240eaa4c6484cd675dad1f5bb845d002f3c093254790e6fbf3",
+        "bytes": 46648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n1000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n1000-s3571-final.pt",
+        "sha256": "7579d09313c0ece720f098cc51fd1f02ee1bc8832b2ed9eca86f45c91cb97ee6",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n1000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 1000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n1000-s3571-final.pt",
+        "sha256": "8018a7a3f9ff52625841baf6f2f601f8ceefa3faf1f1866d87bb185c6e7870dd",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n5000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n5000-s3571-final.pt",
+        "sha256": "5bc824e4cb264e56f4c7433155a408287a23427bc4584f916da0dbd2b5117c0e",
+        "bytes": 42508,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n5000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 5000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n5000-s3571-final.pt",
+        "sha256": "5434b4f2e2ba4875279f2cb944ab316fa0b1b663a159293dac63ea9554f116b4",
+        "bytes": 64418,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n10000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n10000-s3571-final.pt",
+        "sha256": "f8ae0c60d331108308c417464937fa9e8ade01892d6c1b5da7a728447fb3c0e8",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n10000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n10000-s3571-final.pt",
+        "sha256": "44967aa0842a3f6c224ad204f1de4dae1b8c5504aa39d13b0dbbcecd9ce47fff",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n25000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n25000-s3571-final.pt",
+        "sha256": "2de9ff6bcd1105f3ae293fb530bc2ff0b8054f5a705c19a8c8fd81eb7af5d200",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n25000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 25000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n25000-s3571-final.pt",
+        "sha256": "6790af04f177746a30a5ef7c8927d79b69321d8d2171f47b2d266ccc54a6e036",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n50000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n50000-s3571-final.pt",
+        "sha256": "bb14ed8429ada1789df781f5ef67e205f0be5e9cf22b99e0be1d7c4f3790f55f",
+        "bytes": 42520,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n50000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n50000-s3571-final.pt",
+        "sha256": "179f75f2c997184369d519e380ac056b725f1ab81082a043770127f712003ec1",
+        "bytes": 64434,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-A-w64-concat-n100000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "A",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9542,
+      "final": {
+        "file": "checkpoints/sample-A-w64-concat-n100000-s3571-final.pt",
+        "sha256": "79eb6942c512616578f79a29a88c923bf3c5527607cda923ad6fc66aa54ae374",
+        "bytes": 42532,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "sample-C-w64-film-n100000-s3571",
+      "config": {
+        "regime": "sample",
+        "arch": "C",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 100000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/sample-C-w64-film-n100000-s3571-final.pt",
+        "sha256": "20fe5a8bc06ba166f36bbc6f4d9712e20910f639be1b0bd0977af8941cdcfdd1",
+        "bytes": 64450,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w32-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 3814,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w32-concat-n120000-s1741-final.pt",
+        "sha256": "bf6e5b3e24e913d8131df7d4efc51a5695fe7e095a3c1908849ec856c8c1b08a",
+        "bytes": 20004,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w128-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 27526,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w128-concat-n120000-s1741-final.pt",
+        "sha256": "5d1916d11de057c10e9ec94976babd858e7e4c3736a2036d8118e3a0a88807fc",
+        "bytes": 114864,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w32-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4742,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w32-concat-n120000-s1741-final.pt",
+        "sha256": "b6b63710bb89beec835b9e74e35d1e90d463151b553b9f46bf0ca3c1d6edb42d",
+        "bytes": 23972,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w128-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 31238,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w128-concat-n120000-s1741-final.pt",
+        "sha256": "9c08e3f952ae32dc776886430d72843fdbf43f86f614ec324c7c55a7fc7efa33",
+        "bytes": 129968,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w32-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4230,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w32-concat-n120000-s1741-final.pt",
+        "sha256": "9d5b31804ea94ce2f37c2f94c4dac14c5486de798fb92017a56d223f505217a2",
+        "bytes": 21796,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w128-concat-n120000-s1741",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 29190,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w128-concat-n120000-s1741-final.pt",
+        "sha256": "a453c018db6437fc9ab38bedb93bf8e45a275014f744db7bb411e90bbb97c3ff",
+        "bytes": 121648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n10000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n10000-s1741-final.pt",
+        "sha256": "071b1ca3e8eb20606aca8d381cc7cea351f69bb1777131858ae9e644d3007103",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n50000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n50000-s1741-final.pt",
+        "sha256": "9db6644509e11036392516c8e31fee1fbd4a33ed6ffe769ae45573581ebb9c8b",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n10000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n10000-s1741-final.pt",
+        "sha256": "6f2aa90859d898cadc033b2bac1e59fdf2d42ce2667555c6b5c5dd7caafc32ea",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n50000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n50000-s1741-final.pt",
+        "sha256": "5e16150f4c9902c53a92cd9e422b44ca17fdfb625c25da594140f2844ed92fad",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n10000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n10000-s1741-final.pt",
+        "sha256": "3294f3bec9f4293d8630383856ba024a0e959b525441847968ddafc649157de1",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n50000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n50000-s1741-final.pt",
+        "sha256": "861043200019bddfaeab8044f6d3cf319409c0885395400a893ff45ba27476c7",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n10000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n10000-s1741-final.pt",
+        "sha256": "67e7cc57d5b54224a85b3dfa430997b3fc25a026068d51ba75c17cc19dc99a32",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n50000-s1741",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 1741,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n50000-s1741-final.pt",
+        "sha256": "3980ba93a51be79d3f9fcaba49aa2b35701a74c960a203b5f740fb746e29cbc3",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w32-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 3814,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w32-concat-n120000-s2647-final.pt",
+        "sha256": "ba85361f46c4d0dbba2e68767ed057a9fce8170e2ab9de4f78353105553d73f6",
+        "bytes": 20004,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w128-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 27526,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w128-concat-n120000-s2647-final.pt",
+        "sha256": "da50e914a28fd61dae03f4afacda6c260f96267256f3f4e6f87b3f13cf35c2a3",
+        "bytes": 114864,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w32-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4742,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w32-concat-n120000-s2647-final.pt",
+        "sha256": "e57ffd72187c4f8400e518e575f5f5991248b052aadfa94572c6f7b76af4c53e",
+        "bytes": 23972,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w128-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 31238,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w128-concat-n120000-s2647-final.pt",
+        "sha256": "e1a64140d1a273dbe59b35974b530674ba8c3d67129980b7913110a5eee94166",
+        "bytes": 129968,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w32-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4230,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w32-concat-n120000-s2647-final.pt",
+        "sha256": "516ea90f4651a5fec40959177c3e7ca85fd6affffa3d7933f25e90b5e34f102d",
+        "bytes": 21796,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w128-concat-n120000-s2647",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 29190,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w128-concat-n120000-s2647-final.pt",
+        "sha256": "d43e71f4a465900ffee2165218015afb86eb86750f87ea0c4c584cd26797e98f",
+        "bytes": 121648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n10000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n10000-s2647-final.pt",
+        "sha256": "d456fa8bd6683627d069782c49ac7269b76c4eb9b3a12135adcc8d8eb4e27da8",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n50000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n50000-s2647-final.pt",
+        "sha256": "b33106544e66820c0c7cc3d2d37841b9410c21e675f05c281e7adc44b376e02f",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n10000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n10000-s2647-final.pt",
+        "sha256": "50919d290a1ad4d658f195fc90429175bd96cfa1d36386b78dde91d0cf56e270",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n50000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n50000-s2647-final.pt",
+        "sha256": "437338839775846906ac8a92387bc43e5634edfd56615283927c93e386f7e957",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n10000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n10000-s2647-final.pt",
+        "sha256": "a7c643d5a069564ba46e2b1fd9b744a1ae5fc532559e7edacb3f23a0e62ebc1e",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n50000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n50000-s2647-final.pt",
+        "sha256": "de9fb6072e2a75559283bb39eb68d0ffeda8120c80ae283e68fe25b444302e18",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n10000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n10000-s2647-final.pt",
+        "sha256": "a941753b357d8f145d79d8304e20a19daa4b93ed23697d2c7c1801918b11e584",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n50000-s2647",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 2647,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n50000-s2647-final.pt",
+        "sha256": "faa533576114078b78eff6e261a22b1d8646268b36cc6d6e10db86943bc9f67d",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w32-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 3814,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w32-concat-n120000-s3571-final.pt",
+        "sha256": "fd2c496b4935499d6eb9c7995976d44991e8b045d1bbba2f456b9838cd01ea67",
+        "bytes": 20004,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L1-w128-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L1",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 27526,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L1-w128-concat-n120000-s3571-final.pt",
+        "sha256": "66043d5b1585c02294d1c050e08e14183bb3449957236f3ad9fdddc9703ac834",
+        "bytes": 114864,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w32-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4742,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w32-concat-n120000-s3571-final.pt",
+        "sha256": "5e5d251e747f7884970635eefbce5fdb020f157513331635e62f5cd7e03cc31d",
+        "bytes": 23972,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L2-w128-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L2",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 31238,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L2-w128-concat-n120000-s3571-final.pt",
+        "sha256": "4d23ffa905e66907ca0be38636343fcb1b7b3238b487535bdb0eac7cb538228c",
+        "bytes": 129968,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w32-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 32,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 4230,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w32-concat-n120000-s3571-final.pt",
+        "sha256": "1055cb946c7c6488edd08eca6036c4394add9611ef08614011fceb11a7762e9c",
+        "bytes": 21796,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_capacity-L3-w128-concat-n120000-s3571",
+      "config": {
+        "regime": "completeness_capacity",
+        "arch": "L3",
+        "width": 128,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 120000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 29190,
+      "final": {
+        "file": "checkpoints/completeness_capacity-L3-w128-concat-n120000-s3571-final.pt",
+        "sha256": "0a855d5fcb9c723bbe5bcb6e4716107ce3e1207184910b813d973c1bcff28fbc",
+        "bytes": 121648,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n10000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n10000-s3571-final.pt",
+        "sha256": "88343c074a8804d05c1fc8dc03ede5a21fb50582d4ffab32a1c516e0e7b1a953",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L1-w64-concat-n50000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L1",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 9670,
+      "final": {
+        "file": "checkpoints/completeness_sample-L1-w64-concat-n50000-s3571-final.pt",
+        "sha256": "b28c8d588954bcb87fef98cd7da68fab5d733aae8a1264b83c935e257878f674",
+        "bytes": 43392,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n10000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n10000-s3571-final.pt",
+        "sha256": "284fece802580c9c0b0e2d38bd35c8fae74b216f1cecec188e06b1518d80611a",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L2-w64-concat-n50000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L2",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 11526,
+      "final": {
+        "file": "checkpoints/completeness_sample-L2-w64-concat-n50000-s3571-final.pt",
+        "sha256": "104f502fe716a350a2dce706f93734cd278e0904f5b2c2be467c9b70fd366680",
+        "bytes": 51072,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n10000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n10000-s3571-final.pt",
+        "sha256": "595cbe1f71c4e9853cc3dff1c5278d81a6be289a8ce4cee31f07c8f47398ef43",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-L3-w64-concat-n50000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "L3",
+        "width": 64,
+        "mechanism": "concat",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 10502,
+      "final": {
+        "file": "checkpoints/completeness_sample-L3-w64-concat-n50000-s3571-final.pt",
+        "sha256": "e792b6617481898e3d03d3203678b1e0a88e4a3e963519ed8aef917b849938ed",
+        "bytes": 46848,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n10000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 10000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n10000-s3571-final.pt",
+        "sha256": "e2133af0519c073c13f89f6677abc75a095d2f872dc683ff0845e44c50bd6bb2",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    },
+    {
+      "id": "completeness_sample-D-w64-film-n50000-s3571",
+      "config": {
+        "regime": "completeness_sample",
+        "arch": "D",
+        "width": 64,
+        "mechanism": "film",
+        "seed": 3571,
+        "transitions": 50000,
+        "epochs": 20,
+        "updates": 80,
+        "batch": 256,
+        "render": false,
+        "render_every": 5
+      },
+      "parameters": 14662,
+      "final": {
+        "file": "checkpoints/completeness_sample-D-w64-film-n50000-s3571-final.pt",
+        "sha256": "5ff539e9ab06ec65c3b164f018ad838e4eb2382e47842a308f15c4aa77db3c2c",
+        "bytes": 64706,
+        "epoch": 20,
+        "strict_load_verified": true
+      },
+      "intermediate": []
+    }
+  ]
+}

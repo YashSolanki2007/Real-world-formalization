@@ -1,0 +1,13 @@
+{
+  "python": "3.11.15",
+  "torch": "2.6.0+cu124",
+  "numpy": "2.4.4",
+  "gymnasium": "1.2.2",
+  "mujoco": "3.3.7",
+  "pillow": "11.3.0",
+  "imageio": "2.37.2",
+  "ffmpeg_python": "0.6.0",
+  "torch_compiled_cuda": "12.4",
+  "compute_device": "NVIDIA H200",
+  "egl_runtime": "MuJoCo EGL"
+}

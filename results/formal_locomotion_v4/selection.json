@@ -1,0 +1,29 @@
+{
+  "pilot": [
+    {
+      "mechanism": "concat",
+      "score": -0.5782069478414602,
+      "error": 0.5782069478414602
+    },
+    {
+      "mechanism": "structured",
+      "score": -0.5849910078024859,
+      "error": 0.5849910078024859
+    },
+    {
+      "mechanism": "film",
+      "score": -0.5671909254953804,
+      "error": 0.5671909254953804
+    }
+  ],
+  "chosen": "film",
+  "validation_criterion": "negative tracking MAE, instability and failure",
+  "predeclared_velocity_thresholds": [
+    0.8,
+    1.2,
+    1.6,
+    2.0
+  ],
+  "predeclared_tracking_mae_threshold": 1.25,
+  "noninferiority_margin_mps": 0.25
+}

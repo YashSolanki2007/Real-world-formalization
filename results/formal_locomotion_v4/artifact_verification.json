@@ -1,0 +1,18 @@
+{
+  "trained_models": 132,
+  "primary_models": 42,
+  "evaluated_controllers": 136,
+  "training_seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "periodic_gifs": 1026,
+  "verified_gif_decodes": 378,
+  "synchronized_progression_videos": 51,
+  "per_controller_training_plots": 42,
+  "study_plots": 28,
+  "dataset_checksums_verified": true,
+  "wandb_archive_sha256_verified": true,
+  "unit_tests_passed": true
+}

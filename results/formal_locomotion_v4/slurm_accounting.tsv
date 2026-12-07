@@ -1,0 +1,12 @@
+574946	v4-teacher	FAILED	00:00:04	4	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:20:33	2026-12-06T15:20:37	1:0
+574952	v4-teacher	FAILED	00:00:03	3	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:23:09	2026-12-06T15:23:12	1:0
+574953	v4-teacher	FAILED	00:00:16	16	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:23:22	2026-12-06T15:23:38	1:0
+574962	v4-teacher	COMPLETED	00:00:28	28	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:24:16	2026-12-06T15:24:44	0:0
+574965	wrap	FAILED	00:00:03	3	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:26:49	2026-12-06T15:26:52	1:0
+574975	v4-refine	COMPLETED	00:00:31	31	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=20G,node=1	2026-12-06T15:30:12	2026-12-06T15:30:43	0:0
+574976	v4-smoke	COMPLETED	00:00:38	38	4	billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=15G,node=1	2026-12-06T15:31:14	2026-12-06T15:31:52	0:0
+574977	v4-supervised	FAILED	00:03:47	227	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=40G,node=1	2026-12-06T15:32:15	2026-12-06T15:36:02	134:0
+574993	v4-supervised	FAILED	00:03:35	215	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=40G,node=1	2026-12-06T15:39:17	2026-12-06T15:42:52	134:0
+575017	v4-supervised	COMPLETED	00:27:26	1646	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=40G,node=1	2026-12-06T15:44:37	2026-12-06T16:12:03	0:0
+575018	v4-evaluate	COMPLETED	00:05:27	327	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=24G,node=1	2026-12-06T16:12:30	2026-12-06T16:17:57	0:0
+575080	v4-artifacts	RUNNING	00:00:08	8	8	billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=24G,node=1	2026-12-06T16:18:13	Unknown	0:0

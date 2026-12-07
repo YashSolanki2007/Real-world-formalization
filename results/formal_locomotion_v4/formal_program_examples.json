@@ -1,0 +1,161 @@
+[
+  {
+    "type": "GAIT_V4",
+    "parameters": {},
+    "target_speed": 1.15,
+    "frequency": 2.6480375769773206,
+    "joint_reference": {
+      "bthigh": {
+        "type": "SIN",
+        "bias": 0.03512957019281476,
+        "amplitude": 0.04331979881011888,
+        "offset": -2.3004706819537253
+      },
+      "bshin": {
+        "type": "SIN",
+        "bias": -0.3634289155096733,
+        "amplitude": 0.27462153021217744,
+        "offset": -1.6630563496806015
+      },
+      "bfoot": {
+        "type": "SIN",
+        "bias": -0.01868663771569698,
+        "amplitude": 0.2932879420621039,
+        "offset": 2.853162318173984
+      },
+      "fthigh": {
+        "type": "SIN",
+        "bias": -0.1594879873300176,
+        "amplitude": 0.5044536462916516,
+        "offset": 3.1098688954903273
+      },
+      "fshin": {
+        "type": "SIN",
+        "bias": 0.15690309288955456,
+        "amplitude": 0.06607266572228379,
+        "offset": 0.20712596841119774
+      },
+      "ffoot": {
+        "type": "SIN",
+        "bias": -0.15432377652604654,
+        "amplitude": 0.3072781902922837,
+        "offset": 2.737713189286103
+      }
+    },
+    "mode": {
+      "if_abs_pitch_above": 1.05,
+      "or_root_z_below": -0.48,
+      "then": "RECOVER",
+      "else": "TRACK",
+      "recover_amplitude": 0.68,
+      "recover_frequency": 0.72
+    },
+    "repeat": 1000
+  },
+  {
+    "type": "GAIT_V4",
+    "parameters": {},
+    "target_speed": 2.15,
+    "frequency": 2.6833104670960513,
+    "joint_reference": {
+      "bthigh": {
+        "type": "SIN",
+        "bias": -0.18964040448218,
+        "amplitude": 0.13979287333658766,
+        "offset": -3.1409987443714185
+      },
+      "bshin": {
+        "type": "SIN",
+        "bias": -0.46005854053469447,
+        "amplitude": 0.2808977100359569,
+        "offset": -2.428885909031289
+      },
+      "bfoot": {
+        "type": "SIN",
+        "bias": -0.057537460041727495,
+        "amplitude": 0.30694153987396927,
+        "offset": 1.6387548465342652
+      },
+      "fthigh": {
+        "type": "SIN",
+        "bias": -0.12220017900942681,
+        "amplitude": 0.5576876354087446,
+        "offset": 0.9916777475588396
+      },
+      "fshin": {
+        "type": "SIN",
+        "bias": -0.02989363532907105,
+        "amplitude": 0.03201718661205247,
+        "offset": -0.4395611985642067
+      },
+      "ffoot": {
+        "type": "SIN",
+        "bias": 0.03079512884275162,
+        "amplitude": 0.15968223043018634,
+        "offset": 1.3688336126283096
+      }
+    },
+    "mode": {
+      "if_abs_pitch_above": 1.05,
+      "or_root_z_below": -0.48,
+      "then": "RECOVER",
+      "else": "TRACK",
+      "recover_amplitude": 0.68,
+      "recover_frequency": 0.72
+    },
+    "repeat": 1000
+  },
+  {
+    "type": "GAIT_V4",
+    "parameters": {},
+    "target_speed": 3.15,
+    "frequency": 2.67811070192172,
+    "joint_reference": {
+      "bthigh": {
+        "type": "SIN",
+        "bias": -0.07850088256065318,
+        "amplitude": 0.22275449270656628,
+        "offset": -1.0998142311672376
+      },
+      "bshin": {
+        "type": "SIN",
+        "bias": -0.4630759466949179,
+        "amplitude": 0.014204593212735619,
+        "offset": -1.22454281562044
+      },
+      "bfoot": {
+        "type": "SIN",
+        "bias": 0.13667436550515177,
+        "amplitude": 0.43243766991135796,
+        "offset": -2.809063045199921
+      },
+      "fthigh": {
+        "type": "SIN",
+        "bias": -0.3068831862424094,
+        "amplitude": 0.6572145490129951,
+        "offset": -2.551861512279865
+      },
+      "fshin": {
+        "type": "SIN",
+        "bias": 0.3711784925151093,
+        "amplitude": 0.12117666174312085,
+        "offset": -1.3822310356651875
+      },
+      "ffoot": {
+        "type": "SIN",
+        "bias": -0.10143386512501305,
+        "amplitude": 0.33331152196844904,
+        "offset": -2.6025657651432743
+      }
+    },
+    "mode": {
+      "if_abs_pitch_above": 1.05,
+      "or_root_z_below": -0.48,
+      "then": "RECOVER",
+      "else": "TRACK",
+      "recover_amplitude": 0.68,
+      "recover_frequency": 0.72
+    },
+    "repeat": 1000
+  }
+]

@@ -1,0 +1,8 @@
+V4_OUTPUT="$PWD/results/formal_locomotion_v4"
+V4_RUNTIME="$V4_OUTPUT/.runtime"
+V4_PYTHON=/gpfs/software/miniforge3/25.3.1-3/envs/pytorch/bin/python
+export V4_OUTPUT V4_RUNTIME V4_PYTHON
+export PYTHONPATH="$PWD:$V4_RUNTIME/python" PYTHONDONTWRITEBYTECODE=1 MUJOCO_GL=egl
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export TMPDIR="$V4_RUNTIME/tmp" XDG_CACHE_HOME="$V4_RUNTIME/cache" XDG_CONFIG_HOME="$V4_RUNTIME/config"
+export MPLCONFIGDIR="$XDG_CONFIG_HOME/matplotlib"

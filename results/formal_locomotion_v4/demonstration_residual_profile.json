@@ -1,0 +1,8 @@
+{
+  "mean_l2": 0.3050745129585266,
+  "median_l2": 0.043893828988075256,
+  "p90_l2": 1.007413625717163,
+  "fast_mean_l2": 0.8394365310668945,
+  "immediate_post_push_mean_l2": 0.2933673858642578,
+  "scope": "120000 training states; same commands used in supervised objectives"
+}

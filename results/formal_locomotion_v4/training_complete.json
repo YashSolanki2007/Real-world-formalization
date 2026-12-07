@@ -1,0 +1,19 @@
+{
+  "runs": 132,
+  "seconds": 1639.9694366250187,
+  "render_worker_restarts": 0,
+  "core_seconds": 1349.7591002741829,
+  "core_job": "575017",
+  "completeness_extension_seconds": 290.2103596711531,
+  "job": "575017",
+  "gpu": "NVIDIA H200",
+  "epochs": 20,
+  "updates_each": 80,
+  "batch": 256,
+  "render_every_epochs": 5,
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ]
+}
