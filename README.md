@@ -1,0 +1,11 @@
+# Real-world formalization
+
+Source code, research reports, and selected artifacts from the formal strategy-conditioned world-model experiments.
+
+| Version | Experiment | Entry point |
+| --- | --- | --- |
+| V1 | Formal strategy-conditioned world models and follow-up | [Report](results/main/REPORT.md) · [Follow-up report](results/neural_symbolic_ablation/REPORT.md) · [Reproduction](docs/v1-reproduction.md) |
+
+This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
+Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
+The committed manifests identify the corresponding artifacts and checksums where available.

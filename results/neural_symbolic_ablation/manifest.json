@@ -1,0 +1,179 @@
+{
+  "wandb_project": "formal-strategy-world-models",
+  "wandb_group": "neural-symbolic-contribution-ablation",
+  "job": "573960",
+  "gpu": "NVIDIA H200",
+  "seeds_expected": [
+    1741,
+    2647,
+    3571
+  ],
+  "checkpoints_present": [
+    [
+      "D",
+      1741
+    ]
+  ],
+  "checkpoint_sha256": {
+    "D/1741": "14e8e5db930f84808d1509b316c6ce364dedcb7701725c60e4f6b30ed79ca951"
+  },
+  "missing_checkpoints": [
+    [
+      "A",
+      1741
+    ],
+    [
+      "A",
+      2647
+    ],
+    [
+      "A",
+      3571
+    ],
+    [
+      "B",
+      1741
+    ],
+    [
+      "B",
+      2647
+    ],
+    [
+      "B",
+      3571
+    ],
+    [
+      "C",
+      1741
+    ],
+    [
+      "C",
+      2647
+    ],
+    [
+      "C",
+      3571
+    ],
+    [
+      "D",
+      2647
+    ],
+    [
+      "D",
+      3571
+    ],
+    [
+      "E",
+      1741
+    ],
+    [
+      "E",
+      2647
+    ],
+    [
+      "E",
+      3571
+    ]
+  ],
+  "original_per_seed": {
+    "A/1741": {
+      "iid": 0.3888888888888889,
+      "composition": 0.21428571428571427
+    },
+    "B/1741": {
+      "iid": 0.3888888888888889,
+      "composition": 0.15873015873015872
+    },
+    "C/1741": {
+      "iid": 0.3492063492063492,
+      "composition": 0.1746031746031746
+    },
+    "D/1741": {
+      "iid": 0.3888888888888889,
+      "composition": 0.21428571428571427,
+      "guided_iid": 0.9285714285714286,
+      "guided_composition": 0.873015873015873
+    },
+    "E/1741": {
+      "iid": 0.3492063492063492,
+      "composition": 0.1746031746031746
+    },
+    "A/2647": {
+      "iid": 0.4126984126984127,
+      "composition": 0.20634920634920634
+    },
+    "B/2647": {
+      "iid": 0.40476190476190477,
+      "composition": 0.1111111111111111
+    },
+    "C/2647": {
+      "iid": 0.3492063492063492,
+      "composition": 0.16666666666666666
+    },
+    "D/2647": {
+      "iid": 0.35714285714285715,
+      "composition": 0.18253968253968253,
+      "guided_iid": 0.9285714285714286,
+      "guided_composition": 0.9444444444444444
+    },
+    "E/2647": {
+      "iid": 0.35714285714285715,
+      "composition": 0.1746031746031746
+    },
+    "A/3571": {
+      "iid": 0.3888888888888889,
+      "composition": 0.23015873015873015
+    },
+    "B/3571": {
+      "iid": 0.35714285714285715,
+      "composition": 0.11904761904761904
+    },
+    "C/3571": {
+      "iid": 0.3888888888888889,
+      "composition": 0.1984126984126984
+    },
+    "D/3571": {
+      "iid": 0.38095238095238093,
+      "composition": 0.19047619047619047,
+      "guided_iid": 0.9603174603174603,
+      "guided_composition": 0.8888888888888888
+    },
+    "E/3571": {
+      "iid": 0.373015873015873,
+      "composition": 0.1984126984126984
+    }
+  },
+  "episode_counts": {
+    "iid": 126,
+    "layout": 126,
+    "composition": 126,
+    "longer": 126,
+    "larger": 126,
+    "edit": 168
+  },
+  "observation": "original categorical tensors with BF16 CUDA model forwards",
+  "lambda_values": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "temperature": 1,
+  "edit_seed": 354,
+  "diversity_seed": 144,
+  "policy_configurations": 45,
+  "symbolic_cache_entries": 276051,
+  "representative_types": [
+    "symbolic-only-success",
+    "neural-only-success",
+    "hybrid-failure-symbolic-success",
+    "counterfactual-original",
+    "counterfactual-edited",
+    "symbolic-only-failure",
+    "hybrid-only-success"
+  ]
+}

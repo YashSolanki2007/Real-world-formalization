@@ -1,0 +1,8 @@
+{
+  "criterion": [
+    "validation task success",
+    "validation compliance",
+    "validation action accuracy"
+  ],
+  "best_nonzero_reverse_beta": 1.0
+}

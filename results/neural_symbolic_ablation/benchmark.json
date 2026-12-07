@@ -1,0 +1,74 @@
+{
+  "original_rollout_parity": {
+    "iid/0": {
+      "identical_trajectories": 126,
+      "n": 126,
+      "success": 0.38095238095238093
+    },
+    "iid/1": {
+      "identical_trajectories": 126,
+      "n": 126,
+      "success": 0.9285714285714286
+    },
+    "composition/0": {
+      "identical_trajectories": 126,
+      "n": 126,
+      "success": 0.21428571428571427
+    },
+    "composition/1": {
+      "identical_trajectories": 126,
+      "n": 126,
+      "success": 0.873015873015873
+    }
+  },
+  "timing": {
+    "iid/0": {
+      "steps_per_second": 21176.364693865653,
+      "inference_us_per_action": 47.222458361310665,
+      "neural_us_per_action": 35.33204431644212,
+      "symbolic_us_per_action": 0.0,
+      "decision_us_per_action": 5.73653155774812,
+      "environment_us_per_action": 5.674229864305985,
+      "cache_hit_rate": null,
+      "neural_centered_rms": 3.3445623372761464,
+      "symbolic_centered_rms": 0.0,
+      "wall_seconds": 0.42042154679074883
+    },
+    "iid/1": {
+      "steps_per_second": 6833.117128436339,
+      "inference_us_per_action": 146.34609376714076,
+      "neural_us_per_action": 64.10847478628864,
+      "symbolic_us_per_action": 67.40914249913932,
+      "decision_us_per_action": 5.19381891164554,
+      "environment_us_per_action": 7.752971778783572,
+      "cache_hit_rate": 0.17088757396449705,
+      "neural_centered_rms": 3.1540491508167876,
+      "symbolic_centered_rms": 1.685881126448953,
+      "wall_seconds": 0.6183122461661696
+    },
+    "composition/0": {
+      "steps_per_second": 26503.075924719942,
+      "inference_us_per_action": 37.73146946567361,
+      "neural_us_per_action": 30.376565940865177,
+      "symbolic_us_per_action": 0.0,
+      "decision_us_per_action": 1.7471545850358077,
+      "environment_us_per_action": 5.190296680621541,
+      "cache_hit_rate": null,
+      "neural_centered_rms": 3.2635020274091935,
+      "symbolic_centered_rms": 0.0,
+      "wall_seconds": 0.39074709778651595
+    },
+    "composition/1": {
+      "steps_per_second": 7999.65704367718,
+      "inference_us_per_action": 125.0053589222786,
+      "neural_us_per_action": 48.58776533740179,
+      "symbolic_us_per_action": 64.4684776568327,
+      "decision_us_per_action": 3.7670845839905294,
+      "environment_us_per_action": 6.790094161925921,
+      "cache_hit_rate": 0.2755352755352755,
+      "neural_centered_rms": 3.1745378682386587,
+      "symbolic_centered_rms": 1.930128474116702,
+      "wall_seconds": 0.7122805351391435
+    }
+  }
+}

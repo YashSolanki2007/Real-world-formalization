@@ -1,0 +1,13 @@
+{
+  "runs": 6,
+  "policy_configurations": 45,
+  "rollout_tables": 1,
+  "media_assets": 10,
+  "parts": [
+    "wandb-offline.tar.gz.part-00",
+    "wandb-offline.tar.gz.part-01",
+    "wandb-offline.tar.gz.part-02",
+    "wandb-offline.tar.gz.part-03"
+  ],
+  "sha256": "79edc29784f104a87924b93bfea81e0caa7e7218ce21569e364cb152a81d6700"
+}

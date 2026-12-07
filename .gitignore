@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.venv/
+.runtime/
+*.sock
+.v*-ssh
+*.log
+*.pt
+*.pth
+*.npz
+*.tar.gz
+*.tar.gz.part*
+*.wandb

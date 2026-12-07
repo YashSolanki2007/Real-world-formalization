@@ -1,0 +1,82 @@
+{
+  "U/None": {
+    "iid": {
+      "states": 378,
+      "neural_centered_rms": 0.0,
+      "symbolic_centered_rms": 1.6404186487197876,
+      "symbolic_to_neural_rms": null,
+      "reference_us_per_state": 84.04904498506791
+    },
+    "composition": {
+      "states": 378,
+      "neural_centered_rms": 0.0,
+      "symbolic_centered_rms": 1.8475780487060547,
+      "symbolic_to_neural_rms": null,
+      "reference_us_per_state": 84.36239437845649
+    }
+  },
+  "R/1741": {
+    "iid": {
+      "states": 378,
+      "neural_centered_rms": 0.6592912673950195,
+      "symbolic_centered_rms": 1.6404186487197876,
+      "symbolic_to_neural_rms": 2.488154674338979,
+      "reference_us_per_state": 86.97264763728651
+    },
+    "composition": {
+      "states": 378,
+      "neural_centered_rms": 0.6369910836219788,
+      "symbolic_centered_rms": 1.8475780487060547,
+      "symbolic_to_neural_rms": 2.9004770964776903,
+      "reference_us_per_state": 91.37303223488507
+    }
+  },
+  "R/2647": {
+    "iid": {
+      "states": 378,
+      "neural_centered_rms": 0.40345773100852966,
+      "symbolic_centered_rms": 1.6404186487197876,
+      "symbolic_to_neural_rms": 4.065899653525555,
+      "reference_us_per_state": 99.47794455069082
+    },
+    "composition": {
+      "states": 378,
+      "neural_centered_rms": 0.42706048488616943,
+      "symbolic_centered_rms": 1.8475780487060547,
+      "symbolic_to_neural_rms": 4.326267856878672,
+      "reference_us_per_state": 90.78534674786385
+    }
+  },
+  "R/3571": {
+    "iid": {
+      "states": 378,
+      "neural_centered_rms": 0.5391402840614319,
+      "symbolic_centered_rms": 1.6404186487197876,
+      "symbolic_to_neural_rms": 3.04265642396863,
+      "reference_us_per_state": 85.31284109546394
+    },
+    "composition": {
+      "states": 378,
+      "neural_centered_rms": 0.5389697551727295,
+      "symbolic_centered_rms": 1.8475780487060547,
+      "symbolic_to_neural_rms": 3.4279809413682987,
+      "reference_us_per_state": 88.14289387335222
+    }
+  },
+  "D/1741": {
+    "iid": {
+      "states": 378,
+      "neural_centered_rms": 3.4213931560516357,
+      "symbolic_centered_rms": 1.6404186487197876,
+      "symbolic_to_neural_rms": 0.479459265246461,
+      "reference_us_per_state": 84.36378273896123
+    },
+    "composition": {
+      "states": 378,
+      "neural_centered_rms": 3.4093120098114014,
+      "symbolic_centered_rms": 1.8475780487060547,
+      "symbolic_to_neural_rms": 0.5419210806723026,
+      "reference_us_per_state": 87.71209681909235
+    }
+  }
+}
