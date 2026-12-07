@@ -24,6 +24,7 @@ class Batch:
     time: object
     temporal: Temporal
     witness: np.ndarray
+    phase_age: object = None
 
 
 def dynamic(batch,arch,mode="normal"):
@@ -95,7 +96,7 @@ def dense(dim,mid,out):
     return nn.Sequential(nn.Linear(dim,mid),nn.SiLU(),nn.Linear(mid,out))
 
 class Policy(nn.Module):
-    def __init__(self,arch="D",width=96):
+    def __init__(self,arch="D",width=96,physical_fields=0):
         super().__init__()
         self.arch=arch; self.width=width
         self.object_id=nn.Embedding(6,8)
@@ -105,7 +106,7 @@ class Policy(nn.Module):
         self.region=dense(12,width,width)
         self.semantic=dense(FEATURES,width,width)
         self.slots=nn.Embedding(RULES,width)
-        self.dependency=dense(width+12,width,width)
+        self.dependency=dense(width+12+physical_fields,width,width)
         self.clauses=nn.MultiheadAttention(width,4,batch_first=True)
         self.physical=nn.MultiheadAttention(width,4,batch_first=True)
         self.out=nn.Sequential(nn.Linear(4*width,2*width),nn.SiLU(),nn.Linear(2*width,width),
@@ -124,7 +125,7 @@ class Policy(nn.Module):
     def features(self,batch,mode="normal"):
         return dynamic(batch,self.arch,mode)
 
-    def neural(self,batch,prepared,mode="normal"):
+    def neural(self,batch,prepared,mode="normal",physical=None):
         dev=self.out[0].weight.device
         tensor=lambda a:torch.as_tensor(a,device=dev)
         r,j,dep,mask,regions,fixed,assigned,_,tree,trace=prepared
@@ -159,7 +160,9 @@ class Policy(nn.Module):
         grads=torch.asinh(tensor(j))
         links=tensor(dep)
         n,nr=measure.shape[:2]
-        relation=torch.cat((handles[:,None].expand(-1,nr,-1,-1),grads,links),dim=-1)
+        relation=(handles[:,None].expand(-1,nr,-1,-1),grads,links)
+        if physical is not None: relation+= (torch.asinh(tensor(physical)),)
+        relation=torch.cat(relation,dim=-1)
         condition=self.dependency(relation)
         declared=torch.maximum(links.abs().sum(-1),grads.abs().sum(-1)).clamp(0,1)
         denom=declared.sum(-1,keepdim=True).clamp(min=1)

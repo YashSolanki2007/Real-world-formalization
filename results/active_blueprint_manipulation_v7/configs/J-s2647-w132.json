@@ -1,0 +1,18 @@
+{
+  "id": "J-s2647-w132",
+  "architecture": "J",
+  "parameters": 491354,
+  "seed": 2647,
+  "width": 132,
+  "steps": 10000,
+  "batch": 384,
+  "available_trajectories": 5162,
+  "job": "585511",
+  "stage": "v7",
+  "lr": 0.00125,
+  "training_loss": "mean squared error on normalized pusher command",
+  "model_observations": "V6 behavioral records plus observation-derived physical fields",
+  "design": "environmental + procedural",
+  "library_sha256": "fd98160b0e5d938f49fd063e9c6bb2b26aefd04f0260ae03eee54b4e70c6d3b8",
+  "procedural": true
+}

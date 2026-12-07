@@ -59,6 +59,7 @@ def play(sim,case,controller="expert",policy=None,mode="normal",capture=(),steps
             phase_marks.append({"start":t,"end":steps,"source":src,"regions":reg})
             monitors=Temporal.empty(n)
             prediction=Temporal.empty(n)
+            if policy is not None and hasattr(policy,"start_phase"): policy.start_phase(t)
             current=phase
         seen=contact[:,t-1,3].astype(bool) if t and phase_marks[-1]["start"]!=t else None
         pos=eyes[:,t]

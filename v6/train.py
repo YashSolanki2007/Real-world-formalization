@@ -32,7 +32,7 @@ def checkpoint(art,file,model,cfg,step):
        "weight_hash":frozen_hash(model),"config":cfg,"step":step})
 
 
-def main():
+def main(policy_factory=Policy,batch_factory=model_batch):
     p=argparse.ArgumentParser()
     p.add_argument("--output",type=Path)
     p.add_argument("--data",type=Path)
@@ -65,11 +65,11 @@ def main():
         sys.stdout=sys.stderr
     tr,va=map(Replay,raw)
     if a.device=="cuda": torch.set_float32_matmul_precision("high")
-    fixed_validation=[model_batch(va,va.ids(np.random.default_rng(14819+i*7),480)) for i in range(4)]
+    fixed_validation=[batch_factory(va,va.ids(np.random.default_rng(14819+i*7),480)) for i in range(4)]
     for seed in map(int,a.seeds.split(",")):
         for key,width in zip(a.arches,widths):
             torch.manual_seed(seed)
-            model=Policy(key,width).to(a.device)
+            model=policy_factory(key,width).to(a.device)
             model_id=f"{key}-s{seed}-w{width}"
             rng=np.random.default_rng(seed+144305)
             optim=torch.optim.AdamW(model.parameters(),lr=.00125,weight_decay=.01,fused=a.device=="cuda")
@@ -78,6 +78,7 @@ def main():
                 "steps":a.steps,"batch":a.batch,"available_trajectories":tr.n,"job":job,
                 "stage":a.label,"lr":.00125,"training_loss":"mean squared error on normalized pusher command",
                 "model_observations":"public observations, geometry, compiled blueprint and recent commands"}
+            cfg.update(getattr(model,"experiment_config",{}))
             art.json(f"configs/{model_id}.json",cfg)
             history=[]
             pshots=[]
@@ -132,7 +133,7 @@ def main():
                 model.train()
                 p=tr.ids(rng,a.batch)
                 drawn[p]=True
-                batch,y=model_batch(tr,p)
+                batch,y=batch_factory(tr,p)
                 target=torch.as_tensor(y,device=a.device)
                 optim.param_groups[0]["lr"]=.00125*(.25+.75*.5*(1+np.cos(np.pi*min(step,a.steps)/a.steps)))
                 optim.zero_grad(set_to_none=True)

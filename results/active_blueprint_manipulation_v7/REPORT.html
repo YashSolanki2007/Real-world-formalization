@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V7 Environmental and procedural formalization</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 73em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v7-environmental-and-procedural-formalization">V7 ·
+Environmental and procedural formalization</h1>
+<p>On held-out expressions, the V6.1 compiled controller scored
+<strong>16.4%</strong>, environmental formalization scored
+<strong>17.8%</strong>, and environmental plus procedural formalization
+scored <strong>15.8%</strong>. On the frozen midpoint-to-weighted edit,
+the two V7 controllers scored <strong>0.0%</strong> and
+<strong>0.0%</strong>.</p>
+<h2 id="frozen-performance">Frozen performance</h2>
+<table>
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Parameters</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edit</th>
+<th style="text-align: right;">Numerical edit</th>
+<th style="text-align: right;">Feasible axis swap</th>
+<th style="text-align: right;">Dependency swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V6 compiled</td>
+<td style="text-align: right;">261,170</td>
+<td style="text-align: right;">94.8%</td>
+<td style="text-align: right;">16.9%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">58.3%</td>
+</tr>
+<tr>
+<td>V6.1 scaled numerical</td>
+<td style="text-align: right;">1,019,954</td>
+<td style="text-align: right;">93.9%</td>
+<td style="text-align: right;">10.3%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">68.1%</td>
+<td style="text-align: right;">56.9%</td>
+<td style="text-align: right;">55.6%</td>
+</tr>
+<tr>
+<td>V6.1 scaled compiled</td>
+<td style="text-align: right;">487,394</td>
+<td style="text-align: right;">95.5%</td>
+<td style="text-align: right;">16.4%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">62.5%</td>
+<td style="text-align: right;">41.7%</td>
+<td style="text-align: right;">63.9%</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td style="text-align: right;">491,354</td>
+<td style="text-align: right;">95.5%</td>
+<td style="text-align: right;">17.8%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">40.3%</td>
+<td style="text-align: right;">58.3%</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td style="text-align: right;">491,354</td>
+<td style="text-align: right;">93.9%</td>
+<td style="text-align: right;">15.8%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">65.3%</td>
+<td style="text-align: right;">38.9%</td>
+<td style="text-align: right;">54.2%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">97.4%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">66.7%</td>
+</tr>
+</tbody>
+</table>
+<p>Each neural entry averages the same three independent seeds. All
+entries use the 744 original V6 episodes. Every phase must satisfy its
+mandatory clauses on at least seven of its last eight observations, with
+persistent safety failures.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Paired comparison</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V7 environmental minus V6.1 scaled compiled</td>
+<td style="text-align: right;">+0.0 pp (95% CI -2.5 to +2.4)</td>
+<td style="text-align: right;">+1.4 pp (95% CI -2.2 to +5.3)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural minus V7 environmental</td>
+<td style="text-align: right;">-0.9 pp (95% CI -2.5 to +0.9)</td>
+<td style="text-align: right;">-1.9 pp (95% CI -7.5 to +2.5)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural minus V6.1 scaled compiled</td>
+<td style="text-align: right;">-0.9 pp (95% CI -3.4 to +1.8)</td>
+<td style="text-align: right;">-0.6 pp (95% CI -4.7 to +3.3)</td>
+<td style="text-align: right;">+0.0 pp (95% CI +0.0 to +0.0)</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural minus Contact-aware classical</td>
+<td style="text-align: right;">-2.0 pp (95% CI -3.8 to -0.3)</td>
+<td style="text-align: right;">-71.7 pp (95% CI -80.0 to -62.5)</td>
+<td style="text-align: right;">-100.0 pp (95% CI -100.0 to -100.0)</td>
+</tr>
+</tbody>
+</table>
+<p>The intervals use the original paired bootstrap over training seeds
+and physical scene clusters. An interval can collapse when all matched
+outcomes are equal in the observed fixture.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Midpoint</th>
+<th style="text-align: right;">Weighted position</th>
+<th style="text-align: right;">Formation</th>
+<th style="text-align: right;">Alignment</th>
+<th style="text-align: right;">Conditional</th>
+<th style="text-align: right;">Edited phase alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V6.1 scaled compiled</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">4.2%</td>
+<td style="text-align: right;">77.8%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">88.9%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">66.7%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="where-manipulation-breaks-down">Where manipulation breaks
+down</h2>
+<p>This small replay subset covers midpoint, weighted position,
+formation and both halves of the structural edit. A phase can contact a
+relevant object without moving it along the objective. The table uses
+actual simulator contact events for diagnosis and local objective
+gradients for judging motion. These labels describe observable
+behavior.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Phase observations</th>
+<th style="text-align: right;">Aligned approach</th>
+<th style="text-align: right;">Target contact</th>
+<th style="text-align: right;">Productive contact</th>
+<th style="text-align: right;">Sustained pushing</th>
+<th style="text-align: right;">First contact incidental</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V6.1 scaled compiled</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">60.0%</td>
+<td style="text-align: right;">60.0%</td>
+<td style="text-align: right;">20.0%</td>
+<td style="text-align: right;">6.7%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">70.0%</td>
+<td style="text-align: right;">17.8%</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">66.7%</td>
+<td style="text-align: right;">6.7%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">56.7%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+</tbody>
+</table>
+<h2 id="inference-interventions">Inference interventions</h2>
+<p>Thirty preselected episodes for seed 1741. Masked inputs are zeroed.
+Corruption flips specified directional fields and perturbs clearances.
+Incorrect association rotates which movable body supplies radius and
+span to the new evaluator. The existing V6 observations, rollout, scorer
+and fixed-axis enforcement are preserved. For J, masking environmental
+outputs retains the intact procedural outputs, so the test isolates the
+direct environmental channels. These comparisons measure sensitivity to
+inference-time interventions. Same-state command changes use the same
+observed history and are measured before fixed-axis enforcement.</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th>Intervention</th>
+<th style="text-align: right;">Correct success</th>
+<th style="text-align: right;">Intervened success</th>
+<th style="text-align: right;">Same-state action MAE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V7 environmental</td>
+<td>environment mask</td>
+<td style="text-align: right;">40.0%</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">0.137</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td>environment corrupt</td>
+<td style="text-align: right;">40.0%</td>
+<td style="text-align: right;">6.7%</td>
+<td style="text-align: right;">0.164</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td>wrong geometry</td>
+<td style="text-align: right;">40.0%</td>
+<td style="text-align: right;">40.0%</td>
+<td style="text-align: right;">0.009</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td>environment mask</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">0.0%</td>
+<td style="text-align: right;">0.151</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td>environment corrupt</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">10.0%</td>
+<td style="text-align: right;">0.256</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td>wrong geometry</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">23.3%</td>
+<td style="text-align: right;">0.011</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td>procedure mask</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">26.7%</td>
+<td style="text-align: right;">0.073</td>
+</tr>
+</tbody>
+</table>
+<h2 id="physical-robustness-and-control-latency">Physical robustness and
+control latency</h2>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Unfamiliar dynamics</th>
+<th style="text-align: right;">Impulses</th>
+<th style="text-align: right;">Observation noise</th>
+<th style="text-align: right;">Motor error</th>
+<th style="text-align: right;">Extrapolated target</th>
+<th style="text-align: right;">Median control time (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V6.1 scaled compiled</td>
+<td style="text-align: right;">90.3%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">94.4%</td>
+<td style="text-align: right;">88.9%</td>
+<td style="text-align: right;">90.3%</td>
+<td style="text-align: right;">0.501</td>
+</tr>
+<tr>
+<td>V7 environmental</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">97.2%</td>
+<td style="text-align: right;">88.9%</td>
+<td style="text-align: right;">98.6%</td>
+<td style="text-align: right;">0.654</td>
+</tr>
+<tr>
+<td>V7 environmental + procedural</td>
+<td style="text-align: right;">90.3%</td>
+<td style="text-align: right;">68.1%</td>
+<td style="text-align: right;">93.1%</td>
+<td style="text-align: right;">93.1%</td>
+<td style="text-align: right;">97.2%</td>
+<td style="text-align: right;">0.718</td>
+</tr>
+<tr>
+<td>Contact-aware classical</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">79.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<p>Control timing is the mean of the three batch-one CPU medians. It
+covers observation history, deterministic execution, neural inference
+and the enforced action. It uses the existing familiar placement fixture
+and a warm cache. The simulated control period is 80 ms.</p>
+<h2 id="research-conclusions">Research conclusions</h2>
+<ol type="1">
+<li><strong>Missing physical knowledge.</strong> The original interface
+supplied poses, shape, goals and sensitivities. The new fields make
+oriented surface gaps and normals, direction-dependent approach,
+projected motion, and per-object clearance explicit.</li>
+<li><strong>Environmental formalization.</strong> The paired change in
+held-out success from V6.1 is +1.4 pp (95% CI -2.2 to +5.3).</li>
+<li><strong>Additional procedural knowledge.</strong> Adding the
+preconditions and phase relations changes held-out success by -1.9 pp
+(95% CI -7.5 to +2.5).</li>
+<li><strong>Frozen edits.</strong> On midpoint-to-weighted edits,
+environmental and procedural variants achieved 0.0% and 0.0%. Their
+edited-phase-only success was 0.0% and 0.0%.</li>
+<li><strong>Use of formal inputs.</strong> The seed-1741 interventions
+above show which input changes alter the frozen controller’s rollout
+success. They apply to a small sample and can produce inputs outside the
+training distribution.</li>
+<li><strong>Capacity and data.</strong> Both new designs keep width 132
+and use the same 5,162 trajectories and 536,848 transitions. They add
+3,960 input-projection weights to V6.1 and match each other at 491,354
+parameters.</li>
+<li><strong>Language.</strong> The existing behavior language already
+distinguishes the frozen expressions. The physical extension adds typed
+observable relations and a finite phase rule library. The experiment
+leaves the value of richer language constructs open.</li>
+<li><strong>Remaining failures.</strong> The scene-matched audit
+distinguishes approach, contact and productive movement. The unchanged
+replay cannot identify a causal effect of data diversity. The midpoint
+and weighted-position compiler check found distinct evaluated records
+and sensitivities on all 24 tested states.</li>
+<li><strong>Classical reference.</strong> Its held-out result was 87.5%
+and its frozen edit result was 100.0%. It explicitly ranks objects,
+constructs an approach waypoint and switches to a push. Those expert
+decisions are absent from the learned inputs.</li>
+<li><strong>Neural execution.</strong> The action head learns continuous
+commands from the original cloning target. The frozen V7 evaluations
+used zero candidate-planning steps. V7 supplies measurements and
+predicates while the existing executor enforces exact fixed-axis
+commands.</li>
+</ol>
+<p>Both learned variants fell below the original 70% held-out competency
+threshold for a parameter-efficiency claim.</p>
+<p>Six fits ran serially on one H200 for <strong>14.0
+GPU-minutes</strong> in job 585511. Each fit stopped after 10,000
+optimizer updates. This study launched no follow-on fits.</p>
+<figure>
+<img src="plots/learning-curves.png"
+alt="Training and validation curves across the three seeds" />
+<figcaption aria-hidden="true">Training and validation curves across the
+three seeds</figcaption>
+</figure>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="classical_controller_audit.md">Classical controller
+audit</a>, <a href="neural_failure_analysis.md">pre-training failure
+analysis</a>, <a href="information_access_audit.md">information
+access</a>, and <a href="compiler_verification.json">compiler
+verification</a></li>
+<li><a href="environmental_formalization_spec.md">Environmental
+library</a>, <a href="procedural_formalization_spec.md">procedural
+library</a>, and <a href="semantic_interface_comparison.md">interface
+comparison</a></li>
+<li><a href="per_seed.csv">Per seed</a>, <a
+href="paired_differences.csv">paired effects</a>, <a
+href="physical_metrics.csv">full episode ledger</a>, <a
+href="physics_robustness.csv">physical robustness</a>, <a
+href="failure_stages.csv">stage diagnostics</a>, and <a
+href="causal_effects.csv">causal diagnostics</a></li>
+<li><a href="training_metrics.csv">Training metrics</a>, <a
+href="inference_latency.csv">latency</a>, <a
+href="compute_accounting.csv">compute</a>, <a
+href="checkpoint_manifest.json">frozen checkpoints</a>, and <a
+href="reproduce.md">reproduction</a></li>
+<li><a href="media/v61-versus-environmental.mp4">v61 versus
+environmental</a>, <a
+href="media/environmental-versus-procedural.mp4">environmental versus
+procedural</a>, <a
+href="media/frozen-midpoint-to-weighted-edit.mp4">frozen midpoint to
+weighted edit</a>, <a href="media/approach-and-contact.mp4">approach and
+contact</a></li>
+<li><a href="wandb/offline.tar.gz">Verified offline W&amp;B
+archive</a></li>
+</ul>
+</body>
+</html>

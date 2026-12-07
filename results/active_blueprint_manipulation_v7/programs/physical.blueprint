@@ -1,0 +1,26 @@
+ENV relative_position: vec2 = RELATIVE_POSITION
+ENV relative_velocity: vec2 = RELATIVE_VELOCITY
+ENV center_distance: scalar = CENTER_DISTANCE
+ENV surface_gap: scalar = SURFACE_GAP
+ENV contact_normal: vec2 = CONTACT_NORMAL
+ENV normal_valid: bool = NORMAL_VALID
+ENV near_contact: bool = NEAR_CONTACT
+ENV improvement_direction: vec2 = IMPROVEMENT_DIRECTION
+ENV direction_valid: bool = DIRECTION_VALID
+ENV approach_alignment: scalar = APPROACH_ALIGNMENT
+ENV lateral_offset: scalar = LATERAL_OFFSET
+ENV normal_alignment: scalar = NORMAL_ALIGNMENT
+ENV velocity_alignment: scalar = VELOCITY_ALIGNMENT
+ENV back_support: scalar = BACK_SUPPORT
+ENV obstacle_gap: scalar = OBSTACLE_GAP
+ENV neighbor_gap: scalar = NEIGHBOR_GAP
+ENV wall_gap: scalar = WALL_GAP
+
+LET suitable = active and direction_valid and approach_alignment >= 0.76 and lateral_offset <= 0.065
+LET ready = suitable and near_contact and normal_valid and normal_alignment >= 0.35
+LET productive = ready and velocity_alignment > 0.025
+PHASE preserve = complete
+PHASE push = productive
+PHASE reposition = active and near_contact and ((not suitable) or (recent_contact and (not productive)))
+PHASE establish = suitable
+PHASE approach = active

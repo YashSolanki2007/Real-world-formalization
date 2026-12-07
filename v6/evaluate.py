@@ -89,7 +89,7 @@ def lensed(rows,trace,kind,config,step):
     return {"rows":rows,"traces":trace,"controller":kind,"config":config,"step":step}
 
 
-def main():
+def main(load_controller=load,make_frozen=Frozen,measure_latency=latency):
     p=argparse.ArgumentParser()
     p.add_argument("--out",type=Path,default=RESULT)
     p.add_argument("--split",default="test")
@@ -130,7 +130,7 @@ def main():
         start=time.perf_counter()
         digest=None
         if isinstance(task,Path):
-            model,config,step,digest=load(task); name=task.stem
+            model,config,step,digest=load_controller(task); name=task.stem
         else:
             name=task
             model=None
@@ -146,8 +146,8 @@ def main():
         if name=="G":
             from .refine import LearnedMPC
             policy=LearnedMPC(model)
-        else: policy=Frozen(model) if model else None
-        if model and name not in ("random","G"): timing=latency(model,requested[0])
+        else: policy=make_frozen(model) if model else None
+        if model and name not in ("random","G"): timing=measure_latency(model,requested[0])
         elif name=="G":
             example=requested[0].choose(np.array([0]))
             h=np.repeat(example.state[:,None],4,axis=1)

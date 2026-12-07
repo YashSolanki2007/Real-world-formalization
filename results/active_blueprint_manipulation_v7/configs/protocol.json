@@ -1,0 +1,23 @@
+{
+  "architectures": {
+    "I": "environmental",
+    "J": "environmental and procedural"
+  },
+  "width": 132,
+  "parameters": {
+    "I": 491354,
+    "J": 491354
+  },
+  "seeds": [
+    1741,
+    2647,
+    3571
+  ],
+  "updates": 10000,
+  "batch": 384,
+  "evaluation": "744 archived V6 test episodes per seed",
+  "optimizer": "V6 AdamW cosine, same draws and loss",
+  "checkpoint_selection": "fixed matched budget, the V6.1 comparison protocol",
+  "resource_limit": "one H200, 60 minutes",
+  "causal_subset": "first six V6 scenes per familiar place_A, midpoint, weighted, structural edit, and feasible axis swap, seed 1741"
+}

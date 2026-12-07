@@ -1,0 +1,56 @@
+{
+  "v61-versus-environmental": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7644116,
+    "fixture": "structural/midpoint/familiar/normal",
+    "controllers": [
+      "scaled_D",
+      "I"
+    ],
+    "mp4": "media/v61-versus-environmental.mp4",
+    "gif": "media/v61-versus-environmental.gif"
+  },
+  "environmental-versus-procedural": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7668376,
+    "fixture": "axis_swap/feasible/familiar/normal",
+    "controllers": [
+      "I",
+      "J"
+    ],
+    "mp4": "media/environmental-versus-procedural.mp4",
+    "gif": "media/environmental-versus-procedural.gif"
+  },
+  "frozen-midpoint-to-weighted-edit": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7644116,
+    "fixture": "structural_edit/midpoint/familiar/normal",
+    "controllers": [
+      "I",
+      "J",
+      "contact"
+    ],
+    "mp4": "media/frozen-midpoint-to-weighted-edit.mp4",
+    "gif": "media/frozen-midpoint-to-weighted-edit.gif"
+  },
+  "approach-and-contact": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7645329,
+    "fixture": "weighted-diagnostic",
+    "controllers": [
+      "scaled_D",
+      "I",
+      "J"
+    ],
+    "mp4": "media/approach-and-contact.mp4",
+    "gif": "media/approach-and-contact.gif"
+  }
+}

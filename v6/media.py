@@ -88,19 +88,19 @@ def frame(doc,tick,title):
     return img
 
 
-def render(items,base):
+def render(items,base,painter=frame,height=H):
     base.parent.mkdir(exist_ok=True,parents=True)
     n=min(len(t["states"]) for t,_ in items)
     width=W*len(items)
     images=[]
     for step in range(1,n,2):
-        canvas=Image.new("RGB",(width,H),BG)
-        for j,(trial,title) in enumerate(items): canvas.paste(frame(trial,step,title),(j*W,0))
+        canvas=Image.new("RGB",(width,height),BG)
+        for j,(trial,title) in enumerate(items): canvas.paste(painter(trial,step,title),(j*W,0))
         images.append(canvas)
     gif=base.with_suffix(".gif"); mp4=base.with_suffix(".mp4")
     images[0].save(gif,save_all=True,append_images=images[1:],duration=160,loop=0)
     with subprocess.Popen([imageio_ffmpeg.get_ffmpeg_exe(),"-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24",
-        "-s",f"{width}x{H}","-r","6.25","-i","pipe:0","-c:v","libx264","-threads","2","-pix_fmt","yuv420p",
+        "-s",f"{width}x{height}","-r","6.25","-i","pipe:0","-c:v","libx264","-threads","2","-pix_fmt","yuv420p",
         "-movflags","+faststart",str(mp4)],stdin=subprocess.PIPE) as p:
         for im in images:p.stdin.write(im.tobytes())
         p.stdin.close()

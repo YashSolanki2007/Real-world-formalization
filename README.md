@@ -14,6 +14,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V5.2-PoC | Dynamic blueprint execution inside neural forward passes | [Report](results/active_blueprint_execution_v5_2_poc/REPORT.md) |
 | V6 | Active formal blueprints for tabletop manipulation | [Report](results/active_blueprint_manipulation_v6/REPORT.md) |
 | V6.1 | Targeted neural capacity scaling | [Report](results/active_blueprint_manipulation_v6_1_scaling/REPORT.md) |
+| V7 | Environmental and procedural formalization | [Report](results/active_blueprint_manipulation_v7/REPORT.md) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

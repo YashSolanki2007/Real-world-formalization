@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "group": "v7-environment-procedural-formalization",
+  "project": "formal-strategy-world-models",
+  "native_runs": 7,
+  "training_timelines": 6,
+  "verified_media": 5,
+  "checksummed_checkpoint_and_media_items": 11,
+  "file": "wandb/offline.tar.gz",
+  "sha256": "00a81a398d06698812e8e9730a37d82e9da64e7ef900d018d7251c33c26944bc",
+  "bytes": 13134864
+}

@@ -1,0 +1,289 @@
+controller,seed,suite,family,scene,id,phase,primary_observation,phase_success,episode_success,aligned_approach,target_contact,productive_contact,sustained_pushing,incidental_contact_first,command_reversal_fraction,safety_failure,unrelated_object_c_travel,final_margin_violation,procedure_reposition_steps
+scaled_D,1741,familiar,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,0,0,0.009708737864077669,0,0.0,0.0,0
+scaled_D,1741,familiar,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,1,0,0.02912621359223301,0,0.0,0.0,0
+scaled_D,1741,familiar,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,0,0,0.009708737864077669,0,0.0,0.0,0
+scaled_D,1741,familiar,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.009708737864077669,0,0.0,0.0,5
+scaled_D,1741,familiar,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,familiar,place_a,3809b2eaee85642324df,7630778,0,phase success,1,1,1,1,1,0,0,0.04854368932038835,0,0.0,0.0,0
+scaled_D,1741,structural,midpoint,df4388fa18ecaf957b62,7644116,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.06923659890890121,0
+scaled_D,1741,structural,midpoint,81594c6c1932ef737f1b,7644117,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.06939651817083359,100
+scaled_D,1741,structural,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.08737864077669903,0,0.0,0.06923658400774002,0
+scaled_D,1741,structural,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,aligned approach without target contact,0,0,1,0,0,0,0,0.883495145631068,0,0.0,0.06923658400774002,94
+scaled_D,1741,structural,midpoint,3d7a979e3ae28b8efef7,7644120,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.040105000138282776,40
+scaled_D,1741,structural,midpoint,658cbbccccd6e15447d8,7644121,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.009708737864077669,0,0.0,0.04973312467336655,81
+scaled_D,1741,structural,weighted,30dd0e9d56fd207be659,7645329,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0,0,0.0,0.15900428593158722,87
+scaled_D,1741,structural,weighted,e5bb205e9bcf7d1f472c,7645330,0,aligned approach without target contact,0,0,1,0,0,0,0,0.0,0,0.0,0.06923659890890121,2
+scaled_D,1741,structural,weighted,1c84fe936740bd156ddf,7645331,0,aligned approach without target contact,0,0,1,0,0,0,0,0.8349514563106796,0,0.0,0.06923659890890121,0
+scaled_D,1741,structural,weighted,4bf5fec3ab2fb92609a2,7645332,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.019417475728155338,0,0.0,0.2761499881744385,88
+scaled_D,1741,structural,weighted,8261258ff6c067f09991,7645333,0,aligned approach without target contact,0,0,1,0,0,0,0,0.08737864077669903,0,0.0,0.06923658400774002,0
+scaled_D,1741,structural,weighted,289bb4cb66566c332fff,7645334,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.019417475728155338,0,0.0,0.09466405212879181,83
+scaled_D,1741,structural,formation,230deb5712f8833fe9bc,7646542,0,aligned approach without target contact,0,0,1,0,0,0,0,0.02912621359223301,0,0.0,0.08418801426887512,0
+scaled_D,1741,structural,formation,be98f4b5f0e1d8326d2c,7646543,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.028364744037389755,0
+scaled_D,1741,structural,formation,a950b0b3aae5d17e040a,7646544,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.49514563106796117,0,0.0,0.1424250602722168,6
+scaled_D,1741,structural,formation,007dff6aff6094878c68,7646545,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.4854368932038835,0,0.0,0.08144864439964294,0
+scaled_D,1741,structural,formation,4afd25617a0a24347edf,7646546,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.10447373986244202,0
+scaled_D,1741,structural,formation,ef2d74625a67e2b49d33,7646547,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.5922330097087378,0,0.0,0.1041039228439331,3
+scaled_D,1741,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.06923659890890121,0
+scaled_D,1741,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.062483251094818115,48
+scaled_D,1741,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.0784313725490196,0,0.0,0.06923658400774002,0
+scaled_D,1741,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,aligned approach without target contact,0,0,1,0,0,0,0,0.7647058823529411,0,0.0,0.06923658400774002,42
+scaled_D,1741,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.04011242836713791,5
+scaled_D,1741,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0196078431372549,0,0.0,0.04973331466317177,29
+scaled_D,1741,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,1,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0196078431372549,0,0.0,0.1887902319431305,8
+scaled_D,1741,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.27450980392156865,0,0.0,0.22823607921600342,39
+scaled_D,1741,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,1,no aligned approach or target contact,0,0,0,0,0,0,0,0.09803921568627451,0,0.0,0.14003244042396545,0
+scaled_D,1741,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,1,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.30152469873428345,48
+scaled_D,1741,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0196078431372549,0,0.0,0.502247154712677,36
+scaled_D,1741,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.21568627450980393,0,0.0,0.24699097871780396,37
+scaled_D,1741,dependency_edit,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,0,0,0.0784313725490196,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,0,0,0.0392156862745098,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,9fa078f90057397cc399,7630777,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,3809b2eaee85642324df,7630778,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0784313725490196,0,0.0,0.0016223168931901455,0
+scaled_D,1741,dependency_edit,place_a,d2631c037c10ed54df31,7630773,1,phase success,1,1,1,1,1,0,0,0.0392156862745098,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,1,phase success,1,1,1,1,1,0,1,0.0196078431372549,0,0.0,0.0,1
+scaled_D,1741,dependency_edit,place_a,78bd02b8f8f958190801,7630775,1,phase success,1,1,1,1,1,0,1,0.0392156862745098,0,0.0,0.0,2
+scaled_D,1741,dependency_edit,place_a,02aec188da8e49293f41,7630776,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,dependency_edit,place_a,9fa078f90057397cc399,7630777,1,objective-aligned movement was intermittent,0,0,1,1,1,0,1,0.0,0,0.0,0.02399437129497528,14
+scaled_D,1741,dependency_edit,place_a,3809b2eaee85642324df,7630778,1,phase success,1,0,1,1,1,0,1,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,9aa60a80d62661f45784,7668376,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,430cbef36c0fdec02eec,7668377,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,968108cbfc09bd0b64de,7668378,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,22af9705c0774504abf8,7668379,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,1892a223db8d66074282,7668381,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,9aa60a80d62661f45784,7668376,1,phase success,1,1,1,1,1,1,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,430cbef36c0fdec02eec,7668377,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,968108cbfc09bd0b64de,7668378,1,phase success,1,1,1,1,1,1,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,22af9705c0774504abf8,7668379,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,1,phase success,1,1,1,1,1,1,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,feasible,1892a223db8d66074282,7668381,1,phase success,1,1,1,1,1,1,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,22af9705c0774504abf8,7668379,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,1892a223db8d66074282,7668381,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,1741,axis_swap,infeasible,9aa60a80d62661f45784,7668376,1,restricted-axis negative control,0,0,1,0,0,0,0,0.23529411764705882,0,0.0,0.13699999451637268,0
+scaled_D,1741,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,1,restricted-axis negative control,0,0,1,0,0,0,0,0.2549019607843137,0,0.0,0.13699999451637268,0
+scaled_D,1741,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,1,restricted-axis negative control,0,0,1,0,0,0,0,0.29411764705882354,0,0.0,0.13699999451637268,0
+scaled_D,1741,axis_swap,infeasible,22af9705c0774504abf8,7668379,1,restricted-axis negative control,0,0,1,0,0,0,0,0.21568627450980393,0,0.0,0.13699999451637268,0
+scaled_D,1741,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,1,restricted-axis negative control,0,0,1,0,0,0,0,0.23529411764705882,0,0.0,0.13699999451637268,0
+scaled_D,1741,axis_swap,infeasible,1892a223db8d66074282,7668381,1,restricted-axis negative control,0,0,1,0,0,0,0,0.23529411764705882,0,0.0,0.13699999451637268,0
+scaled_D,2647,familiar,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,0,0,0.02912621359223301,0,0.0,0.0,0
+scaled_D,2647,familiar,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,familiar,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,1,0,0.038834951456310676,0,0.0,0.0,0
+scaled_D,2647,familiar,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.009708737864077669,0,0.0,0.0,0
+scaled_D,2647,familiar,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,1
+scaled_D,2647,familiar,place_a,3809b2eaee85642324df,7630778,0,phase success,1,1,1,1,1,0,0,0.038834951456310676,0,0.0,0.0,1
+scaled_D,2647,structural,midpoint,df4388fa18ecaf957b62,7644116,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.7669902912621359,0,0.0,0.07171625643968582,80
+scaled_D,2647,structural,midpoint,81594c6c1932ef737f1b,7644117,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.019417475728155338,0,0.0,0.10362722724676132,98
+scaled_D,2647,structural,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.009708737864077669,0,0.0,0.06923658400774002,0
+scaled_D,2647,structural,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.038834951456310676,0,0.0,0.17076267302036285,70
+scaled_D,2647,structural,midpoint,3d7a979e3ae28b8efef7,7644120,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.060510870069265366,88
+scaled_D,2647,structural,midpoint,658cbbccccd6e15447d8,7644121,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.009708737864077669,0,0.0,0.033886466175317764,99
+scaled_D,2647,structural,weighted,30dd0e9d56fd207be659,7645329,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0,0,0.0,0.1731555461883545,27
+scaled_D,2647,structural,weighted,e5bb205e9bcf7d1f472c,7645330,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.019417475728155338,0,0.0,0.14359015226364136,70
+scaled_D,2647,structural,weighted,1c84fe936740bd156ddf,7645331,0,aligned approach without target contact,0,0,1,0,0,0,0,0.009708737864077669,0,0.0,0.06923659890890121,0
+scaled_D,2647,structural,weighted,4bf5fec3ab2fb92609a2,7645332,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.009708737864077669,0,0.0,0.16045546531677246,99
+scaled_D,2647,structural,weighted,8261258ff6c067f09991,7645333,0,aligned approach without target contact,0,0,1,0,0,0,0,0.08737864077669903,0,0.0,0.06923658400774002,0
+scaled_D,2647,structural,weighted,289bb4cb66566c332fff,7645334,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.02912621359223301,0,0.0,0.2179209142923355,40
+scaled_D,2647,structural,formation,230deb5712f8833fe9bc,7646542,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.08418801426887512,0
+scaled_D,2647,structural,formation,be98f4b5f0e1d8326d2c,7646543,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.08032415807247162,69
+scaled_D,2647,structural,formation,a950b0b3aae5d17e040a,7646544,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.07766990291262135,0,0.0,0.08598071336746216,2
+scaled_D,2647,structural,formation,007dff6aff6094878c68,7646545,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.019417475728155338,0,0.0,0.08144864439964294,0
+scaled_D,2647,structural,formation,4afd25617a0a24347edf,7646546,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.04854368932038835,0,0.0,0.10529838502407074,49
+scaled_D,2647,structural,formation,ef2d74625a67e2b49d33,7646547,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.05375659093260765,2
+scaled_D,2647,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.5294117647058824,0,0.0,0.07057277858257294,28
+scaled_D,2647,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0392156862745098,0,0.0,0.07846610248088837,48
+scaled_D,2647,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.0196078431372549,0,0.0,0.06923658400774002,0
+scaled_D,2647,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.058823529411764705,0,0.0,0.16025778651237488,37
+scaled_D,2647,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.025484316051006317,36
+scaled_D,2647,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0196078431372549,0,0.0,0.034028202295303345,47
+scaled_D,2647,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,1,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.29411764705882354,0,0.0,0.18115323781967163,34
+scaled_D,2647,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,1,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0784313725490196,0,0.0,0.22510431706905365,24
+scaled_D,2647,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,1,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0392156862745098,0,0.0,0.1875661015510559,9
+scaled_D,2647,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,1,no aligned approach or target contact,0,0,0,0,0,0,0,0.0196078431372549,0,0.0,0.3180813789367676,2
+scaled_D,2647,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0,0,0.0,0.5026165246963501,51
+scaled_D,2647,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0392156862745098,0,0.0,0.25513947010040283,38
+scaled_D,2647,dependency_edit,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,1,0,0.058823529411764705,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,1
+scaled_D,2647,dependency_edit,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,3809b2eaee85642324df,7630778,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0392156862745098,0,0.0,0.0030331937596201897,0
+scaled_D,2647,dependency_edit,place_a,d2631c037c10ed54df31,7630773,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,1,phase success,1,1,1,1,1,0,1,0.0,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,78bd02b8f8f958190801,7630775,1,phase success,1,1,1,1,1,0,1,0.0392156862745098,0,0.0,0.0,1
+scaled_D,2647,dependency_edit,place_a,02aec188da8e49293f41,7630776,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,9fa078f90057397cc399,7630777,1,phase success,1,1,1,1,1,0,1,0.0392156862745098,0,0.0,0.0,0
+scaled_D,2647,dependency_edit,place_a,3809b2eaee85642324df,7630778,1,phase success,1,0,1,1,1,0,1,0.0392156862745098,0,0.0,0.0,2
+scaled_D,2647,axis_swap,feasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,430cbef36c0fdec02eec,7668377,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,22af9705c0774504abf8,7668379,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,1892a223db8d66074282,7668381,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,9aa60a80d62661f45784,7668376,1,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.029815755784511566,26
+scaled_D,2647,axis_swap,feasible,430cbef36c0fdec02eec,7668377,1,phase success,1,1,1,1,1,0,0,0.0392156862745098,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,968108cbfc09bd0b64de,7668378,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.05083216354250908,38
+scaled_D,2647,axis_swap,feasible,22af9705c0774504abf8,7668379,1,phase success,1,1,1,1,1,0,0,0.0392156862745098,0,0.0,0.0,0
+scaled_D,2647,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.022999171167612076,35
+scaled_D,2647,axis_swap,feasible,1892a223db8d66074282,7668381,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,22af9705c0774504abf8,7668379,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,1892a223db8d66074282,7668381,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,2647,axis_swap,infeasible,9aa60a80d62661f45784,7668376,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,2647,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,2647,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,2647,axis_swap,infeasible,22af9705c0774504abf8,7668379,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,2647,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,2647,axis_swap,infeasible,1892a223db8d66074282,7668381,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,familiar,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,1,0,0.009708737864077669,0,0.0,0.0,0
+scaled_D,3571,familiar,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,0,0,0.009708737864077669,0,0.0,0.0,0
+scaled_D,3571,familiar,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,1,0,0.019417475728155338,0,0.0,0.0,0
+scaled_D,3571,familiar,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.038834951456310676,0,0.0,0.0,0
+scaled_D,3571,familiar,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.009708737864077669,0,0.0,0.0,1
+scaled_D,3571,familiar,place_a,3809b2eaee85642324df,7630778,0,phase success,1,1,1,1,1,0,0,0.02912621359223301,0,0.0,0.0,0
+scaled_D,3571,structural,midpoint,df4388fa18ecaf957b62,7644116,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.11650485436893204,0,0.0,0.06923659890890121,0
+scaled_D,3571,structural,midpoint,81594c6c1932ef737f1b,7644117,0,aligned approach without target contact,0,0,1,0,0,0,0,0.009708737864077669,0,0.0,0.06923659145832062,5
+scaled_D,3571,structural,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.02912621359223301,0,0.0,0.06923658400774002,0
+scaled_D,3571,structural,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.1650485436893204,0,0.0,0.06564902514219284,6
+scaled_D,3571,structural,midpoint,3d7a979e3ae28b8efef7,7644120,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.06117553263902664,65
+scaled_D,3571,structural,midpoint,658cbbccccd6e15447d8,7644121,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.06796116504854369,0,0.0,0.06398650258779526,5
+scaled_D,3571,structural,weighted,30dd0e9d56fd207be659,7645329,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.1650485436893204,0,0.0,0.06629765033721924,4
+scaled_D,3571,structural,weighted,e5bb205e9bcf7d1f472c,7645330,0,aligned approach without target contact,0,0,1,0,0,0,0,0.019417475728155338,0,0.0,0.06923659890890121,0
+scaled_D,3571,structural,weighted,1c84fe936740bd156ddf,7645331,0,aligned approach without target contact,0,0,1,0,0,0,0,0.5825242718446602,0,0.0,0.06923659890890121,0
+scaled_D,3571,structural,weighted,4bf5fec3ab2fb92609a2,7645332,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.13592233009708737,0,0.0,0.02382022887468338,4
+scaled_D,3571,structural,weighted,8261258ff6c067f09991,7645333,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.05622328072786331,97
+scaled_D,3571,structural,weighted,289bb4cb66566c332fff,7645334,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0,0,0.0,0.06449774652719498,7
+scaled_D,3571,structural,formation,230deb5712f8833fe9bc,7646542,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.08418801426887512,0
+scaled_D,3571,structural,formation,be98f4b5f0e1d8326d2c,7646543,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.028364744037389755,0
+scaled_D,3571,structural,formation,a950b0b3aae5d17e040a,7646544,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.019417475728155338,0,0.0,0.12017908692359924,4
+scaled_D,3571,structural,formation,007dff6aff6094878c68,7646545,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.08144864439964294,4
+scaled_D,3571,structural,formation,4afd25617a0a24347edf,7646546,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.0,0,0.0,0.10447373986244202,0
+scaled_D,3571,structural,formation,ef2d74625a67e2b49d33,7646547,0,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.0,0,0.0,0.10135334730148315,3
+scaled_D,3571,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,0,no aligned approach or target contact,0,0,0,0,0,0,0,0.21568627450980393,0,0.0,0.06923659890890121,0
+scaled_D,3571,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,0,aligned approach without target contact,0,0,1,0,0,0,0,0.0196078431372549,0,0.0,0.06923659145832062,5
+scaled_D,3571,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,0,aligned approach without target contact,0,0,1,0,0,0,0,0.0392156862745098,0,0.0,0.06923658400774002,0
+scaled_D,3571,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.13725490196078433,0,0.0,0.06564968824386597,6
+scaled_D,3571,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,0,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.057184848934412,47
+scaled_D,3571,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0392156862745098,0,0.0,0.06398656964302063,5
+scaled_D,3571,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,1,target contact without objective-aligned object motion,0,0,0,1,0,0,0,0.058823529411764705,0,0.0,0.2924745976924896,7
+scaled_D,3571,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.19607843137254902,0,0.0,0.17541421949863434,32
+scaled_D,3571,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,1,no aligned approach or target contact,0,0,0,0,0,0,0,1.0,0,0.0,0.14003244042396545,0
+scaled_D,3571,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,1,no aligned approach or target contact,0,0,0,0,0,0,0,0.49019607843137253,0,0.0,0.15627893805503845,0
+scaled_D,3571,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.0,0,0.0,0.49966901540756226,52
+scaled_D,3571,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,1,target contact without objective-aligned object motion,0,0,1,1,0,0,0,0.29411764705882354,0,0.0,0.19385157525539398,31
+scaled_D,3571,dependency_edit,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,1,0,0.0392156862745098,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,1
+scaled_D,3571,dependency_edit,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.058823529411764705,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0196078431372549,0,0.0,0.0,1
+scaled_D,3571,dependency_edit,place_a,3809b2eaee85642324df,7630778,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.09803921568627451,0,0.0,0.0144703583791852,0
+scaled_D,3571,dependency_edit,place_a,d2631c037c10ed54df31,7630773,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,1,phase success,1,1,1,1,1,1,1,0.0,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,78bd02b8f8f958190801,7630775,1,phase success,1,1,1,1,1,0,1,0.0196078431372549,0,0.0,0.0,1
+scaled_D,3571,dependency_edit,place_a,02aec188da8e49293f41,7630776,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,9fa078f90057397cc399,7630777,1,phase success,1,1,1,1,1,0,1,0.0,0,0.0,0.0,0
+scaled_D,3571,dependency_edit,place_a,3809b2eaee85642324df,7630778,1,phase success,1,0,1,1,1,0,1,0.0784313725490196,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,430cbef36c0fdec02eec,7668377,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,22af9705c0774504abf8,7668379,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,1892a223db8d66074282,7668381,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,feasible,9aa60a80d62661f45784,7668376,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.039566345512866974,32
+scaled_D,3571,axis_swap,feasible,430cbef36c0fdec02eec,7668377,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.038976676762104034,27
+scaled_D,3571,axis_swap,feasible,968108cbfc09bd0b64de,7668378,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.04691772535443306,28
+scaled_D,3571,axis_swap,feasible,22af9705c0774504abf8,7668379,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.0452691912651062,28
+scaled_D,3571,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.041586022824048996,30
+scaled_D,3571,axis_swap,feasible,1892a223db8d66074282,7668381,1,sustained aligned pushing followed by incomplete phase,0,0,1,1,1,1,0,0.0,0,0.0,0.035282865166664124,26
+scaled_D,3571,axis_swap,infeasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,22af9705c0774504abf8,7668379,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,1892a223db8d66074282,7668381,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+scaled_D,3571,axis_swap,infeasible,9aa60a80d62661f45784,7668376,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,axis_swap,infeasible,22af9705c0774504abf8,7668379,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+scaled_D,3571,axis_swap,infeasible,1892a223db8d66074282,7668381,1,restricted-axis negative control,0,0,1,0,0,0,1,0.0,0,0.0,0.13699999451637268,0
+contact,0,familiar,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,familiar,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,familiar,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,familiar,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,familiar,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,familiar,place_a,3809b2eaee85642324df,7630778,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,df4388fa18ecaf957b62,7644116,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,81594c6c1932ef737f1b,7644117,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,6b3dcf4603ba445d8ce3,7644118,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,3d7a979e3ae28b8efef7,7644120,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,midpoint,658cbbccccd6e15447d8,7644121,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,30dd0e9d56fd207be659,7645329,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,e5bb205e9bcf7d1f472c,7645330,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,1c84fe936740bd156ddf,7645331,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,4bf5fec3ab2fb92609a2,7645332,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,8261258ff6c067f09991,7645333,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,weighted,289bb4cb66566c332fff,7645334,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,formation,230deb5712f8833fe9bc,7646542,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,formation,be98f4b5f0e1d8326d2c,7646543,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,formation,a950b0b3aae5d17e040a,7646544,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.0019053970463573933,0
+contact,0,structural,formation,007dff6aff6094878c68,7646545,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural,formation,4afd25617a0a24347edf,7646546,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.009708737864077669,0,0.0,0.11857762187719345,0
+contact,0,structural,formation,ef2d74625a67e2b49d33,7646547,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,df4388fa18ecaf957b62,7644116,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,81594c6c1932ef737f1b,7644117,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,6b3dcf4603ba445d8ce3,7644118,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,structural_edit,midpoint,7e2d31f0b7d4a2b968e5,7644119,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,2
+contact,0,structural_edit,midpoint,3d7a979e3ae28b8efef7,7644120,1,phase success,1,1,1,1,1,0,0,0.0196078431372549,0,0.0,0.0,2
+contact,0,structural_edit,midpoint,658cbbccccd6e15447d8,7644121,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,d2631c037c10ed54df31,7630773,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,78bd02b8f8f958190801,7630775,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,02aec188da8e49293f41,7630776,0,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,9fa078f90057397cc399,7630777,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,3809b2eaee85642324df,7630778,0,objective-aligned movement was intermittent,0,0,1,1,1,0,0,0.0,0,0.0,0.01763750985264778,0
+contact,0,dependency_edit,place_a,d2631c037c10ed54df31,7630773,1,phase success,1,1,1,1,1,0,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,d2c8edf530f282f6688c,7630774,1,phase success,1,1,1,1,1,0,1,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,78bd02b8f8f958190801,7630775,1,phase success,1,1,1,1,1,0,1,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,02aec188da8e49293f41,7630776,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,9fa078f90057397cc399,7630777,1,phase success,1,1,1,1,1,0,1,0.0,0,0.0,0.0,0
+contact,0,dependency_edit,place_a,3809b2eaee85642324df,7630778,1,phase success,1,0,1,1,1,0,1,0.0196078431372549,0,0.0,0.0,0
+contact,0,axis_swap,feasible,9aa60a80d62661f45784,7668376,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,430cbef36c0fdec02eec,7668377,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,968108cbfc09bd0b64de,7668378,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,22af9705c0774504abf8,7668379,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,1892a223db8d66074282,7668381,0,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,9aa60a80d62661f45784,7668376,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,430cbef36c0fdec02eec,7668377,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,968108cbfc09bd0b64de,7668378,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,22af9705c0774504abf8,7668379,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,27cce7e5561e611a5ac3,7668380,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,feasible,1892a223db8d66074282,7668381,1,phase success,1,1,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,9aa60a80d62661f45784,7668376,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,22af9705c0774504abf8,7668379,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,1892a223db8d66074282,7668381,0,phase success,1,0,1,1,1,1,0,0.0,0,0.0,0.0,0
+contact,0,axis_swap,infeasible,9aa60a80d62661f45784,7668376,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0
+contact,0,axis_swap,infeasible,430cbef36c0fdec02eec,7668377,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0
+contact,0,axis_swap,infeasible,968108cbfc09bd0b64de,7668378,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0
+contact,0,axis_swap,infeasible,22af9705c0774504abf8,7668379,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0
+contact,0,axis_swap,infeasible,27cce7e5561e611a5ac3,7668380,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0
+contact,0,axis_swap,infeasible,1892a223db8d66074282,7668381,1,restricted-axis negative control,0,0,1,0,0,0,0,0.0,0,0.0,0.13699999451637268,0

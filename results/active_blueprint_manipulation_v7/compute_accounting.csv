@@ -1,0 +1,19 @@
+scope,job,label,seconds,gpu_minutes,resources,started,finished,controller,seed,draws,updates,unique_indices,steps
+single H200 allocation,585511,v6-v7,841,14.016666666666667,"billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1",2026-12-07T12:03:22,2026-12-07T12:17:23,,,,,,
+training interval wall time,,,134.2914401567541,,,,,I,1741,3840000,10000,525686,
+full frozen CPU evaluation,,,6.536677708,,,,,I,1741,,,,77376
+training interval wall time,,,135.5326930959709,,,,,I,2647,3840000,10000,525709,
+full frozen CPU evaluation,,,6.381880541,,,,,I,2647,,,,77376
+training interval wall time,,,135.39233013335615,,,,,I,3571,3840000,10000,525545,
+full frozen CPU evaluation,,,6.7594214169999995,,,,,I,3571,,,,77376
+training interval wall time,,,140.662234401796,,,,,J,1741,3840000,10000,525686,
+full frozen CPU evaluation,,,6.786939500000001,,,,,J,1741,,,,77376
+training interval wall time,,,141.19220496388152,,,,,J,2647,3840000,10000,525709,
+full frozen CPU evaluation,,,6.320237875,,,,,J,2647,,,,77376
+training interval wall time,,,140.89961859583855,,,,,J,3571,3840000,10000,525545,
+full frozen CPU evaluation,,,6.416378125,,,,,J,3571,,,,77376
+compiler verification,,,0.40199720799999994,,,,,,,,,,
+rendering and selected media replay,,,15.445705042,,,,,,,,,,
+"analysis, plotting and timing",,,9.918083083,,,,,,,,,,
+failure_stages,,,8.728998958,,,,,,,,,,
+causal,,,6.028971917,,,,,,,,,,

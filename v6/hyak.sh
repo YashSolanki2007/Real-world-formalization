@@ -25,7 +25,7 @@ from pathlib import Path
 import os,sys,zipfile
 buf=BytesIO()
 with zipfile.ZipFile(buf,"w",zipfile.ZIP_DEFLATED) as z:
-    for key in ("v5","v52","v6"):
+    for key in ("v5","v52","v6","v7"):
         for p in (*Path(key).glob("*.py"),*Path(key).glob("*.cpp")): z.write(p,str(p))
 def send(b):
     sys.stdout.buffer.write(str(len(b)).encode()+b"\n")
@@ -34,5 +34,5 @@ send(buf.getvalue())
 for k in ("train","validation"): send((Path(sys.argv[1])/(k+".npz")).read_bytes())
 extra=os.getenv("V6_CHECKPOINT")
 if extra: send(Path(extra).read_bytes())' "$wire" |
-ssh -o BatchMode=yes -S "$socket" "$remote" "cd '$root' && env V6_MODULE='${V6_MODULE:-v6.train}' V52_BUILD='$root/.v6-native-build' PYTHONDONTWRITEBYTECODE=1 CUDA_CACHE_DISABLE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 srun --job-name=v6-$label --account=mathai --partition=gpu-h200 --qos=normal --exclude=g004 --gres=gpu:h200:1 --cpus-per-task=8 --mem=38G --time=01:15:00 /gpfs/software/miniforge3/25.3.1-3/envs/pytorch/bin/python -B -u -c $encoded $args" |
+ssh -o BatchMode=yes -S "$socket" "$remote" "cd '$root' && env V6_MODULE='${V6_MODULE:-v6.train}' V52_BUILD='$root/.v6-native-build' PYTHONDONTWRITEBYTECODE=1 CUDA_CACHE_DISABLE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 srun --job-name=v6-$label --account=mathai --partition=gpu-h200 --qos=normal --exclude=g004 --gres=gpu:h200:1 --cpus-per-task=8 --mem=38G --time=${V6_TIME:-01:15:00} /gpfs/software/miniforge3/25.3.1-3/envs/pytorch/bin/python -B -u -c $encoded $args" |
 PYTHONDONTWRITEBYTECODE=1 python3 -B -m v5.artifacts "$out"

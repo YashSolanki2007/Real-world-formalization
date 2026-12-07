@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "cpu_seconds": 0.40199720799999994,
+  "geometry": {
+    "tested_object_pairs": 540,
+    "max_gap_error_m": 1.4072747633875338e-07,
+    "max_normal_component_error": 1.3577085367089126e-07,
+    "coincident_normal_masked": true
+  },
+  "structural_identity": {
+    "paired_states": 24,
+    "identical_dependency_pattern": true,
+    "joint_value_and_jacobian_collisions": 0,
+    "minimum_max_jacobian_difference": 0.390323668718338,
+    "minimum_max_requirement_record_difference": 0.05794970691204071
+  },
+  "engine": {
+    "finite_actual_replay_batch": 384,
+    "unchanged_environment_between_I_and_J": true,
+    "v7_annotation_invariant_to_command_history_and_private_witness": true,
+    "temporal_reset_verified": true,
+    "corruption_paths_verified": true,
+    "compile_cache_verified": true,
+    "typed_rejection_verified": true,
+    "parameters": {
+      "I": 491354,
+      "J": 491354
+    }
+  },
+  "data_sha_verified": true
+}

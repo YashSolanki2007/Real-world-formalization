@@ -1,0 +1,137 @@
+[
+  {
+    "controller": "original_D",
+    "seed": 1741,
+    "file": "../active_blueprint_manipulation_v6/checkpoints/D-s1741-w96.pt",
+    "sha256": "fe814fbd433982daee13c45c0bcf105af4899d1479f096acabeccbb444646ab0",
+    "weight_hash": "7bbf34c42bfe04d8c1df2dcb2b2bc241a5161fb6decae7cd658835c6a9f3f107",
+    "parameters": 261170,
+    "step": 10000
+  },
+  {
+    "controller": "original_D",
+    "seed": 2647,
+    "file": "../active_blueprint_manipulation_v6/checkpoints/D-s2647-w96.pt",
+    "sha256": "9e735605583641d1401335942b56b4f6c9c140b8431ba39eca6f9f5ce832efe7",
+    "weight_hash": "9fd6dc257852598e323f07b71cf7bd5dfc290e95154c907e9caf5022cab21281",
+    "parameters": 261170,
+    "step": 10000
+  },
+  {
+    "controller": "original_D",
+    "seed": 3571,
+    "file": "../active_blueprint_manipulation_v6/checkpoints/D-s3571-w96.pt",
+    "sha256": "5af22852a90e83a9fa85b2159ab15d0f02e8e30c4f8f360bb14c0ae444ca8da7",
+    "weight_hash": "2213edf20820f5b12c362b075048d60a47b9dbcb7b9e56cb042045fecb2db4c9",
+    "parameters": 261170,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_A",
+    "seed": 1741,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/A-s1741-w192.pt",
+    "sha256": "7cee2d1f03cf55876739bc5f0a27be89ff56dad5cce64b4d0faa7721223827fe",
+    "weight_hash": "965b7a3e57eb79d49986540b94e7af6c05d9a9f1b5963343244fe84674e6c1e9",
+    "parameters": 1019954,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_A",
+    "seed": 2647,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/A-s2647-w192.pt",
+    "sha256": "5ebff46334a0f7f2230ab27cad1fd6fc2d0f1d062be812f9538a2e30e2af4ecf",
+    "weight_hash": "66d3e7e2590681ac585c3bb7bf275a2f5fbdf43ee1674d05c9d5ae491ed24452",
+    "parameters": 1019954,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_A",
+    "seed": 3571,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/A-s3571-w192.pt",
+    "sha256": "57f2fb0fdb802ecd9304a5c0b3b9570271bc459272300b7135e044e3720bff12",
+    "weight_hash": "219049e8463235abce680e057deeda5336aa99f4a1e140b34eeb6cc8d99cf52e",
+    "parameters": 1019954,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_D",
+    "seed": 1741,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/D-s1741-w132.pt",
+    "sha256": "bf7a9bb55801dc3013b3e95ad6491660de98e717dcd912e867c78b63c76d5116",
+    "weight_hash": "e1274de94a589c26946ab59a220ba022d7d11ee0e66800ff33b3f7c82dfaa477",
+    "parameters": 487394,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_D",
+    "seed": 2647,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/D-s2647-w132.pt",
+    "sha256": "d32ed4dc7f394c13de0fec6261e39ee9d557c71cafa1d293daeacea03bcb187a",
+    "weight_hash": "18ce20d03d68a450adb325b928fcdda04be0c95e9eb71721dcc714dd8179589a",
+    "parameters": 487394,
+    "step": 10000
+  },
+  {
+    "controller": "scaled_D",
+    "seed": 3571,
+    "file": "../active_blueprint_manipulation_v6_1_scaling/checkpoints/D-s3571-w132.pt",
+    "sha256": "5b274ff45fc924051221f5c391b338e04860a85d378c67695fd60bfb58c3456b",
+    "weight_hash": "2675a9837eb56836d27364517763d7f572b66e947036221a0d066ba3646c0210",
+    "parameters": 487394,
+    "step": 10000
+  },
+  {
+    "controller": "I",
+    "seed": 1741,
+    "file": "checkpoints/I-s1741-w132.pt",
+    "sha256": "73a1b3367278d4636450cbb94467dc8ee1eaee1a715ff2f69c4bda8be729d2c4",
+    "weight_hash": "91ed4146818242b8d52ac4fcd0552f51f53c8d51ed5fd220ac5ef1317656cf2c",
+    "parameters": 491354,
+    "step": 10000
+  },
+  {
+    "controller": "I",
+    "seed": 2647,
+    "file": "checkpoints/I-s2647-w132.pt",
+    "sha256": "a3f07cf185e999acf41a67dcf3e6de2d4ef43970efeb5262fe45c41d65d62481",
+    "weight_hash": "48bab7d4cac0c6d9ff2e9af6498eefc6369d258fcf3c2683e8c146b56cdb0384",
+    "parameters": 491354,
+    "step": 10000
+  },
+  {
+    "controller": "I",
+    "seed": 3571,
+    "file": "checkpoints/I-s3571-w132.pt",
+    "sha256": "288a94fc1e4b23a33696320b462a51de9d3f7231420a99d4047befd9c909ae29",
+    "weight_hash": "cafe9604f8a50747cdfe68d43cadc7bef9e4e06ee67b2bc80fd3fde5564a2b79",
+    "parameters": 491354,
+    "step": 10000
+  },
+  {
+    "controller": "J",
+    "seed": 1741,
+    "file": "checkpoints/J-s1741-w132.pt",
+    "sha256": "df6a0bedfae35e07b395b3aeb76067c5184d2755fc08a999a2f5c38cf427f90c",
+    "weight_hash": "f69db6d5bbcf9f9e5710c7af864c5c591b2d12244cae8c6f4a8eb19cecf145a3",
+    "parameters": 491354,
+    "step": 10000
+  },
+  {
+    "controller": "J",
+    "seed": 2647,
+    "file": "checkpoints/J-s2647-w132.pt",
+    "sha256": "1d57b1226aacded66103d74763de2f2064aac7b3d31c77dd532c6be10085a4b9",
+    "weight_hash": "e218d3f1f83dc99363f3ba8e2fa118447e2cfa5e5daec4e0d0b6b636c22c2f6c",
+    "parameters": 491354,
+    "step": 10000
+  },
+  {
+    "controller": "J",
+    "seed": 3571,
+    "file": "checkpoints/J-s3571-w132.pt",
+    "sha256": "683daa746f2d092aef7136bd921ed78f275b991a364243b43a085cf6ddd300e1",
+    "weight_hash": "c4fba8b6e9308f160f11502681e19cddf4fdc9adcbc2d95eccb9b05dc95906e1",
+    "parameters": 491354,
+    "step": 10000
+  }
+]
