@@ -1,0 +1,2755 @@
+{
+  "single": {
+    "observations": [
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "observations",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.030343612655997276
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.876180197606208
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.08569070872097097
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.05326182476526315
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.039352096942370775
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.028477039607981376
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.01584591919570849
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.010602326875428081
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.008602050460896545
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.0061703774309163255
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.004229984835518477
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.7255912190012168,
+          "checkpoint": {
+            "file": "checkpoints/single_observations_17.pt",
+            "bytes": 21180,
+            "sha256": "22e80ab5513e7a48228f196afd84c74bf6824e5326c51a80e36c4af1091a5a6a"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.697668593724569,
+            "first_half_speed_mae_mps": 0.46637534766395894,
+            "speed_mae_at_2s_mps": 0.8445023836692168,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9433772563934326,
+              2.9431111812591553
+            ],
+            "example_force_new_n": [
+              2.9433772563934326,
+              2.9431111812591553
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.256544218826294,
+              "0.17": 1.2755442188262938,
+              "0.35": 0.49025578117370605,
+              "0.56": 2.5503557811737068,
+              "0.72": 4.119955781173706,
+              "0.86": 5.493355781173706
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "observations",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.012139650993049145
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.8217311859755125
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.07399905870570346
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.055625931190830695
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.03681678503892862
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.02833893167077264
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.020277955679735855
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.016222434229749783
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.009753051672674018
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.007825715334952466
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.00556346043398772
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.48450852099995245,
+          "checkpoint": {
+            "file": "checkpoints/single_observations_29.pt",
+            "bytes": 21180,
+            "sha256": "6a05ab2cdc12ef37d2867249ee1d803f6a83eba1de1edcff7c8339c7cfd2d8a6"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.6984452025095624,
+            "first_half_speed_mae_mps": 0.45552337019642186,
+            "speed_mae_at_2s_mps": 0.8209938731789573,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9411938190460205,
+              2.9406349658966064
+            ],
+            "example_force_new_n": [
+              2.9411938190460205,
+              2.9406349658966064
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2542143924713134,
+              "0.17": 1.2732143924713133,
+              "0.35": 0.4925856075286865,
+              "0.56": 2.5526856075286872,
+              "0.72": 4.122285607528687,
+              "0.86": 5.495685607528687
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "observations",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.04876219481229782
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 5.357450583892456
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.09960665995681967
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.07233124997694525
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.048752585784498134
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.029698292841707667
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.018747554010267037
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.012363206712636516
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.0070679460714948485
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.0063978624509288375
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.0061840170836309286
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.48435877099836944,
+          "checkpoint": {
+            "file": "checkpoints/single_observations_43.pt",
+            "bytes": 21180,
+            "sha256": "5b4058fa3dfadab36cc4ac2ceb9094c22af9a7ea9701adee85bf2e8dc841f19d"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.6978281354904174,
+            "first_half_speed_mae_mps": 0.4137207196056845,
+            "speed_mae_at_2s_mps": 0.7395151684184863,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.944744110107422,
+              2.9407870769500732
+            ],
+            "example_force_new_n": [
+              2.944744110107422,
+              2.9407870769500732
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2560655935287475,
+              "0.17": 1.2750655935287474,
+              "0.35": 0.49073440647125244,
+              "0.56": 2.550834406471253,
+              "0.72": 4.120434406471253,
+              "0.86": 5.493834406471253
+            }
+          }
+        }
+      }
+    ],
+    "numeric": [
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "numeric",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.012138118967413902
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.986750752269945
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.09478437286729499
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.05657203661289091
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.04686967420336763
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.03318175317449287
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.020375449184166183
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.018379447646946837
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.011907969448956212
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.010891174210422669
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.008817010908405117
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.6209164860010787,
+          "checkpoint": {
+            "file": "checkpoints/single_numeric_17.pt",
+            "bytes": 21578,
+            "sha256": "035cfdf3280af28efba9784f73784df4a6cb748253354707dcf06c33fc4276ac"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.890501143137614,
+            "first_half_speed_mae_mps": 0.50031675640742,
+            "speed_mae_at_2s_mps": 0.918652756710847,
+            "first_force_gain": -0.07324887106398235,
+            "example_force_reference_n": [
+              2.943296432495117,
+              2.9394946098327637
+            ],
+            "example_force_new_n": [
+              2.6684484481811523,
+              2.6414382457733154
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.4320676191329955,
+              "0.17": 1.372070483970642,
+              "0.35": 0.528750129699707,
+              "0.56": 2.7358926425933845,
+              "0.72": 4.408256653022766,
+              "0.86": 5.865969330406189
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6982848262786865,
+            "first_half_speed_mae_mps": 0.4616763834555942,
+            "speed_mae_at_2s_mps": 0.8389411063989,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.943296432495117,
+              2.9394946098327637
+            ],
+            "example_force_new_n": [
+              2.943296432495117,
+              2.9394946098327637
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2546955211639403,
+              "0.17": 1.2736955211639402,
+              "0.35": 0.49210447883605957,
+              "0.56": 2.5522044788360603,
+              "0.72": 4.12180447883606,
+              "0.86": 5.49520447883606
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.6964461819330854,
+            "first_half_speed_mae_mps": 0.45724003070592895,
+            "speed_mae_at_2s_mps": 0.8303563996652764,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.940389633178711,
+              2.9534332752227783
+            ],
+            "example_force_new_n": [
+              2.940389633178711,
+              2.9534332752227783
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2602114542007445,
+              "0.17": 1.2792114542007444,
+              "0.35": 0.48658854579925537,
+              "0.56": 2.546688545799256,
+              "0.72": 4.1162885457992555,
+              "0.86": 5.489688545799256
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "numeric",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.06409571319818497
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 7.329327391132091
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.14448597086398776
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.09564384694743282
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.0723321144357666
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.06596443640611199
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.04569844695922743
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.039019061591087395
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.025618650453044293
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.023519571392867856
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.016189174544336687
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.6161027349990036,
+          "checkpoint": {
+            "file": "checkpoints/single_numeric_29.pt",
+            "bytes": 21578,
+            "sha256": "e3a20c5f23c4594dbc565c51bc65f19211d19a31b16df0cfc552717998a74b13"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 3.858156707485517,
+            "first_half_speed_mae_mps": 0.6962264176110424,
+            "speed_mae_at_2s_mps": 1.2701314784089717,
+            "first_force_gain": -0.4287795242092027,
+            "example_force_reference_n": [
+              2.942124843597412,
+              2.938368797302246
+            ],
+            "example_force_new_n": [
+              1.1384315490722656,
+              1.191469430923462
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 3.214503393936157,
+              "0.17": 1.8169987724304197,
+              "0.35": 0.7031954011917114,
+              "0.56": 3.6483915935516364,
+              "0.72": 5.898249510002136,
+              "0.86": 7.867601573801041
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6986677265167236,
+            "first_half_speed_mae_mps": 0.48598188334703446,
+            "speed_mae_at_2s_mps": 0.8894492516418299,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.942124843597412,
+              2.938368797302246
+            ],
+            "example_force_new_n": [
+              2.942124843597412,
+              2.938368797302246
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.253546820449829,
+              "0.17": 1.272546820449829,
+              "0.35": 0.4932531795501709,
+              "0.56": 2.5533531795501716,
+              "0.72": 4.122953179550171,
+              "0.86": 5.496353179550171
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.692271234194438,
+            "first_half_speed_mae_mps": 0.4784254973034064,
+            "speed_mae_at_2s_mps": 0.8708107453584671,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.943275213241577,
+              2.975597381591797
+            ],
+            "example_force_new_n": [
+              2.943275213241577,
+              2.975597381591797
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.272736297416687,
+              "0.17": 1.2917362974166868,
+              "0.35": 0.474063702583313,
+              "0.56": 2.5341637025833137,
+              "0.72": 4.103763702583313,
+              "0.86": 5.477163702583313
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "numeric",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.0209916140884161
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.117124417670444
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.08922928001619901
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.04977263225999942
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.03640244166979018
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.03169666512946922
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.023622777331064437
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.017748059426738086
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.012799221406850872
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.011468408406486906
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.007713676444058942
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.6160867520011379,
+          "checkpoint": {
+            "file": "checkpoints/single_numeric_43.pt",
+            "bytes": 21578,
+            "sha256": "804200727a0d1f38d9fce4d408d9a86ed4b73bf7262dea9d8ba5d5797fed9623"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.177159628868103,
+            "first_half_speed_mae_mps": 0.37894920596480364,
+            "speed_mae_at_2s_mps": 0.6926646030942599,
+            "first_force_gain": 0.19202346429819428,
+            "example_force_reference_n": [
+              2.949275255203247,
+              2.9476051330566406
+            ],
+            "example_force_new_n": [
+              3.7410855293273926,
+              3.74214768409729
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 1.8285978897094726,
+              "0.17": 1.0366313980102537,
+              "0.35": 0.39114684677124023,
+              "0.56": 2.055031527137757,
+              "0.72": 3.321583393287659,
+              "0.86": 4.429966718292237
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6959366019566855,
+            "first_half_speed_mae_mps": 0.4725774670044579,
+            "speed_mae_at_2s_mps": 0.860668090929586,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.949275255203247,
+              2.9476051330566406
+            ],
+            "example_force_new_n": [
+              2.949275255203247,
+              2.9476051330566406
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2617401941299438,
+              "0.17": 1.2807401941299437,
+              "0.35": 0.48505980587005615,
+              "0.56": 2.545159805870057,
+              "0.72": 4.114759805870056,
+              "0.86": 5.4881598058700565
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.6976959721247358,
+            "first_half_speed_mae_mps": 0.4745457123120627,
+            "speed_mae_at_2s_mps": 0.8647529601554069,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9444570541381836,
+              2.9418671131134033
+            ],
+            "example_force_new_n": [
+              2.9444570541381836,
+              2.9418671131134033
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2564620836257934,
+              "0.17": 1.2754620836257933,
+              "0.35": 0.49033791637420654,
+              "0.56": 2.5504379163742072,
+              "0.72": 4.120037916374207,
+              "0.86": 5.493437916374207
+            }
+          }
+        }
+      }
+    ],
+    "executed": [
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "executed",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.009112460538744926
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.472664059071294
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.06778471657970565
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.04969022710275729
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.03173478353802382
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.016804690573888816
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.008621957632158471
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.005192885137838991
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.004452190676253132
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.007827812438868365
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.0036628672815832504
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.8068139100032568,
+          "checkpoint": {
+            "file": "checkpoints/single_executed_17.pt",
+            "bytes": 21076,
+            "sha256": "ed8e497821cd2a3a5f53a39a3166335b7c01d94705abcdafe061270147725496"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.0017859389384587605,
+            "first_half_speed_mae_mps": 0.0257105511605741,
+            "speed_mae_at_2s_mps": 0.05509438842535164,
+            "first_force_gain": 0.9999999692496868,
+            "example_force_reference_n": [
+              2.9454872608184814,
+              2.941915273666382
+            ],
+            "example_force_new_n": [
+              7.06568717956543,
+              7.062115669250488
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.0017860233783721924,
+              "0.17": 0.0017859935760498047,
+              "0.35": 0.0017861127853393555,
+              "0.56": 0.0017859935760498047,
+              "0.72": 0.0017857551574707031,
+              "0.86": 0.0017857551574707031
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.697516244252523,
+            "first_half_speed_mae_mps": 0.4635251679420471,
+            "speed_mae_at_2s_mps": 0.8388793835540603,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9454872608184814,
+              2.941915273666382
+            ],
+            "example_force_new_n": [
+              2.9454872608184814,
+              2.941915273666382
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2570012672424316,
+              "0.17": 1.2760012672424315,
+              "0.35": 0.48979873275756836,
+              "0.56": 2.549898732757569,
+              "0.72": 4.1194987327575685,
+              "0.86": 5.492898732757569
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.697516244252523,
+            "first_half_speed_mae_mps": 0.4635251679420471,
+            "speed_mae_at_2s_mps": 0.8388793835540603,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9454872608184814,
+              2.941915273666382
+            ],
+            "example_force_new_n": [
+              2.9454872608184814,
+              2.941915273666382
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2570012672424316,
+              "0.17": 1.2760012672424315,
+              "0.35": 0.48979873275756836,
+              "0.56": 2.549898732757569,
+              "0.72": 4.1194987327575685,
+              "0.86": 5.492898732757569
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "executed",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.01708238758146763
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.057235544896538
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.07673027764845519
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.057597181854067175
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.03754332821286764
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.029715639652379094
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.02130208380783938
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.01709943041987638
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.0097720165469982
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.008674821790320362
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.006255241244577098
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.78005464799935,
+          "checkpoint": {
+            "file": "checkpoints/single_executed_29.pt",
+            "bytes": 21076,
+            "sha256": "40062b74ae4f5d2146d3654a43118a4b08857eb11db6f2cec49f5b03ddc0075b"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.000411530335744222,
+            "first_half_speed_mae_mps": 0.03156327770948408,
+            "speed_mae_at_2s_mps": 0.0675071018934262,
+            "first_force_gain": 1.0000000122393797,
+            "example_force_reference_n": [
+              2.9431660175323486,
+              2.94234299659729
+            ],
+            "example_force_new_n": [
+              7.063366413116455,
+              7.0625433921813965
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.0004114508628845215,
+              "0.17": 0.0004114508628845215,
+              "0.35": 0.0004112720489501953,
+              "0.56": 0.0004115104675292969,
+              "0.72": 0.0004115104675292969,
+              "0.86": 0.0004119873046875
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6978318309783935,
+            "first_half_speed_mae_mps": 0.4578388366997239,
+            "speed_mae_at_2s_mps": 0.8260079564650838,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9431660175323486,
+              2.94234299659729
+            ],
+            "example_force_new_n": [
+              2.9431660175323486,
+              2.94234299659729
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2560545070648192,
+              "0.17": 1.2750545070648192,
+              "0.35": 0.49074549293518066,
+              "0.56": 2.5508454929351814,
+              "0.72": 4.120445492935181,
+              "0.86": 5.493845492935181
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.6978318309783935,
+            "first_half_speed_mae_mps": 0.4578388366997239,
+            "speed_mae_at_2s_mps": 0.8260079564650838,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9431660175323486,
+              2.94234299659729
+            ],
+            "example_force_new_n": [
+              2.9431660175323486,
+              2.94234299659729
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2560545070648192,
+              "0.17": 1.2750545070648192,
+              "0.35": 0.49074549293518066,
+              "0.56": 2.5508454929351814,
+              "0.72": 4.120445492935181,
+              "0.86": 5.493845492935181
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "executed",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.017044732347130775
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.599690640277852
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.08632099984300176
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.06244640471925447
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.037673162764219705
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.021790284264998953
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.01256598587400961
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.007818275615734756
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.005981996135336807
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.00494125740652685
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.005014002273197264
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.7816284260006796,
+          "checkpoint": {
+            "file": "checkpoints/single_executed_43.pt",
+            "bytes": 21076,
+            "sha256": "b5fbc7daa8ca962b03bab26a74ee14e8a1658e65919bf2bc41f635544ee34f19"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.0022745231787363687,
+            "first_half_speed_mae_mps": 0.07206917254179696,
+            "speed_mae_at_2s_mps": 0.15603111937642025,
+            "first_force_gain": 0.9999999823533503,
+            "example_force_reference_n": [
+              2.9443230628967285,
+              2.9397740364074707
+            ],
+            "example_force_new_n": [
+              7.064523696899414,
+              7.059974193572998
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.002274453639984131,
+              "0.17": 0.0022745132446289062,
+              "0.35": 0.0022743940353393555,
+              "0.56": 0.0022745132446289062,
+              "0.72": 0.002274751663208008,
+              "0.86": 0.0022745132446289062
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6980671501159668,
+            "first_half_speed_mae_mps": 0.41941578680276875,
+            "speed_mae_at_2s_mps": 0.7514297837515663,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9443230628967285,
+              2.9397740364074707
+            ],
+            "example_force_new_n": [
+              2.9443230628967285,
+              2.9397740364074707
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2553485496520995,
+              "0.17": 1.2743485496520994,
+              "0.35": 0.4914514503479004,
+              "0.56": 2.551551450347901,
+              "0.72": 4.1211514503479005,
+              "0.86": 5.494551450347901
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.6980671501159668,
+            "first_half_speed_mae_mps": 0.41941578680276875,
+            "speed_mae_at_2s_mps": 0.7514297837515663,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9443230628967285,
+              2.9397740364074707
+            ],
+            "example_force_new_n": [
+              2.9443230628967285,
+              2.9397740364074707
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2553485496520995,
+              "0.17": 1.2743485496520994,
+              "0.35": 0.4914514503479004,
+              "0.56": 2.551551450347901,
+              "0.72": 4.1211514503479005,
+              "0.86": 5.494551450347901
+            }
+          }
+        }
+      }
+    ],
+    "qwen_coefficient": [
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "qwen_coefficient",
+          "seed": 17,
+          "train_steps": 600,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+          "device": "NVIDIA H200",
+          "trainable_parameters": 494069921,
+          "first_gradient_norms": {
+            "force_head": 0.07411743700504303,
+            "projection": 0.3091908097267151,
+            "embeddings": 0.09747429937124252,
+            "first_transformer_block": 0.004583347588777542,
+            "last_transformer_block": 0.017212700098752975
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 5.78706629180578
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.15950928516164226
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.05625510246022495
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.05171029942145853
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.04849631404886985
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.04531033914000358
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.0437257772829463
+            }
+          ],
+          "fit_and_evaluation_seconds": 29.184471197000676,
+          "checkpoint": {
+            "file": "checkpoints/single_qwen_coefficient_17.pt",
+            "bytes": 1976381754,
+            "sha256": "ca106b006700bbb2d9e1ef6fa11376ccfeed106d96d41c0f56732015a7c4c69e"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.705211601257324,
+            "first_half_speed_mae_mps": 0.5069214725891746,
+            "speed_mae_at_2s_mps": 0.9305067168672873,
+            "first_force_gain": 0.0004797141348634963,
+            "example_force_reference_n": [
+              2.9229214191436768,
+              2.9256505966186523
+            ],
+            "example_force_new_n": [
+              2.919693946838379,
+              2.9185283184051514
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2388409240722655,
+              "0.17": 1.2527636812210081,
+              "0.35": 0.5076827487945557,
+              "0.56": 2.570685494995118,
+              "0.72": 4.144088867378235,
+              "0.86": 5.517207891082764
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.7039879973729453,
+            "first_half_speed_mae_mps": 0.5067140906453129,
+            "speed_mae_at_2s_mps": 0.9300886772076282,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9229214191436768,
+              2.9256505966186523
+            ],
+            "example_force_new_n": [
+              2.9229214191436768,
+              2.9256505966186523
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2375860078811645,
+              "0.17": 1.2565860078811644,
+              "0.35": 0.5092139921188354,
+              "0.56": 2.569313992118836,
+              "0.72": 4.138913992118836,
+              "0.86": 5.512313992118836
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.70381426970164,
+            "first_half_speed_mae_mps": 0.5065489472349488,
+            "speed_mae_at_2s_mps": 0.9298645756642032,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9236652851104736,
+              2.9259490966796875
+            ],
+            "example_force_new_n": [
+              2.9236652851104736,
+              2.9259490966796875
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2381071908950805,
+              "0.17": 1.2571071908950804,
+              "0.35": 0.5086928091049194,
+              "0.56": 2.56879280910492,
+              "0.72": 4.13839280910492,
+              "0.86": 5.51179280910492
+            }
+          }
+        }
+      }
+    ],
+    "qwen_law": [
+      {
+        "fit": {
+          "regime": "single",
+          "train_mu": [
+            0.3
+          ],
+          "policy": "qwen_law",
+          "seed": 17,
+          "train_steps": 600,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+          "device": "NVIDIA H200",
+          "trainable_parameters": 494069921,
+          "first_gradient_norms": {
+            "force_head": 0.0787346363067627,
+            "projection": 0.3158019483089447,
+            "embeddings": 0.06313624978065491,
+            "first_transformer_block": 0.0025925207883119583,
+            "last_transformer_block": 0.017245307564735413
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 5.810060801330501
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.08844057413258896
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.06417665068950147
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.05384183075633149
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.052096849120479655
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.04690732099114937
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.051733518969048084
+            }
+          ],
+          "fit_and_evaluation_seconds": 31.0663002830006,
+          "checkpoint": {
+            "file": "checkpoints/single_qwen_law_17.pt",
+            "bytes": 1976379258,
+            "sha256": "a8e3ad0e99e88cd00a953883e23b1fdd703c2cdf44452996da50b113f56339d4"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.694700957934062,
+            "first_half_speed_mae_mps": 0.4953286169866721,
+            "speed_mae_at_2s_mps": 0.9051564822097609,
+            "first_force_gain": -0.0004407168250167636,
+            "example_force_reference_n": [
+              2.9553606510162354,
+              2.951845645904541
+            ],
+            "example_force_new_n": [
+              2.9546613693237305,
+              2.9523565769195557
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2673729522705077,
+              "0.17": 1.286452464866638,
+              "0.35": 0.48069936847686767,
+              "0.56": 2.5407825599670417,
+              "0.72": 4.109691026878357,
+              "0.86": 5.483207375144959
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6942156171798706,
+            "first_half_speed_mae_mps": 0.4953072709739208,
+            "speed_mae_at_2s_mps": 0.9050871038933574,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9553606510162354,
+              2.951845645904541
+            ],
+            "example_force_new_n": [
+              2.9553606510162354,
+              2.951845645904541
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.266903148460388,
+              "0.17": 1.285903148460388,
+              "0.35": 0.4798968515396118,
+              "0.56": 2.5399968515396125,
+              "0.72": 4.109596851539612,
+              "0.86": 5.482996851539612
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.6940596119562787,
+            "first_half_speed_mae_mps": 0.49522711723049473,
+            "speed_mae_at_2s_mps": 0.9049084379772339,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.955089807510376,
+              2.953052520751953
+            ],
+            "example_force_new_n": [
+              2.955089807510376,
+              2.953052520751953
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2673711641311645,
+              "0.17": 1.2863711641311644,
+              "0.35": 0.47942883586883545,
+              "0.56": 2.539528835868836,
+              "0.72": 4.109128835868836,
+              "0.86": 5.482528835868836
+            }
+          }
+        }
+      }
+    ]
+  },
+  "varied": {
+    "observations": [
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "observations",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.03397597000002861
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 5.4298098039231455
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 1.4143933980445942
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 1.3321731756935102
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 1.0803385641732806
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 1.3125816207012952
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 1.1975527433874475
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 1.1488015125493993
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 1.2506205584890073
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 1.2341359861891876
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 1.0154899664435595
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.49811211799897137,
+          "checkpoint": {
+            "file": "checkpoints/varied_observations_17.pt",
+            "bytes": 21180,
+            "sha256": "31d4ef3440abb568c8094683363c6caa67307c24710d8d975e7f79a7ef48a28b"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.6397038714090986,
+            "first_half_speed_mae_mps": 0.17592789226452513,
+            "speed_mae_at_2s_mps": 0.23056851800282666,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.125988721847534,
+              3.108288049697876
+            ],
+            "example_force_new_n": [
+              3.125988721847534,
+              3.108288049697876
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.430438385772705,
+              "0.17": 1.449438385772705,
+              "0.35": 0.3163616142272949,
+              "0.56": 2.3764616142272956,
+              "0.72": 3.946061614227295,
+              "0.86": 5.319461614227295
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "observations",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.016420353204011917
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.094365452910837
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 1.236300716352451
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 1.1508623649191776
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 1.0979181190265621
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 1.181054176660386
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 1.104603609258659
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 1.2439677481972193
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 1.238664333536486
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 1.3258019722902152
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 1.2267154213693514
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.49451595599748543,
+          "checkpoint": {
+            "file": "checkpoints/varied_observations_29.pt",
+            "bytes": 21180,
+            "sha256": "13df17cd09f6afc1b58b14e549a70ca12fa5bce5e0a6082bc8983dc1af33be17"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.7290377235412597,
+            "first_half_speed_mae_mps": 0.18029266478121256,
+            "speed_mae_at_2s_mps": 0.23077436630924467,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.806767702102661,
+              2.8915059566497803
+            ],
+            "example_force_new_n": [
+              2.806767702102661,
+              2.8915059566497803
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.1624368293762206,
+              "0.17": 1.1814368293762205,
+              "0.35": 0.5843631706237793,
+              "0.56": 2.64446317062378,
+              "0.72": 4.214063170623779,
+              "0.86": 5.58746317062378
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "observations",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.05632650852203369
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 6.209206819824501
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 1.2313052746507611
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 1.1265609019826328
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 1.3843242571717502
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 1.122382216101736
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 1.2133487653538624
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 1.1983834272220997
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 1.2360184856701713
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 1.4141169718332758
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 1.2310385070863452
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.4968917810001585,
+          "checkpoint": {
+            "file": "checkpoints/varied_observations_43.pt",
+            "bytes": 21180,
+            "sha256": "6276372b8dfec92f07002fb97d20efd7faa636667328a96014b2a7c37e343d5a"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 2.6363339837392172,
+            "first_half_speed_mae_mps": 0.17026609647909757,
+            "speed_mae_at_2s_mps": 0.21254139717419762,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.0757691860198975,
+              3.1787269115448
+            ],
+            "example_force_new_n": [
+              3.0757691860198975,
+              3.1787269115448
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.4405480487823485,
+              "0.17": 1.4595480487823485,
+              "0.35": 0.30625195121765136,
+              "0.56": 2.366351951217652,
+              "0.72": 3.9359519512176515,
+              "0.86": 5.309351951217652
+            }
+          }
+        }
+      }
+    ],
+    "numeric": [
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "numeric",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.014318752102553844
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.347763483913432
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.6206670124885786
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.6056935968155333
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.40225489772998324
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.6815473118966288
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.5408451597118334
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.5457426252762086
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.6260744559859245
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.5284084517687867
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.5411628248701241
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.6276799519982887,
+          "checkpoint": {
+            "file": "checkpoints/varied_numeric_17.pt",
+            "bytes": 21578,
+            "sha256": "ca15a022e5af032ffc2fada530e8faa326432bf73eb5207434d4c09580e295d1"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.20534701172510797,
+            "first_half_speed_mae_mps": 0.01959348431577336,
+            "speed_mae_at_2s_mps": 0.047932093982896294,
+            "first_force_gain": 0.9263547235984412,
+            "example_force_reference_n": [
+              2.9854769706726074,
+              2.900526285171509
+            ],
+            "example_force_new_n": [
+              6.7915754318237305,
+              6.702325344085693
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.15661417083740226,
+              "0.17": 0.0903620050430296,
+              "0.35": 0.04249835014343262,
+              "0.56": 0.19217978820800852,
+              "0.72": 0.31624961204528823,
+              "0.86": 0.43417814407348665
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.697749457359314,
+            "first_half_speed_mae_mps": 0.4408188204367953,
+            "speed_mae_at_2s_mps": 0.7906481625636412,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9854769706726074,
+              2.900526285171509
+            ],
+            "example_force_new_n": [
+              2.9854769706726074,
+              2.900526285171509
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.256301627922058,
+              "0.17": 1.275301627922058,
+              "0.35": 0.4904983720779419,
+              "0.56": 2.5505983720779426,
+              "0.72": 4.120198372077942,
+              "0.86": 5.493598372077942
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.559346200625102,
+            "first_half_speed_mae_mps": 0.38393921753485993,
+            "speed_mae_at_2s_mps": 0.6745779181619483,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.342599868774414,
+              3.3738229274749756
+            ],
+            "example_force_new_n": [
+              3.342599868774414,
+              3.3738229274749756
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.6715113981246947,
+              "0.17": 1.6905113981246946,
+              "0.35": 0.07528860187530517,
+              "0.56": 2.135388601875306,
+              "0.72": 3.7049886018753053,
+              "0.86": 5.0783886018753055
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "numeric",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.07395217567682266
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 7.999408196188831
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.5408890313338377
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.6622534190105321
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.49440753996162123
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.5285115069572
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.5808848345159559
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.43558009269816633
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.4632763723417981
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.5541032272655225
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.5018238240163938
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.7278155749991129,
+          "checkpoint": {
+            "file": "checkpoints/varied_numeric_29.pt",
+            "bytes": 21578,
+            "sha256": "7e03ffe41990e77531c4017619015ed4462e98a229fe54ad5709623d1b1d72e0"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.29188220361868555,
+            "first_half_speed_mae_mps": 0.012680820739865066,
+            "speed_mae_at_2s_mps": 0.029785610506930144,
+            "first_force_gain": 0.8905789483625641,
+            "example_force_reference_n": [
+              2.864745855331421,
+              2.947312831878662
+            ],
+            "example_force_new_n": [
+              6.576327323913574,
+              6.668182373046875
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.2460155649662017,
+              "0.17": 0.11768024425506574,
+              "0.35": 0.09279675102233886,
+              "0.56": 0.3036399971008308,
+              "0.72": 0.44094515151977554,
+              "0.86": 0.5502155128479007
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.710073552131653,
+            "first_half_speed_mae_mps": 0.43340518443783116,
+            "speed_mae_at_2s_mps": 0.7807853412628175,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.864745855331421,
+              2.947312831878662
+            ],
+            "example_force_new_n": [
+              2.864745855331421,
+              2.947312831878662
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2193293436050414,
+              "0.17": 1.2383293436050413,
+              "0.35": 0.5274706563949585,
+              "0.56": 2.587570656394959,
+              "0.72": 4.157170656394959,
+              "0.86": 5.530570656394959
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.53425,
+            "first_half_speed_mae_mps": 0.3869482483883702,
+            "speed_mae_at_2s_mps": 0.6827775078614556,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.499281406402588,
+              3.624741792678833
+            ],
+            "example_force_new_n": [
+              3.499281406402588,
+              3.624741792678833
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.8753115995407104,
+              "0.17": 1.8943115995407103,
+              "0.35": 0.12851159954071045,
+              "0.56": 1.9315884004592903,
+              "0.72": 3.5011884004592897,
+              "0.86": 4.87458840045929
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "numeric",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4737,
+          "first_gradient_norms": {
+            "force_head": 0.028143158182501793
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 4.973146254137028
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.6030618338239061
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.4909162649482132
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.6225939756979114
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.5227701620667774
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.44956789915236467
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.5646683963965371
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.47852537755856595
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.5179838658645964
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.5349429149758571
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.6259047220009961,
+          "checkpoint": {
+            "file": "checkpoints/varied_numeric_43.pt",
+            "bytes": 21578,
+            "sha256": "0c773bc74df40ae4cd4a1454f7fb9b538eaabe7aa16eb5862a582a13c4bc7215"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.23277383208274857,
+            "first_half_speed_mae_mps": 0.01846420073946328,
+            "speed_mae_at_2s_mps": 0.04682972659667417,
+            "first_force_gain": 0.91437117209505,
+            "example_force_reference_n": [
+              2.937591075897217,
+              2.9623911380767822
+            ],
+            "example_force_new_n": [
+              6.703518867492676,
+              6.712100028991699
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.1926383836746215,
+              "0.17": 0.11346756677627545,
+              "0.35": 0.03397852993011474,
+              "0.56": 0.2136613021850593,
+              "0.72": 0.35539055175781264,
+              "0.86": 0.48750665817260774
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.6954196310043335,
+            "first_half_speed_mae_mps": 0.43032886494199374,
+            "speed_mae_at_2s_mps": 0.7695445075134432,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.937591075897217,
+              2.9623911380767822
+            ],
+            "example_force_new_n": [
+              2.937591075897217,
+              2.9623911380767822
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2632911069869994,
+              "0.17": 1.2822911069869993,
+              "0.35": 0.4835088930130005,
+              "0.56": 2.543608893013001,
+              "0.72": 4.113208893013001,
+              "0.86": 5.486608893013001
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.613693238894145,
+            "first_half_speed_mae_mps": 0.39118004092574127,
+            "speed_mae_at_2s_mps": 0.6844010757406552,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.203430652618408,
+              3.1869099140167236
+            ],
+            "example_force_new_n": [
+              3.203430652618408,
+              3.1869099140167236
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.508470283317566,
+              "0.17": 1.5274702833175657,
+              "0.35": 0.23832971668243408,
+              "0.56": 2.298429716682435,
+              "0.72": 3.8680297166824342,
+              "0.86": 5.241429716682434
+            }
+          }
+        }
+      }
+    ],
+    "executed": [
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "executed",
+          "seed": 17,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.009316752664744854
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.537715116173849
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.6581182289361782
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.6477081306484803
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.44243990897957913
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.740321567174567
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.6463140270621458
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.6644813929159172
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.7014157834303272
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.6069070657946257
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.6753413276327352
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.796094360997813,
+          "checkpoint": {
+            "file": "checkpoints/varied_executed_17.pt",
+            "bytes": 21076,
+            "sha256": "718d7c8cfb866ae2dadc7960796d604102672d33b101567383319f3b048204ff"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.09542414187590258,
+            "first_half_speed_mae_mps": 0.04085518791159004,
+            "speed_mae_at_2s_mps": 0.0835738309582077,
+            "first_force_gain": 0.9999999400127928,
+            "example_force_reference_n": [
+              3.017310857772827,
+              3.059537410736084
+            ],
+            "example_force_new_n": [
+              7.137510776519775,
+              7.1797380447387695
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.09542407231330863,
+              "0.17": 0.0954240487098692,
+              "0.35": 0.09542386913299561,
+              "0.56": 0.09542406692504812,
+              "0.72": 0.09542441062927232,
+              "0.86": 0.09542438354492155
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.665941955248515,
+            "first_half_speed_mae_mps": 0.4545886169274647,
+            "speed_mae_at_2s_mps": 0.8183700965841608,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.017310857772827,
+              3.059537410736084
+            ],
+            "example_force_new_n": [
+              3.017310857772827,
+              3.059537410736084
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.3517241342544555,
+              "0.17": 1.3707241342544554,
+              "0.35": 0.39507586574554443,
+              "0.56": 2.455175865745545,
+              "0.72": 4.024775865745545,
+              "0.86": 5.398175865745545
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.665941955248515,
+            "first_half_speed_mae_mps": 0.4545886169274647,
+            "speed_mae_at_2s_mps": 0.8183700965841608,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.017310857772827,
+              3.059537410736084
+            ],
+            "example_force_new_n": [
+              3.017310857772827,
+              3.059537410736084
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.3517241342544555,
+              "0.17": 1.3707241342544554,
+              "0.35": 0.39507586574554443,
+              "0.56": 2.455175865745545,
+              "0.72": 4.024775865745545,
+              "0.86": 5.398175865745545
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "executed",
+          "seed": 29,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.01532358955591917
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.6453986369987748
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.5840633826391204
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.7510385238164332
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.5427253703994924
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.5796002243055635
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.6180155120419348
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.4767103408021315
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.5672356707936986
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.5471296128826616
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.5554550940517328
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.7941038280005159,
+          "checkpoint": {
+            "file": "checkpoints/varied_executed_29.pt",
+            "bytes": 21076,
+            "sha256": "e864d3fcf0be48e573d973ba2bac47ab244998c753d8862dd5af8f32432c041f"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.027926941712697346,
+            "first_half_speed_mae_mps": 0.03322337862650574,
+            "speed_mae_at_2s_mps": 0.07020835931102491,
+            "first_force_gain": 0.9999999742814936,
+            "example_force_reference_n": [
+              2.938196897506714,
+              2.9940507411956787
+            ],
+            "example_force_new_n": [
+              7.058396816253662,
+              7.114251136779785
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.027926921844482422,
+              "0.17": 0.027926921844482422,
+              "0.35": 0.02792680263519287,
+              "0.56": 0.027926921844482422,
+              "0.72": 0.027927160263061523,
+              "0.86": 0.027926921844482422
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.690042060216268,
+            "first_half_speed_mae_mps": 0.4559092310468354,
+            "speed_mae_at_2s_mps": 0.8220107525090372,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.938196897506714,
+              2.9940507411956787
+            ],
+            "example_force_new_n": [
+              2.938196897506714,
+              2.9940507411956787
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.279423819351196,
+              "0.17": 1.298423819351196,
+              "0.35": 0.4673761806488037,
+              "0.56": 2.5274761806488044,
+              "0.72": 4.097076180648804,
+              "0.86": 5.470476180648804
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.690042060216268,
+            "first_half_speed_mae_mps": 0.4559092310468354,
+            "speed_mae_at_2s_mps": 0.8220107525090372,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.938196897506714,
+              2.9940507411956787
+            ],
+            "example_force_new_n": [
+              2.938196897506714,
+              2.9940507411956787
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.279423819351196,
+              "0.17": 1.298423819351196,
+              "0.35": 0.4673761806488037,
+              "0.56": 2.5274761806488044,
+              "0.72": 4.097076180648804,
+              "0.86": 5.470476180648804
+            }
+          }
+        }
+      },
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "executed",
+          "seed": 43,
+          "train_steps": 900,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": null,
+          "device": "NVIDIA H200",
+          "trainable_parameters": 4609,
+          "first_gradient_norms": {
+            "force_head": 0.019089458510279655
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 3.8716371180887212
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.6276713417983794
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.5221811998459241
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.6849099052769303
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.52450282325896
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.5021077615212358
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.6110148402182671
+            },
+            {
+              "step": 700,
+              "force_rmse_n": 0.5799003613274835
+            },
+            {
+              "step": 800,
+              "force_rmse_n": 0.5880325829562071
+            },
+            {
+              "step": 900,
+              "force_rmse_n": 0.5963302852014761
+            }
+          ],
+          "fit_and_evaluation_seconds": 0.7947929749971081,
+          "checkpoint": {
+            "file": "checkpoints/varied_executed_43.pt",
+            "bytes": 21076,
+            "sha256": "55b38375ceae7d2d6449bac501f28c664ab9fd70d6fa9e50aaf1ebe0fe63f843"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 0.1269386744578682,
+            "first_half_speed_mae_mps": 0.031037281437675278,
+            "speed_mae_at_2s_mps": 0.06514546522498343,
+            "first_force_gain": 0.9999999773215436,
+            "example_force_reference_n": [
+              2.806781530380249,
+              2.825340986251831
+            ],
+            "example_force_new_n": [
+              6.9269819259643555,
+              6.9455413818359375
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 0.12693874402046212,
+              "0.17": 0.12693876762390155,
+              "0.35": 0.12693888759613037,
+              "0.56": 0.12693868980407785,
+              "0.72": 0.12693834609985366,
+              "0.86": 0.12693861160278352
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.7400629138946533,
+            "first_half_speed_mae_mps": 0.46617826262116363,
+            "speed_mae_at_2s_mps": 0.847545858671267,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.806781530380249,
+              2.825340986251831
+            ],
+            "example_force_new_n": [
+              2.806781530380249,
+              2.825340986251831
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.12936125831604,
+              "0.17": 1.1483612583160399,
+              "0.35": 0.61743874168396,
+              "0.56": 2.6775387416839607,
+              "0.72": 4.24713874168396,
+              "0.86": 5.62053874168396
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.7400629138946533,
+            "first_half_speed_mae_mps": 0.46617826262116363,
+            "speed_mae_at_2s_mps": 0.847545858671267,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.806781530380249,
+              2.825340986251831
+            ],
+            "example_force_new_n": [
+              2.806781530380249,
+              2.825340986251831
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.12936125831604,
+              "0.17": 1.1483612583160399,
+              "0.35": 0.61743874168396,
+              "0.56": 2.6775387416839607,
+              "0.72": 4.24713874168396,
+              "0.86": 5.62053874168396
+            }
+          }
+        }
+      }
+    ],
+    "qwen_coefficient": [
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "qwen_coefficient",
+          "seed": 17,
+          "train_steps": 600,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+          "device": "NVIDIA H200",
+          "trainable_parameters": 494069921,
+          "first_gradient_norms": {
+            "force_head": 0.0803149864077568,
+            "projection": 0.3378387689590454,
+            "embeddings": 0.10215634107589722,
+            "first_transformer_block": 0.004931367002427578,
+            "last_transformer_block": 0.018195634707808495
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 6.310931856058898
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.6793034674148132
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.6338523291675736
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.44111444445877457
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.7074552262281413
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.5456021023115245
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.5654853816945904
+            }
+          ],
+          "fit_and_evaluation_seconds": 31.07196509699861,
+          "checkpoint": {
+            "file": "checkpoints/varied_qwen_coefficient_17.pt",
+            "bytes": 1976381754,
+            "sha256": "0fe4db3511a9824df536436ec57e96f184c778046a3b6f51bebf578b5a481023"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 1.774324885606766,
+            "first_half_speed_mae_mps": 0.26990875412027066,
+            "speed_mae_at_2s_mps": 0.4717032831907253,
+            "first_force_gain": 0.4441201101106824,
+            "example_force_reference_n": [
+              2.7898974418640137,
+              2.7887041568756104
+            ],
+            "example_force_new_n": [
+              4.322725296020508,
+              4.312024116516113
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.3335269554138183,
+              "0.17": 0.21245347719192487,
+              "0.35": 0.31187398052215576,
+              "0.56": 0.783736098861695,
+              "0.72": 2.7458252937316896,
+              "0.86": 4.258533507919312
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.7489830668767294,
+            "first_half_speed_mae_mps": 0.45212308157483744,
+            "speed_mae_at_2s_mps": 0.8141846971710518,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.7898974418640137,
+              2.7887041568756104
+            ],
+            "example_force_new_n": [
+              2.7898974418640137,
+              2.7887041568756104
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.102600799369812,
+              "0.17": 1.1216007993698118,
+              "0.35": 0.644199200630188,
+              "0.56": 2.7042992006301887,
+              "0.72": 4.273899200630188,
+              "0.86": 5.647299200630188
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.53425,
+            "first_half_speed_mae_mps": 0.40797242898941033,
+            "speed_mae_at_2s_mps": 0.7201339637339098,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.562283515930176,
+              3.537097930908203
+            ],
+            "example_force_new_n": [
+              3.562283515930176,
+              3.537097930908203
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.8629907234191894,
+              "0.17": 1.8819907234191893,
+              "0.35": 0.11619072341918946,
+              "0.56": 1.9439092765808113,
+              "0.72": 3.5135092765808107,
+              "0.86": 4.886909276580811
+            }
+          }
+        }
+      }
+    ],
+    "qwen_law": [
+      {
+        "fit": {
+          "regime": "varied",
+          "train_mu": [
+            0.12,
+            0.22,
+            0.3,
+            0.4,
+            0.52,
+            0.62
+          ],
+          "policy": "qwen_law",
+          "seed": 17,
+          "train_steps": 600,
+          "train_rows": 16384,
+          "batch": 256,
+          "backbone_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+          "device": "NVIDIA H200",
+          "trainable_parameters": 494069921,
+          "first_gradient_norms": {
+            "force_head": 0.08619212359189987,
+            "projection": 0.3449646234512329,
+            "embeddings": 0.06737493723630905,
+            "first_transformer_block": 0.002514818450435996,
+            "last_transformer_block": 0.01894916221499443
+          },
+          "training_log": [
+            {
+              "step": 1,
+              "force_rmse_n": 6.341798353532783
+            },
+            {
+              "step": 100,
+              "force_rmse_n": 0.7133704707353886
+            },
+            {
+              "step": 200,
+              "force_rmse_n": 0.6332718312511241
+            },
+            {
+              "step": 300,
+              "force_rmse_n": 0.4142575057818596
+            },
+            {
+              "step": 400,
+              "force_rmse_n": 0.7101629912041497
+            },
+            {
+              "step": 500,
+              "force_rmse_n": 0.5421673297350957
+            },
+            {
+              "step": 600,
+              "force_rmse_n": 0.572907969176677
+            }
+          ],
+          "fit_and_evaluation_seconds": 32.076254117000644,
+          "checkpoint": {
+            "file": "checkpoints/varied_qwen_law_17.pt",
+            "bytes": 1976379258,
+            "sha256": "0aacd9477b4724740128c4dd5bba6ecf7b40cf75b670f031d50ff2e990ab674c"
+          }
+        },
+        "metrics": {
+          "current": {
+            "first_force_mae_n": 1.8191778973738355,
+            "first_half_speed_mae_mps": 0.2750383610675734,
+            "speed_mae_at_2s_mps": 0.48307009458541833,
+            "first_force_gain": 0.4792352588075032,
+            "example_force_reference_n": [
+              2.9128761291503906,
+              2.922438383102417
+            ],
+            "example_force_new_n": [
+              4.9340667724609375,
+              4.945593357086182
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 1.4320586784362792,
+              "0.17": 0.173379533100128,
+              "0.35": 0.19428486442565918,
+              "0.56": 1.0046230445861823,
+              "0.72": 2.1233699352264406,
+              "0.86": 5.987351328468323
+            }
+          },
+          "stale": {
+            "first_force_mae_n": 2.7061975812911987,
+            "first_half_speed_mae_mps": 0.43582661255200705,
+            "speed_mae_at_2s_mps": 0.7785487323502686,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              2.9128761291503906,
+              2.922438383102417
+            ],
+            "example_force_new_n": [
+              2.9128761291503906,
+              2.922438383102417
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.2309572561264037,
+              "0.17": 1.2499572561264036,
+              "0.35": 0.5158427438735962,
+              "0.56": 2.575942743873597,
+              "0.72": 4.145542743873596,
+              "0.86": 5.5189427438735965
+            }
+          },
+          "missing": {
+            "first_force_mae_n": 2.53425,
+            "first_half_speed_mae_mps": 0.4016582876861097,
+            "speed_mae_at_2s_mps": 0.7109410104751578,
+            "first_force_gain": 0.0,
+            "example_force_reference_n": [
+              3.6749191284179688,
+              3.665318250656128
+            ],
+            "example_force_new_n": [
+              3.6749191284179688,
+              3.665318250656128
+            ],
+            "first_force_mae_by_mu_n": {
+              "0.07": 2.9834186895370483,
+              "0.17": 2.0024186895370484,
+              "0.35": 0.23661868953704834,
+              "0.56": 1.8234813104629524,
+              "0.72": 3.393081310462952,
+              "0.86": 4.766481310462952
+            }
+          }
+        }
+      }
+    ]
+  }
+}
