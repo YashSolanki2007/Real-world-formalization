@@ -1,0 +1,399 @@
+{
+  "mode": "full",
+  "device": "NVIDIA H200",
+  "mujoco": "3.3.7",
+  "panda_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "search_depth": 2,
+  "arm_horizon_ticks": 340,
+  "control_step_seconds": 0.04,
+  "gate": {
+    "passed": 36,
+    "total": 36,
+    "minimum_fraction": 0.85
+  },
+  "data": {
+    "train_success": 360,
+    "train_attempts": 360,
+    "validation_success": 64,
+    "validation_attempts": 64,
+    "shared_actions": 53602,
+    "candidate_groups": 898,
+    "push_choices": 965,
+    "updates": 4500
+  },
+  "actual_live_edits": 48,
+  "fits": {
+    "direct-1741": {
+      "sha256": "f3cf523fb1b70acab4ba3dabb13f44b060d42c443e4d5f1d812987c2a844caa7",
+      "file": {
+        "file": "checkpoints/direct-1741.pt",
+        "bytes": 65152,
+        "sha256": "52a0c13aa91cdab5797e4b7b88dc64e74527bad3c543a2c4fda1d87af531a90d"
+      },
+      "seconds": 6.420355413574725,
+      "parameters": 15479,
+      "validation_action_mae_m": 0.0010949088027700782
+    },
+    "direct_push-1741": {
+      "sha256": "887f5b32e394f9a81d7321411e1ef87c0735e4a086cf50d951d7b551c6692a17",
+      "file": {
+        "file": "checkpoints/direct_push-1741.pt",
+        "bytes": 64832,
+        "sha256": "d08d7824e325a6960fac93c0046e6f14538e0e1db885b1c8fbffd8577336924a"
+      },
+      "seconds": 4.7071827705949545,
+      "parameters": 15399,
+      "validation_selected_object_accuracy": 0.8597560975609756
+    },
+    "hybrid-1741": {
+      "sha256": "f80b612eae4e6533467f32c8835d12acc59d33dea7e84976048c1c9825f8d9c5",
+      "file": {
+        "file": "checkpoints/hybrid-1741.pt",
+        "bytes": 65024,
+        "sha256": "eb1a98bd55de5034a73d55960c5a8daa76ed12ca7c82dc8aa4d6b391bcb48296"
+      },
+      "seconds": 3.9853473668918014,
+      "parameters": 15387,
+      "validation_candidate_regret": 6.374493386829272e-05
+    },
+    "direct-2647": {
+      "sha256": "6297d6d6c7b188919bbb08e81c64b3d9844031e3893e7d58c1ad46477cf1e05e",
+      "file": {
+        "file": "checkpoints/direct-2647.pt",
+        "bytes": 65152,
+        "sha256": "c5c7223b75f71e838cd62a5b066325aed25a854420630f58aa1f2278848179be"
+      },
+      "seconds": 3.276528269983828,
+      "parameters": 15479,
+      "validation_action_mae_m": 0.0012094437843188643
+    },
+    "direct_push-2647": {
+      "sha256": "43a32786d507a10e9b0cb90ac43ab7764aaf44f22e69bae49a587e7929f115ae",
+      "file": {
+        "file": "checkpoints/direct_push-2647.pt",
+        "bytes": 64832,
+        "sha256": "0ea7b8b5d94ebe11306b50078ca1dddfec98017bb351d94572d73e9ce4ce9c0a"
+      },
+      "seconds": 4.615255422890186,
+      "parameters": 15399,
+      "validation_selected_object_accuracy": 0.8292682926829268
+    },
+    "hybrid-2647": {
+      "sha256": "a26402065118ea1ae623ef8e075fafe51e9a972930c8929797848dccf48e6449",
+      "file": {
+        "file": "checkpoints/hybrid-2647.pt",
+        "bytes": 65024,
+        "sha256": "17c5c8d86a5db5fbf0773934d901e4da18885fada0dddf058feeb175d02a2dc6"
+      },
+      "seconds": 4.012359754182398,
+      "parameters": 15387,
+      "validation_candidate_regret": 5.766915637650527e-05
+    },
+    "direct-3571": {
+      "sha256": "ab671848b8168923ad7bf792a761d0f4959ed8849d63f5250a72bfe69bc231e7",
+      "file": {
+        "file": "checkpoints/direct-3571.pt",
+        "bytes": 65152,
+        "sha256": "98dab19f40528fa4d95700aa245b6386ead340e0f1c1512bd662b241d4488d71"
+      },
+      "seconds": 3.245322850998491,
+      "parameters": 15479,
+      "validation_action_mae_m": 0.00114937883336097
+    },
+    "direct_push-3571": {
+      "sha256": "283397d5fdbd4235c188cdf493af15344732966e12150a1747bfa7efa6568826",
+      "file": {
+        "file": "checkpoints/direct_push-3571.pt",
+        "bytes": 64832,
+        "sha256": "0c31afb7ce54f8a3e4d0fbf37c3bf6541ca125b9b06cf20d1cdfdcae2086d3ba"
+      },
+      "seconds": 4.5956178130581975,
+      "parameters": 15399,
+      "validation_selected_object_accuracy": 0.8536585365853658
+    },
+    "hybrid-3571": {
+      "sha256": "7bd14a5f7f7e94bbb0f09141d7c65f5011e279c868fa901e47a48196b360228b",
+      "file": {
+        "file": "checkpoints/hybrid-3571.pt",
+        "bytes": 65024,
+        "sha256": "050cd8bca6a05aa53c524f2efaa21dc6f040e11e2ad59000581fa6aab6836766"
+      },
+      "seconds": 3.9940002458170056,
+      "parameters": 15387,
+      "validation_candidate_regret": 9.284880798077211e-05
+    }
+  },
+  "evaluation": {
+    "familiar": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 192,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.13368055555555555,
+        "unsafe": 56,
+        "episodes": 576,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "direct_push": {
+        "success": 0.9982638888888888,
+        "unsafe": 0,
+        "episodes": 576,
+        "live_contact_verified": 0,
+        "parameters": 15399
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 576,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "weighted": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.05555555555555555,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "direct_push": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15399
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "coupled": {
+      "nominal": {
+        "success": 0.875,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.0,
+        "unsafe": 18,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "direct_push": {
+        "success": 0.020833333333333332,
+        "unsafe": 6,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15399
+      },
+      "hybrid": {
+        "success": 0.8402777777777778,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "live_edit": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 48,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.020833333333333332,
+        "unsafe": 1,
+        "episodes": 144,
+        "live_contact_verified": 144,
+        "parameters": 15479
+      },
+      "direct_push": {
+        "success": 0.6111111111111112,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 144,
+        "parameters": 15399
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 144,
+        "live_contact_verified": 144,
+        "parameters": 15387
+      }
+    }
+  },
+  "paired": {
+    "familiar": {
+      "direct_minus_nominal": {
+        "delta": -0.8663194444444444,
+        "95%_interval": [
+          -0.9166666666666666,
+          -0.8055555555555556
+        ]
+      },
+      "direct_push_minus_nominal": {
+        "delta": -0.001736111111111111,
+        "95%_interval": [
+          -0.010416666666666666,
+          0.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 0.8663194444444444,
+        "95%_interval": [
+          0.8055555555555556,
+          0.9166666666666666
+        ]
+      },
+      "hybrid_minus_direct_push": {
+        "delta": 0.001736111111111111,
+        "95%_interval": [
+          0.0,
+          0.010416666666666666
+        ]
+      }
+    },
+    "weighted": {
+      "direct_minus_nominal": {
+        "delta": -0.9444444444444444,
+        "95%_interval": [
+          -1.0,
+          -0.875
+        ]
+      },
+      "direct_push_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 0.9444444444444444,
+        "95%_interval": [
+          0.875,
+          1.0
+        ]
+      },
+      "hybrid_minus_direct_push": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "coupled": {
+      "direct_minus_nominal": {
+        "delta": -0.875,
+        "95%_interval": [
+          -0.9583333333333334,
+          -0.7708333333333334
+        ]
+      },
+      "direct_push_minus_nominal": {
+        "delta": -0.8541666666666666,
+        "95%_interval": [
+          -0.9444444444444444,
+          -0.75
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": -0.034722222222222224,
+        "95%_interval": [
+          -0.1111111111111111,
+          0.020833333333333332
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 0.8402777777777778,
+        "95%_interval": [
+          0.7222222222222222,
+          0.9375
+        ]
+      },
+      "hybrid_minus_direct_push": {
+        "delta": 0.8194444444444444,
+        "95%_interval": [
+          0.6944444444444444,
+          0.9236111111111112
+        ]
+      }
+    },
+    "live_edit": {
+      "direct_minus_nominal": {
+        "delta": -0.9791666666666666,
+        "95%_interval": [
+          -1.0,
+          -0.9305555555555556
+        ]
+      },
+      "direct_push_minus_nominal": {
+        "delta": -0.3888888888888889,
+        "95%_interval": [
+          -0.7083333333333334,
+          -0.13194444444444445
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 0.9791666666666666,
+        "95%_interval": [
+          0.9305555555555556,
+          1.0
+        ]
+      },
+      "hybrid_minus_direct_push": {
+        "delta": 0.3888888888888889,
+        "95%_interval": [
+          0.13194444444444445,
+          0.7083333333333334
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 859.5133070698939
+}

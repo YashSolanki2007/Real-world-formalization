@@ -1,0 +1,1072 @@
+{
+  "fixtures": "protocol/locked_fixtures.json",
+  "summary": {
+    "scenes": 48,
+    "with_contact": 48,
+    "already_satisfied": 0,
+    "successes": {
+      "correct_edit": 48,
+      "keep_old_goal": 0,
+      "equivalent_rename": 48
+    },
+    "equivalent_action_traces": 48
+  },
+  "rows": [
+    {
+      "scene": "05aba89ee25857084439",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bf27ccee4b1fc23ba6af4891675652b7474d32ce78ef36b428b91095213d28d2"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "f857dd31ca59659d2d1f7eee28dd5e15545f3aff04a7d03fba8cd2bc87ba985d"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bf27ccee4b1fc23ba6af4891675652b7474d32ce78ef36b428b91095213d28d2"
+        }
+      }
+    },
+    {
+      "scene": "b5c51c2b1ee1855cda19",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "863e3e2a2f2e19e274970089f0f366d6561ad90a793ca589d2c1cdbe2d1c0b1f"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 1,
+          "trace_sha256": "5a58b31b989fa3948c279e29dcf255da40bdda8854555114a2d00b64e3dc7c07"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "863e3e2a2f2e19e274970089f0f366d6561ad90a793ca589d2c1cdbe2d1c0b1f"
+        }
+      }
+    },
+    {
+      "scene": "bdddfb29bcef0550bda7",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0b67416f6b1884bebf688c2598523efcd71d1e3d4b21428410ce2e97023b9b25"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "d74d25e45ea01f9e408ba512e7ec67c51da14a0e31a5a86816a173a59723713c"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0b67416f6b1884bebf688c2598523efcd71d1e3d4b21428410ce2e97023b9b25"
+        }
+      }
+    },
+    {
+      "scene": "62c8ed143bc89ffe3308",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "702c2be40e92692ae961520c648da5fab869348b008b1fd53b2e645c10dc62ee"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "08c23f7d6bf01e7ce6b57a892f536ea72c1ddfb80ba12aa10b9609e419ea0bb9"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "702c2be40e92692ae961520c648da5fab869348b008b1fd53b2e645c10dc62ee"
+        }
+      }
+    },
+    {
+      "scene": "7bda70ddaa28899a19ab",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f52175f3a0678e576475acaf060d07a0226d08456bdcf3f92abe02ec79125a9b"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "22a83b319b88d964c916e234eaedfecb8d7864e2080777d22190d813e4c2d4b9"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f52175f3a0678e576475acaf060d07a0226d08456bdcf3f92abe02ec79125a9b"
+        }
+      }
+    },
+    {
+      "scene": "a19fd14933e5df46bd5f",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f22d2fa4246b94b91ebb2c96da769bd401fb0d68f784e67dd4631b66de252616"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "85c491b4a37014d454e9a549fa1a34d487bca4446b31dc44785b48415f273fd8"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f22d2fa4246b94b91ebb2c96da769bd401fb0d68f784e67dd4631b66de252616"
+        }
+      }
+    },
+    {
+      "scene": "f1f942057931bf68c654",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bedd5c0072180a9e0069449c2344c4951fc79165849867f08893fba03f5c582f"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 1,
+          "trace_sha256": "ab2e572cff9a98e9fc5230ebedf22412d7b0cd8f639d08eeb24c3ebad6712ddb"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bedd5c0072180a9e0069449c2344c4951fc79165849867f08893fba03f5c582f"
+        }
+      }
+    },
+    {
+      "scene": "c7478c46e86525cd0e47",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "ff667df1c446c0e369932756c8ae5d433527b92f5aa385b44c2eec5d55d42764"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "e16efa9ff7b60a99837775c6965429d73d36cabd738e0cd2378f7619b41f1c6d"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "ff667df1c446c0e369932756c8ae5d433527b92f5aa385b44c2eec5d55d42764"
+        }
+      }
+    },
+    {
+      "scene": "bab719b33e76703cc77a",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "15fbdd4aaf5ade427f95364dd86c4f7d739958fe9aa230b86083f897d5b1181e"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "e0a2962a7861d164d8aca76d6b2ad222f5cb42df7b8b2df0a3d66494a7f67271"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "15fbdd4aaf5ade427f95364dd86c4f7d739958fe9aa230b86083f897d5b1181e"
+        }
+      }
+    },
+    {
+      "scene": "fe3fcd338ac1f4f9aa2d",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "7e950e9172c69387884a576e6d6d62c85f2d480cdd2fc1486e9340702d0899d8"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "0fd7c5104dcfce076eb1ad39880504911f51bf5136fc00f7abcac226efc72ce4"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "7e950e9172c69387884a576e6d6d62c85f2d480cdd2fc1486e9340702d0899d8"
+        }
+      }
+    },
+    {
+      "scene": "020ee949ae7b168dfb9c",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "cc097ffc480d057e55eb126f5458244b084211215807643ffda54b1a051a96d9"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "29ff90298e580b4d65f1ab34a84ffd9ca2fd97f9872c5dc1ecbafd35abbf727f"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "cc097ffc480d057e55eb126f5458244b084211215807643ffda54b1a051a96d9"
+        }
+      }
+    },
+    {
+      "scene": "87e6ebdf99626094850f",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "2b4510f0eb8ff267fc1c0994a4c8f334f77e67be363b219f1407bf74242822da"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "fd1826e7253221b5daf9d3880727ede49f3e3877878e99085ffdd34d80c7b6b3"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "2b4510f0eb8ff267fc1c0994a4c8f334f77e67be363b219f1407bf74242822da"
+        }
+      }
+    },
+    {
+      "scene": "f68078d6e5fdb08cf208",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "81e20eff94fbaec939e93eee4f41394f3e8daba157c0795717b2711e2d276d01"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "0110a7390bfc385964007f6355bed8f8e53787a71b9ddd8e30340b11431787e2"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "81e20eff94fbaec939e93eee4f41394f3e8daba157c0795717b2711e2d276d01"
+        }
+      }
+    },
+    {
+      "scene": "7091c2c1adf7b426b62b",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "92dd02dab894ecac9d4078e47582b12a4a236eab5aee0aa987689589c193199d"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "a0bda3df16cec0dd8b2519e3673b3922c90c535336f0bdca286d490f0321c087"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "92dd02dab894ecac9d4078e47582b12a4a236eab5aee0aa987689589c193199d"
+        }
+      }
+    },
+    {
+      "scene": "c0adf02cb2f82af85333",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "68ea19f761a2c4bf153f65b0ca8efd96054b6b9933456f50e9ecbabf2c244f78"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "196d959d96c583e3250833a47fe480401c37d02c8ab96d467ab0058322e2cbc0"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "68ea19f761a2c4bf153f65b0ca8efd96054b6b9933456f50e9ecbabf2c244f78"
+        }
+      }
+    },
+    {
+      "scene": "98b855ff3e53810a7d6a",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "8f86ae49e8e05c50dedb520bde314e6e674cafea36ba4af3dbcdc479d04f3349"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "0dd0b19e18c487d1e2a52bb02bff871393f607653a2aedf70a0a59f9feb44252"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "8f86ae49e8e05c50dedb520bde314e6e674cafea36ba4af3dbcdc479d04f3349"
+        }
+      }
+    },
+    {
+      "scene": "82641ffae53f6ee45df7",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "1938147a76ec1279dc953edfce6b19744760b59581aad35ec4bd9dc822d77b85"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "3c7ad718f9169a8d1d9d409c9f8d364b6d3504b6592c6d8660a2416ec637ccfa"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "1938147a76ec1279dc953edfce6b19744760b59581aad35ec4bd9dc822d77b85"
+        }
+      }
+    },
+    {
+      "scene": "f26f30dc71a410c2d25c",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "b6c09ef51cb1407dc1da59761857dcc5220a8a199d95c2bc48c4316a2b3e7a63"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "d09a96cfc0329f6e0053786a7b8d73d0c942e10b54d7c91b69f03f9b185aee61"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "b6c09ef51cb1407dc1da59761857dcc5220a8a199d95c2bc48c4316a2b3e7a63"
+        }
+      }
+    },
+    {
+      "scene": "82b6070a3a04f9cde61d",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "ce804d994499785bd9a6e7632fb1ee83a73eaf03fe1cb56ee110bd0237e4cdaa"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "006a8aaff47ebeb07bfdde787c85dbe1510e2d9cb1acdcf0248ae76099827c41"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "ce804d994499785bd9a6e7632fb1ee83a73eaf03fe1cb56ee110bd0237e4cdaa"
+        }
+      }
+    },
+    {
+      "scene": "bee69a2aef6be18efb16",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "4112d40d2bbdcec920e625a002e55ed8bb3515dd234ca5d3f468c1ebc329c8d1"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "8a1c675e7221a62eef8f86af663184cb8c2f35b17b7d1565e063934293d61b5b"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "4112d40d2bbdcec920e625a002e55ed8bb3515dd234ca5d3f468c1ebc329c8d1"
+        }
+      }
+    },
+    {
+      "scene": "c1eaa7f8bedbec696af7",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "63e16d124834910c9dd6283efbae132f69f0edb7d8abd3c558b27c6d64e98a97"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "f56134b513f9f12901476b30113d2eed7275c5b2f792f8e65049bedef6c73b3b"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "63e16d124834910c9dd6283efbae132f69f0edb7d8abd3c558b27c6d64e98a97"
+        }
+      }
+    },
+    {
+      "scene": "a975fd33dff127d51cc7",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "806419ff6b234d14d320bb3f2a1a6543acae113b067b1bc19a38551505d3c42d"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "266043414c0d7c0a5066a430aac311891d52733cd767265899a9eaea5295f279"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "806419ff6b234d14d320bb3f2a1a6543acae113b067b1bc19a38551505d3c42d"
+        }
+      }
+    },
+    {
+      "scene": "d02fe9d9cb6d65776ae8",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f038991b93ca15220e6aa785aa38aa701ca0d4ea8a15f4a7cd273fb4767a463e"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "f40b1ee36977bf30b71c89a6085234dc300db7cdef794a5ebfd5f4c72afba846"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "f038991b93ca15220e6aa785aa38aa701ca0d4ea8a15f4a7cd273fb4767a463e"
+        }
+      }
+    },
+    {
+      "scene": "c353f2bd779269864ba1",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "510b644da3cae953bb1c59443627386ec038db0fc056b9e46175e2a61444a4f1"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "e438dbe05514951769d2bc5a05b8842c9406d1b980c29ded32431e5d2674541e"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "510b644da3cae953bb1c59443627386ec038db0fc056b9e46175e2a61444a4f1"
+        }
+      }
+    },
+    {
+      "scene": "e9ece01464b8807d9481",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "e6aeccd910e2ddcdcc8c16da4439f8cd5bb684b3f978d7d72c9f809836a23d4d"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "fba6b0b8e9164f9c2eb558cbf3d50eec65a0d927fb2c6a95486fdc0a4c5d719f"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "e6aeccd910e2ddcdcc8c16da4439f8cd5bb684b3f978d7d72c9f809836a23d4d"
+        }
+      }
+    },
+    {
+      "scene": "a4bd131177dd53962654",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "fef22a418b0a2efdc2a80dd738acca4669bffd85c404a4a5280c70d907a94dd4"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "197e3cfa6c2f3f402c64c8de25228794d27776d6c197bb0bfa31655da48f3413"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "fef22a418b0a2efdc2a80dd738acca4669bffd85c404a4a5280c70d907a94dd4"
+        }
+      }
+    },
+    {
+      "scene": "7bc329bf06433c8242fb",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "aafdab93c0b437641a75052f77289225eace2eb6b61e4e9c26f2af2253c6e0b0"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "240569293c855381e7573bd1c4950a03557b9b7d82d12f9739c5e745c0751c9e"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "aafdab93c0b437641a75052f77289225eace2eb6b61e4e9c26f2af2253c6e0b0"
+        }
+      }
+    },
+    {
+      "scene": "13423aea63937e2746fc",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "08241e55ed626b3bd504942a25d1eeddc6ce0cb5aeee3299ebfa99e35f05921e"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "d8f28a8de159524e5bc0fc1cbc02b9a61ce46208ff19f822f247e09ace3419c8"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "08241e55ed626b3bd504942a25d1eeddc6ce0cb5aeee3299ebfa99e35f05921e"
+        }
+      }
+    },
+    {
+      "scene": "02f1281360ce37a4c45e",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "dbdae927429e5b0b5954b69279d5a9a5cd888b4821aafe781b0ea46816b61741"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "7d3cd219ecd11e6bebb4651e009cccffd88716477c32586502fd17fa0ce43525"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "dbdae927429e5b0b5954b69279d5a9a5cd888b4821aafe781b0ea46816b61741"
+        }
+      }
+    },
+    {
+      "scene": "160a3817909b04337e18",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "8e87eaf2d88bc474f74225fc4b67b3d6ec5f9f5d09687170f13f96bab484e1e9"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 1,
+          "trace_sha256": "cdbccc66f1af8db40712446ecfe73a18086d81fa2a83d281e11153dd51c81c5e"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "8e87eaf2d88bc474f74225fc4b67b3d6ec5f9f5d09687170f13f96bab484e1e9"
+        }
+      }
+    },
+    {
+      "scene": "687bcb5352a424a57f5e",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "b3b7bcbe8300f3dff724071824db42680cdf83915862063ded228c2ae5e63e89"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "d78b5ca31e0c99ef54fd55399006f6d445b6135c906dbd1cb060c5fec99f600a"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "b3b7bcbe8300f3dff724071824db42680cdf83915862063ded228c2ae5e63e89"
+        }
+      }
+    },
+    {
+      "scene": "b5acc9080c88526c3b82",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "c44ee1bf1d89d28a78d0c443b0572bf5b0a4e5cfb5686a98942c04d5d872d048"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "10928d232d7948fa56c1f631a2280bb4ff4192b3d484a86b00643fb6ed6fa04f"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "c44ee1bf1d89d28a78d0c443b0572bf5b0a4e5cfb5686a98942c04d5d872d048"
+        }
+      }
+    },
+    {
+      "scene": "d0fd1582ffa69aca666f",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "cafb5cd5b00d6f0fc9a311395a445ae455880f2e476e5ad4c911fd3555dbbac4"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "f9103aa9018d225307926b55189411238f9bea53f09549e30db01f91c79ecf20"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "cafb5cd5b00d6f0fc9a311395a445ae455880f2e476e5ad4c911fd3555dbbac4"
+        }
+      }
+    },
+    {
+      "scene": "232cc790cf019c33b90d",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bfa3e8f35e8e8a65e7c92cb9a424021bc6a1cc19ef116d73c23244ab33c89ba3"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "6a51559f04259db90dc11dd9b722d58450ea7209b3d563799fa0c77c364e3d79"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bfa3e8f35e8e8a65e7c92cb9a424021bc6a1cc19ef116d73c23244ab33c89ba3"
+        }
+      }
+    },
+    {
+      "scene": "42b2987f4a0f84a73597",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "766caed730170a6440536f0529531b187d0c91b3635015ecbf8776546dddba4f"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "c2e7766f41a9f542dd39fdf0ef47990f38494c04c248dcade82b7a201f418ee7"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "766caed730170a6440536f0529531b187d0c91b3635015ecbf8776546dddba4f"
+        }
+      }
+    },
+    {
+      "scene": "43c8df00b9d8d607949b",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "e9e033af90486a9d62a3f05a0c3007ed3113783f9e9c51c9e55730d6a86072c7"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "ca87c5020291a352d4b8aa0e88555b0253ee336acfae69dccd2dd7db8bad053d"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "e9e033af90486a9d62a3f05a0c3007ed3113783f9e9c51c9e55730d6a86072c7"
+        }
+      }
+    },
+    {
+      "scene": "c40c614f4f9265f3b929",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "a1f91651d0e3a90108f4070a0fa3cc000434aec534514def1be558301e935ce5"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "00a1a4e7edf1b8d3b318f894454c020125b7966bf0cb1b86ba842eb4c55474f5"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "a1f91651d0e3a90108f4070a0fa3cc000434aec534514def1be558301e935ce5"
+        }
+      }
+    },
+    {
+      "scene": "aa361b4c14bad16b89d8",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "c2a91b9fc6e01de97ed3a71252b53aba4f0cf79cbcfdcd83a67a566f6de8bce6"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "1091b3733110f93720d085dd4e61ad457c41fda2893b5da290bf332622a6424b"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "c2a91b9fc6e01de97ed3a71252b53aba4f0cf79cbcfdcd83a67a566f6de8bce6"
+        }
+      }
+    },
+    {
+      "scene": "cb78735d043ca19bdf85",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0aecf31400b482416fb0b634ebdcf5ca8485bf49a5f14c24915d60c32af6a36a"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "18f66550c770468ce236f608264f3ddf967b2cd85f47332e37d3ece4e4bdec13"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0aecf31400b482416fb0b634ebdcf5ca8485bf49a5f14c24915d60c32af6a36a"
+        }
+      }
+    },
+    {
+      "scene": "fe831de976f31c057d57",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "43d3eab5b65f4660930bdc76e8fbdcef99f553857a56c1d7e413cb426f43e821"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "bf9f6374d3d4f1dc23cf4d5812483f76d3ebef00db2a54e3de37694f58e7c70f"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "43d3eab5b65f4660930bdc76e8fbdcef99f553857a56c1d7e413cb426f43e821"
+        }
+      }
+    },
+    {
+      "scene": "7706febabd00205da4ec",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "1c6c8f4756eb5c0190ac0998413dcc03043661278166685811c2e9303bac9b02"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "074163698c59b0aaa302c061f9d6ff93076637052ebce23325b254d48454e7b5"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "1c6c8f4756eb5c0190ac0998413dcc03043661278166685811c2e9303bac9b02"
+        }
+      }
+    },
+    {
+      "scene": "76e16e09238560c3cb5b",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "19632b22e2b596aa6694715109761f3649f05fdd421d373386ab9559faa98ec2"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "533793ef625ca066dc0129687be634daa994b0c38751937e0c0d06b14e5db417"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "19632b22e2b596aa6694715109761f3649f05fdd421d373386ab9559faa98ec2"
+        }
+      }
+    },
+    {
+      "scene": "da3761c071b7141f5bfc",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "12341f82a5d3e84dc0b2e0fedcd1e079cb85d6b0d5a276c45cf89673622c031e"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "66ab7cda810d5b054bc0b184e01647ed2976c6629250555cea51c0ecd13ac59b"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "12341f82a5d3e84dc0b2e0fedcd1e079cb85d6b0d5a276c45cf89673622c031e"
+        }
+      }
+    },
+    {
+      "scene": "c22380e30c48bcefc9f0",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "d626e5c3b8d4f15d4d245a7e3ff619f43f996fc859a8d81364e39508bc2d700a"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "4ad9f20e422a5f6934834faf5aaf93bc40b0cdf7e5bd3c779dcabeba2df6438e"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "d626e5c3b8d4f15d4d245a7e3ff619f43f996fc859a8d81364e39508bc2d700a"
+        }
+      }
+    },
+    {
+      "scene": "19e4d2f0f9bc93899fd6",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0cb5b98f1e0bef3508ea2d6f9dab954e81043e7664ca931761e269eddde5cd6d"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "343ea7e5aac8c7a92a7e138f55307f1b7b9697c64dfe14128a9c3df51a6d5c97"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "0cb5b98f1e0bef3508ea2d6f9dab954e81043e7664ca931761e269eddde5cd6d"
+        }
+      }
+    },
+    {
+      "scene": "69aac8324354118011e7",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "9c63c7e2298c71f6a56c6a738b6f7e2ae047155736bbd4f5e212bf894701a321"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "4dc44fb9b5986c279341f59729bd1a996cdc1fa31362a0901f69c7664a856c0d"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "9c63c7e2298c71f6a56c6a738b6f7e2ae047155736bbd4f5e212bf894701a321"
+        }
+      }
+    },
+    {
+      "scene": "dac0093c3451da716fd3",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "7f3ce90df29c9c7b953743a72c9df2009db2fd601fa87b0608a6fecc325a9b7d"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "d3b8b2398302e35389b2af49954d0df1fc747a222a43e748fe8004e08ee0eb23"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "7f3ce90df29c9c7b953743a72c9df2009db2fd601fa87b0608a6fecc325a9b7d"
+        }
+      }
+    },
+    {
+      "scene": "0e3b3a8866cc41747b19",
+      "contact_at_edit": true,
+      "edited_goal_already_satisfied": false,
+      "runs": {
+        "correct_edit": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bd90b5c99decadf57ad07074a2f5f10f8a0f1576d98900da2202ff900fba6302"
+        },
+        "keep_old_goal": {
+          "success": 0,
+          "safety_failure": 0,
+          "trace_sha256": "7ab32ae6b2aa2e52128a5a6bdc622cc1356f1697e7ec84772004245a079a6754"
+        },
+        "equivalent_rename": {
+          "success": 1,
+          "safety_failure": 0,
+          "trace_sha256": "bd90b5c99decadf57ad07074a2f5f10f8a0f1576d98900da2202ff900fba6302"
+        }
+      }
+    }
+  ]
+}

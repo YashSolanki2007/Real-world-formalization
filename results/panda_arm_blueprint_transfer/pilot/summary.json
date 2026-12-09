@@ -1,0 +1,234 @@
+{
+  "mode": "pilot",
+  "device": "NVIDIA H200",
+  "mujoco": "3.3.7",
+  "panda_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "gate": {
+    "passed": 36,
+    "total": 36,
+    "minimum_fraction": 0.85
+  },
+  "data": {
+    "train_success": 88,
+    "train_attempts": 88,
+    "validation_success": 24,
+    "validation_attempts": 24,
+    "shared_actions": 13177,
+    "candidate_groups": 220,
+    "updates": 1400
+  },
+  "actual_live_edits": 12,
+  "fits": {
+    "direct-1741": {
+      "sha256": "f2d0aeb6e8bf830321d020fffa7afd3c682508731531a2a5fb11c11f4c189efc",
+      "file": {
+        "file": "checkpoints/direct-1741.pt",
+        "bytes": 65152,
+        "sha256": "c374cf3e37887bc9e355272d788a9984e1681caedcc8a055992a0cd3be34751e"
+      },
+      "seconds": 2.277403563261032,
+      "parameters": 15479,
+      "validation_action_mae_m": 0.00151453900616616
+    },
+    "hybrid-1741": {
+      "sha256": "8881e54b2db38cdce1da69087c31854b4810bd93f4ef5f4e76aa143835636541",
+      "file": {
+        "file": "checkpoints/hybrid-1741.pt",
+        "bytes": 65024,
+        "sha256": "be8ea6e3cbf6f330dc5ac38a903edbb4c3d41db26f6b5c7c5538a6caa09b8b94"
+      },
+      "seconds": 1.3449531490914524,
+      "parameters": 15387,
+      "validation_candidate_regret": 0.00013418408343568444
+    }
+  },
+  "evaluation": {
+    "familiar": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.0,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 48,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "weighted": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "coupled": {
+      "nominal": {
+        "success": 0.25,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 15479
+      },
+      "hybrid": {
+        "success": 0.25,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 0,
+        "parameters": 15387
+      }
+    },
+    "live_edit": {
+      "nominal": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 12,
+        "parameters": 0
+      },
+      "direct": {
+        "success": 0.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 12,
+        "parameters": 15479
+      },
+      "hybrid": {
+        "success": 1.0,
+        "unsafe": 0,
+        "episodes": 12,
+        "live_contact_verified": 12,
+        "parameters": 15387
+      }
+    }
+  },
+  "paired": {
+    "familiar": {
+      "direct_minus_nominal": {
+        "delta": -1.0,
+        "95%_interval": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 1.0,
+        "95%_interval": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "weighted": {
+      "direct_minus_nominal": {
+        "delta": -1.0,
+        "95%_interval": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 1.0,
+        "95%_interval": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "coupled": {
+      "direct_minus_nominal": {
+        "delta": -0.25,
+        "95%_interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 0.25,
+        "95%_interval": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "live_edit": {
+      "direct_minus_nominal": {
+        "delta": -1.0,
+        "95%_interval": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "hybrid_minus_nominal": {
+        "delta": 0.0,
+        "95%_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_minus_direct": {
+        "delta": 1.0,
+        "95%_interval": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 68.25193596817553
+}
