@@ -1,0 +1,32 @@
+{
+  "friction_reference": {
+    "all_method_successes": 64,
+    "nominal_mean_sim_seconds": 5.511875,
+    "hybrid_mean_sim_seconds": 5.511875,
+    "paired_difference_seconds": 0.0,
+    "95_percent_interval_seconds": [
+      0.0,
+      0.0
+    ]
+  },
+  "friction_low": {
+    "all_method_successes": 64,
+    "nominal_mean_sim_seconds": 5.433125,
+    "hybrid_mean_sim_seconds": 5.433125,
+    "paired_difference_seconds": 0.0,
+    "95_percent_interval_seconds": [
+      0.0,
+      0.0
+    ]
+  },
+  "friction_high": {
+    "all_method_successes": 64,
+    "nominal_mean_sim_seconds": 5.83625,
+    "hybrid_mean_sim_seconds": 5.83625,
+    "paired_difference_seconds": 0.0,
+    "95_percent_interval_seconds": [
+      0.0,
+      0.0
+    ]
+  }
+}

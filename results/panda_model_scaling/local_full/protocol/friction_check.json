@@ -1,0 +1,14 @@
+{
+  "friction_reference": {
+    "assigned": 0.62,
+    "measured": 0.62
+  },
+  "friction_low": {
+    "assigned": 0.3551794721738902,
+    "measured": 0.3551794721738902
+  },
+  "friction_high": {
+    "assigned": 0.9865224231427295,
+    "measured": 0.9865224231427295
+  }
+}
