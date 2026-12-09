@@ -1,0 +1,1688 @@
+[
+  {
+    "model": "A",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 20849856,
+        "training_estimate_3x": 62549568
+      },
+      "chain4": {
+        "forward_operations": 19770112,
+        "training_estimate_3x": 59310336
+      },
+      "chain6": {
+        "forward_operations": 29655168,
+        "training_estimate_3x": 88965504
+      },
+      "chain8": {
+        "forward_operations": 39540224,
+        "training_estimate_3x": 118620672
+      }
+    }
+  },
+  {
+    "model": "B",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 20893248,
+        "training_estimate_3x": 62679744
+      },
+      "chain4": {
+        "forward_operations": 19827968,
+        "training_estimate_3x": 59483904
+      },
+      "chain6": {
+        "forward_operations": 29741952,
+        "training_estimate_3x": 89225856
+      },
+      "chain8": {
+        "forward_operations": 39655936,
+        "training_estimate_3x": 118967808
+      }
+    }
+  },
+  {
+    "model": "C",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 20958528,
+        "training_estimate_3x": 62875584
+      },
+      "chain4": {
+        "forward_operations": 19885056,
+        "training_estimate_3x": 59655168
+      },
+      "chain6": {
+        "forward_operations": 29842560,
+        "training_estimate_3x": 89527680
+      },
+      "chain8": {
+        "forward_operations": 39780096,
+        "training_estimate_3x": 119340288
+      }
+    }
+  },
+  {
+    "model": "D",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 21069120,
+        "training_estimate_3x": 63207360
+      },
+      "chain4": {
+        "forward_operations": 19995648,
+        "training_estimate_3x": 59986944
+      },
+      "chain6": {
+        "forward_operations": 30026880,
+        "training_estimate_3x": 90080640
+      },
+      "chain8": {
+        "forward_operations": 40013568,
+        "training_estimate_3x": 120040704
+      }
+    }
+  },
+  {
+    "model": "E",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 21086016,
+        "training_estimate_3x": 63258048
+      },
+      "chain4": {
+        "forward_operations": 20015104,
+        "training_estimate_3x": 60045312
+      },
+      "chain6": {
+        "forward_operations": 30057600,
+        "training_estimate_3x": 90172800
+      },
+      "chain8": {
+        "forward_operations": 40053504,
+        "training_estimate_3x": 120160512
+      }
+    }
+  },
+  {
+    "model": "F",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 23587392,
+        "training_estimate_3x": 70762176
+      },
+      "chain4": {
+        "forward_operations": 22513920,
+        "training_estimate_3x": 67541760
+      },
+      "chain6": {
+        "forward_operations": 34224000,
+        "training_estimate_3x": 102672000
+      },
+      "chain8": {
+        "forward_operations": 45329920,
+        "training_estimate_3x": 135989760
+      }
+    },
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.4898395474370982,
+          0.04302896469835538,
+          0.45685947922738834,
+          0.1665575939316741
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.13440304821232674,
+          0.0,
+          0.253075262487616,
+          0.14011901357848366
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.45890310999843925,
+          0.12684202277388418,
+          0.564200288334125,
+          0.18549156915135284
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9708333333333333
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.09055128889560955,
+          0.0,
+          0.3358543954888812,
+          0.2159290477350865
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.3214500185826013,
+          1.4901161193847656e-08,
+          0.23405431756130993,
+          0.07405758367216028
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "F",
+    "seed": 29,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.3266197317150277,
+          0.026976410991727644,
+          0.4606088497925977,
+          0.17550303244879797
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.17430251861100735,
+          0.0,
+          0.2326817257280734,
+          0.13693536163198705
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.45051429679423344,
+          0.13138531799028508,
+          0.5859734405067966,
+          0.1882987198982928
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9916666666666667
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.09658113826501634,
+          0.0,
+          0.3633738517776385,
+          0.21522725065092496
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.4058432362480011,
+          1.4901161193847656e-08,
+          0.2955026669741218,
+          0.0775546320222056
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "F",
+    "seed": 43,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.0643213403195615,
+          0.03648945822712669,
+          0.3410937450008619,
+          0.16517467753820406
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.1074762367241828,
+          0.0,
+          0.258000187875524,
+          0.1427808045559922
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.5668448974816606,
+          0.13348354455003245,
+          0.7086964407012518,
+          0.18582955110376864
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9375
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.07935593381536153,
+          0.0,
+          0.5586578691817432,
+          0.21069459521399805
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.24650899411703794,
+          1.4901161193847656e-08,
+          0.17948795595425024,
+          0.07332686714269186
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "G",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 24570432,
+        "training_estimate_3x": 73711296
+      },
+      "chain4": {
+        "forward_operations": 23578880,
+        "training_estimate_3x": 70736640
+      },
+      "chain6": {
+        "forward_operations": 35944320,
+        "training_estimate_3x": 107832960
+      },
+      "chain8": {
+        "forward_operations": 47541760,
+        "training_estimate_3x": 142625280
+      }
+    }
+  },
+  {
+    "model": "H",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 27325632,
+        "training_estimate_3x": 81976896
+      },
+      "chain4": {
+        "forward_operations": 26252160,
+        "training_estimate_3x": 78756480
+      },
+      "chain6": {
+        "forward_operations": 40512000,
+        "training_estimate_3x": 121536000
+      },
+      "chain8": {
+        "forward_operations": 53343360,
+        "training_estimate_3x": 160030080
+      }
+    },
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.371283840708854,
+          0.04363277610808961,
+          0.5544523065162066,
+          0.1674671034047348
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.103113900512254,
+          0.0,
+          0.24817021422260324,
+          0.1389512829723595
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.34142629448351325,
+          0.10928107335439126,
+          0.46896935434540693,
+          0.18857194415670628
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.08774053976588647,
+          0.0,
+          0.3904542267266585,
+          0.2165134188921859
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.1820678340271168,
+          1.4901161193847656e-08,
+          0.1325673321451427,
+          0.06776769760049443
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "H",
+    "seed": 29,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.511997525753271,
+          0.027163084065387033,
+          0.4452328466428864,
+          0.16946247565668324
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 0.9583333333333334
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.08456177257476272,
+          0.0,
+          0.37144410996045457,
+          0.13694684914211672
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.5329999404824775,
+          0.14840819723026202,
+          0.6088725883005618,
+          0.1838133213277787
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9791666666666666
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.04390275264700507,
+          0.0,
+          0.40559439774565,
+          0.21135656785621254
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.25204627214777797,
+          1.4901161193847656e-08,
+          0.18351995835689344,
+          0.07039705405405812
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "H",
+    "seed": 43,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.242315419383073,
+          0.03453347309277052,
+          0.26174610931904835,
+          0.16838058946237147
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.10580835113773755,
+          0.0,
+          0.4850155097263841,
+          0.13739889971363525
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.5290132933271293,
+          0.1435921468783741,
+          0.6973247129511769,
+          0.18486209987336932
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9625
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.09300929051082078,
+          0.0,
+          0.3548891641347191,
+          0.20620110823524052
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.15041404327158295,
+          1.4901161193847656e-08,
+          0.1095195798230131,
+          0.06705987355848897
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "I",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 30274752,
+        "training_estimate_3x": 90824256
+      },
+      "chain4": {
+        "forward_operations": 29201280,
+        "training_estimate_3x": 87603840
+      },
+      "chain6": {
+        "forward_operations": 45427200,
+        "training_estimate_3x": 136281600
+      },
+      "chain8": {
+        "forward_operations": 59569280,
+        "training_estimate_3x": 178707840
+      }
+    },
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.423098537646461,
+          0.035803308384389484,
+          0.24177953177488296,
+          0.1748177595106401
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.1791686905730772,
+          0.0,
+          0.3739168744813634,
+          0.13800488970658106
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.9222229258600173,
+          0.1557774737605333,
+          0.665666396346682,
+          0.18325531765908415
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.975
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.1331116663112923,
+          0.0,
+          0.47420131854607256,
+          0.21626723468799783
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.4612525803775101,
+          1.4901161193847656e-08,
+          0.3358471483772364,
+          0.059461286787594346
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "I",
+    "seed": 29,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.4917185974517793,
+          0.036212053718883586,
+          0.1393102096076434,
+          0.17353205090782714
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 0.9583333333333334
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.20326704052336303,
+          0.0,
+          0.30933773422089267,
+          0.14816274682868905
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.784884783064873,
+          0.1016696947861301,
+          0.5787533698454561,
+          0.18777660120826054
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9916666666666667
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.08359625336545676,
+          0.0,
+          0.3570427559887607,
+          0.21187335098476262
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.4422333659338668,
+          1.4901161193847656e-08,
+          0.3219990075451062,
+          0.06737290320430843
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "I",
+    "seed": 43,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.592528163001626,
+          0.03456457090287843,
+          0.4031459202431105,
+          0.17369693510178988
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.12741293870001127,
+          0.0,
+          0.30747207199822424,
+          0.1426116598874165
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.951548695501139,
+          0.130068222336922,
+          0.7846448464697523,
+          0.18697211818091755
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.9666666666666667
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.053174299373443736,
+          0.0,
+          0.7397109503740498,
+          0.2188335463916067
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.8113046710912678,
+          1.4901161193847656e-08,
+          0.5907269620391016,
+          0.06096277259119825
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "J",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 27325632,
+        "training_estimate_3x": 81976896
+      },
+      "chain4": {
+        "forward_operations": 26252160,
+        "training_estimate_3x": 78756480
+      },
+      "chain6": {
+        "forward_operations": 40512000,
+        "training_estimate_3x": 121536000
+      },
+      "chain8": {
+        "forward_operations": 53343360,
+        "training_estimate_3x": 160030080
+      }
+    }
+  },
+  {
+    "model": "K",
+    "seed": 17,
+    "approx_flops_train_per_trajectory": {
+      "rewire": {
+        "forward_operations": 31749312,
+        "training_estimate_3x": 95247936
+      },
+      "chain4": {
+        "forward_operations": 30675840,
+        "training_estimate_3x": 92027520
+      },
+      "chain6": {
+        "forward_operations": 47884800,
+        "training_estimate_3x": 143654400
+      },
+      "chain8": {
+        "forward_operations": 62682240,
+        "training_estimate_3x": 188046720
+      }
+    },
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          2.529557907237337,
+          0.0394508709570631,
+          0.5070187475825884,
+          0.16634778558264768
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.1665806393583651,
+          0.0,
+          0.12839864265531037,
+          0.13880063514030425
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          2.5778148992108276,
+          0.08298518724504401,
+          0.6787310378610921,
+          0.19731117205881385
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.7583333333333333
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.11408588290191261,
+          0.0,
+          0.7235885040325791,
+          0.22895491763490808
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.13457927387079524,
+          1.4901161193847656e-08,
+          0.09798995856902548,
+          0.06823657517526471
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "K",
+    "seed": 29,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          2.972311108566497,
+          0.019697441747030094,
+          0.35402513502532856,
+          0.1790097384397061
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.43774694940265096,
+          0.0,
+          0.1250917718765759,
+          0.14423005145925807
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          2.094072449892536,
+          0.10713264168235741,
+          0.7322512928249609,
+          0.19425409084047435
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.7958333333333333
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.10261238666146413,
+          0.0,
+          0.4476302759480674,
+          0.2335328222027277
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.20509827835101932,
+          1.4901161193847656e-08,
+          0.14933598173925913,
+          0.06181420130962522
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  },
+  {
+    "model": "K",
+    "seed": 43,
+    "approx_flops_train_per_trajectory": {},
+    "linear_probes": {
+      "friction": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.7618747773179884,
+          0.017871603438156112,
+          0.6167328623000298,
+          0.16853000782368713
+        ],
+        "mean_only_rmse": [
+          5.1309590339660645,
+          0.11224846541881561,
+          0.8407199382781982,
+          0.19630034267902374
+        ],
+        "force_direction_accuracy": 0.9583333333333334
+      },
+      "drag": {
+        "fit_edges": 120,
+        "held_out_edges": 28,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.15158178422784874,
+          0.0,
+          0.2580574616843448,
+          0.14000030978865025
+        ],
+        "mean_only_rmse": [
+          1.7439079284667969,
+          0.0,
+          0.8605308532714844,
+          0.15844137966632843
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "spring": {
+        "fit_edges": 1004,
+        "held_out_edges": 252,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          3.1321324426067636,
+          0.0860654247085336,
+          0.88622676375038,
+          0.20894314261899713
+        ],
+        "mean_only_rmse": [
+          3.246563196182251,
+          0.7687273025512695,
+          0.9082435965538025,
+          0.20629668235778809
+        ],
+        "force_direction_accuracy": 0.6375
+      },
+      "external": {
+        "fit_edges": 230,
+        "held_out_edges": 58,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.03509387757480956,
+          0.0,
+          0.7440880842712106,
+          0.23329379281864007
+        ],
+        "mean_only_rmse": [
+          2.4963431358337402,
+          0.0,
+          0.9758826494216919,
+          0.24290719628334045
+        ],
+        "force_direction_accuracy": 1.0
+      },
+      "incline": {
+        "fit_edges": 62,
+        "held_out_edges": 10,
+        "columns": [
+          "force_n",
+          "strength",
+          "mass_kg",
+          "whole_object_one_step_delta_velocity_mps"
+        ],
+        "rmse": [
+          0.7369866429811408,
+          1.4901161193847656e-08,
+          0.5366145367202947,
+          0.06836437017292164
+        ],
+        "mean_only_rmse": [
+          1.1327579021453857,
+          1.4901161193847656e-08,
+          0.8247835636138916,
+          0.07508468627929688
+        ],
+        "force_direction_accuracy": 1.0
+      }
+    }
+  }
+]

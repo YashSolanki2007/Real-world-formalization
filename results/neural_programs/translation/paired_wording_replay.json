@@ -1,0 +1,152 @@
+{
+  "literal": {
+    "paired_scenes": 29,
+    "fits": [
+      {
+        "seed": 17,
+        "oracle": {
+          "velocity_rmse_mps": 0.18640537559986115,
+          "position_rmse_m": 0.17673803865909576
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.19482703506946564,
+          "position_rmse_m": 0.1758427917957306
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.22906845808029175,
+          "position_rmse_m": 0.20548374950885773
+        }
+      },
+      {
+        "seed": 29,
+        "oracle": {
+          "velocity_rmse_mps": 0.2585342526435852,
+          "position_rmse_m": 0.12151862680912018
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.26940348744392395,
+          "position_rmse_m": 0.12670888006687164
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.28966572880744934,
+          "position_rmse_m": 0.16820187866687775
+        }
+      },
+      {
+        "seed": 43,
+        "oracle": {
+          "velocity_rmse_mps": 0.24437567591667175,
+          "position_rmse_m": 0.1913725733757019
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.2693750262260437,
+          "position_rmse_m": 0.20130440592765808
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.2832568287849426,
+          "position_rmse_m": 0.21914471685886383
+        }
+      }
+    ]
+  },
+  "paraphrase": {
+    "paired_scenes": 9,
+    "fits": [
+      {
+        "seed": 17,
+        "oracle": {
+          "velocity_rmse_mps": 0.19660578668117523,
+          "position_rmse_m": 0.1754940152168274
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.30441319942474365,
+          "position_rmse_m": 0.2098754644393921
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.4929228723049164,
+          "position_rmse_m": 0.32656922936439514
+        }
+      },
+      {
+        "seed": 29,
+        "oracle": {
+          "velocity_rmse_mps": 0.24182602763175964,
+          "position_rmse_m": 0.14121724665164948
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.361980676651001,
+          "position_rmse_m": 0.19878007471561432
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.6173442006111145,
+          "position_rmse_m": 0.37286829948425293
+        }
+      },
+      {
+        "seed": 43,
+        "oracle": {
+          "velocity_rmse_mps": 0.25519564747810364,
+          "position_rmse_m": 0.2361171990633011
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.3622991740703583,
+          "position_rmse_m": 0.26778456568717957
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.5102090239524841,
+          "position_rmse_m": 0.40167248249053955
+        }
+      }
+    ]
+  },
+  "irrelevant": {
+    "paired_scenes": 7,
+    "fits": [
+      {
+        "seed": 17,
+        "oracle": {
+          "velocity_rmse_mps": 0.17622743546962738,
+          "position_rmse_m": 0.1694033443927765
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.17622743546962738,
+          "position_rmse_m": 0.1694033443927765
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.17622743546962738,
+          "position_rmse_m": 0.1694033443927765
+        }
+      },
+      {
+        "seed": 29,
+        "oracle": {
+          "velocity_rmse_mps": 0.24619470536708832,
+          "position_rmse_m": 0.0958966314792633
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.24619470536708832,
+          "position_rmse_m": 0.0958966314792633
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.24619470536708832,
+          "position_rmse_m": 0.0958966314792633
+        }
+      },
+      {
+        "seed": 43,
+        "oracle": {
+          "velocity_rmse_mps": 0.28116631507873535,
+          "position_rmse_m": 0.24864386022090912
+        },
+        "dsl": {
+          "velocity_rmse_mps": 0.28116631507873535,
+          "position_rmse_m": 0.24864386022090912
+        },
+        "numeric": {
+          "velocity_rmse_mps": 0.28116631507873535,
+          "position_rmse_m": 0.24864386022090912
+        }
+      }
+    ]
+  }
+}

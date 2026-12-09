@@ -1,0 +1,312 @@
+{
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "examples": 32,
+  "total_parameters": 3085938688,
+  "dsl_literal": {
+    "exact": 0.875,
+    "edge_precision": 0.90234375,
+    "edge_recall": 0.90234375,
+    "entity_accuracy": 0.90625,
+    "mass_mae": 0.0,
+    "strength_mae": 4.759685338630447e-10,
+    "syntax": 0.96875,
+    "executable": 0.90625,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.19483216106891632,
+          "oracle_velocity_rmse": 0.1864105463027954,
+          "translation_position_rmse": 0.1758425235748291
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.2420799732208252,
+          "oracle_velocity_rmse": 0.242079958319664,
+          "translation_position_rmse": 0.15868470072746277
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.26940348744392395,
+          "oracle_velocity_rmse": 0.2585224211215973,
+          "translation_position_rmse": 0.12671244144439697
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23449738323688507,
+          "oracle_velocity_rmse": 0.23449738323688507,
+          "translation_position_rmse": 0.09902698546648026
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.2693825960159302,
+          "oracle_velocity_rmse": 0.24438804388046265,
+          "translation_position_rmse": 0.201298326253891
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.35672393441200256,
+          "oracle_velocity_rmse": 0.35672393441200256,
+          "translation_position_rmse": 0.2848547697067261
+        }
+      }
+    ]
+  },
+  "dsl_paraphrase": {
+    "exact": 0.59375,
+    "edge_precision": 0.6493055555555556,
+    "edge_recall": 0.6493055555555556,
+    "entity_accuracy": 0.65625,
+    "mass_mae": 0.0,
+    "strength_mae": 4.963674766468631e-10,
+    "syntax": 1.0,
+    "executable": 0.65625,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.244242325425148,
+          "oracle_velocity_rmse": 0.17581209540367126,
+          "translation_position_rmse": 0.18263091146945953
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.242079958319664,
+          "oracle_velocity_rmse": 0.2420799285173416,
+          "translation_position_rmse": 0.15868474543094635
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.3133414685726166,
+          "oracle_velocity_rmse": 0.2339143455028534,
+          "translation_position_rmse": 0.17042548954486847
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23449738323688507,
+          "oracle_velocity_rmse": 0.2344973236322403,
+          "translation_position_rmse": 0.09902696311473846
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.2970269024372101,
+          "oracle_velocity_rmse": 0.2222350388765335,
+          "translation_position_rmse": 0.22029513120651245
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.3567239046096802,
+          "oracle_velocity_rmse": 0.3567240238189697,
+          "translation_position_rmse": 0.28485459089279175
+        }
+      }
+    ]
+  },
+  "dsl_irrelevant": {
+    "exact": 0.21875,
+    "edge_precision": 0.21875,
+    "edge_recall": 0.21875,
+    "entity_accuracy": 0.21875,
+    "mass_mae": 0.0,
+    "strength_mae": 6.852506770632763e-10,
+    "syntax": 0.59375,
+    "executable": 0.21875,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.17622439563274384,
+          "oracle_velocity_rmse": 0.17622436583042145,
+          "translation_position_rmse": 0.16933561861515045
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.2420799434185028,
+          "oracle_velocity_rmse": 0.24207989871501923,
+          "translation_position_rmse": 0.15868470072746277
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.24619050323963165,
+          "oracle_velocity_rmse": 0.24619045853614807,
+          "translation_position_rmse": 0.09587835520505905
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23449738323688507,
+          "oracle_velocity_rmse": 0.2344973236322403,
+          "translation_position_rmse": 0.0990268662571907
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.2811632454395294,
+          "oracle_velocity_rmse": 0.2811632454395294,
+          "translation_position_rmse": 0.24863973259925842
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.35672396421432495,
+          "oracle_velocity_rmse": 0.35672393441200256,
+          "translation_position_rmse": 0.2848547101020813
+        }
+      }
+    ]
+  },
+  "numeric_literal": {
+    "exact": 0.71875,
+    "edge_precision": 0.9689360119047619,
+    "edge_recall": 0.9611235119047619,
+    "entity_accuracy": 1.0,
+    "mass_mae": 0.0,
+    "strength_mae": 0.00446428620422791,
+    "syntax": 1.0,
+    "executable": 1.0,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.2234467715024948,
+          "oracle_velocity_rmse": 0.1840224266052246,
+          "translation_position_rmse": 0.20218142867088318
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23287446796894073,
+          "oracle_velocity_rmse": 0.242079958319664,
+          "translation_position_rmse": 0.1608007699251175
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.28358346223831177,
+          "oracle_velocity_rmse": 0.2548677325248718,
+          "translation_position_rmse": 0.16949811577796936
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23868155479431152,
+          "oracle_velocity_rmse": 0.23449745774269104,
+          "translation_position_rmse": 0.1043982058763504
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.2719525992870331,
+          "oracle_velocity_rmse": 0.23530375957489014,
+          "translation_position_rmse": 0.2125367820262909
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.2404739409685135,
+          "oracle_velocity_rmse": 0.35672396421432495,
+          "translation_position_rmse": 0.27932310104370117
+        }
+      }
+    ]
+  },
+  "numeric_paraphrase": {
+    "exact": 0.125,
+    "edge_precision": 0.2507440476190476,
+    "edge_recall": 0.25353422619047616,
+    "entity_accuracy": 0.28125,
+    "mass_mae": 0.0,
+    "strength_mae": 2.93292695587662e-10,
+    "syntax": 1.0,
+    "executable": 0.28125,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.4929281771183014,
+          "oracle_velocity_rmse": 0.1966256946325302,
+          "translation_position_rmse": 0.3265799283981323
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.8077282905578613,
+          "oracle_velocity_rmse": 0.24207989871501923,
+          "translation_position_rmse": 0.5098957419395447
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.6173577904701233,
+          "oracle_velocity_rmse": 0.24183081090450287,
+          "translation_position_rmse": 0.3728700280189514
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.958035945892334,
+          "oracle_velocity_rmse": 0.23449735343456268,
+          "translation_position_rmse": 0.6052975058555603
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.5102262496948242,
+          "oracle_velocity_rmse": 0.25524091720581055,
+          "translation_position_rmse": 0.4016796052455902
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.7969986796379089,
+          "oracle_velocity_rmse": 0.35672399401664734,
+          "translation_position_rmse": 0.6105297803878784
+        }
+      }
+    ]
+  },
+  "numeric_irrelevant": {
+    "exact": 0.875,
+    "edge_precision": 0.9838169642857143,
+    "edge_recall": 0.9838169642857143,
+    "entity_accuracy": 1.0,
+    "mass_mae": 0.0,
+    "strength_mae": 5.301886355197565e-10,
+    "syntax": 1.0,
+    "executable": 1.0,
+    "end_to_end": [
+      {
+        "seed": 17,
+        "valid": {
+          "translation_velocity_rmse": 0.2228919267654419,
+          "oracle_velocity_rmse": 0.18402248620986938,
+          "translation_position_rmse": 0.20194752514362335
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.24208001792430878,
+          "oracle_velocity_rmse": 0.2420799881219864,
+          "translation_position_rmse": 0.15868471562862396
+        }
+      },
+      {
+        "seed": 29,
+        "valid": {
+          "translation_velocity_rmse": 0.2841317057609558,
+          "oracle_velocity_rmse": 0.2548677623271942,
+          "translation_position_rmse": 0.17161285877227783
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.23449738323688507,
+          "oracle_velocity_rmse": 0.23449742794036865,
+          "translation_position_rmse": 0.09902693331241608
+        }
+      },
+      {
+        "seed": 43,
+        "valid": {
+          "translation_velocity_rmse": 0.28023067116737366,
+          "oracle_velocity_rmse": 0.23530375957489014,
+          "translation_position_rmse": 0.2154214233160019
+        },
+        "shared": {
+          "translation_velocity_rmse": 0.35672393441200256,
+          "oracle_velocity_rmse": 0.3567239046096802,
+          "translation_position_rmse": 0.2848546802997589
+        }
+      }
+    ]
+  },
+  "shared_executable_examples": 3
+}

@@ -1,0 +1,6 @@
+601521|COMPLETED|75|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
+601522|COMPLETED|165|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
+601541|COMPLETED|78|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
+601542|COMPLETED|163|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
+601543|COMPLETED|77|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
+601430|COMPLETED|163|billing=8,cpu=4,gres/gpu:h200=1,gres/gpu=1,mem=19G,node=1|0:0
