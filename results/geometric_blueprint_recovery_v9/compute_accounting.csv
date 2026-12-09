@@ -1,0 +1,30 @@
+scope,CPU wall seconds,design,seed,steps,batch,parameters,name
+data collection and labeling,21.460210834,,,,,,
+residual fit,1.4615260410000002,control,1741,2400,256,14498,
+residual fit,1.0180296659999994,control,2647,2400,256,14498,
+residual fit,1.0203534999999997,control,3571,2400,256,14498,
+residual fit,1.026845834,recovery,1741,2400,256,14498,
+residual fit,1.011999125,recovery,2647,2400,256,14498,
+residual fit,1.0025658329999994,recovery,3571,2400,256,14498,
+physical evaluation,2.5352343339999983,,,,,,v9_blind-control-2647
+physical evaluation,7.693689083000002,,,,,,v9_blind-frozen_push-2647
+physical evaluation,2.5285530829999985,,,,,,test-recovery-2647
+physical evaluation,2.5126190830000006,,,,,,v9_blind-recovery-3571
+physical evaluation,2.715021416,,,,,,test-control-1741
+physical evaluation,2.5279979590000003,,,,,,test-control-3571
+physical evaluation,2.5235797499999997,,,,,,v9_blind-recovery-1741
+physical evaluation,7.599348291999999,,,,,,test-frozen_push-1741
+physical evaluation,7.458643167000002,,,,,,test-frozen_push-3571
+physical evaluation,7.788022875000003,,,,,,v9_blind-frozen_push-3571
+physical evaluation,2.5282304169999996,,,,,,v9_blind-control-3571
+physical evaluation,7.632210291999996,,,,,,v9_blind-frozen_push-1741
+physical evaluation,2.51453875,,,,,,v9_blind-control-1741
+physical evaluation,2.534314874999998,,,,,,test-recovery-3571
+physical evaluation,2.162315291,,,,,,test-feedback_teacher-0
+physical evaluation,2.5903128750000004,,,,,,test-recovery-1741
+physical evaluation,2.573500708000001,,,,,,v9_blind-recovery-2647
+physical evaluation,2.1586378330000002,,,,,,v9_blind-feedback_teacher-0
+physical evaluation,2.531478042,,,,,,test-control-2647
+physical evaluation,2.162578042,,,,,,test-geometry-0
+physical evaluation,7.5314525,,,,,,test-frozen_push-2647
+physical evaluation,2.143681333,,,,,,v9_blind-geometry-0

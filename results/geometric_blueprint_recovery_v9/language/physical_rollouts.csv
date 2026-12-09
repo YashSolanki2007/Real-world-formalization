@@ -1,0 +1,4 @@
+task,typed_gate_passed,physical_trials,physical_successes,requested_trials,attempts
+familiar/avoid,True,6,6,6,2
+structural/weighted,True,6,6,6,1
+structural/conditional,True,6,3,6,2

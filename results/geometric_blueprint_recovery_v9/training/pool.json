@@ -1,0 +1,18 @@
+{
+  "archived_trajectories_sampled": 3000,
+  "validation_trajectories": 503,
+  "base_frames": 13361,
+  "additional_frames_each": 6144,
+  "recovery_candidates": 39561,
+  "recovery_hard_selected": 1785,
+  "validation_frames": 3296,
+  "closed_loop_training_trajectories": 3780,
+  "rollout_driver": "V8 seed 1741 on PUSH with V9 geometry and sequencing in other phases",
+  "targets": "same publicly observed stabilizing teacher correction for both pools",
+  "data": {
+    "file": "training/push_replay.npz",
+    "bytes": 4223517,
+    "sha256": "b1960fa5ba3eaacdcb53e03283a0d2305ddcefffcdc79b4790681cbb32adb211"
+  },
+  "cpu_seconds": 21.460210834
+}

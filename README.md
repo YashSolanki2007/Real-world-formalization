@@ -16,6 +16,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V6.1 | Targeted neural capacity scaling | [Report](results/active_blueprint_manipulation_v6_1_scaling/REPORT.md) |
 | V7 | Environmental and procedural formalization | [Report](results/active_blueprint_manipulation_v7/REPORT.md) |
 | V8 | Executable procedural blueprints with Qwen generation (implementation snapshot, evaluation in progress) | [Source](v8/) |
+| V9 | Geometric execution and contact recovery | [Report](results/geometric_blueprint_recovery_v9/REPORT.md) · [Source](v9/) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

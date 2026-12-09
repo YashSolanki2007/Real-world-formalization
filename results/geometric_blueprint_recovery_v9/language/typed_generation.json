@@ -1,0 +1,241 @@
+{
+  "model": "qwen3:8b",
+  "calls": 5,
+  "schema": {
+    "oneOf": [
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "object",
+          "region"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "placement"
+            ]
+          },
+          "object": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "region": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "condition_object",
+          "condition_region",
+          "then_object",
+          "then_region",
+          "else_object",
+          "else_region"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "conditional_placement"
+            ]
+          },
+          "condition_object": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "condition_region": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "then_object": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "then_region": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "else_object": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "else_region": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3"
+            ]
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "first",
+          "second",
+          "region",
+          "first_weight",
+          "tolerance_m"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "weighted_center"
+            ]
+          },
+          "first": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "second": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "region": {
+            "type": "string",
+            "enum": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "first_weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "tolerance_m": {
+            "type": "number",
+            "minimum": 0.001,
+            "maximum": 0.7
+          }
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "task": "familiar/avoid",
+      "prompt": "Extract the requested placement or weighted-center goal into the JSON schema.\nFor a conditional, copy the condition, then branch, and else branch independently.\nUse region IDs as strings. Convert percent weights to fractions. Mandatory safety and action constraints are validated and supplied separately by the caller. Do not include commands, code, or extra fields.\nTask: Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.",
+      "raw": "{\n  \"kind\": \"weighted_center\",\n  \"first\": \"A\",\n  \"second\": \"B\",\n  \"region\": \"1\",\n  \"first_weight\": 0.5,\n  \"tolerance_m\": 0.05\n}",
+      "seconds": 8.574775375,
+      "executable": false,
+      "compiler_valid": true,
+      "mandatory_valid": true,
+      "objective_correct": false,
+      "procedure_live": true,
+      "probe_states": 216,
+      "initial_physical_instructions": 212,
+      "feedback": "The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type."
+    },
+    {
+      "task": "structural/weighted",
+      "prompt": "Extract the requested placement or weighted-center goal into the JSON schema.\nFor a conditional, copy the condition, then branch, and else branch independently.\nUse region IDs as strings. Convert percent weights to fractions. Mandatory safety and action constraints are validated and supplied separately by the caller. Do not include commands, code, or extra fields.\nTask: Bring the weighted center of objects A and B within 0.045 metres of the center of region 1. A contributes 80 percent and B 20 percent.",
+      "raw": "{\n  \"kind\": \"weighted_center\",\n  \"first\": \"A\",\n  \"second\": \"B\",\n  \"region\": \"1\",\n  \"first_weight\": 0.8,\n  \"tolerance_m\": 0.045\n}",
+      "seconds": 3.589659458,
+      "executable": true,
+      "compiler_valid": true,
+      "mandatory_valid": true,
+      "objective_correct": true,
+      "procedure_live": true,
+      "probe_states": 216,
+      "initial_physical_instructions": 209,
+      "feedback": "Validated",
+      "file": "language/structural-weighted.blueprint"
+    },
+    {
+      "task": "structural/conditional",
+      "prompt": "Extract the requested placement or weighted-center goal into the JSON schema.\nFor a conditional, copy the condition, then branch, and else branch independently.\nUse region IDs as strings. Convert percent weights to fractions. Mandatory safety and action constraints are validated and supplied separately by the caller. Do not include commands, code, or extra fields.\nTask: If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.",
+      "raw": "{\n  \"kind\": \"placement\",\n  \"object\": \"A\",\n  \"region\": \"1\"\n}",
+      "seconds": 1.67336025,
+      "executable": false,
+      "compiler_valid": true,
+      "mandatory_valid": true,
+      "objective_correct": false,
+      "procedure_live": true,
+      "probe_states": 216,
+      "initial_physical_instructions": 192,
+      "feedback": "The goal disagrees with the task on independent mathematical probes. Check entities, arithmetic, threshold and rule type."
+    },
+    {
+      "task": "familiar/avoid",
+      "trusted_kind": "placement",
+      "prompt": "Fill the placement task form. Extract the object being placed and the target region. Use region IDs as strings. Safety constraints are separately supplied by the caller.\nTask: Move object A inside region 1. The pusher must avoid contact with obstacle_1 throughout.",
+      "raw": "{\n  \"kind\": \"placement\",\n  \"object\": \"A\",\n  \"region\": \"1\"\n}",
+      "seconds": 1.882801042,
+      "executable": true,
+      "compiler_valid": true,
+      "mandatory_valid": true,
+      "objective_correct": true,
+      "procedure_live": true,
+      "probe_states": 216,
+      "initial_physical_instructions": 192,
+      "feedback": "Validated",
+      "file": "language/familiar-avoid.blueprint"
+    },
+    {
+      "task": "structural/conditional",
+      "trusted_kind": "conditional_placement",
+      "prompt": "Fill the conditional_placement task form. Put the condition clause, the consequent clause, and the otherwise clause in their own fields. Extract each clause independently, even when some objects repeat. Use region IDs as strings. Safety constraints are separately supplied by the caller.\nTask: If A is inside region 1, require B to be inside region 2. Otherwise require A to be inside region 1. Reevaluate the condition continuously.",
+      "raw": "{\n  \"kind\": \"conditional_placement\",\n  \"condition_object\": \"A\",\n  \"condition_region\": \"1\",\n  \"then_object\": \"B\",\n  \"then_region\": \"2\",\n  \"else_object\": \"A\",\n  \"else_region\": \"1\"\n}",
+      "seconds": 4.040379375,
+      "executable": true,
+      "compiler_valid": true,
+      "mandatory_valid": true,
+      "objective_correct": true,
+      "procedure_live": true,
+      "probe_states": 216,
+      "initial_physical_instructions": 216,
+      "feedback": "Validated",
+      "file": "language/structural-conditional.blueprint"
+    }
+  ]
+}

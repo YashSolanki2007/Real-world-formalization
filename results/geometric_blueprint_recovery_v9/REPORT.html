@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V9 geometric execution</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 67em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v9-geometric-execution-and-contact-recovery">V9 · Geometric
+execution and contact recovery</h1>
+<p>The formal program now issues a geometric waypoint, movement normal
+and bounded displacement. Its approach and contact operations use
+deterministic feedback. Each failure has a bounded recovery branch and a
+push can enter only when the observed contact precondition holds. A
+small optional motor network supplies push corrections in the object
+frame.</p>
+<h2 id="frozen-v8-stage-swaps">Frozen V8 stage swaps</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Classical stage substitution</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Midpoint-to-weighted edit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td style="text-align: right;">96.7%</td>
+<td style="text-align: right;">18.9%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Approach only</td>
+<td style="text-align: right;">98.3%</td>
+<td style="text-align: right;">53.9%</td>
+<td style="text-align: right;">11.1%</td>
+</tr>
+<tr>
+<td>Contact only</td>
+<td style="text-align: right;">96.5%</td>
+<td style="text-align: right;">58.1%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Approach and contact</td>
+<td style="text-align: right;">98.1%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">59.7%</td>
+</tr>
+</tbody>
+</table>
+<p>The substitutions change only commands issued for the named
+operations. All three archived neural motors and the V8 interpreter stay
+frozen. The two-stage swap justifies prioritizing the geometric approach
+and contact.</p>
+<h2 id="v9-results">V9 results</h2>
+<h3 id="original-744-scenes">Original 744 scenes</h3>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edit</th>
+<th style="text-align: right;">Numerical edit</th>
+<th style="text-align: right;">Feasible axis swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V9 geometric feedback</td>
+<td style="text-align: right;">99.0%</td>
+<td style="text-align: right;">90.8%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 contact-feedback reference</td>
+<td style="text-align: right;">99.0%</td>
+<td style="text-align: right;">95.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">87.5%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 geometry + frozen V8 push</td>
+<td style="text-align: right;">96.9%</td>
+<td style="text-align: right;">68.1%</td>
+<td style="text-align: right;">55.6%</td>
+<td style="text-align: right;">66.7%</td>
+<td style="text-align: right;">83.3%</td>
+</tr>
+<tr>
+<td>V9 learned push · archived states</td>
+<td style="text-align: right;">98.8%</td>
+<td style="text-align: right;">95.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 learned push · recovery states</td>
+<td style="text-align: right;">99.0%</td>
+<td style="text-align: right;">95.6%</td>
+<td style="text-align: right;">97.2%</td>
+<td style="text-align: right;">93.1%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+</tbody>
+</table>
+<p>Recovery versus archived-state training changed held-out success by
++0.6 pp (95% CI +0.0 to +2.2). Archived-state learned push versus
+geometric feedback changed held-out success by +4.2 pp (95% CI +1.1 to
++8.1). Archived-state learned push versus the contact-feedback reference
+changed it by +0.0 pp (95% CI -2.5 to +2.5).</p>
+<h3 id="new-scenes-from-a-held-out-seed">744 new scenes from a held-out
+seed</h3>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Familiar</th>
+<th style="text-align: right;">Held-out expressions</th>
+<th style="text-align: right;">Structural edit</th>
+<th style="text-align: right;">Numerical edit</th>
+<th style="text-align: right;">Feasible axis swap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V9 geometric feedback</td>
+<td style="text-align: right;">99.5%</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 contact-feedback reference</td>
+<td style="text-align: right;">99.5%</td>
+<td style="text-align: right;">93.3%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 geometry + frozen V8 push</td>
+<td style="text-align: right;">98.3%</td>
+<td style="text-align: right;">61.4%</td>
+<td style="text-align: right;">54.2%</td>
+<td style="text-align: right;">86.1%</td>
+<td style="text-align: right;">87.5%</td>
+</tr>
+<tr>
+<td>V9 learned push · archived states</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">94.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>V9 learned push · recovery states</td>
+<td style="text-align: right;">99.7%</td>
+<td style="text-align: right;">92.8%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">97.2%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+</tbody>
+</table>
+<p>Recovery versus archived-state training changed held-out success by
+-1.4 pp (95% CI -4.0 to +0.0). Archived-state learned push versus
+geometric feedback changed held-out success by +2.5 pp (95% CI +0.0 to
++5.8). Archived-state learned push versus the contact-feedback reference
+changed it by +0.8 pp (95% CI +0.0 to +2.5).</p>
+<p>The additional scene split uses seed 8472139, shares the original
+task families, and has zero exact physical-scene overlap with the
+original test and data-generation scenes. Models were frozen before
+evaluation. Paired intervals use the V6 bootstrap on shared physical
+scene clusters and neural seeds.</p>
+<h2 id="recovery-training">Recovery training</h2>
+<p>Each fit used 13,361 shared archived push frames and 6,144 extra
+frames drawn from either the archived replay or push states visited in
+closed loop. The recovery pool came from 3,780 training-split
+trajectories, and 1,785 selected frames met the slow-motion or
+poor-contact filter. Both treatments use the same public-state teacher,
+parameter count, three seeds, optimizer draws and 2,400-update budget.
+The model has 14,498 parameters. All training ran locally on CPU.</p>
+<h2 id="language-intake">Language intake</h2>
+<p>The local Qwen probe used 5 calls. A generic union schema ran first.
+The previously rejected tasks were then retried with the task family
+supplied by the caller. That family and any mandatory constraints live
+in the verified task entry point. Qwen supplies the object, region,
+branch or weight fields. The compiled DSL retains mandatory avoidance
+and fixed axes. This probe does not test automatic task-family
+selection.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Final validation</th>
+<th style="text-align: right;">Physical success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>familiar/avoid</td>
+<td>passed</td>
+<td style="text-align: right;">6/6</td>
+</tr>
+<tr>
+<td>structural/weighted</td>
+<td>passed</td>
+<td style="text-align: right;">6/6</td>
+</tr>
+<tr>
+<td>structural/conditional</td>
+<td>passed</td>
+<td style="text-align: right;">3/6</td>
+</tr>
+</tbody>
+</table>
+<p>The obstacle guard filters closing commands from public geometric
+clearance. Fixed axes are enforced after the filter. Closed-loop
+obstacle safety still depends on physical dynamics and sensing, so it is
+scored from simulator outcomes.</p>
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="per_seed_metrics.csv">Per-seed physical results</a>, <a
+href="paired_differences.csv">paired differences</a>, <a
+href="compute_accounting.csv">compute</a>, <a
+href="training/pool.json">replay manifest</a>, and <a
+href="programs/guarded.procedure">guarded procedure</a></li>
+<li><a href="language/typed_generation.json">Typed generation
+attempts</a>, <a href="language/physical_rollouts.csv">generated-program
+rollouts</a>, and <a href="reproduce.md">reproduction commands</a></li>
+<li><a href="media/editable-controller.mp4">editable controller</a>, <a
+href="media/learned-push-comparison.mp4">learned push
+comparison</a></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "editable-controller": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "file": "media/editable-controller.mp4",
+    "sha256": "c156597584eb167d8f96846eee9f123760c725c6471843b8b46d2ed61986c049"
+  },
+  "learned-push-comparison": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "file": "media/learned-push-comparison.mp4",
+    "sha256": "f09c0e95d4c4ea39e3a120b556ae68e81400302831b3ea196fd9052c97fa6cf3"
+  }
+}

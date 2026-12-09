@@ -1,0 +1,53 @@
+{
+  "config": {
+    "design": "control",
+    "seed": 1741,
+    "steps": 2400,
+    "batch": 256,
+    "parameters": 14498
+  },
+  "checkpoint": {
+    "file": "checkpoints/control-1741.pt",
+    "bytes": 60949,
+    "sha256": "8af7a592cbba50dd467690bea4aa492f84985a76834b001cd331e70ed6919c3f"
+  },
+  "history": [
+    {
+      "step": 0,
+      "validation_mse": 0.011423087678849697
+    },
+    {
+      "step": 300,
+      "validation_mse": 0.0019283648580312729
+    },
+    {
+      "step": 600,
+      "validation_mse": 0.00139357999432832
+    },
+    {
+      "step": 900,
+      "validation_mse": 0.0009881852893158793
+    },
+    {
+      "step": 1200,
+      "validation_mse": 0.0007842852501198649
+    },
+    {
+      "step": 1500,
+      "validation_mse": 0.0005633049877360463
+    },
+    {
+      "step": 1800,
+      "validation_mse": 0.0004475605092011392
+    },
+    {
+      "step": 2100,
+      "validation_mse": 0.00042423774721100926
+    },
+    {
+      "step": 2400,
+      "validation_mse": 0.0003747403097804636
+    }
+  ],
+  "seconds": 1.4615260410000002
+}

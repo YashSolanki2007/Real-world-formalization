@@ -64,9 +64,10 @@ def local_context(state,geometry,meaning):
 
 
 class Machine:
-    def __init__(self,program,n):
+    def __init__(self,program,n,strict_contact=False):
         self.program=program
         self.n=n
+        self.strict_contact=strict_contact
         self.pc=np.zeros(n,np.int16)
         self.bindings=np.full((n,program.bindings),-1,np.int8)
         self.last=np.full(n,-1,np.int8)
@@ -97,6 +98,13 @@ class Machine:
         self.pc[index]=pc
         self.entry[index]=-1
 
+    def context(self,state,geometry,meaning):
+        return local_context(state,geometry,meaning)
+
+    def select(self,index,context,state,geometry,regions,tick,meaning):
+        ranked=context.rank[index]
+        return np.where(ranked.max(1)>=0,ranked.argmax(1),-1)
+
     def emit(self,records,index,op,body,x,tick,timeout=0):
         records[index,OP]=op
         records[index,OBJECT]=body+1
@@ -114,7 +122,7 @@ class Machine:
 
     def step(self,state,geometry,regions,tick,monitor=None,witness=None,meaning=None):
         if meaning is None: meaning=execute(self.program.goal,state,geometry,regions,tick,monitor,witness)
-        x=local_context(state,geometry,meaning)
+        x=self.context(state,geometry,meaning)
         tick=np.broadcast_to(tick,(self.n,))
         records=np.zeros((self.n,WIDTH),np.float32)
         pending=np.ones(self.n,bool)
@@ -138,8 +146,7 @@ class Machine:
                     self.move(index,np.where(go,pc+1,target))
                     continue
                 if op=="SELECT":
-                    ranked=x.rank[index]
-                    body=np.where(ranked.max(1)>=0,ranked.argmax(1),-1)
+                    body=self.select(index,x,state,geometry,regions,tick,meaning)
                     self.bindings[index,args[0]]=body
                     self.last[index]=body
                     self.move(index,pc+1)
@@ -182,6 +189,8 @@ class Machine:
                         done=(travel>=np.clip(.72*size,.020,.115))|~x.active[index]
                         broken=(age>=4)&~shoulder
                         broken|=(age>=12)&(travel<.006)
+                        if self.strict_contact:
+                            broken|=(new&~touching)|((age>=2)&(~shoulder|(x.gap[index,body]>.045)))
                     else:
                         done=(age>=2)&(shoulder|(x.gap[index,body]-self.initial_gap[index]>.040))
                         broken=np.zeros_like(done)

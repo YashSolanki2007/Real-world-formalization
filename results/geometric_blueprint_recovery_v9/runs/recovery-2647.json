@@ -1,0 +1,53 @@
+{
+  "config": {
+    "design": "recovery",
+    "seed": 2647,
+    "steps": 2400,
+    "batch": 256,
+    "parameters": 14498
+  },
+  "checkpoint": {
+    "file": "checkpoints/recovery-2647.pt",
+    "bytes": 60949,
+    "sha256": "9da77a81085ffcedd8c4c9370e8b1b0616b28029d4b13f37e206fba93b1d4faf"
+  },
+  "history": [
+    {
+      "step": 0,
+      "validation_mse": 0.011423087678849697
+    },
+    {
+      "step": 300,
+      "validation_mse": 0.002422034041956067
+    },
+    {
+      "step": 600,
+      "validation_mse": 0.0015613420400768518
+    },
+    {
+      "step": 900,
+      "validation_mse": 0.0010879075853154063
+    },
+    {
+      "step": 1200,
+      "validation_mse": 0.0006183669320307672
+    },
+    {
+      "step": 1500,
+      "validation_mse": 0.0005302748177200556
+    },
+    {
+      "step": 1800,
+      "validation_mse": 0.0004418672469910234
+    },
+    {
+      "step": 2100,
+      "validation_mse": 0.00041787911322899163
+    },
+    {
+      "step": 2400,
+      "validation_mse": 0.00040298362728208303
+    }
+  ],
+  "seconds": 1.011999125
+}
