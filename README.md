@@ -21,6 +21,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V11 | Panda arm blueprint transfer | [Report](results/panda_arm_blueprint_transfer/full/REPORT.md) · [Source](v11/) |
 | V12 | Panda model scaling and table friction | [Report](results/panda_model_scaling/local_full/REPORT.md) · [Source](v12/) |
 | V13 | Sliding-block friction blueprints and Qwen probes | [Report](results/sliding_block_friction/REPORT.md) · [Source](v13/) |
+| V14 | Cross-attention for physics blueprints | [Report](results/sliding_block_cross_attention/REPORT.md) · [Source](v14/) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
