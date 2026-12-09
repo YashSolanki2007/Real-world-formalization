@@ -1,0 +1,148 @@
+{
+  "model": "qwen3:8b",
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "seconds": 26.424263125,
+  "checkpoint": "results/blueprint_push_ranking/local_full/checkpoints/compiled-1741.pt",
+  "generation": {
+    "system": "grammar",
+    "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"edit_0\", \"request\": \"At the end require A and B to be at least 53 centimetres apart. The pusher must never touch the obstacle.\"}, {\"id\": \"edit_1\", \"request\": \"At the end require A and B to be at least 65 centimetres apart. The pusher must never touch the obstacle.\"}, {\"id\": \"edit_2\", \"request\": \"Bring the position 80% A plus 20% B within 4.5 cm of the center of region 1. The pusher must never touch the obstacle.\"}, {\"id\": \"edit_3\", \"request\": \"At the end A must be inside region 1 and B must be inside region 2. The pusher must never touch the obstacle.\"}, {\"id\": \"edit_4\", \"request\": \"A must eventually visit region 1. Until that visit, B must remain outside region 2. B must eventually visit region 2. The pusher must never touch the obstacle.\"}]",
+    "response": "{\n  \"results\": [\n    {\n      \"id\": \"edit_0\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= .53\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"edit_1\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= .65\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"edit_2\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_A)*0.8 + POSITION(object_B)*0.2, CENTER(region_1)) <= .045\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"edit_3\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nREQUIRE INSIDE(object_B, region_2)\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"edit_4\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_A, region_1)\\nUNTIL INSIDE(object_A, region_1):\\n REQUIRE NOT INSIDE(object_B, region_2)\\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    }\n  ]\n}",
+    "rows": [
+      {
+        "id": "edit_0",
+        "intent": "literal_in_range",
+        "variant": 0,
+        "ambiguous": false,
+        "clarify": false,
+        "syntax_valid": true,
+        "semantic_correct": true,
+        "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .53\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+        "reply_item": {
+          "id": "edit_0",
+          "clarify": false,
+          "body": "REQUIRE DISTANCE(object_A, object_B) >= .53\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+        }
+      },
+      {
+        "id": "edit_1",
+        "intent": "literal_extrapolation",
+        "variant": 0,
+        "ambiguous": false,
+        "clarify": false,
+        "syntax_valid": true,
+        "semantic_correct": true,
+        "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .65\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+        "reply_item": {
+          "id": "edit_1",
+          "clarify": false,
+          "body": "REQUIRE DISTANCE(object_A, object_B) >= .65\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+        }
+      },
+      {
+        "id": "edit_2",
+        "intent": "weighted_definition",
+        "variant": 0,
+        "ambiguous": false,
+        "clarify": false,
+        "syntax_valid": true,
+        "semantic_correct": true,
+        "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_A)*0.8 + POSITION(object_B)*0.2, CENTER(region_1)) <= .045\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+        "reply_item": {
+          "id": "edit_2",
+          "clarify": false,
+          "body": "REQUIRE DISTANCE(POSITION(object_A)*0.8 + POSITION(object_B)*0.2, CENTER(region_1)) <= .045\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+        }
+      },
+      {
+        "id": "edit_3",
+        "intent": "unseen_composition",
+        "variant": 0,
+        "ambiguous": false,
+        "clarify": false,
+        "syntax_valid": true,
+        "semantic_correct": true,
+        "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_B, region_2)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+        "reply_item": {
+          "id": "edit_3",
+          "clarify": false,
+          "body": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_B, region_2)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+        }
+      },
+      {
+        "id": "edit_4",
+        "intent": "temporal_order",
+        "variant": 0,
+        "ambiguous": false,
+        "clarify": false,
+        "syntax_valid": true,
+        "semantic_correct": true,
+        "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+        "reply_item": {
+          "id": "edit_4",
+          "clarify": false,
+          "body": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nREQUIRE EVENTUALLY INSIDE(object_B, region_2)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+        }
+      }
+    ],
+    "seconds": 18.399106542,
+    "model_prompt_seconds": 0.080266,
+    "model_decode_seconds": 18.267223
+  },
+  "cases": [
+    {
+      "intent": "literal_in_range",
+      "requested": 64,
+      "executed": 64,
+      "syntactically_valid": true,
+      "retained_guard": true,
+      "semantic_probe_pass": true,
+      "handwritten_task_success": 64,
+      "qwen_task_success": 64,
+      "qwen_safety_failures": 0
+    },
+    {
+      "intent": "literal_extrapolation",
+      "requested": 64,
+      "executed": 64,
+      "syntactically_valid": true,
+      "retained_guard": true,
+      "semantic_probe_pass": true,
+      "handwritten_task_success": 64,
+      "qwen_task_success": 64,
+      "qwen_safety_failures": 0
+    },
+    {
+      "intent": "weighted_definition",
+      "requested": 64,
+      "executed": 64,
+      "syntactically_valid": true,
+      "retained_guard": true,
+      "semantic_probe_pass": true,
+      "handwritten_task_success": 60,
+      "qwen_task_success": 60,
+      "qwen_safety_failures": 0
+    },
+    {
+      "intent": "unseen_composition",
+      "requested": 64,
+      "executed": 64,
+      "syntactically_valid": true,
+      "retained_guard": true,
+      "semantic_probe_pass": true,
+      "handwritten_task_success": 29,
+      "qwen_task_success": 29,
+      "qwen_safety_failures": 0
+    },
+    {
+      "intent": "temporal_order",
+      "requested": 64,
+      "executed": 64,
+      "syntactically_valid": true,
+      "retained_guard": true,
+      "semantic_probe_pass": true,
+      "handwritten_task_success": 63,
+      "qwen_task_success": 63,
+      "qwen_safety_failures": 1
+    }
+  ]
+}

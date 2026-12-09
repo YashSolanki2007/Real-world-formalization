@@ -1,0 +1,115 @@
+{
+  "device": "CPU",
+  "mode": "pilot",
+  "elapsed_seconds": 23.507892667,
+  "fits": {
+    "compiled-1741": {
+      "seed": 1741,
+      "parameters": 15489,
+      "groups": 1638,
+      "updates": 700,
+      "seconds": 1.0496290829999992,
+      "checkpoint": {
+        "file": "checkpoints/compiled-1741.pt",
+        "bytes": 64725,
+        "sha256": "48842c98dcfb0257410bd5fd38e4137168fe68fabad025fe3ebaf9872ed6fca7"
+      },
+      "weights_hash": "76ea909e63d9c6908f040ae98502d4bb3c4f5fd1e3d17f1dd1e3fb047dd10339",
+      "validation_groups": 344,
+      "nominal_regret": 0.02569451928138733,
+      "ranked_regret": 0.018433405086398125
+    }
+  },
+  "evaluation": {
+    "disturbance": {
+      "nominal": {
+        "episodes": 200,
+        "success": 0.435,
+        "safety_failures": 0.0,
+        "shared_terminal_satisfaction": null,
+        "stage_recovery": 0.07,
+        "no_post_edit_command": 0.0,
+        "certified_impossible": 0,
+        "response_time_seconds": {
+          "observed": 198,
+          "median": 0.88
+        },
+        "settling_time_seconds": {
+          "observed": 156,
+          "median": 1.28
+        }
+      },
+      "compiled": {
+        "episodes": 200,
+        "success": 0.405,
+        "safety_failures": 0.0,
+        "shared_terminal_satisfaction": null,
+        "stage_recovery": 0.1,
+        "no_post_edit_command": 0.0,
+        "certified_impossible": 0,
+        "response_time_seconds": {
+          "observed": 199,
+          "median": 0.88
+        },
+        "settling_time_seconds": {
+          "observed": 161,
+          "median": 1.2
+        },
+        "paired_with_nominal": {
+          "delta": -0.03,
+          "95%_interval": [
+            -0.09,
+            0.03
+          ],
+          "seeds": 1,
+          "scenes": 200
+        }
+      }
+    },
+    "live_edit": {
+      "nominal": {
+        "episodes": 80,
+        "success": 0.9,
+        "safety_failures": 0.0,
+        "shared_terminal_satisfaction": 0.625,
+        "stage_recovery": 0.0625,
+        "no_post_edit_command": 0.0,
+        "certified_impossible": 0,
+        "response_time_seconds": {
+          "observed": 80,
+          "median": 0.08
+        },
+        "settling_time_seconds": {
+          "observed": 75,
+          "median": 1.04
+        }
+      },
+      "compiled": {
+        "episodes": 80,
+        "success": 0.8375,
+        "safety_failures": 0.025,
+        "shared_terminal_satisfaction": 0.5,
+        "stage_recovery": 0.025,
+        "no_post_edit_command": 0.0,
+        "certified_impossible": 0,
+        "response_time_seconds": {
+          "observed": 80,
+          "median": 0.08
+        },
+        "settling_time_seconds": {
+          "observed": 71,
+          "median": 0.96
+        },
+        "paired_with_nominal": {
+          "delta": -0.0625,
+          "95%_interval": [
+            -0.125,
+            -0.0125
+          ],
+          "seeds": 1,
+          "scenes": 80
+        }
+      }
+    }
+  }
+}

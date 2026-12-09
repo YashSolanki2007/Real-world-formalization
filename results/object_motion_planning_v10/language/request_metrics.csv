@@ -1,0 +1,438 @@
+id,intent,variant,ambiguous,clarify,syntax_valid,semantic_correct,compiled,reply_item,system
+q025,clause_and,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+REQUIRE DISTANCE(object_A, object_B) >= .31
+DELEGATE pusher_action","{'id': 'q025', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31'}",grammar
+q056,avoid,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q056', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q002,either,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q002', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)'}",grammar
+q039,ambiguous,13,True,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1)
+DELEGATE pusher_action","{'id': 'q039', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_1)'}",grammar
+q069,dual,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q069', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)'}",grammar
+q025,clause_and,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q025', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q056,avoid,0,False,True,False,False,,"{'id': 'q056', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q002,either,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1)
+DELEGATE pusher_action","{'id': 'q002', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""1""}'}",typed
+q039,ambiguous,13,True,True,False,True,,"{'id': 'q039', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q069,dual,0,False,False,False,False,,"{'id': 'q069', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""},{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q049,visit,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q049', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_C, region_3)'}",grammar
+q063,ambiguous,7,True,True,False,True,,"{'id': 'q063', 'clarify': True, 'body': ''}",grammar
+q042,formation,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= 0.035
+REQUIRE DISTANCE(object_A, object_B) >= 0.20
+DELEGATE pusher_action","{'id': 'q042', 'clarify': False, 'body': 'REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_A, object_B) >= 0.20'}",grammar
+q079,separate,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_C) >= 0.36
+DELEGATE pusher_action","{'id': 'q079', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_C) >= 0.36'}",grammar
+q004,ambiguous,3,True,True,False,True,,"{'id': 'q004', 'clarify': True, 'body': ''}",grammar
+q049,visit,3,False,True,False,False,,"{'id': 'q049', 'clarify': True, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q063,ambiguous,7,True,True,False,True,,"{'id': 'q063', 'clarify': True, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q042,formation,0,False,True,False,False,,"{'id': 'q042', 'clarify': True, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.5,""region"":""2"",""tolerance_m"":0.035}'}",typed
+q079,separate,3,False,True,False,False,,"{'id': 'q079', 'clarify': True, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""3""},{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q004,ambiguous,3,True,True,False,True,,"{'id': 'q004', 'clarify': True, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q026,ambiguous,14,True,True,False,True,,"{'id': 'q026', 'clarify': True, 'body': ''}",grammar
+q034,ambiguous,8,True,True,False,True,,"{'id': 'q034', 'clarify': True, 'body': ''}",grammar
+q055,formation,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) >= .20
+REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035
+DELEGATE pusher_action","{'id': 'q055', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) >= .20\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035'}",grammar
+q060,place,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q060', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)'}",grammar
+q000,avoid,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q000', 'clarify': False, 'body': 'ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nREQUIRE INSIDE(object_A, region_1)'}",grammar
+q026,ambiguous,14,True,True,False,True,,"{'id': 'q026', 'clarify': True, 'body': '{""kind"": ""conditional_placement"", ""condition_object"": ""A"", ""condition_region"": ""1"", ""then_object"": ""A"", ""then_region"": ""2"", ""else_object"": ""B"", ""else_region"": ""2""}'}",typed
+q034,ambiguous,8,True,True,False,True,,"{'id': 'q034', 'clarify': True, 'body': '{""kind"": ""conditional_placement"", ""condition_object"": ""C"", ""condition_region"": ""1"", ""then_object"": ""C"", ""then_region"": ""1"", ""else_object"": ""C"", ""else_region"": ""2""}'}",typed
+q055,formation,3,False,True,False,False,,"{'id': 'q055', 'clarify': True, 'body': '{""kind"": ""weighted_center"", ""first"": ""AB"", ""second"": ""BC"", ""first_weight"": 0.5, ""region"": ""1"", ""tolerance_m"": 0.035}, {""kind"": ""weighted_center"", ""first"": ""AB"", ""second"": ""BC"", ""first_weight"": 0.5, ""region"": ""2"", ""tolerance_m"": 0.035}'}",typed
+q060,place,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q060', 'clarify': False, 'body': '{""kind"": ""placement"", ""object"": ""A"", ""region"": ""1""}'}",typed
+q000,avoid,1,False,True,False,False,,"{'id': 'q000', 'clarify': True, 'body': '{""kind"": ""conditional_placement"", ""condition_object"": ""A"", ""condition_region"": ""1"", ""then_object"": ""A"", ""then_region"": ""1"", ""else_object"": ""pusher"", ""else_region"": ""obstacle""}'}",typed
+q010,clause_and,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+REQUIRE DISTANCE(object_A, object_B) >= .31
+DELEGATE pusher_action","{'id': 'q010', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31'}",grammar
+q005,until,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_A, region_1)
+UNTIL INSIDE(object_A, region_1):
+ REQUIRE NOT INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q005', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)'}",grammar
+q062,ambiguous,10,True,True,False,True,,"{'id': 'q062', 'clarify': True, 'body': '{}'}",grammar
+q047,ambiguous,12,True,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+FIX action.x = 0
+DELEGATE pusher_action","{'id': 'q047', 'clarify': False, 'body': 'FIX action.x = 0'}",grammar
+q012,separate,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_C) >= .36
+DELEGATE pusher_action","{'id': 'q012', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_C) >= .36'}",grammar
+q010,clause_and,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q010', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q005,until,2,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_B, region_2):
+    REQUIRE INSIDE(object_A, region_1)
+ELSE:
+    REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q005', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""B"",""condition_region"":""2"",""then_object"":""A"",""then_region"":""1"",""else_object"":""A"",""else_region"":""1""}'}",typed
+q062,ambiguous,10,True,False,False,False,,"{'id': 'q062', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.5,""region"":""target"",""tolerance_m"":0.01}'}",typed
+q047,ambiguous,12,True,True,False,True,,"{'id': 'q047', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q012,separate,1,False,False,False,False,,"{'id': 'q012', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""},{""kind"":""placement"",""object"":""C"",""region"":""2""}'}",typed
+q052,until,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_A, region_1)
+UNTIL INSIDE(object_A, region_1):
+ REQUIRE NOT INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q052', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)'}",grammar
+q007,separate,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_C) >= 0.36
+DELEGATE pusher_action","{'id': 'q007', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_C) >= 0.36'}",grammar
+q048,separate,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_C) >= 0.36
+DELEGATE pusher_action","{'id': 'q048', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_C) >= 0.36'}",grammar
+q064,avoid,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q064', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q036,left,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE POSITION(object_A).y <= POSITION(object_B).y - 0.12
+DELEGATE pusher_action","{'id': 'q036', 'clarify': False, 'body': 'REQUIRE POSITION(object_A).y <= POSITION(object_B).y - 0.12'}",grammar
+q052,until,1,False,True,False,False,,"{'id': 'q052', 'clarify': True, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""B"",""else_region"":""2""}'}",typed
+q007,separate,0,False,False,False,False,,{},typed
+q048,separate,2,False,False,False,False,,{},typed
+q064,avoid,2,False,False,False,False,,{},typed
+q036,left,0,False,False,False,False,,{},typed
+q053,conditional,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+ REQUIRE INSIDE(object_B, region_2)
+ELSE:
+ REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q053', 'clarify': False, 'body': 'IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)'}",grammar
+q040,formation,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) >= .2
+REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035
+DELEGATE pusher_action","{'id': 'q040', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) >= .2\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035'}",grammar
+q020,fixed,3,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+FIX action.x = 0
+DELEGATE action.y","{'id': 'q020', 'clarify': False, 'body': 'FIX action.x = 0\nDELEGATE action.y'}",grammar
+q032,either,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q032', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)'}",grammar
+q018,until,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_A, region_1)
+UNTIL INSIDE(object_A, region_1):
+ REQUIRE NOT INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q018', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)'}",grammar
+q053,conditional,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+    REQUIRE INSIDE(object_B, region_2)
+ELSE:
+    REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q053', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""A"",""else_region"":""1""}'}",typed
+q040,formation,1,False,True,False,False,,"{'id': 'q040', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q020,fixed,3,False,True,False,False,,"{'id': 'q020', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q032,either,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_C, region_1):
+    REQUIRE INSIDE(object_C, region_1)
+ELSE:
+    REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q032', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""1"",""then_object"":""C"",""then_region"":""1"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q018,until,3,False,True,False,False,,"{'id': 'q018', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q027,boundary,1,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q027', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q031,either,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q031', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)'}",grammar
+q070,visit,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q070', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_C, region_3)'}",grammar
+q023,ambiguous,4,True,True,False,True,,"{'id': 'q023', 'clarify': True, 'body': '{}'}",grammar
+q050,visit,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q050', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_C, region_3)'}",grammar
+q027,boundary,1,False,False,False,False,,"{'id': 'q027', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""B"",""region"":""3"",""tolerance_m"":0.05}'}",typed
+q031,either,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_C, region_1):
+    REQUIRE INSIDE(object_C, region_1)
+ELSE:
+    REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q031', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""1"",""then_object"":""C"",""then_region"":""1"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q070,visit,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_C, region_3):
+    REQUIRE INSIDE(object_C, region_3)
+ELSE:
+    REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q070', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""3"",""then_object"":""C"",""then_region"":""3"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q023,ambiguous,4,True,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1)
+DELEGATE pusher_action","{'id': 'q023', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""1""}'}",typed
+q050,visit,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_C, region_3):
+    REQUIRE INSIDE(object_C, region_3)
+ELSE:
+    REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q050', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""3"",""then_object"":""C"",""then_region"":""3"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q037,clause_and,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+REQUIRE DISTANCE(object_A, object_B) >= .31
+DELEGATE pusher_action","{'id': 'q037', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31'}",grammar
+q038,clause_and,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+REQUIRE DISTANCE(object_A, object_B) >= .31
+DELEGATE pusher_action","{'id': 'q038', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31'}",grammar
+q022,ambiguous,11,True,True,False,True,,"{'id': 'q022', 'clarify': True, 'body': ''}",grammar
+q029,y_align,2,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_C) <= .043
+DELEGATE pusher_action","{'id': 'q029', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_C) <= .043'}",grammar
+q046,visit,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q046', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_C, region_3)'}",grammar
+q037,clause_and,3,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q037', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q038,clause_and,2,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q038', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""C"",""region"":""3""}'}",typed
+q022,ambiguous,11,True,True,False,True,,"{'id': 'q022', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q029,y_align,2,False,False,False,False,,"{'id': 'q029', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""y"",""then_object"":""C"",""then_region"":""y"",""else_object"":""A"",""else_region"":""y""}'}",typed
+q046,visit,2,False,False,False,False,,"{'id': 'q046', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""3"",""then_object"":""C"",""then_region"":""3"",""else_object"":""C"",""else_region"":""not 3""}'}",typed
+q041,ambiguous,6,True,True,False,True,,"{'id': 'q041', 'clarify': True, 'body': ''}",grammar
+q014,ambiguous,1,True,True,False,True,,"{'id': 'q014', 'clarify': True, 'body': ''}",grammar
+q006,ambiguous,9,True,True,False,True,,"{'id': 'q006', 'clarify': True, 'body': ''}",grammar
+q054,midpoint,2,False,True,False,False,,"{'id': 'q054', 'clarify': True, 'body': ''}",grammar
+q009,conditional,0,False,True,False,False,,"{'id': 'q009', 'clarify': True, 'body': ''}",grammar
+q041,ambiguous,6,True,True,False,True,,"{'id': 'q041', 'clarify': True, 'body': '{""clarify"": true}'}",typed
+q014,ambiguous,1,True,True,False,True,,"{'id': 'q014', 'clarify': True, 'body': '{""clarify"": true}'}",typed
+q006,ambiguous,9,True,True,False,True,,"{'id': 'q006', 'clarify': True, 'body': '{""clarify"": true}'}",typed
+q054,midpoint,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q054', 'clarify': False, 'body': '{""kind"": ""weighted_center"", ""first"": ""A"", ""second"": ""B"", ""first_weight"": 0.5, ""region"": ""1"", ""tolerance_m"": 0.045}'}",typed
+q009,conditional,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+    REQUIRE INSIDE(object_B, region_2)
+ELSE:
+    REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q009', 'clarify': False, 'body': '{""kind"": ""conditional_placement"", ""condition_object"": ""A"", ""condition_region"": ""1"", ""then_object"": ""B"", ""then_region"": ""2"", ""else_object"": ""A"", ""else_region"": ""1""}'}",typed
+q068,boundary,2,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_B, CENTER(region_3)) <= 0.05
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q068', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_B, CENTER(region_3)) <= 0.05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q016,fixed,2,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_B, region_2)
+FIX action.x = 0
+DELEGATE pusher_action","{'id': 'q016', 'clarify': False, 'body': 'REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0'}",grammar
+q058,weighted,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(0.8 * POSITION(object_A) + 0.2 * POSITION(object_B), CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q058', 'clarify': False, 'body': 'REQUIRE DISTANCE(0.8 * POSITION(object_A) + 0.2 * POSITION(object_B), CENTER(region_1)) <= 0.045'}",grammar
+q028,avoid,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q028', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q044,dual,3,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3) AND INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q044', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_3) AND INSIDE(object_A, region_1)'}",grammar
+q068,boundary,2,False,True,False,False,,"{'id': 'q068', 'clarify': True, 'body': '{""kind"":""weighted_center"",""first"":""B"",""second"":""center"",""first_weight"":1.0,""region"":""3"",""tolerance_m"":0.05}'}",typed
+q016,fixed,2,False,True,False,False,,"{'id': 'q016', 'clarify': True, 'body': '{""kind"":""placement"",""object"":""B"",""region"":""2""}'}",typed
+q058,weighted,1,False,True,False,False,,"{'id': 'q058', 'clarify': True, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.8,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q028,avoid,3,False,True,False,False,,"{'id': 'q028', 'clarify': True, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""}'}",typed
+q044,dual,3,False,True,False,False,,"{'id': 'q044', 'clarify': True, 'body': '{""kind"":""conditional_placement"",""condition_object"":""C"",""condition_region"":""3"",""then_object"":""A"",""then_region"":""1"",""else_object"":""C"",""else_region"":""3""}'}",typed
+q076,left,1,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) >= .12
+FIX object_B.x = object_A.x + .12
+DELEGATE pusher_action","{'id': 'q076', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) >= .12\nFIX object_B.x = object_A.x + .12'}",grammar
+q071,midpoint,1,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045
+REQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045
+DELEGATE pusher_action","{'id': 'q071', 'clarify': False, 'body': 'REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045'}",grammar
+q035,until,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE EVENTUALLY INSIDE(object_A, region_1)
+UNTIL INSIDE(object_A, region_1):
+ REQUIRE NOT INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q035', 'clarify': False, 'body': 'REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)'}",grammar
+q075,midpoint,3,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045
+REQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045
+DELEGATE pusher_action","{'id': 'q075', 'clarify': False, 'body': 'REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045'}",grammar
+q001,boundary,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q001', 'clarify': False, 'body': 'REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q076,left,1,False,False,False,False,,"{'id': 'q076', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""B"",""region"":""1"",""tolerance_m"":0.12}'}",typed
+q071,midpoint,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q071', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.5,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q035,until,0,False,True,False,False,,"{'id': 'q035', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q075,midpoint,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q075', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.5,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q001,boundary,3,False,True,False,False,,"{'id': 'q001', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q073,weighted,2,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, CENTER(region_1)) + 0.8 * DISTANCE(object_C, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q073', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, CENTER(region_1)) + 0.8 * DISTANCE(object_C, CENTER(region_1)) <= 0.045'}",grammar
+q008,y_align,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043
+DELEGATE pusher_action","{'id': 'q008', 'clarify': False, 'body': 'REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043'}",grammar
+q065,fixed,0,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_B, region_2)
+FIX pusher.x = 0
+DELEGATE pusher_action","{'id': 'q065', 'clarify': False, 'body': 'REQUIRE INSIDE(object_B, region_2)\nFIX pusher.x = 0'}",grammar
+q024,formation,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE ABS(DISTANCE(object_B, object_A) - DISTANCE(object_B, object_C)) <= 0.035
+REQUIRE DISTANCE(object_B, object_A) >= 0.20
+DELEGATE pusher_action","{'id': 'q024', 'clarify': False, 'body': 'REQUIRE ABS(DISTANCE(object_B, object_A) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_B, object_A) >= 0.20'}",grammar
+q017,either,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q017', 'clarify': False, 'body': 'REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)'}",grammar
+q073,weighted,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q073', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.8,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q008,y_align,0,False,True,False,False,,"{'id': 'q008', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q065,fixed,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q065', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""B"",""region"":""2""}'}",typed
+q024,formation,2,False,False,False,False,,"{'id': 'q024', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":"""",""then_object"":""B"",""then_region"":"""",""else_object"":""C"",""else_region"":""""}'}",typed
+q017,either,3,False,True,False,False,,"{'id': 'q017', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q067,place,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q067', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)'}",grammar
+q078,fixed,1,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_B, region_2)
+FIX pusher.y = 0
+DELEGATE pusher_action","{'id': 'q078', 'clarify': False, 'body': 'REQUIRE INSIDE(object_B, region_2)\nFIX pusher.y = 0'}",grammar
+q072,y_align,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043
+DELEGATE pusher_action","{'id': 'q072', 'clarify': False, 'body': 'REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043'}",grammar
+q051,ambiguous,5,True,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE POSITION(object_B).x = 0
+DELEGATE pusher_action","{'id': 'q051', 'clarify': False, 'body': 'REQUIRE POSITION(object_B).x = 0'}",grammar
+q003,y_align,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043
+DELEGATE pusher_action","{'id': 'q003', 'clarify': False, 'body': 'REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043'}",grammar
+q067,place,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q067', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""}'}",typed
+q078,fixed,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_B, region_2)
+DELEGATE pusher_action","{'id': 'q078', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""B"",""region"":""2""}'}",typed
+q072,y_align,3,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 1*POSITION(object_A)+0*POSITION(object_C)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.043
+DELEGATE pusher_action","{'id': 'q072', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""C"",""first_weight"":1.0,""region"":""1"",""tolerance_m"":0.043}'}",typed
+q051,ambiguous,5,True,True,False,True,,"{'id': 'q051', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q003,y_align,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 1*POSITION(object_A)+0*POSITION(object_C)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.043
+DELEGATE pusher_action","{'id': 'q003', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""C"",""first_weight"":1.0,""region"":""1"",""tolerance_m"":0.043}'}",typed
+q061,place,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q061', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)'}",grammar
+q021,weighted,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q021', 'clarify': False, 'body': 'REQUIRE DISTANCE(POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2, CENTER(region_1)) <= 0.045'}",grammar
+q030,ambiguous,15,True,True,False,True,,"{'id': 'q030', 'clarify': True, 'body': ''}",grammar
+q033,left,3,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) >= 0.12
+DELEGATE pusher_action","{'id': 'q033', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) >= 0.12'}",grammar
+q066,conditional,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+ REQUIRE INSIDE(object_B, region_2)
+ELSE:
+ REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q066', 'clarify': False, 'body': 'IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)'}",grammar
+q061,place,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q061', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""}'}",typed
+q021,weighted,3,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q021', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.8,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q030,ambiguous,15,True,True,False,True,,"{'id': 'q030', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q033,left,3,False,True,False,False,,"{'id': 'q033', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q066,conditional,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+    REQUIRE INSIDE(object_B, region_2)
+ELSE:
+    REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q066', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""A"",""else_region"":""1""}'}",typed
+q057,weighted,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x <= 0.045
+REQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x >= -0.045
+DELEGATE pusher_action","{'id': 'q057', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x <= 0.045\nREQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x >= -0.045'}",grammar
+q015,left,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE POSITION(object_B).x - POSITION(object_A).x >= 0.12
+DELEGATE pusher_action","{'id': 'q015', 'clarify': False, 'body': 'REQUIRE POSITION(object_B).x - POSITION(object_A).x >= 0.12'}",grammar
+q074,place,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q074', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)'}",grammar
+q019,ambiguous,0,True,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_2)
+DELEGATE pusher_action","{'id': 'q019', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_2)'}",grammar
+q077,midpoint,0,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) <= 0.045
+REQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) >= -0.045
+DELEGATE pusher_action","{'id': 'q077', 'clarify': False, 'body': 'REQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) <= 0.045\nREQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) >= -0.045'}",grammar
+q057,weighted,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+DEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)
+REQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045
+DELEGATE pusher_action","{'id': 'q057', 'clarify': False, 'body': '{""kind"":""weighted_center"",""first"":""A"",""second"":""B"",""first_weight"":0.8,""region"":""1"",""tolerance_m"":0.045}'}",typed
+q015,left,2,False,True,False,False,,"{'id': 'q015', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q074,place,0,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q074', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""}'}",typed
+q019,ambiguous,0,True,True,False,True,,"{'id': 'q019', 'clarify': True, 'body': '{""clarify"":true}'}",typed
+q077,midpoint,0,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q077', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1""}'}",typed
+q045,boundary,0,False,False,False,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05
+ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)
+DELEGATE pusher_action","{'id': 'q045', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)'}",grammar
+q013,conditional,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+ REQUIRE INSIDE(object_B, region_2)
+ELSE:
+ REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q013', 'clarify': False, 'body': 'IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)'}",grammar
+q011,dual,1,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q011', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)'}",grammar
+q043,dual,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_A, region_1)
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q043', 'clarify': False, 'body': 'REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)'}",grammar
+q059,ambiguous,2,True,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE DISTANCE(object_A, object_B) >= 0
+DELEGATE pusher_action","{'id': 'q059', 'clarify': False, 'body': 'REQUIRE DISTANCE(object_A, object_B) >= 0'}",grammar
+q045,boundary,0,False,False,False,False,,"{'id': 'q045', 'clarify': False, 'body': '{""kind"":""weighted_center"",""object"":""B"",""region"":""3"",""tolerance_m"":0.05}'}",typed
+q013,conditional,2,False,False,True,True,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+IF INSIDE(object_A, region_1):
+    REQUIRE INSIDE(object_B, region_2)
+ELSE:
+    REQUIRE INSIDE(object_A, region_1)
+DELEGATE pusher_action","{'id': 'q013', 'clarify': False, 'body': '{""kind"":""conditional_placement"",""condition_object"":""A"",""condition_region"":""1"",""then_object"":""B"",""then_region"":""2"",""else_object"":""A"",""else_region"":""1""}'}",typed
+q011,dual,1,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q011', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1"",""object"":""C"",""region"":""3""}'}",typed
+q043,dual,2,False,False,True,False,"OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time
+REQUIRE INSIDE(object_C, region_3)
+DELEGATE pusher_action","{'id': 'q043', 'clarify': False, 'body': '{""kind"":""placement"",""object"":""A"",""region"":""1"",""object"":""C"",""region"":""3""}'}",typed
+q059,ambiguous,2,True,True,False,True,,"{'id': 'q059', 'clarify': True, 'body': '{""clarify"":true}'}",typed

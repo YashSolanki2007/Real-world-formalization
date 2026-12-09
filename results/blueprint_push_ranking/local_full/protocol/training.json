@@ -1,0 +1,7 @@
+{
+  "train_groups": 9775,
+  "validation_groups": 1957,
+  "train_valid_pushes": 38738,
+  "seconds": 35.537144207999994,
+  "training_productive_contact": 0.600495637358666
+}

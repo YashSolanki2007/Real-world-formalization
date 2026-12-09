@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>V10 object-motion planning</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 77em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="v10-object-motion-planning-and-contact-prediction">V10 ·
+Object-motion planning and contact prediction</h1>
+<p>The two-move planner reached <strong>91.5%</strong> on 200 locked
+coordination scenes, up from <strong>52.5%</strong> with V9 contact
+feedback. On the disturbance set, nominal two-move planning reached
+<strong>43.5%</strong> and the observation-history predictor reached
+<strong>44.0%</strong>. All systems shared the V9 feedback motor.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Coordination</th>
+<th style="text-align: right;">Disturbance</th>
+<th style="text-align: right;">Coupled edits</th>
+<th style="text-align: right;">Original structural edit</th>
+<th style="text-align: right;">Obstacle violation on disturbance
+set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V9 contact feedback</td>
+<td style="text-align: right;">52.5%</td>
+<td style="text-align: right;">38.5%</td>
+<td style="text-align: right;">61.1%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V10 one-move nominal</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">40.5%</td>
+<td style="text-align: right;">70.8%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>V10 two-move nominal</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">43.5%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Two-move + immediate recovery</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">43.5%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Two-move without command filter</td>
+<td style="text-align: right;">91.5%</td>
+<td style="text-align: right;">44.0%</td>
+<td style="text-align: right;">72.2%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">1.0%</td>
+</tr>
+<tr>
+<td>Contact model · current observations</td>
+<td style="text-align: right;">82.0%</td>
+<td style="text-align: right;">45.5%</td>
+<td style="text-align: right;">75.9%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Contact model · observation history</td>
+<td style="text-align: right;">79.3%</td>
+<td style="text-align: right;">44.0%</td>
+<td style="text-align: right;">74.5%</td>
+<td style="text-align: right;">95.8%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Contact-stress model · current observations</td>
+<td style="text-align: right;">71.2%</td>
+<td style="text-align: right;">39.8%</td>
+<td style="text-align: right;">49.5%</td>
+<td style="text-align: right;">77.8%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+<tr>
+<td>Contact-stress model · observation history</td>
+<td style="text-align: right;">76.0%</td>
+<td style="text-align: right;">37.7%</td>
+<td style="text-align: right;">55.1%</td>
+<td style="text-align: right;">81.9%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+</tbody>
+</table>
+<p>Coordination and disturbance each have 200 locked scenes, split
+evenly across four objective families. Coupled edits use 72 scenes.
+Composition fixtures have verified geometric endpoints, and the study
+measures closed-loop reachability separately. The original regression
+suite evaluates 504 episodes across familiar, structural, structural
+edit, axis swap, and robustness suites. Learned rows average the three
+frozen model seeds. Paired confidence intervals resample scenes and,
+when applicable, training seeds.</p>
+<h2 id="what-changed-coordination">What changed coordination</h2>
+<p>One move versus V9 changed coordination by <strong>+39.0 pp (95% CI
++32.0 to +46.5)</strong>. Two moves versus one changed it by
+<strong>+0.0 pp (95% CI -2.5 to +2.5)</strong>, and changed disturbed
+task success by <strong>+3.0 pp (95% CI -0.5 to +7.0)</strong>. The
+planner compares public-state object corrections, applies a bounded
+geometric prediction, and replans at procedural boundaries. It uses no
+simulator calls for candidate scoring. It executes the first move of the
+selected sequence.</p>
+<table>
+<thead>
+<tr>
+<th>Coordination objective</th>
+<th style="text-align: right;">V9</th>
+<th style="text-align: right;">One move</th>
+<th style="text-align: right;">Two moves</th>
+<th style="text-align: right;">Contact history</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>formation</td>
+<td style="text-align: right;">80.0%</td>
+<td style="text-align: right;">94.0%</td>
+<td style="text-align: right;">94.0%</td>
+<td style="text-align: right;">88.7%</td>
+</tr>
+<tr>
+<td>anchor b</td>
+<td style="text-align: right;">10.0%</td>
+<td style="text-align: right;">92.0%</td>
+<td style="text-align: right;">96.0%</td>
+<td style="text-align: right;">43.3%</td>
+</tr>
+<tr>
+<td>center and separation</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">100.0%</td>
+</tr>
+<tr>
+<td>two links</td>
+<td style="text-align: right;">20.0%</td>
+<td style="text-align: right;">80.0%</td>
+<td style="text-align: right;">76.0%</td>
+<td style="text-align: right;">85.3%</td>
+</tr>
+</tbody>
+</table>
+<p>The decision traces retain the previous predicted and current
+realized goal error at the next planning event, along with the bound
+object, candidate count and per-requirement margins. The maximum actual
+candidate budget was 30 predictions per event.</p>
+<h2 id="physical-response-disruption-and-safety">Physical response,
+disruption and safety</h2>
+<p>Under disturbance, early replanning changed nominal success by +0.0
+pp (95% CI +0.0 to +0.0). The history model changed success by +0.5 pp
+(95% CI -4.8 to +5.5) against its matched nominal planner and by -1.5 pp
+(95% CI -5.8 to +2.8) against the current-observation model. The
+proposed recovery target was a gain of at least five points over matched
+nominal planning with no additional violations.</p>
+<p>A separate edit diagnostic switches the task while V9 is actually
+pushing in contact. Both arms use the same V9 motion before the edit.
+Edited-phase success was 17/24 for V9 and 21/24 for the two-move
+planner. This intervention scores the new phase, since the old task was
+interrupted.</p>
+<ul>
+<li><strong>Initial.</strong> 12,000 training and 3,000 calibration
+pushes. Productive contact occurred in 99.4% of training pushes. The
+history model’s mean calibration displacement error was 24.3 mm. The
+nominal displacement model’s calibration error was 30.6 mm.</li>
+<li><strong>Contact-stress follow-up.</strong> 12,000 training and 3,000
+calibration pushes. Productive contact occurred in 72.3% of training
+pushes. The history model’s mean calibration displacement error was 37.5
+mm. The nominal displacement model’s calibration error was 42.4 mm.</li>
+</ul>
+<p>The first response collection rarely lost productive contact. The
+matched follow-up added off-axis starts, obstacles and opposing
+disturbances at the same sample and model budget. It was an exploratory
+repeat on the same frozen benchmark. The learned scalar uncertainty is
+an estimate of expected displacement error. It does not certify coverage
+under distribution shift.</p>
+<p>The disturbance set had <strong>0.0%</strong> safety failures with
+the V9 command filter and <strong>1.0%</strong> with that filter
+disabled. Both comparators retained the same predicted geometric
+clearance test and exact fixed-axis assignments. These are empirical
+simulator results.</p>
+<p>On the exact same 200 states with the same latent physical
+parameters, the two-move planner succeeded at 94.0% before adding the
+impulse schedule and 43.5% with the impulses. This isolates the shock
+effect from the wider shape and physical parameter distribution in the
+disturbance cohort.</p>
+<p>The exact disjoint-region check correctly identified
+<strong>32/32</strong> contradictory goal pairs and issued
+<strong>0/16</strong> false certificates on overlapping controls.
+Certified episodes issued zero motor commands. Other budget-exhausted
+scenes report that the planner found no admissible move within its
+search.</p>
+<h2 id="language-without-task-family-labels">Language without
+task-family labels</h2>
+<p>Qwen handled 64 unambiguous requests and 16 ambiguity probes in each
+mode across 32 batched model calls. Each program was evaluated on 2,048
+public-state probes, with separate checks for rule kinds and fixed axes.
+The finite test supports equivalence on these probes. It does not
+certify arbitrary natural-language intent.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr>
+<th>Language representation</th>
+<th style="text-align: right;">Correct supported requests</th>
+<th style="text-align: right;">Syntactically valid requests</th>
+<th style="text-align: right;">Ambiguous requests clarified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V9 task forms</td>
+<td style="text-align: right;">16/64 (25.0%)</td>
+<td style="text-align: right;">31/64</td>
+<td style="text-align: right;">14/16</td>
+</tr>
+<tr>
+<td>V10 compositional grammar</td>
+<td style="text-align: right;">45/64 (70.3%)</td>
+<td style="text-align: right;">50/64</td>
+<td style="text-align: right;">11/16</td>
+</tr>
+</tbody>
+</table>
+<p>The six preselected translated task descriptions represented 36
+closed-loop episodes. Generated programs succeeded on
+<strong>18/36</strong> requested trials, with <strong>18/36</strong>
+reaching execution. The matched handwritten programs succeeded on
+<strong>33/36</strong>. Incorrect translations remained in the
+denominator. Language generation stayed outside the physical control
+loop.</p>
+<h2 id="compute-and-artifacts">Compute and artifacts</h2>
+<p>All motor evaluations and compact model training ran locally on CPU
+using the original simulator. Models each have 29,688 parameters. The
+timing probe uses single-scene runs and measures planning events
+separately from the 80 ms simulator control interval.</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr>
+<th>Controller</th>
+<th style="text-align: right;">Median batch-one planning event</th>
+<th style="text-align: right;">p95 batch-one planning event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V10 one-move nominal</td>
+<td style="text-align: right;">0.64 ms</td>
+<td style="text-align: right;">0.73 ms</td>
+</tr>
+<tr>
+<td>V10 two-move nominal</td>
+<td style="text-align: right;">1.26 ms</td>
+<td style="text-align: right;">1.29 ms</td>
+</tr>
+<tr>
+<td>Contact model · observation history</td>
+<td style="text-align: right;">1.39 ms</td>
+<td style="text-align: right;">1.50 ms</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><a href="per_seed_metrics.csv">Per-seed results</a>, <a
+href="paired_differences.csv">paired effects</a>, <a
+href="planning_accounting.csv">event accounting</a>, <a
+href="same_scene_impulse_controls.csv">same-scene impulse controls</a>,
+<a href="training/model_inventory.json">training inventory</a>, and <a
+href="compute_accounting.csv">compute</a></li>
+<li><a href="protocol/scene_lock.json">Scene lock</a>, <a
+href="language/generations.json">language prompts and outputs</a>, <a
+href="language/physical_rollouts.json">robot execution of generated
+programs</a>, <a href="evaluation/contact_interruptions.json">edits
+during contact</a>, and <a href="evaluation/blocked.json">blocked
+fixtures</a></li>
+<li><a href="media/formation-anchored-object.mp4">formation anchored
+object</a>, <a href="media/coupled-blueprint-edit.mp4">coupled blueprint
+edit</a>, <a href="media/nominal-vs-learned-prediction.mp4">nominal vs
+learned prediction</a></li>
+<li><a href="reproduce.md">Reproduction commands</a></li>
+</ul>
+</body>
+</html>

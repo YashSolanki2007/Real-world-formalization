@@ -1,0 +1,16 @@
+{
+  "data": {
+    "file": "training/response_replay.npz",
+    "bytes": 3384414,
+    "sha256": "c30d0ff453a9e66eae167ec8a21f2cbf2ff64311325991f82f801452fb55d6c2"
+  },
+  "training_samples": 12000,
+  "calibration_samples": 3000,
+  "train_disturbed": 8104,
+  "calibration_disturbed": 2051,
+  "train_productive": 8671,
+  "calibration_productive": 2205,
+  "contact_stress_protocol": true,
+  "labels": "real V9 feedback push outcomes at 12 ticks, including all three object movements and productive contact",
+  "simulation_wall_seconds": 0.5718977909999999
+}

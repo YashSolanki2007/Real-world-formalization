@@ -1,0 +1,565 @@
+{
+  "requests": [
+    {
+      "intent": "place",
+      "variant": 0,
+      "request": "Move A into region 1.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)",
+      "id": "q074"
+    },
+    {
+      "intent": "place",
+      "variant": 1,
+      "request": "Get object A inside the first region.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)",
+      "id": "q061"
+    },
+    {
+      "intent": "place",
+      "variant": 2,
+      "request": "At the end, A should be in region 1.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)",
+      "id": "q060"
+    },
+    {
+      "intent": "place",
+      "variant": 3,
+      "request": "Put A in R1.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)",
+      "id": "q067"
+    },
+    {
+      "intent": "avoid",
+      "variant": 0,
+      "request": "Move A into region 1 and never touch the obstacle.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q056"
+    },
+    {
+      "intent": "avoid",
+      "variant": 1,
+      "request": "Get A into R1 while keeping the pusher clear of the obstacle the whole time.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q000"
+    },
+    {
+      "intent": "avoid",
+      "variant": 2,
+      "request": "A must end in region 1. Throughout the task the pusher must avoid the obstacle.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q064"
+    },
+    {
+      "intent": "avoid",
+      "variant": 3,
+      "request": "Place A in the first region without ever making pusher-obstacle contact.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q028"
+    },
+    {
+      "intent": "weighted",
+      "variant": 0,
+      "request": "Bring the 80/20 weighted center of A and B within 0.045 metres of the center of region 1, with A at 80%.",
+      "goal": "REQUIRE DISTANCE(.8*POSITION(object_A)+.2*POSITION(object_B), CENTER(region_1)) <= .045",
+      "id": "q057"
+    },
+    {
+      "intent": "weighted",
+      "variant": 1,
+      "request": "Get 0.8 times A's position plus 0.2 times B's position within 4.5 cm of the center of R1.",
+      "goal": "REQUIRE DISTANCE(.8*POSITION(object_A)+.2*POSITION(object_B), CENTER(region_1)) <= .045",
+      "id": "q058"
+    },
+    {
+      "intent": "weighted",
+      "variant": 2,
+      "request": "Use shares 80% for A and 20% for B. Their weighted position should end less than or equal to 0.045 metres from region 1's center.",
+      "goal": "REQUIRE DISTANCE(.8*POSITION(object_A)+.2*POSITION(object_B), CENTER(region_1)) <= .045",
+      "id": "q073"
+    },
+    {
+      "intent": "weighted",
+      "variant": 3,
+      "request": "The point eight tenths A plus two tenths B must be within 45 millimetres of the center of the first region.",
+      "goal": "REQUIRE DISTANCE(.8*POSITION(object_A)+.2*POSITION(object_B), CENTER(region_1)) <= .045",
+      "id": "q021"
+    },
+    {
+      "intent": "conditional",
+      "variant": 0,
+      "request": "If A is inside region 1, B should be inside region 2. Otherwise A should be inside region 1.",
+      "goal": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)",
+      "id": "q009"
+    },
+    {
+      "intent": "conditional",
+      "variant": 1,
+      "request": "Require B in R2 when A is in R1, and require A in R1 otherwise.",
+      "goal": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)",
+      "id": "q066"
+    },
+    {
+      "intent": "conditional",
+      "variant": 2,
+      "request": "Check whether A is in the first region. If yes, the required state is B in the second region. If no, the required state is A in the first region.",
+      "goal": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)",
+      "id": "q013"
+    },
+    {
+      "intent": "conditional",
+      "variant": 3,
+      "request": "When A occupies region 1, make B occupy region 2. In the other case, put A in region 1.",
+      "goal": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)",
+      "id": "q053"
+    },
+    {
+      "intent": "formation",
+      "variant": 0,
+      "request": "Make AB and BC distances differ by no more than 0.035 metres, and keep AB at least 0.20 metres apart in the final state.",
+      "goal": "REQUIRE ABS(DISTANCE(object_A, object_B)-DISTANCE(object_B, object_C)) <= .035\nREQUIRE DISTANCE(object_A, object_B) >= .20",
+      "id": "q042"
+    },
+    {
+      "intent": "formation",
+      "variant": 1,
+      "request": "At the end, the A\u2013B gap and B\u2013C gap should differ by at most 3.5 cm. AB must be at least 20 cm.",
+      "goal": "REQUIRE ABS(DISTANCE(object_A, object_B)-DISTANCE(object_B, object_C)) <= .035\nREQUIRE DISTANCE(object_A, object_B) >= .20",
+      "id": "q040"
+    },
+    {
+      "intent": "formation",
+      "variant": 2,
+      "request": "Balance the distances from B to A and C within 35 mm, with a final A\u2013B distance of at least 0.20 m.",
+      "goal": "REQUIRE ABS(DISTANCE(object_A, object_B)-DISTANCE(object_B, object_C)) <= .035\nREQUIRE DISTANCE(object_A, object_B) >= .20",
+      "id": "q024"
+    },
+    {
+      "intent": "formation",
+      "variant": 3,
+      "request": "The final difference between the AB and BC center distances is at most .035 m. The AB center distance is at least .20 m.",
+      "goal": "REQUIRE ABS(DISTANCE(object_A, object_B)-DISTANCE(object_B, object_C)) <= .035\nREQUIRE DISTANCE(object_A, object_B) >= .20",
+      "id": "q055"
+    },
+    {
+      "intent": "midpoint",
+      "variant": 0,
+      "request": "Bring the midpoint of A and B within 4.5 cm of region 1's center.",
+      "goal": "REQUIRE DISTANCE((POSITION(object_A)+POSITION(object_B))/2, CENTER(region_1)) <= .045",
+      "id": "q077"
+    },
+    {
+      "intent": "midpoint",
+      "variant": 1,
+      "request": "The average position of A and B must be within 0.045 m of the center of the first region.",
+      "goal": "REQUIRE DISTANCE((POSITION(object_A)+POSITION(object_B))/2, CENTER(region_1)) <= .045",
+      "id": "q071"
+    },
+    {
+      "intent": "midpoint",
+      "variant": 2,
+      "request": "Place the point halfway between the two objects A and B no farther than 45 mm from the center of R1.",
+      "goal": "REQUIRE DISTANCE((POSITION(object_A)+POSITION(object_B))/2, CENTER(region_1)) <= .045",
+      "id": "q054"
+    },
+    {
+      "intent": "midpoint",
+      "variant": 3,
+      "request": "Get the midpoint of A and B to within a radius of .045 m around region 1's center.",
+      "goal": "REQUIRE DISTANCE((POSITION(object_A)+POSITION(object_B))/2, CENTER(region_1)) <= .045",
+      "id": "q075"
+    },
+    {
+      "intent": "separate",
+      "variant": 0,
+      "request": "End with C at least 0.36 metres from A.",
+      "goal": "REQUIRE DISTANCE(object_A, object_C) >= .36",
+      "id": "q007"
+    },
+    {
+      "intent": "separate",
+      "variant": 1,
+      "request": "Make the center-to-center gap between A and C at least 36 cm.",
+      "goal": "REQUIRE DISTANCE(object_A, object_C) >= .36",
+      "id": "q012"
+    },
+    {
+      "intent": "separate",
+      "variant": 2,
+      "request": "At the end, A and C must be 360 mm or more apart.",
+      "goal": "REQUIRE DISTANCE(object_A, object_C) >= .36",
+      "id": "q048"
+    },
+    {
+      "intent": "separate",
+      "variant": 3,
+      "request": "Put A and C no closer than 0.36 m at the finish.",
+      "goal": "REQUIRE DISTANCE(object_A, object_C) >= .36",
+      "id": "q079"
+    },
+    {
+      "intent": "y_align",
+      "variant": 0,
+      "request": "Get A and C to within .043 metres in y coordinate.",
+      "goal": "REQUIRE ABS(POSITION(object_A).y-POSITION(object_C).y) <= .043",
+      "id": "q008"
+    },
+    {
+      "intent": "y_align",
+      "variant": 1,
+      "request": "The vertical position difference between A and C should be no more than 4.3 cm.",
+      "goal": "REQUIRE ABS(POSITION(object_A).y-POSITION(object_C).y) <= .043",
+      "id": "q003"
+    },
+    {
+      "intent": "y_align",
+      "variant": 2,
+      "request": "Align A and C along y to within 43 mm.",
+      "goal": "REQUIRE ABS(POSITION(object_A).y-POSITION(object_C).y) <= .043",
+      "id": "q029"
+    },
+    {
+      "intent": "y_align",
+      "variant": 3,
+      "request": "Require the absolute y difference from A to C at most 0.043 m.",
+      "goal": "REQUIRE ABS(POSITION(object_A).y-POSITION(object_C).y) <= .043",
+      "id": "q072"
+    },
+    {
+      "intent": "dual",
+      "variant": 0,
+      "request": "By the end, put A in R1 and C in R3.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)",
+      "id": "q069"
+    },
+    {
+      "intent": "dual",
+      "variant": 1,
+      "request": "Place A in region 1 and C in region 3.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)",
+      "id": "q011"
+    },
+    {
+      "intent": "dual",
+      "variant": 2,
+      "request": "Finish with A inside the first region and C inside the third.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)",
+      "id": "q043"
+    },
+    {
+      "intent": "dual",
+      "variant": 3,
+      "request": "At the end, require both C in region 3 and A in region 1.",
+      "goal": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)",
+      "id": "q044"
+    },
+    {
+      "intent": "visit",
+      "variant": 0,
+      "request": "C must visit region 3 at least once, even if it leaves later.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)",
+      "id": "q050"
+    },
+    {
+      "intent": "visit",
+      "variant": 1,
+      "request": "At some point put C inside R3. It can leave afterward.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)",
+      "id": "q070"
+    },
+    {
+      "intent": "visit",
+      "variant": 2,
+      "request": "Require eventual entry of C into the third region.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)",
+      "id": "q046"
+    },
+    {
+      "intent": "visit",
+      "variant": 3,
+      "request": "Make sure C reaches region 3 sometime during execution.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)",
+      "id": "q049"
+    },
+    {
+      "intent": "until",
+      "variant": 0,
+      "request": "At some point A must enter region 1. Until that happens, B must stay outside region 2.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)",
+      "id": "q035"
+    },
+    {
+      "intent": "until",
+      "variant": 1,
+      "request": "Keep B out of R2 until A visits R1, and make sure A visits it.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)",
+      "id": "q052"
+    },
+    {
+      "intent": "until",
+      "variant": 2,
+      "request": "Require A to eventually enter region 1. Before its first entry B may not be in region 2.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)",
+      "id": "q005"
+    },
+    {
+      "intent": "until",
+      "variant": 3,
+      "request": "Visit R1 with A at least once. Until that visit, B has to remain outside R2.",
+      "goal": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)",
+      "id": "q018"
+    },
+    {
+      "intent": "left",
+      "variant": 0,
+      "request": "End with A's x coordinate at least 0.12 m lower than B's.",
+      "goal": "REQUIRE POSITION(object_B).x-POSITION(object_A).x >= .12",
+      "id": "q036"
+    },
+    {
+      "intent": "left",
+      "variant": 1,
+      "request": "Make B sit at least 12 cm to the right of A.",
+      "goal": "REQUIRE POSITION(object_B).x-POSITION(object_A).x >= .12",
+      "id": "q076"
+    },
+    {
+      "intent": "left",
+      "variant": 2,
+      "request": "By termination, B should be 120 mm or more farther along x than A.",
+      "goal": "REQUIRE POSITION(object_B).x-POSITION(object_A).x >= .12",
+      "id": "q015"
+    },
+    {
+      "intent": "left",
+      "variant": 3,
+      "request": "The final signed x displacement from A to B is no smaller than .12 m.",
+      "goal": "REQUIRE POSITION(object_B).x-POSITION(object_A).x >= .12",
+      "id": "q033"
+    },
+    {
+      "intent": "fixed",
+      "variant": 0,
+      "request": "Place B in R2 with the pusher's x command fixed at zero.",
+      "goal": "REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE action.y",
+      "id": "q065"
+    },
+    {
+      "intent": "fixed",
+      "variant": 1,
+      "request": "Get B into region 2. The pusher can command y only.",
+      "goal": "REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE action.y",
+      "id": "q078"
+    },
+    {
+      "intent": "fixed",
+      "variant": 2,
+      "request": "Put B inside the second region while holding the x action at zero.",
+      "goal": "REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE action.y",
+      "id": "q016"
+    },
+    {
+      "intent": "fixed",
+      "variant": 3,
+      "request": "Complete B-in-R2 with no x motor command and free y control.",
+      "goal": "REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE action.y",
+      "id": "q020"
+    },
+    {
+      "intent": "clause_and",
+      "variant": 0,
+      "request": "Finish with C inside region 3 and A and B at least .31 metres apart.",
+      "goal": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31",
+      "id": "q025"
+    },
+    {
+      "intent": "clause_and",
+      "variant": 1,
+      "request": "Get C into R3 while finishing with no less than 31 cm between A and B.",
+      "goal": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31",
+      "id": "q010"
+    },
+    {
+      "intent": "clause_and",
+      "variant": 2,
+      "request": "At the end place C in the third region and keep AB at least 310 mm apart.",
+      "goal": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31",
+      "id": "q038"
+    },
+    {
+      "intent": "clause_and",
+      "variant": 3,
+      "request": "The final state needs C in region 3 and the AB distance at least .31 m.",
+      "goal": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31",
+      "id": "q037"
+    },
+    {
+      "intent": "boundary",
+      "variant": 0,
+      "request": "Finish with B within .05 m of the center of R3 and no pusher-obstacle contact at any point.",
+      "goal": "REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q045"
+    },
+    {
+      "intent": "boundary",
+      "variant": 1,
+      "request": "Get B no more than 5 cm from region 3's center. Always keep the pusher off the obstacle.",
+      "goal": "REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q027"
+    },
+    {
+      "intent": "boundary",
+      "variant": 2,
+      "request": "B must reach within 50 mm of the center of region 3. The pusher must never touch the obstacle.",
+      "goal": "REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q068"
+    },
+    {
+      "intent": "boundary",
+      "variant": 3,
+      "request": "The final distance from B to the center of R3 is at most .05 m. Avoid obstacle contact throughout.",
+      "goal": "REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)",
+      "id": "q001"
+    },
+    {
+      "intent": "either",
+      "variant": 0,
+      "request": "Finish with C in either region 1 or region 3.",
+      "goal": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)",
+      "id": "q032"
+    },
+    {
+      "intent": "either",
+      "variant": 1,
+      "request": "Put C in any of R1 and R3, either is fine.",
+      "goal": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)",
+      "id": "q002"
+    },
+    {
+      "intent": "either",
+      "variant": 2,
+      "request": "At termination C should be inside the first region or the third region.",
+      "goal": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)",
+      "id": "q031"
+    },
+    {
+      "intent": "either",
+      "variant": 3,
+      "request": "The goal is C in R1 or C in R3.",
+      "goal": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)",
+      "id": "q017"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 0,
+      "request": "Move it into region 2.",
+      "goal": null,
+      "id": "q019"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 1,
+      "request": "Put A in the correct region.",
+      "goal": null,
+      "id": "q014"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 2,
+      "request": "Move A and B the right distance apart.",
+      "goal": null,
+      "id": "q059"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 3,
+      "request": "Line the objects up.",
+      "goal": null,
+      "id": "q004"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 4,
+      "request": "Put the preferred object inside region 1.",
+      "goal": null,
+      "id": "q023"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 5,
+      "request": "Move B to the usual place.",
+      "goal": null,
+      "id": "q051"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 6,
+      "request": "Keep it away from the obstacle.",
+      "goal": null,
+      "id": "q041"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 7,
+      "request": "Make the formation look right.",
+      "goal": null,
+      "id": "q063"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 8,
+      "request": "Move C into the closer region or the other one.",
+      "goal": null,
+      "id": "q034"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 9,
+      "request": "Put A into region 1 after the other object arrives.",
+      "goal": null,
+      "id": "q006"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 10,
+      "request": "Set the weighted center to the target.",
+      "goal": null,
+      "id": "q062"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 11,
+      "request": "Use the same separation as before.",
+      "goal": null,
+      "id": "q022"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 12,
+      "request": "Hold one of the action axes fixed.",
+      "goal": null,
+      "id": "q047"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 13,
+      "request": "Put C inside the indicated region.",
+      "goal": null,
+      "id": "q039"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 14,
+      "request": "Move one object to region 2, whichever I meant.",
+      "goal": null,
+      "id": "q026"
+    },
+    {
+      "intent": "ambiguous",
+      "variant": 15,
+      "request": "Make them equally spaced along the desired axis.",
+      "goal": null,
+      "id": "q030"
+    }
+  ],
+  "task_families_revealed": false
+}

@@ -1,0 +1,23 @@
+{
+  "formation-anchored-object": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "path": "media/formation-anchored-object.mp4",
+    "sha256": "c04eec8ca37846a377478b7f41ca515a81b3a0315a4ce2201c607dca3efda89b"
+  },
+  "coupled-blueprint-edit": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "path": "media/coupled-blueprint-edit.mp4",
+    "sha256": "5118ffe17eb2ba595c38cb0557b15f65578972138c77603a2b4d76bb631bbc6f"
+  },
+  "nominal-vs-learned-prediction": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "path": "media/nominal-vs-learned-prediction.mp4",
+    "sha256": "324af15bf715b3a55e51c3d770176ea3089a72ef68692025403e6e4f5308289a"
+  }
+}

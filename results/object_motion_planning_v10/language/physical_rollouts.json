@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "intent": "place",
+      "requested": 6,
+      "passed_semantics": true,
+      "handwritten_success": 6,
+      "executed": 6,
+      "generated_success": 6
+    },
+    {
+      "intent": "avoid",
+      "requested": 6,
+      "passed_semantics": true,
+      "handwritten_success": 6,
+      "executed": 6,
+      "generated_success": 6
+    },
+    {
+      "intent": "weighted",
+      "requested": 6,
+      "passed_semantics": false,
+      "handwritten_success": 6,
+      "executed": 0,
+      "generated_success": 0
+    },
+    {
+      "intent": "conditional",
+      "requested": 6,
+      "passed_semantics": false,
+      "handwritten_success": 3,
+      "executed": 0,
+      "generated_success": 0
+    },
+    {
+      "intent": "formation",
+      "requested": 6,
+      "passed_semantics": true,
+      "handwritten_success": 6,
+      "executed": 6,
+      "generated_success": 6
+    },
+    {
+      "intent": "midpoint",
+      "requested": 6,
+      "passed_semantics": false,
+      "handwritten_success": 6,
+      "executed": 0,
+      "generated_success": 0
+    }
+  ]
+}

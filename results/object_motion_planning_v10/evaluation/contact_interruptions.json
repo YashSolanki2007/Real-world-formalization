@@ -1,0 +1,486 @@
+{
+  "rows": [
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "4f72c8bac55d0f0d3bab",
+      "episode": 12198076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "4f72c8bac55d0f0d3bab",
+      "episode": 12198076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "1f6762ae31080a504415",
+      "episode": 12198077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "1f6762ae31080a504415",
+      "episode": 12198077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "79068ffee245e09c9668",
+      "episode": 12198078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "79068ffee245e09c9668",
+      "episode": 12198078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "14627cbf0d3295462d03",
+      "episode": 12198079,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "14627cbf0d3295462d03",
+      "episode": 12198079,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "ce6db2b415fd18bf40a4",
+      "episode": 12198080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "ce6db2b415fd18bf40a4",
+      "episode": 12198080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "a1102b24cbb141b867e8",
+      "episode": 12198082,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "a1102b24cbb141b867e8",
+      "episode": 12198082,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "ab102f59760f05db1ebd",
+      "episode": 12198083,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "ab102f59760f05db1ebd",
+      "episode": 12198083,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "anchor_b",
+      "scene": "e9842d9985cca80ea111",
+      "episode": 12198084,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "anchor_b",
+      "scene": "e9842d9985cca80ea111",
+      "episode": 12198084,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "063a7ce594f4b8f9391f",
+      "episode": 12218076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "063a7ce594f4b8f9391f",
+      "episode": 12218076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "8dd3a163ba1fa82ccafb",
+      "episode": 12218077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "8dd3a163ba1fa82ccafb",
+      "episode": 12218077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "7ffa38672737d6310d93",
+      "episode": 12218078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "7ffa38672737d6310d93",
+      "episode": 12218078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "23cb33ad71c02fc3dd76",
+      "episode": 12218079,
+      "edit_tick": 10,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "23cb33ad71c02fc3dd76",
+      "episode": 12218079,
+      "edit_tick": 10,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "fb196e9ad873ab282aa7",
+      "episode": 12218080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "fb196e9ad873ab282aa7",
+      "episode": 12218080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "a2e3e9f1109628b2d84f",
+      "episode": 12218081,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "a2e3e9f1109628b2d84f",
+      "episode": 12218081,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "e655673657191762aadf",
+      "episode": 12218082,
+      "edit_tick": 9,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "e655673657191762aadf",
+      "episode": 12218082,
+      "edit_tick": 9,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "center_and_separation",
+      "scene": "279c7e3097806c8226a2",
+      "episode": 12218083,
+      "edit_tick": 9,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "center_and_separation",
+      "scene": "279c7e3097806c8226a2",
+      "episode": 12218083,
+      "edit_tick": 9,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "1b824c298f83979c30e9",
+      "episode": 12238076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "1b824c298f83979c30e9",
+      "episode": 12238076,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "6f7f40c3c383879e56d5",
+      "episode": 12238077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "6f7f40c3c383879e56d5",
+      "episode": 12238077,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "07d8639d9d0a75a4cae9",
+      "episode": 12238078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "07d8639d9d0a75a4cae9",
+      "episode": 12238078,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "ea338082febd7dc7df37",
+      "episode": 12238079,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "ea338082febd7dc7df37",
+      "episode": 12238079,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "53103ffbdf1d831283b9",
+      "episode": 12238080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "53103ffbdf1d831283b9",
+      "episode": 12238080,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "a3f82a7219b2fbbdb1df",
+      "episode": 12238081,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "a3f82a7219b2fbbdb1df",
+      "episode": 12238081,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "1103f946d666abff5d0b",
+      "episode": 12238082,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "1103f946d666abff5d0b",
+      "episode": 12238082,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    },
+    {
+      "controller": "v9",
+      "family": "two_links",
+      "scene": "d901437c1167efc37601",
+      "episode": 12238084,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 0
+    },
+    {
+      "controller": "two",
+      "family": "two_links",
+      "scene": "d901437c1167efc37601",
+      "episode": 12238084,
+      "edit_tick": 8,
+      "in_push_when_edited": true,
+      "native_contact_when_edited": true,
+      "post_edit_success": 1
+    }
+  ],
+  "edit_schedule": "first baseline pushing contact after 8 and before 37 ticks, identical reference warmup in both arms",
+  "metric": "edited-phase success; the interrupted original motion need not finish first"
+}

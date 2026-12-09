@@ -1,0 +1,53 @@
+{
+  "config": {
+    "seed": 2647,
+    "history": true,
+    "parameters": 29688,
+    "steps": 2500,
+    "batch": 256
+  },
+  "curves": [
+    {
+      "step": 0,
+      "calibration_displacement_mae_m": 0.04921260476112366,
+      "calibration_productive_brier": 0.250610888004303,
+      "calibration_mean_predicted_error_m": 0.06637793779373169
+    },
+    {
+      "step": 500,
+      "calibration_displacement_mae_m": 0.041629187762737274,
+      "calibration_productive_brier": 0.18111826479434967,
+      "calibration_mean_predicted_error_m": 0.041742052882909775
+    },
+    {
+      "step": 1000,
+      "calibration_displacement_mae_m": 0.03885640576481819,
+      "calibration_productive_brier": 0.14684900641441345,
+      "calibration_mean_predicted_error_m": 0.03823582082986832
+    },
+    {
+      "step": 1500,
+      "calibration_displacement_mae_m": 0.0375031940639019,
+      "calibration_productive_brier": 0.13952797651290894,
+      "calibration_mean_predicted_error_m": 0.03645819425582886
+    },
+    {
+      "step": 2000,
+      "calibration_displacement_mae_m": 0.03739019110798836,
+      "calibration_productive_brier": 0.13075122237205505,
+      "calibration_mean_predicted_error_m": 0.03620247170329094
+    },
+    {
+      "step": 2500,
+      "calibration_displacement_mae_m": 0.03753674402832985,
+      "calibration_productive_brier": 0.12354829162359238,
+      "calibration_mean_predicted_error_m": 0.03513113036751747
+    }
+  ],
+  "checkpoint": {
+    "file": "checkpoints/history-2647.pt",
+    "bytes": 121685,
+    "sha256": "0388e68a7e5740d664ed193b4b8099f2cb2a9d4ed383a3a958c318b8403f65a5"
+  },
+  "fit_cpu_seconds": 1.5250442500000005
+}

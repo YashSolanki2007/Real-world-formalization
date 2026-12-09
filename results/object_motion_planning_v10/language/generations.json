@@ -1,0 +1,2714 @@
+{
+  "model": "qwen3:8b",
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "total_requests": 80,
+  "calls": 32,
+  "wall_seconds": 484.4575395,
+  "finite_semantics_probes_per_task": 2048,
+  "attempts": [
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q025\", \"request\": \"Finish with C inside region 3 and A and B at least .31 metres apart.\"}, {\"id\": \"q056\", \"request\": \"Move A into region 1 and never touch the obstacle.\"}, {\"id\": \"q002\", \"request\": \"Put C in any of R1 and R3, either is fine.\"}, {\"id\": \"q039\", \"request\": \"Put C inside the indicated region.\"}, {\"id\": \"q069\", \"request\": \"By the end, put A in R1 and C in R3.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q025\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_3)\\nREQUIRE DISTANCE(object_A, object_B) >= .31\"\n    },\n    {\n      \"id\": \"q056\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q002\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q039\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_1)\"\n    },\n    {\n      \"id\": \"q069\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nREQUIRE INSIDE(object_C, region_3)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q025",
+          "intent": "clause_and",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q025",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31"
+          }
+        },
+        {
+          "id": "q056",
+          "intent": "avoid",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q056",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q002",
+          "intent": "either",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q002",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q039",
+          "intent": "ambiguous",
+          "variant": 13,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q039",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_1)"
+          }
+        },
+        {
+          "id": "q069",
+          "intent": "dual",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q069",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)"
+          }
+        }
+      ],
+      "seconds": 25.271950834,
+      "model_prompt_seconds": 0.851928,
+      "model_decode_seconds": 13.522227
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q025\", \"request\": \"Finish with C inside region 3 and A and B at least .31 metres apart.\"}, {\"id\": \"q056\", \"request\": \"Move A into region 1 and never touch the obstacle.\"}, {\"id\": \"q002\", \"request\": \"Put C in any of R1 and R3, either is fine.\"}, {\"id\": \"q039\", \"request\": \"Put C inside the indicated region.\"}, {\"id\": \"q069\", \"request\": \"By the end, put A in R1 and C in R3.\"}]",
+      "response": "{\"results\": [{\"id\": \"q025\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q056\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q002\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"1\\\"}\"},\n{\"id\": \"q039\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q069\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"},{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q025",
+          "intent": "clause_and",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q025",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q056",
+          "intent": "avoid",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q056",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q002",
+          "intent": "either",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q002",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q039",
+          "intent": "ambiguous",
+          "variant": 13,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q039",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q069",
+          "intent": "dual",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q069",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"},{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        }
+      ],
+      "seconds": 10.842770333999999,
+      "model_prompt_seconds": 1.545319,
+      "model_decode_seconds": 9.236274
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q049\", \"request\": \"Make sure C reaches region 3 sometime during execution.\"}, {\"id\": \"q063\", \"request\": \"Make the formation look right.\"}, {\"id\": \"q042\", \"request\": \"Make AB and BC distances differ by no more than 0.035 metres, and keep AB at least 0.20 metres apart in the final state.\"}, {\"id\": \"q079\", \"request\": \"Put A and C no closer than 0.36 m at the finish.\"}, {\"id\": \"q004\", \"request\": \"Line the objects up.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q049\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q063\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q042\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= 0.035\\nREQUIRE DISTANCE(object_A, object_B) >= 0.20\"\n    },\n    {\n      \"id\": \"q079\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_C) >= 0.36\"\n    },\n    {\n      \"id\": \"q004\",\n      \"clarify\": true,\n      \"body\": \"\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q049",
+          "intent": "visit",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q049",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q063",
+          "intent": "ambiguous",
+          "variant": 7,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q063",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q042",
+          "intent": "formation",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_A, object_B) >= 0.20\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q042",
+            "clarify": false,
+            "body": "REQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_A, object_B) >= 0.20"
+          }
+        },
+        {
+          "id": "q079",
+          "intent": "separate",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_C) >= 0.36\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q079",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_C) >= 0.36"
+          }
+        },
+        {
+          "id": "q004",
+          "intent": "ambiguous",
+          "variant": 3,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q004",
+            "clarify": true,
+            "body": ""
+          }
+        }
+      ],
+      "seconds": 27.2110305,
+      "model_prompt_seconds": 0.872662,
+      "model_decode_seconds": 11.903092
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q049\", \"request\": \"Make sure C reaches region 3 sometime during execution.\"}, {\"id\": \"q063\", \"request\": \"Make the formation look right.\"}, {\"id\": \"q042\", \"request\": \"Make AB and BC distances differ by no more than 0.035 metres, and keep AB at least 0.20 metres apart in the final state.\"}, {\"id\": \"q079\", \"request\": \"Put A and C no closer than 0.36 m at the finish.\"}, {\"id\": \"q004\", \"request\": \"Line the objects up.\"}]",
+      "response": "{\"results\": [{\"id\": \"q049\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"},\n{\"id\": \"q063\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"},\n{\"id\": \"q042\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.5,\\\"region\\\":\\\"2\\\",\\\"tolerance_m\\\":0.035}\"},\n{\"id\": \"q079\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"3\\\"},{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"},\n{\"id\": \"q004\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q049",
+          "intent": "visit",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q049",
+            "clarify": true,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q063",
+          "intent": "ambiguous",
+          "variant": 7,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q063",
+            "clarify": true,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q042",
+          "intent": "formation",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q042",
+            "clarify": true,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.5,\"region\":\"2\",\"tolerance_m\":0.035}"
+          }
+        },
+        {
+          "id": "q079",
+          "intent": "separate",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q079",
+            "clarify": true,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"3\"},{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q004",
+          "intent": "ambiguous",
+          "variant": 3,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q004",
+            "clarify": true,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        }
+      ],
+      "seconds": 27.484957541999997,
+      "model_prompt_seconds": 0.852214,
+      "model_decode_seconds": 13.841551
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q026\", \"request\": \"Move one object to region 2, whichever I meant.\"}, {\"id\": \"q034\", \"request\": \"Move C into the closer region or the other one.\"}, {\"id\": \"q055\", \"request\": \"The final difference between the AB and BC center distances is at most .035 m. The AB center distance is at least .20 m.\"}, {\"id\": \"q060\", \"request\": \"At the end, A should be in region 1.\"}, {\"id\": \"q000\", \"request\": \"Get A into R1 while keeping the pusher clear of the obstacle the whole time.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q026\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q034\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q055\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= .20\\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035\"\n    },\n    {\n      \"id\": \"q060\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q000\",\n      \"clarify\": false,\n      \"body\": \"ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\\nREQUIRE INSIDE(object_A, region_1)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q026",
+          "intent": "ambiguous",
+          "variant": 14,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q026",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q034",
+          "intent": "ambiguous",
+          "variant": 8,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q034",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q055",
+          "intent": "formation",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .20\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q055",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) >= .20\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035"
+          }
+        },
+        {
+          "id": "q060",
+          "intent": "place",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q060",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q000",
+          "intent": "avoid",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q000",
+            "clarify": false,
+            "body": "ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nREQUIRE INSIDE(object_A, region_1)"
+          }
+        }
+      ],
+      "seconds": 27.781032832999998,
+      "model_prompt_seconds": 1.109535,
+      "model_decode_seconds": 11.931391
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q026\", \"request\": \"Move one object to region 2, whichever I meant.\"}, {\"id\": \"q034\", \"request\": \"Move C into the closer region or the other one.\"}, {\"id\": \"q055\", \"request\": \"The final difference between the AB and BC center distances is at most .035 m. The AB center distance is at least .20 m.\"}, {\"id\": \"q060\", \"request\": \"At the end, A should be in region 1.\"}, {\"id\": \"q000\", \"request\": \"Get A into R1 while keeping the pusher clear of the obstacle the whole time.\"}]",
+      "response": "{\"results\": [{\"id\": \"q026\", \"clarify\": true, \"body\": \"{\\\"kind\\\": \\\"conditional_placement\\\", \\\"condition_object\\\": \\\"A\\\", \\\"condition_region\\\": \\\"1\\\", \\\"then_object\\\": \\\"A\\\", \\\"then_region\\\": \\\"2\\\", \\\"else_object\\\": \\\"B\\\", \\\"else_region\\\": \\\"2\\\"}\"},\n{\"id\": \"q034\", \"clarify\": true, \"body\": \"{\\\"kind\\\": \\\"conditional_placement\\\", \\\"condition_object\\\": \\\"C\\\", \\\"condition_region\\\": \\\"1\\\", \\\"then_object\\\": \\\"C\\\", \\\"then_region\\\": \\\"1\\\", \\\"else_object\\\": \\\"C\\\", \\\"else_region\\\": \\\"2\\\"}\"},\n{\"id\": \"q055\", \"clarify\": true, \"body\": \"{\\\"kind\\\": \\\"weighted_center\\\", \\\"first\\\": \\\"AB\\\", \\\"second\\\": \\\"BC\\\", \\\"first_weight\\\": 0.5, \\\"region\\\": \\\"1\\\", \\\"tolerance_m\\\": 0.035}, {\\\"kind\\\": \\\"weighted_center\\\", \\\"first\\\": \\\"AB\\\", \\\"second\\\": \\\"BC\\\", \\\"first_weight\\\": 0.5, \\\"region\\\": \\\"2\\\", \\\"tolerance_m\\\": 0.035}\"},\n{\"id\": \"q060\", \"clarify\": false, \"body\": \"{\\\"kind\\\": \\\"placement\\\", \\\"object\\\": \\\"A\\\", \\\"region\\\": \\\"1\\\"}\"},\n{\"id\": \"q000\", \"clarify\": true, \"body\": \"{\\\"kind\\\": \\\"conditional_placement\\\", \\\"condition_object\\\": \\\"A\\\", \\\"condition_region\\\": \\\"1\\\", \\\"then_object\\\": \\\"A\\\", \\\"then_region\\\": \\\"1\\\", \\\"else_object\\\": \\\"pusher\\\", \\\"else_region\\\": \\\"obstacle\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q026",
+          "intent": "ambiguous",
+          "variant": 14,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q026",
+            "clarify": true,
+            "body": "{\"kind\": \"conditional_placement\", \"condition_object\": \"A\", \"condition_region\": \"1\", \"then_object\": \"A\", \"then_region\": \"2\", \"else_object\": \"B\", \"else_region\": \"2\"}"
+          }
+        },
+        {
+          "id": "q034",
+          "intent": "ambiguous",
+          "variant": 8,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q034",
+            "clarify": true,
+            "body": "{\"kind\": \"conditional_placement\", \"condition_object\": \"C\", \"condition_region\": \"1\", \"then_object\": \"C\", \"then_region\": \"1\", \"else_object\": \"C\", \"else_region\": \"2\"}"
+          }
+        },
+        {
+          "id": "q055",
+          "intent": "formation",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q055",
+            "clarify": true,
+            "body": "{\"kind\": \"weighted_center\", \"first\": \"AB\", \"second\": \"BC\", \"first_weight\": 0.5, \"region\": \"1\", \"tolerance_m\": 0.035}, {\"kind\": \"weighted_center\", \"first\": \"AB\", \"second\": \"BC\", \"first_weight\": 0.5, \"region\": \"2\", \"tolerance_m\": 0.035}"
+          }
+        },
+        {
+          "id": "q060",
+          "intent": "place",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q060",
+            "clarify": false,
+            "body": "{\"kind\": \"placement\", \"object\": \"A\", \"region\": \"1\"}"
+          }
+        },
+        {
+          "id": "q000",
+          "intent": "avoid",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q000",
+            "clarify": true,
+            "body": "{\"kind\": \"conditional_placement\", \"condition_object\": \"A\", \"condition_region\": \"1\", \"then_object\": \"A\", \"then_region\": \"1\", \"else_object\": \"pusher\", \"else_region\": \"obstacle\"}"
+          }
+        }
+      ],
+      "seconds": 34.373329999999996,
+      "model_prompt_seconds": 1.107166,
+      "model_decode_seconds": 20.160001
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q010\", \"request\": \"Get C into R3 while finishing with no less than 31 cm between A and B.\"}, {\"id\": \"q005\", \"request\": \"Require A to eventually enter region 1. Before its first entry B may not be in region 2.\"}, {\"id\": \"q062\", \"request\": \"Set the weighted center to the target.\"}, {\"id\": \"q047\", \"request\": \"Hold one of the action axes fixed.\"}, {\"id\": \"q012\", \"request\": \"Make the center-to-center gap between A and C at least 36 cm.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q010\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_3)\\nREQUIRE DISTANCE(object_A, object_B) >= .31\"\n    },\n    {\n      \"id\": \"q005\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_A, region_1)\\nUNTIL INSIDE(object_A, region_1):\\n REQUIRE NOT INSIDE(object_B, region_2)\"\n    },\n    {\n      \"id\": \"q062\",\n      \"clarify\": true,\n      \"body\": \"{}\"\n    },\n    {\n      \"id\": \"q047\",\n      \"clarify\": false,\n      \"body\": \"FIX action.x = 0\"\n    },\n    {\n      \"id\": \"q012\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_C) >= .36\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q010",
+          "intent": "clause_and",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q010",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31"
+          }
+        },
+        {
+          "id": "q005",
+          "intent": "until",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q005",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)"
+          }
+        },
+        {
+          "id": "q062",
+          "intent": "ambiguous",
+          "variant": 10,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q062",
+            "clarify": true,
+            "body": "{}"
+          }
+        },
+        {
+          "id": "q047",
+          "intent": "ambiguous",
+          "variant": 12,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nFIX action.x = 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q047",
+            "clarify": false,
+            "body": "FIX action.x = 0"
+          }
+        },
+        {
+          "id": "q012",
+          "intent": "separate",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_C) >= .36\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q012",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_C) >= .36"
+          }
+        }
+      ],
+      "seconds": 34.883140749999995,
+      "model_prompt_seconds": 0.960071,
+      "model_decode_seconds": 12.555605
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q010\", \"request\": \"Get C into R3 while finishing with no less than 31 cm between A and B.\"}, {\"id\": \"q005\", \"request\": \"Require A to eventually enter region 1. Before its first entry B may not be in region 2.\"}, {\"id\": \"q062\", \"request\": \"Set the weighted center to the target.\"}, {\"id\": \"q047\", \"request\": \"Hold one of the action axes fixed.\"}, {\"id\": \"q012\", \"request\": \"Make the center-to-center gap between A and C at least 36 cm.\"}]",
+      "response": "{\"results\": [{\"id\": \"q010\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q005\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"B\\\",\\\"condition_region\\\":\\\"2\\\",\\\"then_object\\\":\\\"A\\\",\\\"then_region\\\":\\\"1\\\",\\\"else_object\\\":\\\"A\\\",\\\"else_region\\\":\\\"1\\\"}\"}, {\"id\": \"q062\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.5,\\\"region\\\":\\\"target\\\",\\\"tolerance_m\\\":0.01}\"}, {\"id\": \"q047\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}, {\"id\": \"q012\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"},{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"2\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q010",
+          "intent": "clause_and",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q010",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q005",
+          "intent": "until",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_B, region_2):\n    REQUIRE INSIDE(object_A, region_1)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q005",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"B\",\"condition_region\":\"2\",\"then_object\":\"A\",\"then_region\":\"1\",\"else_object\":\"A\",\"else_region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q062",
+          "intent": "ambiguous",
+          "variant": 10,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q062",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.5,\"region\":\"target\",\"tolerance_m\":0.01}"
+          }
+        },
+        {
+          "id": "q047",
+          "intent": "ambiguous",
+          "variant": 12,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q047",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q012",
+          "intent": "separate",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q012",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"},{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"2\"}"
+          }
+        }
+      ],
+      "seconds": 27.598787625,
+      "model_prompt_seconds": 1.825583,
+      "model_decode_seconds": 12.177191
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q052\", \"request\": \"Keep B out of R2 until A visits R1, and make sure A visits it.\"}, {\"id\": \"q007\", \"request\": \"End with C at least 0.36 metres from A.\"}, {\"id\": \"q048\", \"request\": \"At the end, A and C must be 360 mm or more apart.\"}, {\"id\": \"q064\", \"request\": \"A must end in region 1. Throughout the task the pusher must avoid the obstacle.\"}, {\"id\": \"q036\", \"request\": \"End with A's x coordinate at least 0.12 m lower than B's.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q052\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_A, region_1)\\nUNTIL INSIDE(object_A, region_1):\\n REQUIRE NOT INSIDE(object_B, region_2)\"\n    },\n    {\n      \"id\": \"q007\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_C) >= 0.36\"\n    },\n    {\n      \"id\": \"q048\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_C) >= 0.36\"\n    },\n    {\n      \"id\": \"q064\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q036\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE POSITION(object_A).y <= POSITION(object_B).y - 0.12\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q052",
+          "intent": "until",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q052",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)"
+          }
+        },
+        {
+          "id": "q007",
+          "intent": "separate",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_C) >= 0.36\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q007",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_C) >= 0.36"
+          }
+        },
+        {
+          "id": "q048",
+          "intent": "separate",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_C) >= 0.36\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q048",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_C) >= 0.36"
+          }
+        },
+        {
+          "id": "q064",
+          "intent": "avoid",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q064",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q036",
+          "intent": "left",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE POSITION(object_A).y <= POSITION(object_B).y - 0.12\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q036",
+            "clarify": false,
+            "body": "REQUIRE POSITION(object_A).y <= POSITION(object_B).y - 0.12"
+          }
+        }
+      ],
+      "seconds": 30.187337958000015,
+      "model_prompt_seconds": 1.314496,
+      "model_decode_seconds": 14.80598
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q052\", \"request\": \"Keep B out of R2 until A visits R1, and make sure A visits it.\"}, {\"id\": \"q007\", \"request\": \"End with C at least 0.36 metres from A.\"}, {\"id\": \"q048\", \"request\": \"At the end, A and C must be 360 mm or more apart.\"}, {\"id\": \"q064\", \"request\": \"A must end in region 1. Throughout the task the pusher must avoid the obstacle.\"}, {\"id\": \"q036\", \"request\": \"End with A's x coordinate at least 0.12 m lower than B's.\"}]",
+      "response": "{\"results\": [{\"id\": \"q052\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"B\\\",\\\"else_region\\\":\\\"2\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q052",
+          "intent": "until",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q052",
+            "clarify": true,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"B\",\"else_region\":\"2\"}"
+          }
+        },
+        {
+          "id": "q007",
+          "intent": "separate",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {}
+        },
+        {
+          "id": "q048",
+          "intent": "separate",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {}
+        },
+        {
+          "id": "q064",
+          "intent": "avoid",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {}
+        },
+        {
+          "id": "q036",
+          "intent": "left",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {}
+        }
+      ],
+      "seconds": 21.02082775000001,
+      "model_prompt_seconds": 1.379637,
+      "model_decode_seconds": 3.435705
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q053\", \"request\": \"When A occupies region 1, make B occupy region 2. In the other case, put A in region 1.\"}, {\"id\": \"q040\", \"request\": \"At the end, the A\\u2013B gap and B\\u2013C gap should differ by at most 3.5 cm. AB must be at least 20 cm.\"}, {\"id\": \"q020\", \"request\": \"Complete B-in-R2 with no x motor command and free y control.\"}, {\"id\": \"q032\", \"request\": \"Finish with C in either region 1 or region 3.\"}, {\"id\": \"q018\", \"request\": \"Visit R1 with A at least once. Until that visit, B has to remain outside R2.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q053\",\n      \"clarify\": false,\n      \"body\": \"IF INSIDE(object_A, region_1):\\n REQUIRE INSIDE(object_B, region_2)\\nELSE:\\n REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q040\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= .2\\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035\"\n    },\n    {\n      \"id\": \"q020\",\n      \"clarify\": false,\n      \"body\": \"FIX action.x = 0\\nDELEGATE action.y\"\n    },\n    {\n      \"id\": \"q032\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q018\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_A, region_1)\\nUNTIL INSIDE(object_A, region_1):\\n REQUIRE NOT INSIDE(object_B, region_2)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q053",
+          "intent": "conditional",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q053",
+            "clarify": false,
+            "body": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q040",
+          "intent": "formation",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .2\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q040",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) >= .2\nREQUIRE ABS(DISTANCE(object_A, object_B) - DISTANCE(object_B, object_C)) <= .035"
+          }
+        },
+        {
+          "id": "q020",
+          "intent": "fixed",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nFIX action.x = 0\nDELEGATE action.y",
+          "reply_item": {
+            "id": "q020",
+            "clarify": false,
+            "body": "FIX action.x = 0\nDELEGATE action.y"
+          }
+        },
+        {
+          "id": "q032",
+          "intent": "either",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q032",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q018",
+          "intent": "until",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q018",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)"
+          }
+        }
+      ],
+      "seconds": 22.587534333000008,
+      "model_prompt_seconds": 1.434606,
+      "model_decode_seconds": 16.261256
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q053\", \"request\": \"When A occupies region 1, make B occupy region 2. In the other case, put A in region 1.\"}, {\"id\": \"q040\", \"request\": \"At the end, the A\\u2013B gap and B\\u2013C gap should differ by at most 3.5 cm. AB must be at least 20 cm.\"}, {\"id\": \"q020\", \"request\": \"Complete B-in-R2 with no x motor command and free y control.\"}, {\"id\": \"q032\", \"request\": \"Finish with C in either region 1 or region 3.\"}, {\"id\": \"q018\", \"request\": \"Visit R1 with A at least once. Until that visit, B has to remain outside R2.\"}]",
+      "response": "{\"results\": [{\"id\": \"q053\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"A\\\",\\\"else_region\\\":\\\"1\\\"}\"},\n{\"id\": \"q040\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q020\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q032\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"1\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"},\n{\"id\": \"q018\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}]}",
+      "rows": [
+        {
+          "id": "q053",
+          "intent": "conditional",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n    REQUIRE INSIDE(object_B, region_2)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q053",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"A\",\"else_region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q040",
+          "intent": "formation",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q040",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q020",
+          "intent": "fixed",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q020",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q032",
+          "intent": "either",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_C, region_1):\n    REQUIRE INSIDE(object_C, region_1)\nELSE:\n    REQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q032",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"1\",\"then_object\":\"C\",\"then_region\":\"1\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q018",
+          "intent": "until",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q018",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        }
+      ],
+      "seconds": 30.273377332999985,
+      "model_prompt_seconds": 1.542937,
+      "model_decode_seconds": 10.96353
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q027\", \"request\": \"Get B no more than 5 cm from region 3's center. Always keep the pusher off the obstacle.\"}, {\"id\": \"q031\", \"request\": \"At termination C should be inside the first region or the third region.\"}, {\"id\": \"q070\", \"request\": \"At some point put C inside R3. It can leave afterward.\"}, {\"id\": \"q023\", \"request\": \"Put the preferred object inside region 1.\"}, {\"id\": \"q050\", \"request\": \"C must visit region 3 at least once, even if it leaves later.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q027\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q031\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q070\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q023\",\n      \"clarify\": true,\n      \"body\": \"{}\"\n    },\n    {\n      \"id\": \"q050\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_C, region_3)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q027",
+          "intent": "boundary",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q027",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q031",
+          "intent": "either",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q031",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q070",
+          "intent": "visit",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q070",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q023",
+          "intent": "ambiguous",
+          "variant": 4,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q023",
+            "clarify": true,
+            "body": "{}"
+          }
+        },
+        {
+          "id": "q050",
+          "intent": "visit",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q050",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)"
+          }
+        }
+      ],
+      "seconds": 26.43745420800002,
+      "model_prompt_seconds": 1.282873,
+      "model_decode_seconds": 12.53218
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q027\", \"request\": \"Get B no more than 5 cm from region 3's center. Always keep the pusher off the obstacle.\"}, {\"id\": \"q031\", \"request\": \"At termination C should be inside the first region or the third region.\"}, {\"id\": \"q070\", \"request\": \"At some point put C inside R3. It can leave afterward.\"}, {\"id\": \"q023\", \"request\": \"Put the preferred object inside region 1.\"}, {\"id\": \"q050\", \"request\": \"C must visit region 3 at least once, even if it leaves later.\"}]",
+      "response": "{\"results\": [{\"id\": \"q027\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"3\\\",\\\"tolerance_m\\\":0.05}\"}, {\"id\": \"q031\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"1\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"}, {\"id\": \"q070\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"3\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"3\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"}, {\"id\": \"q023\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"1\\\"}\"}, {\"id\": \"q050\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"3\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"3\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q027",
+          "intent": "boundary",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q027",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"B\",\"region\":\"3\",\"tolerance_m\":0.05}"
+          }
+        },
+        {
+          "id": "q031",
+          "intent": "either",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_C, region_1):\n    REQUIRE INSIDE(object_C, region_1)\nELSE:\n    REQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q031",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"1\",\"then_object\":\"C\",\"then_region\":\"1\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q070",
+          "intent": "visit",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_C, region_3):\n    REQUIRE INSIDE(object_C, region_3)\nELSE:\n    REQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q070",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"3\",\"then_object\":\"C\",\"then_region\":\"3\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q023",
+          "intent": "ambiguous",
+          "variant": 4,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q023",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q050",
+          "intent": "visit",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_C, region_3):\n    REQUIRE INSIDE(object_C, region_3)\nELSE:\n    REQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q050",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"3\",\"then_object\":\"C\",\"then_region\":\"3\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        }
+      ],
+      "seconds": 29.24657375000001,
+      "model_prompt_seconds": 1.194294,
+      "model_decode_seconds": 14.098732
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q037\", \"request\": \"The final state needs C in region 3 and the AB distance at least .31 m.\"}, {\"id\": \"q038\", \"request\": \"At the end place C in the third region and keep AB at least 310 mm apart.\"}, {\"id\": \"q022\", \"request\": \"Use the same separation as before.\"}, {\"id\": \"q029\", \"request\": \"Align A and C along y to within 43 mm.\"}, {\"id\": \"q046\", \"request\": \"Require eventual entry of C into the third region.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q037\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_3)\\nREQUIRE DISTANCE(object_A, object_B) >= .31\"\n    },\n    {\n      \"id\": \"q038\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_3)\\nREQUIRE DISTANCE(object_A, object_B) >= .31\"\n    },\n    {\n      \"id\": \"q022\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q029\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_C) <= .043\"\n    },\n    {\n      \"id\": \"q046\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_C, region_3)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q037",
+          "intent": "clause_and",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q037",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31"
+          }
+        },
+        {
+          "id": "q038",
+          "intent": "clause_and",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q038",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_3)\nREQUIRE DISTANCE(object_A, object_B) >= .31"
+          }
+        },
+        {
+          "id": "q022",
+          "intent": "ambiguous",
+          "variant": 11,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q022",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q029",
+          "intent": "y_align",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_C) <= .043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q029",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_C) <= .043"
+          }
+        },
+        {
+          "id": "q046",
+          "intent": "visit",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q046",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_C, region_3)"
+          }
+        }
+      ],
+      "seconds": 29.56363891699999,
+      "model_prompt_seconds": 1.158321,
+      "model_decode_seconds": 13.007213
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q037\", \"request\": \"The final state needs C in region 3 and the AB distance at least .31 m.\"}, {\"id\": \"q038\", \"request\": \"At the end place C in the third region and keep AB at least 310 mm apart.\"}, {\"id\": \"q022\", \"request\": \"Use the same separation as before.\"}, {\"id\": \"q029\", \"request\": \"Align A and C along y to within 43 mm.\"}, {\"id\": \"q046\", \"request\": \"Require eventual entry of C into the third region.\"}]",
+      "response": "{\"results\": [{\"id\": \"q037\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q038\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q022\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q029\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"y\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"y\\\",\\\"else_object\\\":\\\"A\\\",\\\"else_region\\\":\\\"y\\\"}\"},\n{\"id\": \"q046\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"3\\\",\\\"then_object\\\":\\\"C\\\",\\\"then_region\\\":\\\"3\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"not 3\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q037",
+          "intent": "clause_and",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q037",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q038",
+          "intent": "clause_and",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q038",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q022",
+          "intent": "ambiguous",
+          "variant": 11,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q022",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q029",
+          "intent": "y_align",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q029",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"y\",\"then_object\":\"C\",\"then_region\":\"y\",\"else_object\":\"A\",\"else_region\":\"y\"}"
+          }
+        },
+        {
+          "id": "q046",
+          "intent": "visit",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q046",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"3\",\"then_object\":\"C\",\"then_region\":\"3\",\"else_object\":\"C\",\"else_region\":\"not 3\"}"
+          }
+        }
+      ],
+      "seconds": 28.070745749999986,
+      "model_prompt_seconds": 1.209099,
+      "model_decode_seconds": 12.615936
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q041\", \"request\": \"Keep it away from the obstacle.\"}, {\"id\": \"q014\", \"request\": \"Put A in the correct region.\"}, {\"id\": \"q006\", \"request\": \"Put A into region 1 after the other object arrives.\"}, {\"id\": \"q054\", \"request\": \"Place the point halfway between the two objects A and B no farther than 45 mm from the center of R1.\"}, {\"id\": \"q009\", \"request\": \"If A is inside region 1, B should be inside region 2. Otherwise A should be inside region 1.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q041\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q014\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q006\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q054\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q009\",\n      \"clarify\": true,\n      \"body\": \"\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q041",
+          "intent": "ambiguous",
+          "variant": 6,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q041",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q014",
+          "intent": "ambiguous",
+          "variant": 1,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q014",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q006",
+          "intent": "ambiguous",
+          "variant": 9,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q006",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q054",
+          "intent": "midpoint",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q054",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q009",
+          "intent": "conditional",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q009",
+            "clarify": true,
+            "body": ""
+          }
+        }
+      ],
+      "seconds": 23.49841941699998,
+      "model_prompt_seconds": 1.275407,
+      "model_decode_seconds": 8.3411
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q041\", \"request\": \"Keep it away from the obstacle.\"}, {\"id\": \"q014\", \"request\": \"Put A in the correct region.\"}, {\"id\": \"q006\", \"request\": \"Put A into region 1 after the other object arrives.\"}, {\"id\": \"q054\", \"request\": \"Place the point halfway between the two objects A and B no farther than 45 mm from the center of R1.\"}, {\"id\": \"q009\", \"request\": \"If A is inside region 1, B should be inside region 2. Otherwise A should be inside region 1.\"}]",
+      "response": "{\"results\": [{\"id\": \"q041\", \"clarify\": true, \"body\": \"{\\\"clarify\\\": true}\"}, {\"id\": \"q014\", \"clarify\": true, \"body\": \"{\\\"clarify\\\": true}\"}, {\"id\": \"q006\", \"clarify\": true, \"body\": \"{\\\"clarify\\\": true}\"}, {\"id\": \"q054\", \"clarify\": false, \"body\": \"{\\\"kind\\\": \\\"weighted_center\\\", \\\"first\\\": \\\"A\\\", \\\"second\\\": \\\"B\\\", \\\"first_weight\\\": 0.5, \\\"region\\\": \\\"1\\\", \\\"tolerance_m\\\": 0.045}\"}, {\"id\": \"q009\", \"clarify\": false, \"body\": \"{\\\"kind\\\": \\\"conditional_placement\\\", \\\"condition_object\\\": \\\"A\\\", \\\"condition_region\\\": \\\"1\\\", \\\"then_object\\\": \\\"B\\\", \\\"then_region\\\": \\\"2\\\", \\\"else_object\\\": \\\"A\\\", \\\"else_region\\\": \\\"1\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q041",
+          "intent": "ambiguous",
+          "variant": 6,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q041",
+            "clarify": true,
+            "body": "{\"clarify\": true}"
+          }
+        },
+        {
+          "id": "q014",
+          "intent": "ambiguous",
+          "variant": 1,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q014",
+            "clarify": true,
+            "body": "{\"clarify\": true}"
+          }
+        },
+        {
+          "id": "q006",
+          "intent": "ambiguous",
+          "variant": 9,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q006",
+            "clarify": true,
+            "body": "{\"clarify\": true}"
+          }
+        },
+        {
+          "id": "q054",
+          "intent": "midpoint",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q054",
+            "clarify": false,
+            "body": "{\"kind\": \"weighted_center\", \"first\": \"A\", \"second\": \"B\", \"first_weight\": 0.5, \"region\": \"1\", \"tolerance_m\": 0.045}"
+          }
+        },
+        {
+          "id": "q009",
+          "intent": "conditional",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n    REQUIRE INSIDE(object_B, region_2)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q009",
+            "clarify": false,
+            "body": "{\"kind\": \"conditional_placement\", \"condition_object\": \"A\", \"condition_region\": \"1\", \"then_object\": \"B\", \"then_region\": \"2\", \"else_object\": \"A\", \"else_region\": \"1\"}"
+          }
+        }
+      ],
+      "seconds": 23.681651999999985,
+      "model_prompt_seconds": 1.367723,
+      "model_decode_seconds": 12.631654
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q068\", \"request\": \"B must reach within 50 mm of the center of region 3. The pusher must never touch the obstacle.\"}, {\"id\": \"q016\", \"request\": \"Put B inside the second region while holding the x action at zero.\"}, {\"id\": \"q058\", \"request\": \"Get 0.8 times A's position plus 0.2 times B's position within 4.5 cm of the center of R1.\"}, {\"id\": \"q028\", \"request\": \"Place A in the first region without ever making pusher-obstacle contact.\"}, {\"id\": \"q044\", \"request\": \"At the end, require both C in region 3 and A in region 1.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q068\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_B, CENTER(region_3)) <= 0.05\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q016\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_B, region_2)\\nFIX action.x = 0\"\n    },\n    {\n      \"id\": \"q058\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(0.8 * POSITION(object_A) + 0.2 * POSITION(object_B), CENTER(region_1)) <= 0.045\"\n    },\n    {\n      \"id\": \"q028\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q044\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_3) AND INSIDE(object_A, region_1)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q068",
+          "intent": "boundary",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_B, CENTER(region_3)) <= 0.05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q068",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_B, CENTER(region_3)) <= 0.05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q016",
+          "intent": "fixed",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q016",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_B, region_2)\nFIX action.x = 0"
+          }
+        },
+        {
+          "id": "q058",
+          "intent": "weighted",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(0.8 * POSITION(object_A) + 0.2 * POSITION(object_B), CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q058",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(0.8 * POSITION(object_A) + 0.2 * POSITION(object_B), CENTER(region_1)) <= 0.045"
+          }
+        },
+        {
+          "id": "q028",
+          "intent": "avoid",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q028",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q044",
+          "intent": "dual",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3) AND INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q044",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_3) AND INSIDE(object_A, region_1)"
+          }
+        }
+      ],
+      "seconds": 31.72837287500002,
+      "model_prompt_seconds": 1.531144,
+      "model_decode_seconds": 16.130365
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q068\", \"request\": \"B must reach within 50 mm of the center of region 3. The pusher must never touch the obstacle.\"}, {\"id\": \"q016\", \"request\": \"Put B inside the second region while holding the x action at zero.\"}, {\"id\": \"q058\", \"request\": \"Get 0.8 times A's position plus 0.2 times B's position within 4.5 cm of the center of R1.\"}, {\"id\": \"q028\", \"request\": \"Place A in the first region without ever making pusher-obstacle contact.\"}, {\"id\": \"q044\", \"request\": \"At the end, require both C in region 3 and A in region 1.\"}]",
+      "response": "{\"results\": [{\"id\": \"q068\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"B\\\",\\\"second\\\":\\\"center\\\",\\\"first_weight\\\":1.0,\\\"region\\\":\\\"3\\\",\\\"tolerance_m\\\":0.05}\"}, {\"id\": \"q016\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"2\\\"}\"}, {\"id\": \"q058\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.8,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"}, {\"id\": \"q028\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"}\"}, {\"id\": \"q044\", \"clarify\": true, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"C\\\",\\\"condition_region\\\":\\\"3\\\",\\\"then_object\\\":\\\"A\\\",\\\"then_region\\\":\\\"1\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"3\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q068",
+          "intent": "boundary",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q068",
+            "clarify": true,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"B\",\"second\":\"center\",\"first_weight\":1.0,\"region\":\"3\",\"tolerance_m\":0.05}"
+          }
+        },
+        {
+          "id": "q016",
+          "intent": "fixed",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q016",
+            "clarify": true,
+            "body": "{\"kind\":\"placement\",\"object\":\"B\",\"region\":\"2\"}"
+          }
+        },
+        {
+          "id": "q058",
+          "intent": "weighted",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q058",
+            "clarify": true,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.8,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q028",
+          "intent": "avoid",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q028",
+            "clarify": true,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q044",
+          "intent": "dual",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q044",
+            "clarify": true,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"C\",\"condition_region\":\"3\",\"then_object\":\"A\",\"then_region\":\"1\",\"else_object\":\"C\",\"else_region\":\"3\"}"
+          }
+        }
+      ],
+      "seconds": 33.436891291999984,
+      "model_prompt_seconds": 1.58824,
+      "model_decode_seconds": 14.136549
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q076\", \"request\": \"Make B sit at least 12 cm to the right of A.\"}, {\"id\": \"q071\", \"request\": \"The average position of A and B must be within 0.045 m of the center of the first region.\"}, {\"id\": \"q035\", \"request\": \"At some point A must enter region 1. Until that happens, B must stay outside region 2.\"}, {\"id\": \"q075\", \"request\": \"Get the midpoint of A and B to within a radius of .045 m around region 1's center.\"}, {\"id\": \"q001\", \"request\": \"The final distance from B to the center of R3 is at most .05 m. Avoid obstacle contact throughout.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q076\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= .12\\nFIX object_B.x = object_A.x + .12\"\n    },\n    {\n      \"id\": \"q071\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045\"\n    },\n    {\n      \"id\": \"q035\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE EVENTUALLY INSIDE(object_A, region_1)\\nUNTIL INSIDE(object_A, region_1):\\n REQUIRE NOT INSIDE(object_B, region_2)\"\n    },\n    {\n      \"id\": \"q075\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045\"\n    },\n    {\n      \"id\": \"q001\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q076",
+          "intent": "left",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= .12\nFIX object_B.x = object_A.x + .12\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q076",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) >= .12\nFIX object_B.x = object_A.x + .12"
+          }
+        },
+        {
+          "id": "q071",
+          "intent": "midpoint",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q071",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045"
+          }
+        },
+        {
+          "id": "q035",
+          "intent": "until",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q035",
+            "clarify": false,
+            "body": "REQUIRE EVENTUALLY INSIDE(object_A, region_1)\nUNTIL INSIDE(object_A, region_1):\n REQUIRE NOT INSIDE(object_B, region_2)"
+          }
+        },
+        {
+          "id": "q075",
+          "intent": "midpoint",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q075",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(POSITION(object_A).x + POSITION(object_B).x / 2, CENTER(region_1).x) <= .045\nREQUIRE DISTANCE(POSITION(object_A).y + POSITION(object_B).y / 2, CENTER(region_1).y) <= .045"
+          }
+        },
+        {
+          "id": "q001",
+          "intent": "boundary",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q001",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(POSITION(object_B), CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        }
+      ],
+      "seconds": 39.58892054200004,
+      "model_prompt_seconds": 1.633804,
+      "model_decode_seconds": 22.134974
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q076\", \"request\": \"Make B sit at least 12 cm to the right of A.\"}, {\"id\": \"q071\", \"request\": \"The average position of A and B must be within 0.045 m of the center of the first region.\"}, {\"id\": \"q035\", \"request\": \"At some point A must enter region 1. Until that happens, B must stay outside region 2.\"}, {\"id\": \"q075\", \"request\": \"Get the midpoint of A and B to within a radius of .045 m around region 1's center.\"}, {\"id\": \"q001\", \"request\": \"The final distance from B to the center of R3 is at most .05 m. Avoid obstacle contact throughout.\"}]",
+      "response": "{\"results\": [{\"id\": \"q076\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.12}\"}, {\"id\": \"q071\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.5,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"}, {\"id\": \"q035\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}, {\"id\": \"q075\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.5,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"}, {\"id\": \"q001\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}]}",
+      "rows": [
+        {
+          "id": "q076",
+          "intent": "left",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q076",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"B\",\"region\":\"1\",\"tolerance_m\":0.12}"
+          }
+        },
+        {
+          "id": "q071",
+          "intent": "midpoint",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q071",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.5,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q035",
+          "intent": "until",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q035",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q075",
+          "intent": "midpoint",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.5*POSITION(object_A)+0.5*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q075",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.5,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q001",
+          "intent": "boundary",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q001",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        }
+      ],
+      "seconds": 39.34193812500001,
+      "model_prompt_seconds": 2.64292,
+      "model_decode_seconds": 12.841225
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q073\", \"request\": \"Use shares 80% for A and 20% for B. Their weighted position should end less than or equal to 0.045 metres from region 1's center.\"}, {\"id\": \"q008\", \"request\": \"Get A and C to within .043 metres in y coordinate.\"}, {\"id\": \"q065\", \"request\": \"Place B in R2 with the pusher's x command fixed at zero.\"}, {\"id\": \"q024\", \"request\": \"Balance the distances from B to A and C within 35 mm, with a final A\\u2013B distance of at least 0.20 m.\"}, {\"id\": \"q017\", \"request\": \"The goal is C in R1 or C in R3.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q073\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, CENTER(region_1)) + 0.8 * DISTANCE(object_C, CENTER(region_1)) <= 0.045\"\n    },\n    {\n      \"id\": \"q008\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\"\n    },\n    {\n      \"id\": \"q065\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_B, region_2)\\nFIX pusher.x = 0\"\n    },\n    {\n      \"id\": \"q024\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE ABS(DISTANCE(object_B, object_A) - DISTANCE(object_B, object_C)) <= 0.035\\nREQUIRE DISTANCE(object_B, object_A) >= 0.20\"\n    },\n    {\n      \"id\": \"q017\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q073",
+          "intent": "weighted",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, CENTER(region_1)) + 0.8 * DISTANCE(object_C, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q073",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, CENTER(region_1)) + 0.8 * DISTANCE(object_C, CENTER(region_1)) <= 0.045"
+          }
+        },
+        {
+          "id": "q008",
+          "intent": "y_align",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q008",
+            "clarify": false,
+            "body": "REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043"
+          }
+        },
+        {
+          "id": "q065",
+          "intent": "fixed",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nFIX pusher.x = 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q065",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_B, region_2)\nFIX pusher.x = 0"
+          }
+        },
+        {
+          "id": "q024",
+          "intent": "formation",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE ABS(DISTANCE(object_B, object_A) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_B, object_A) >= 0.20\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q024",
+            "clarify": false,
+            "body": "REQUIRE ABS(DISTANCE(object_B, object_A) - DISTANCE(object_B, object_C)) <= 0.035\nREQUIRE DISTANCE(object_B, object_A) >= 0.20"
+          }
+        },
+        {
+          "id": "q017",
+          "intent": "either",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q017",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_C, region_1) OR INSIDE(object_C, region_3)"
+          }
+        }
+      ],
+      "seconds": 35.29406779200002,
+      "model_prompt_seconds": 1.865617,
+      "model_decode_seconds": 17.880652
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q073\", \"request\": \"Use shares 80% for A and 20% for B. Their weighted position should end less than or equal to 0.045 metres from region 1's center.\"}, {\"id\": \"q008\", \"request\": \"Get A and C to within .043 metres in y coordinate.\"}, {\"id\": \"q065\", \"request\": \"Place B in R2 with the pusher's x command fixed at zero.\"}, {\"id\": \"q024\", \"request\": \"Balance the distances from B to A and C within 35 mm, with a final A\\u2013B distance of at least 0.20 m.\"}, {\"id\": \"q017\", \"request\": \"The goal is C in R1 or C in R3.\"}]",
+      "response": "{\"results\": [{\"id\": \"q073\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.8,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"}, {\"id\": \"q008\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q065\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"2\\\"}\"}, {\"id\": \"q024\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"\\\",\\\"else_object\\\":\\\"C\\\",\\\"else_region\\\":\\\"\\\"}\"},\n{\"id\": \"q017\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}]}",
+      "rows": [
+        {
+          "id": "q073",
+          "intent": "weighted",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q073",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.8,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q008",
+          "intent": "y_align",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q008",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q065",
+          "intent": "fixed",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q065",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"B\",\"region\":\"2\"}"
+          }
+        },
+        {
+          "id": "q024",
+          "intent": "formation",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q024",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"\",\"then_object\":\"B\",\"then_region\":\"\",\"else_object\":\"C\",\"else_region\":\"\"}"
+          }
+        },
+        {
+          "id": "q017",
+          "intent": "either",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q017",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        }
+      ],
+      "seconds": 34.69693291700003,
+      "model_prompt_seconds": 1.938772,
+      "model_decode_seconds": 12.911815
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q067\", \"request\": \"Put A in R1.\"}, {\"id\": \"q078\", \"request\": \"Get B into region 2. The pusher can command y only.\"}, {\"id\": \"q072\", \"request\": \"Require the absolute y difference from A to C at most 0.043 m.\"}, {\"id\": \"q051\", \"request\": \"Move B to the usual place.\"}, {\"id\": \"q003\", \"request\": \"The vertical position difference between A and C should be no more than 4.3 cm.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q067\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q078\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_B, region_2)\\nFIX pusher.y = 0\"\n    },\n    {\n      \"id\": \"q072\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\"\n    },\n    {\n      \"id\": \"q051\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE POSITION(object_B).x = 0\"\n    },\n    {\n      \"id\": \"q003\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q067",
+          "intent": "place",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q067",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q078",
+          "intent": "fixed",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nFIX pusher.y = 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q078",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_B, region_2)\nFIX pusher.y = 0"
+          }
+        },
+        {
+          "id": "q072",
+          "intent": "y_align",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q072",
+            "clarify": false,
+            "body": "REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043"
+          }
+        },
+        {
+          "id": "q051",
+          "intent": "ambiguous",
+          "variant": 5,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE POSITION(object_B).x = 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q051",
+            "clarify": false,
+            "body": "REQUIRE POSITION(object_B).x = 0"
+          }
+        },
+        {
+          "id": "q003",
+          "intent": "y_align",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q003",
+            "clarify": false,
+            "body": "REQUIRE ABS(POSITION(object_A).y - POSITION(object_C).y) <= 0.043"
+          }
+        }
+      ],
+      "seconds": 30.01630266699999,
+      "model_prompt_seconds": 1.353366,
+      "model_decode_seconds": 13.718801
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q067\", \"request\": \"Put A in R1.\"}, {\"id\": \"q078\", \"request\": \"Get B into region 2. The pusher can command y only.\"}, {\"id\": \"q072\", \"request\": \"Require the absolute y difference from A to C at most 0.043 m.\"}, {\"id\": \"q051\", \"request\": \"Move B to the usual place.\"}, {\"id\": \"q003\", \"request\": \"The vertical position difference between A and C should be no more than 4.3 cm.\"}]",
+      "response": "{\"results\": [{\"id\": \"q067\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"}\"},\n{\"id\": \"q078\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"2\\\"}\"},\n{\"id\": \"q072\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"C\\\",\\\"first_weight\\\":1.0,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.043}\"},\n{\"id\": \"q051\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q003\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"C\\\",\\\"first_weight\\\":1.0,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.043}\"}]}",
+      "rows": [
+        {
+          "id": "q067",
+          "intent": "place",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q067",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q078",
+          "intent": "fixed",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_B, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q078",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"B\",\"region\":\"2\"}"
+          }
+        },
+        {
+          "id": "q072",
+          "intent": "y_align",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 1*POSITION(object_A)+0*POSITION(object_C)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q072",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"C\",\"first_weight\":1.0,\"region\":\"1\",\"tolerance_m\":0.043}"
+          }
+        },
+        {
+          "id": "q051",
+          "intent": "ambiguous",
+          "variant": 5,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q051",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q003",
+          "intent": "y_align",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 1*POSITION(object_A)+0*POSITION(object_C)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.043\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q003",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"C\",\"first_weight\":1.0,\"region\":\"1\",\"tolerance_m\":0.043}"
+          }
+        }
+      ],
+      "seconds": 32.01504045899998,
+      "model_prompt_seconds": 1.409644,
+      "model_decode_seconds": 15.44431
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q061\", \"request\": \"Get object A inside the first region.\"}, {\"id\": \"q021\", \"request\": \"The point eight tenths A plus two tenths B must be within 45 millimetres of the center of the first region.\"}, {\"id\": \"q030\", \"request\": \"Make them equally spaced along the desired axis.\"}, {\"id\": \"q033\", \"request\": \"The final signed x displacement from A to B is no smaller than .12 m.\"}, {\"id\": \"q066\", \"request\": \"Require B in R2 when A is in R1, and require A in R1 otherwise.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q061\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q021\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2, CENTER(region_1)) <= 0.045\"\n    },\n    {\n      \"id\": \"q030\",\n      \"clarify\": true,\n      \"body\": \"\"\n    },\n    {\n      \"id\": \"q033\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= 0.12\"\n    },\n    {\n      \"id\": \"q066\",\n      \"clarify\": false,\n      \"body\": \"IF INSIDE(object_A, region_1):\\n REQUIRE INSIDE(object_B, region_2)\\nELSE:\\n REQUIRE INSIDE(object_A, region_1)\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q061",
+          "intent": "place",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q061",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q021",
+          "intent": "weighted",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q021",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(POSITION(object_A) * 0.8 + POSITION(object_B) * 0.2, CENTER(region_1)) <= 0.045"
+          }
+        },
+        {
+          "id": "q030",
+          "intent": "ambiguous",
+          "variant": 15,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q030",
+            "clarify": true,
+            "body": ""
+          }
+        },
+        {
+          "id": "q033",
+          "intent": "left",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= 0.12\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q033",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) >= 0.12"
+          }
+        },
+        {
+          "id": "q066",
+          "intent": "conditional",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q066",
+            "clarify": false,
+            "body": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)"
+          }
+        }
+      ],
+      "seconds": 33.13299120900001,
+      "model_prompt_seconds": 1.443345,
+      "model_decode_seconds": 14.740778
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q061\", \"request\": \"Get object A inside the first region.\"}, {\"id\": \"q021\", \"request\": \"The point eight tenths A plus two tenths B must be within 45 millimetres of the center of the first region.\"}, {\"id\": \"q030\", \"request\": \"Make them equally spaced along the desired axis.\"}, {\"id\": \"q033\", \"request\": \"The final signed x displacement from A to B is no smaller than .12 m.\"}, {\"id\": \"q066\", \"request\": \"Require B in R2 when A is in R1, and require A in R1 otherwise.\"}]",
+      "response": "{\"results\": [{\"id\": \"q061\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"}\"},\n{\"id\": \"q021\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.8,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"},\n{\"id\": \"q030\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q033\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"},\n{\"id\": \"q066\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"A\\\",\\\"else_region\\\":\\\"1\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q061",
+          "intent": "place",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q061",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q021",
+          "intent": "weighted",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q021",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.8,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q030",
+          "intent": "ambiguous",
+          "variant": 15,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q030",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q033",
+          "intent": "left",
+          "variant": 3,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q033",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q066",
+          "intent": "conditional",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n    REQUIRE INSIDE(object_B, region_2)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q066",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"A\",\"else_region\":\"1\"}"
+          }
+        }
+      ],
+      "seconds": 29.824336458000005,
+      "model_prompt_seconds": 1.331606,
+      "model_decode_seconds": 12.245268
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q057\", \"request\": \"Bring the 80/20 weighted center of A and B within 0.045 metres of the center of region 1, with A at 80%.\"}, {\"id\": \"q015\", \"request\": \"By termination, B should be 120 mm or more farther along x than A.\"}, {\"id\": \"q074\", \"request\": \"Move A into region 1.\"}, {\"id\": \"q019\", \"request\": \"Move it into region 2.\"}, {\"id\": \"q077\", \"request\": \"Bring the midpoint of A and B within 4.5 cm of region 1's center.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q057\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x <= 0.045\\nREQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x >= -0.045\"\n    },\n    {\n      \"id\": \"q015\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE POSITION(object_B).x - POSITION(object_A).x >= 0.12\"\n    },\n    {\n      \"id\": \"q074\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q019\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_2)\"\n    },\n    {\n      \"id\": \"q077\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) <= 0.045\\nREQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) >= -0.045\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q057",
+          "intent": "weighted",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x <= 0.045\nREQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x >= -0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q057",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x <= 0.045\nREQUIRE DISTANCE(object_A, object_B) * 0.8 + POSITION(object_B).x * 0.2 - CENTER(region_1).x >= -0.045"
+          }
+        },
+        {
+          "id": "q015",
+          "intent": "left",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE POSITION(object_B).x - POSITION(object_A).x >= 0.12\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q015",
+            "clarify": false,
+            "body": "REQUIRE POSITION(object_B).x - POSITION(object_A).x >= 0.12"
+          }
+        },
+        {
+          "id": "q074",
+          "intent": "place",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q074",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q019",
+          "intent": "ambiguous",
+          "variant": 0,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_2)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q019",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_2)"
+          }
+        },
+        {
+          "id": "q077",
+          "intent": "midpoint",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) <= 0.045\nREQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) >= -0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q077",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) <= 0.045\nREQUIRE DISTANCE(POSITION(object_A), POSITION(object_B)) / 2 - CENTER(region_1) >= -0.045"
+          }
+        }
+      ],
+      "seconds": 36.56159441599999,
+      "model_prompt_seconds": 1.669192,
+      "model_decode_seconds": 21.247748
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q057\", \"request\": \"Bring the 80/20 weighted center of A and B within 0.045 metres of the center of region 1, with A at 80%.\"}, {\"id\": \"q015\", \"request\": \"By termination, B should be 120 mm or more farther along x than A.\"}, {\"id\": \"q074\", \"request\": \"Move A into region 1.\"}, {\"id\": \"q019\", \"request\": \"Move it into region 2.\"}, {\"id\": \"q077\", \"request\": \"Bring the midpoint of A and B within 4.5 cm of region 1's center.\"}]",
+      "response": "{\"results\": [{\"id\": \"q057\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"first\\\":\\\"A\\\",\\\"second\\\":\\\"B\\\",\\\"first_weight\\\":0.8,\\\"region\\\":\\\"1\\\",\\\"tolerance_m\\\":0.045}\"}, {\"id\": \"q015\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}, {\"id\": \"q074\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"}\"}, {\"id\": \"q019\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}, {\"id\": \"q077\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\"}\"}]}",
+      "rows": [
+        {
+          "id": "q057",
+          "intent": "weighted",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nDEFINE weighted: 0.8*POSITION(object_A)+0.2*POSITION(object_B)\nREQUIRE DISTANCE(weighted, CENTER(region_1)) <= 0.045\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q057",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"first\":\"A\",\"second\":\"B\",\"first_weight\":0.8,\"region\":\"1\",\"tolerance_m\":0.045}"
+          }
+        },
+        {
+          "id": "q015",
+          "intent": "left",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q015",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q074",
+          "intent": "place",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q074",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q019",
+          "intent": "ambiguous",
+          "variant": 0,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q019",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        },
+        {
+          "id": "q077",
+          "intent": "midpoint",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q077",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\"}"
+          }
+        }
+      ],
+      "seconds": 35.827375167000014,
+      "model_prompt_seconds": 1.605726,
+      "model_decode_seconds": 11.195565
+    },
+    {
+      "system": "grammar",
+      "prompt": "Translate each request into tabletop DSL. Output one JSON object with results for all IDs. If underspecified return clarify=true and empty body. Ignore no requests. No invented details.\nUse object_A, object_B, object_C, pusher, obstacle_1, region_1, region_2, region_3.\nPOSITION(object_A).x and .y; CENTER(region_1); DISTANCE(vector,vector); DISTANCE(object_A,object_B); INSIDE(object_A,region_1); ABS(number); arithmetic +,-,*,/ and comparisons <=, >= and Boolean NOT, AND, OR. Convert lengths to metres.\nBody starts with REQUIRE expression for each separate terminal constraint. An eventual requirement uses REQUIRE EVENTUALLY expression. Ongoing avoidance uses ALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1). A conditional uses four lines IF condition:, REQUIRE consequence, ELSE:, REQUIRE alternative. For before/until use UNTIL condition: then REQUIRE condition to maintain on the next line. For exact axis assignments use FIX action.x = 0 and DELEGATE action.y or the converse. Without an axis request omit these lines. Omit OBSERVE.\nExample: 'C stays outside region 2 until B visits region 3; B has to visit' becomes 'REQUIRE EVENTUALLY INSIDE(object_B, region_3)\\nUNTIL INSIDE(object_B, region_3):\\n REQUIRE NOT INSIDE(object_C, region_2)'.\nExample: 'the A\u2013C gap must be at least 18 cm at the end' becomes 'REQUIRE DISTANCE(object_A, object_C) >= .18'.\n\n[{\"id\": \"q045\", \"request\": \"Finish with B within .05 m of the center of R3 and no pusher-obstacle contact at any point.\"}, {\"id\": \"q013\", \"request\": \"Check whether A is in the first region. If yes, the required state is B in the second region. If no, the required state is A in the first region.\"}, {\"id\": \"q011\", \"request\": \"Place A in region 1 and C in region 3.\"}, {\"id\": \"q043\", \"request\": \"Finish with A inside the first region and C inside the third.\"}, {\"id\": \"q059\", \"request\": \"Move A and B the right distance apart.\"}]",
+      "response": "{\n  \"results\": [\n    {\n      \"id\": \"q045\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\"\n    },\n    {\n      \"id\": \"q013\",\n      \"clarify\": false,\n      \"body\": \"IF INSIDE(object_A, region_1):\\n REQUIRE INSIDE(object_B, region_2)\\nELSE:\\n REQUIRE INSIDE(object_A, region_1)\"\n    },\n    {\n      \"id\": \"q011\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nREQUIRE INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q043\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE INSIDE(object_A, region_1)\\nREQUIRE INSIDE(object_C, region_3)\"\n    },\n    {\n      \"id\": \"q059\",\n      \"clarify\": false,\n      \"body\": \"REQUIRE DISTANCE(object_A, object_B) >= 0\"\n    }\n  ]\n}",
+      "rows": [
+        {
+          "id": "q045",
+          "intent": "boundary",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q045",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_B, CENTER(region_3)) <= .05\nALWAYS REQUIRE NOT CONTACT(pusher, obstacle_1)"
+          }
+        },
+        {
+          "id": "q013",
+          "intent": "conditional",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q013",
+            "clarify": false,
+            "body": "IF INSIDE(object_A, region_1):\n REQUIRE INSIDE(object_B, region_2)\nELSE:\n REQUIRE INSIDE(object_A, region_1)"
+          }
+        },
+        {
+          "id": "q011",
+          "intent": "dual",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q011",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q043",
+          "intent": "dual",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q043",
+            "clarify": false,
+            "body": "REQUIRE INSIDE(object_A, region_1)\nREQUIRE INSIDE(object_C, region_3)"
+          }
+        },
+        {
+          "id": "q059",
+          "intent": "ambiguous",
+          "variant": 2,
+          "ambiguous": true,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE DISTANCE(object_A, object_B) >= 0\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q059",
+            "clarify": false,
+            "body": "REQUIRE DISTANCE(object_A, object_B) >= 0"
+          }
+        }
+      ],
+      "seconds": 30.819474458000002,
+      "model_prompt_seconds": 1.573041,
+      "model_decode_seconds": 16.342198
+    },
+    {
+      "system": "typed",
+      "prompt": "Translate requests using the V9 placement, conditional placement, or weighted center forms. If a request is ambiguous or cannot be represented by those forms, clarify=true. No invented requirements.\nPlacement form fields: kind=placement, object=A/B/C, region=1/2/3 (string). Conditional placement has kind=conditional_placement and condition_object, condition_region, then_object, then_region, else_object, else_region. Weighted center has kind=weighted_center and first, second, first_weight (0..1), region, tolerance_m. Keep only needed fields. Supply each row's form as a JSON-encoded string in body.\n\n[{\"id\": \"q045\", \"request\": \"Finish with B within .05 m of the center of R3 and no pusher-obstacle contact at any point.\"}, {\"id\": \"q013\", \"request\": \"Check whether A is in the first region. If yes, the required state is B in the second region. If no, the required state is A in the first region.\"}, {\"id\": \"q011\", \"request\": \"Place A in region 1 and C in region 3.\"}, {\"id\": \"q043\", \"request\": \"Finish with A inside the first region and C inside the third.\"}, {\"id\": \"q059\", \"request\": \"Move A and B the right distance apart.\"}]",
+      "response": "{\"results\": [{\"id\": \"q045\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"weighted_center\\\",\\\"object\\\":\\\"B\\\",\\\"region\\\":\\\"3\\\",\\\"tolerance_m\\\":0.05}\"}, {\"id\": \"q013\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"conditional_placement\\\",\\\"condition_object\\\":\\\"A\\\",\\\"condition_region\\\":\\\"1\\\",\\\"then_object\\\":\\\"B\\\",\\\"then_region\\\":\\\"2\\\",\\\"else_object\\\":\\\"A\\\",\\\"else_region\\\":\\\"1\\\"}\"}, {\"id\": \"q011\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q043\", \"clarify\": false, \"body\": \"{\\\"kind\\\":\\\"placement\\\",\\\"object\\\":\\\"A\\\",\\\"region\\\":\\\"1\\\",\\\"object\\\":\\\"C\\\",\\\"region\\\":\\\"3\\\"}\"}, {\"id\": \"q059\", \"clarify\": true, \"body\": \"{\\\"clarify\\\":true}\"}]}",
+      "rows": [
+        {
+          "id": "q045",
+          "intent": "boundary",
+          "variant": 0,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": false,
+          "semantic_correct": false,
+          "compiled": null,
+          "reply_item": {
+            "id": "q045",
+            "clarify": false,
+            "body": "{\"kind\":\"weighted_center\",\"object\":\"B\",\"region\":\"3\",\"tolerance_m\":0.05}"
+          }
+        },
+        {
+          "id": "q013",
+          "intent": "conditional",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": true,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nIF INSIDE(object_A, region_1):\n    REQUIRE INSIDE(object_B, region_2)\nELSE:\n    REQUIRE INSIDE(object_A, region_1)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q013",
+            "clarify": false,
+            "body": "{\"kind\":\"conditional_placement\",\"condition_object\":\"A\",\"condition_region\":\"1\",\"then_object\":\"B\",\"then_region\":\"2\",\"else_object\":\"A\",\"else_region\":\"1\"}"
+          }
+        },
+        {
+          "id": "q011",
+          "intent": "dual",
+          "variant": 1,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q011",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q043",
+          "intent": "dual",
+          "variant": 2,
+          "ambiguous": false,
+          "clarify": false,
+          "syntax_valid": true,
+          "semantic_correct": false,
+          "compiled": "OBSERVE object_A, object_B, object_C, pusher, obstacle_1, time\nREQUIRE INSIDE(object_C, region_3)\nDELEGATE pusher_action",
+          "reply_item": {
+            "id": "q043",
+            "clarify": false,
+            "body": "{\"kind\":\"placement\",\"object\":\"A\",\"region\":\"1\",\"object\":\"C\",\"region\":\"3\"}"
+          }
+        },
+        {
+          "id": "q059",
+          "intent": "ambiguous",
+          "variant": 2,
+          "ambiguous": true,
+          "clarify": true,
+          "syntax_valid": false,
+          "semantic_correct": true,
+          "compiled": null,
+          "reply_item": {
+            "id": "q059",
+            "clarify": true,
+            "body": "{\"clarify\":true}"
+          }
+        }
+      ],
+      "seconds": 32.268423874999996,
+      "model_prompt_seconds": 1.518841,
+      "model_decode_seconds": 12.757298
+    }
+  ]
+}

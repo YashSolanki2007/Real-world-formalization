@@ -1,0 +1,281 @@
+[
+  {
+    "intervention": "equivalent_rename",
+    "seed": 1741,
+    "counts": {
+      "episodes": 64,
+      "success": 0.9375,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.09375,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 64,
+        "median": 0.48
+      },
+      "settling_time_seconds": {
+        "observed": 64,
+        "median": 0.96
+      }
+    },
+    "paired_difference": {
+      "delta": 0.0,
+      "95%_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 1.0
+  },
+  {
+    "intervention": "no_blueprint_change",
+    "seed": 1741,
+    "counts": {
+      "episodes": 64,
+      "success": 0.015625,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.046875,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 50,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 2,
+        "median": 5.720000000000001
+      }
+    },
+    "paired_difference": {
+      "delta": -0.921875,
+      "95%_interval": [
+        -0.984375,
+        -0.828125
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  },
+  {
+    "intervention": "wrong_weight",
+    "seed": 1741,
+    "counts": {
+      "episodes": 64,
+      "success": 0.0,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 21,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 0,
+        "median": null
+      }
+    },
+    "paired_difference": {
+      "delta": -0.9375,
+      "95%_interval": [
+        -0.984375,
+        -0.875
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  },
+  {
+    "intervention": "equivalent_rename",
+    "seed": 2647,
+    "counts": {
+      "episodes": 64,
+      "success": 0.953125,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.078125,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 64,
+        "median": 0.48
+      },
+      "settling_time_seconds": {
+        "observed": 64,
+        "median": 0.96
+      }
+    },
+    "paired_difference": {
+      "delta": 0.0,
+      "95%_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 1.0
+  },
+  {
+    "intervention": "no_blueprint_change",
+    "seed": 2647,
+    "counts": {
+      "episodes": 64,
+      "success": 0.015625,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.046875,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 50,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 2,
+        "median": 5.720000000000001
+      }
+    },
+    "paired_difference": {
+      "delta": -0.9375,
+      "95%_interval": [
+        -0.984375,
+        -0.875
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  },
+  {
+    "intervention": "wrong_weight",
+    "seed": 2647,
+    "counts": {
+      "episodes": 64,
+      "success": 0.0,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 21,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 0,
+        "median": null
+      }
+    },
+    "paired_difference": {
+      "delta": -0.953125,
+      "95%_interval": [
+        -1.0,
+        -0.890625
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  },
+  {
+    "intervention": "equivalent_rename",
+    "seed": 3571,
+    "counts": {
+      "episodes": 64,
+      "success": 0.9375,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.09375,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 64,
+        "median": 0.48
+      },
+      "settling_time_seconds": {
+        "observed": 64,
+        "median": 0.96
+      }
+    },
+    "paired_difference": {
+      "delta": 0.0,
+      "95%_interval": [
+        0.0,
+        0.0
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 1.0
+  },
+  {
+    "intervention": "no_blueprint_change",
+    "seed": 3571,
+    "counts": {
+      "episodes": 64,
+      "success": 0.0,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.046875,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 50,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 2,
+        "median": 5.720000000000001
+      }
+    },
+    "paired_difference": {
+      "delta": -0.9375,
+      "95%_interval": [
+        -0.984375,
+        -0.875
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  },
+  {
+    "intervention": "wrong_weight",
+    "seed": 3571,
+    "counts": {
+      "episodes": 64,
+      "success": 0.0,
+      "safety_failures": 0.0,
+      "shared_terminal_satisfaction": null,
+      "stage_recovery": 0.0,
+      "no_post_edit_command": 0.0,
+      "certified_impossible": 0,
+      "response_time_seconds": {
+        "observed": 21,
+        "median": 0.24
+      },
+      "settling_time_seconds": {
+        "observed": 0,
+        "median": null
+      }
+    },
+    "paired_difference": {
+      "delta": -0.9375,
+      "95%_interval": [
+        -0.984375,
+        -0.875
+      ],
+      "seeds": 1,
+      "scenes": 64
+    },
+    "identical_action_trace": 0.0
+  }
+]
