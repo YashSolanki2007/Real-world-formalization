@@ -6,6 +6,7 @@ seeds="${2:-2647,3571}"
 minutes="${3:-45}"
 [[ "$seeds" =~ ^(1741|2647|3571)(,(1741|2647|3571))*$ ]]
 [[ "$minutes" =~ ^[0-9]+$ ]] && (( minutes>=1 && minutes<=60 ))
+bash v8/hyak.sh "$out" --prepare-only
 root=/gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f
 remote=yash2007@tillicum.hyak.uw.edu
 ssh_args=(-o BatchMode=yes -S "$PWD/.v6-ssh" "$remote")

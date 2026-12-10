@@ -1,0 +1,34 @@
+{
+  "verified-procedure": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7630773,
+    "mp4": "media/verified-procedure.mp4",
+    "gif": "media/verified-procedure.gif"
+  },
+  "frozen-midpoint-to-weighted-edit": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7644116,
+    "mp4": "media/frozen-midpoint-to-weighted-edit.mp4",
+    "gif": "media/frozen-midpoint-to-weighted-edit.gif"
+  },
+  "neural-versus-matched-classical": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7644116,
+    "mp4": "media/neural-versus-matched-classical.mp4",
+    "gif": "media/neural-versus-matched-classical.gif"
+  },
+  "qwen-generated-procedure": {
+    "frames": 52,
+    "actual_physical_simulator": true,
+    "seconds": 8.32,
+    "episode_id": 7645329,
+    "mp4": "media/qwen-generated-procedure.mp4",
+    "gif": "media/qwen-generated-procedure.gif"
+  }
+}

@@ -13,7 +13,7 @@ from v6.report import case,mean,paired,pct,read,write_csv
 from v6.scaling import OUT as SCALING,suites
 from v7.model import RESULT as V7
 from .evaluate import SEEDS
-from .language import DEFAULT,OPERATIONS,decode
+from .language import DEFAULT,decode
 from .media import videos
 from .model import RESULT,load
 
@@ -131,6 +131,8 @@ def compute(out,full,generated,training,qwen,render_seconds):
         assert "gres/gpu=1" in tres.split(",")
         rows.append({"scope":"motor allocated H200","name":name,"job":job,"state":state,"seconds":int(seconds),
                      "gpu_minutes":int(seconds)/60,"resources":tres,"start":start,"end":end,"exit_code":code})
+    published_jobs={str(run["config"]["job"]) for run in full["verified"].values()}
+    assert published_jobs<={r["job"] for r in rows}, "Missing Slurm accounting for retained fit"
     gpu=sum(q["gpu_minutes"] for q in rows)
     assert gpu<=60
     for seed in SEEDS:
@@ -224,12 +226,15 @@ def make_report(out,full,generated,pool,stats,differences,gpu,latency,qwen,media
     generated_procedures=[decode((out/r["file"]).read_text()).procedure.strip() for r in qwen["records"] if "file" in r]
     distinct=len(set(generated_procedures))
     copied=sum(s==DEFAULT.strip() for s in generated_procedures)
-    content += ["",f"Accepted outputs contained **{distinct} distinct procedure bodies**. {copied}/{len(generated_procedures)} reproduced the generic "
+    grammar="procedure body" if distinct==1 else "procedure bodies"
+    content += ["",f"Accepted outputs contained **{distinct} distinct {grammar}**. {copied}/{len(generated_procedures)} reproduced the generic "
                 "procedure from the training-family prompt examples. This tests generation of new mathematical sections and reuse of a "
                 "known procedure. The run provides no evidence of useful new procedure synthesis.", "",
                 "The independent validator compares signed mandatory margins and rule types on perturbed public states. It requires "
                 "the same fixed axes and throughout-episode safety obligations, consistent mathematical objectives, and reachable physical "
-                "instructions. Rejected programs have no rollout and still count in all-requested success. The probe is finite.", "",
+                "instructions. The obstacle program supplied a terminal condition where the request required continuous avoidance. The "
+                "conditional program’s final repair required B in both branches. Rejected programs have no rollout and still count in "
+                "all-requested success. The probe is finite.", "",
                 "| Same Qwen-requested scenes | Across all requested tasks | Conditional on valid Qwen programs |",
                 "| --- | ---: | ---: |",
                 f"| Verified handwritten | {show('verified_subset','all')} | {show('verified_subset_valid','all')} |",

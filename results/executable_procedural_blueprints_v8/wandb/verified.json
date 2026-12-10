@@ -1,0 +1,12 @@
+{
+  "offline": true,
+  "group": "v8-executable-procedural-blueprints",
+  "project": "formal-strategy-world-models",
+  "native_runs": 4,
+  "training_timelines": 3,
+  "verified_media": 5,
+  "checksummed_checkpoint_and_media_items": 31,
+  "file": "wandb/offline.tar.gz",
+  "sha256": "15bb87bc221552afb16d2279cd0c85b17db4792d4d8c4db1633cecc7f39561ce",
+  "bytes": 10128414
+}

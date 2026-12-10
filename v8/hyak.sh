@@ -16,6 +16,7 @@ data={'parameter_count':497030,'width':132,'seeds':[1741,2647,3571],'optimizer_u
 (root/'configs').mkdir(exist_ok=True)
 (root/'configs'/'protocol.json').write_text(json.dumps(data,indent=2)+'\n')
 PY
+if [[ "${2:-}" == --prepare-only ]]; then exit 0; fi
 export V6_DATA=results/active_blueprint_manipulation_v6/main_data/datasets
 export V6_MODULE=v8.train
 export V6_TIME=01:00:00

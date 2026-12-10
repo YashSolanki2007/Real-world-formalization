@@ -1,0 +1,106 @@
+{
+  "config": {
+    "id": "M-s2647-w132",
+    "architecture": "M",
+    "parameters": 497030,
+    "seed": 2647,
+    "width": 132,
+    "steps": 10000,
+    "batch": 384,
+    "available_trajectories": 5162,
+    "job": "586291",
+    "stage": "v8-resume",
+    "lr": 0.00125,
+    "training_loss": "mean squared error on normalized pusher command",
+    "model_observations": "V7 environmental fields, original observations and one executable instruction",
+    "design": "shared instruction-conditioned motor",
+    "procedure_sha256": "2dc0b17565340883ffa20aa09fae23ff199998b8734df3727081b254919dc526"
+  },
+  "history": [
+    {
+      "step": 0,
+      "validation_mse": 0.16223691403865814,
+      "train_mse": null,
+      "optimizer_interval_seconds": 0.00024034408852458,
+      "unique_transition_indices_seen": 0,
+      "draws": 0,
+      "device": "NVIDIA H200",
+      "gpu_peak_mib": 80.21923828125,
+      "gpu_utilization_sample": 2
+    },
+    {
+      "step": 1250,
+      "validation_mse": 0.007714516017585993,
+      "train_mse": 0.017649414017796516,
+      "optimizer_interval_seconds": 20.909795057028532,
+      "unique_transition_indices_seen": 256470,
+      "draws": 480000
+    },
+    {
+      "step": 2500,
+      "validation_mse": 0.005717979744076729,
+      "train_mse": 0.008620383217930794,
+      "optimizer_interval_seconds": 38.53614090429619,
+      "unique_transition_indices_seen": 366111,
+      "draws": 960000
+    },
+    {
+      "step": 3750,
+      "validation_mse": 0.0048652468249201775,
+      "train_mse": 0.007371343206614256,
+      "optimizer_interval_seconds": 55.35444415640086,
+      "unique_transition_indices_seen": 429546,
+      "draws": 1440000
+    },
+    {
+      "step": 5000,
+      "validation_mse": 0.0040586888790130615,
+      "train_mse": 0.006033383775502443,
+      "optimizer_interval_seconds": 72.48237500432879,
+      "unique_transition_indices_seen": 468921,
+      "draws": 1920000
+    },
+    {
+      "step": 6250,
+      "validation_mse": 0.003252267139032483,
+      "train_mse": 0.005034071393311024,
+      "optimizer_interval_seconds": 89.25851331045851,
+      "unique_transition_indices_seen": 493607,
+      "draws": 2400000
+    },
+    {
+      "step": 7500,
+      "validation_mse": 0.0032608304172754288,
+      "train_mse": 0.004545340780168772,
+      "optimizer_interval_seconds": 106.02057132963091,
+      "unique_transition_indices_seen": 509390,
+      "draws": 2880000
+    },
+    {
+      "step": 8750,
+      "validation_mse": 0.003024257719516754,
+      "train_mse": 0.0037791116628795862,
+      "optimizer_interval_seconds": 122.8017702368088,
+      "unique_transition_indices_seen": 519300,
+      "draws": 3360000
+    },
+    {
+      "step": 10000,
+      "validation_mse": 0.0032357005402445793,
+      "train_mse": 0.003527899505570531,
+      "optimizer_interval_seconds": 139.51959682861343,
+      "unique_transition_indices_seen": 525709,
+      "draws": 3840000,
+      "device": "NVIDIA H200",
+      "gpu_peak_mib": 155.845703125,
+      "gpu_utilization_sample": 12
+    }
+  ],
+  "checkpoint": {
+    "file": "checkpoints/M-s2647-w132.pt",
+    "bytes": 2000536,
+    "sha256": "f438c39d31f4a648a47e1d294d36937dbb7033330065f9cc7cf479563fe42575"
+  },
+  "training_progress": [],
+  "weight_hash": "ef785915603f87202ac71f31d502fb42eb6cbc3aa22a2f8a99aa6d8b97d162e7"
+}

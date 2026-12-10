@@ -1,0 +1,11 @@
+{
+  "required_artifacts": 26,
+  "frozen_models": 3,
+  "checked_instruction_trace_files": 7,
+  "qwen_attempts": 13,
+  "valid_qwen_programs": 7,
+  "decoded_rollout_videos": 4,
+  "native_wandb_runs": 4,
+  "verified_wandb_media": 5,
+  "working_report_links": 22
+}

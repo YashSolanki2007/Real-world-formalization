@@ -1,0 +1,18 @@
+scope,name,job,state,seconds,gpu_minutes,resources,start,end,exit_code,seed,optimizer_updates,calls,parameters,note
+motor allocated H200,v6-v8,586059,COMPLETED,532,8.866666666666667,"billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1",2026-12-07T13:14:16,2026-12-07T13:23:08,0:0,,,,,
+motor allocated H200,v8-motor,586291,COMPLETED,149,2.4833333333333334,"billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1",2026-12-07T13:35:18,2026-12-07T13:37:47,0:0,,,,,
+motor allocated H200,v8-motor,586430,COMPLETED,151,2.5166666666666666,"billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=38G,node=1",2026-12-07T13:41:18,2026-12-07T13:43:49,0:0,,,,,
+retained optimization intervals,,,,154.0864553092979,,,,,,1741,10000,,,
+retained optimization intervals,,,,139.51959682861343,,,,,,2647,10000,,,
+retained optimization intervals,,,,140.63768260367215,,,,,,3571,10000,,,
+frozen evaluation CPU,verified,,,25.099862041999998,,,,,,1741,,,,
+frozen evaluation CPU,verified,,,8.131085792,,,,,,2647,,,,
+frozen evaluation CPU,verified,,,7.279737833,,,,,,3571,,,,
+frozen evaluation CPU,matched,,,2.054192167,,,,,,0,,,,
+Qwen programs physical evaluation CPU,,,,1.122117125,,,,,,1741,,,,
+Qwen programs physical evaluation CPU,,,,0.9692386659999999,,,,,,2647,,,,
+Qwen programs physical evaluation CPU,,,,0.997441083,,,,,,3571,,,,
+Qwen initialization and repairs wall time,qwen3:8b,,,186.76137204099993,,,,,,,,13,8190735360,
+Qwen prefill and decoding on local GPU,qwen3:8b,,,176.958560999,,,,,,,,,,"Ollama timing on a 100% GPU model placement, excluding load and request overhead"
+annotation audit CPU,,,,2.217809625,,,,,,,,,,
+video render CPU,,,,8.714264417,,,,,,,,,,

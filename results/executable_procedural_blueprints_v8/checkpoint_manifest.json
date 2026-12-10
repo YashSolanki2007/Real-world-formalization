@@ -1,0 +1,29 @@
+[
+  {
+    "file": "checkpoints/M-s1741-w132.pt",
+    "bytes": 2000536,
+    "sha256": "f36d1c0c0c4be126f8bfd885d4d413fc72f1d6791ebab292c1645fa62d5a19c6",
+    "seed": 1741,
+    "parameters": 497030,
+    "weight_hash": "fa7234b3d948a602fa431b5639b18c178820578aa93660c359f208be770a55e4",
+    "step": 10000
+  },
+  {
+    "file": "checkpoints/M-s2647-w132.pt",
+    "bytes": 2000536,
+    "sha256": "f438c39d31f4a648a47e1d294d36937dbb7033330065f9cc7cf479563fe42575",
+    "seed": 2647,
+    "parameters": 497030,
+    "weight_hash": "ef785915603f87202ac71f31d502fb42eb6cbc3aa22a2f8a99aa6d8b97d162e7",
+    "step": 10000
+  },
+  {
+    "file": "checkpoints/M-s3571-w132.pt",
+    "bytes": 2000536,
+    "sha256": "0c85da65d2cc0fe40537486b847c780fa28f40e4a73429980a7f26eabdf8662b",
+    "seed": 3571,
+    "parameters": 497030,
+    "weight_hash": "85e4cabcfb2c31d42a52b35f31323236bcd2d21adc54dc07012adecc6e4df7ae",
+    "step": 10000
+  }
+]

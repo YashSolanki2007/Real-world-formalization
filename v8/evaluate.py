@@ -7,6 +7,7 @@ import time
 import numpy as np
 import torch
 
+from v5.archive import checksum
 from v5.artifacts import Artifacts
 from v5.train import frozen_hash
 from v52.physics import Simulator
@@ -123,13 +124,22 @@ def benchmark(out,available_only=False,classical_only=False):
         print(f"{label}: {len(rows)} frozen episodes in {time.perf_counter()-start:.1f}s",flush=True)
 
 
-def qwen_trials(out):
+def qwen_trials(out,seeds=SEEDS):
     art=Artifacts(out)
-    qwen=read(out/"qwen/generation_records.json")
+    original=out/"qwen/generation_records.json"
+    qwen=read(original)
+    generation_digest=checksum(original)
     table=fixtures()
     sim=Simulator()
-    for seed in SEEDS:
+    for seed in seeds:
         model,cfg,step,digest=load(out/"checkpoints"/f"M-s{seed}-w132.pt")
+        saved=out/"evaluation"/f"qwen-{seed}.json"
+        if saved.is_file():
+            prior=read(saved)
+            trace=out/prior["receipt"]["file"]
+            if prior.get("generation_hash")==generation_digest and prior["frozen_hash"]==digest and trace.is_file() and checksum(trace)==prior["receipt"]["sha256"]:
+                print(f"qwen-{seed}: verified programs and frozen weights, resumed",flush=True)
+                continue
         started=time.perf_counter()
         rows=[]; clips={}; traces={}
         for entry in qwen["records"]:
@@ -153,7 +163,7 @@ def qwen_trials(out):
                          "generation_valid":True,"task":tag} for r,s in zip(result,stats))
         assert frozen_hash(model)==digest and len(rows)==qwen["descriptions"]*SCENES
         receipt=art.arrays(f"instruction_traces/qwen-{seed}.npz",**traces)
-        art.json(f"evaluation/qwen-{seed}.json",{"config":cfg,"step":step,"frozen_hash":digest,"receipt":receipt,
+        art.json(f"evaluation/qwen-{seed}.json",{"config":cfg,"step":step,"frozen_hash":digest,"generation_hash":generation_digest,"receipt":receipt,
                  "rows":rows,"clips":clips,"seconds":time.perf_counter()-started})
         print(f"qwen-{seed}: {len(rows)} requested episodes, {len(traces)} valid task programs",flush=True)
 

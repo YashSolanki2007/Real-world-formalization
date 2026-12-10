@@ -1,0 +1,85 @@
+{
+  "timelines": [
+    {
+      "model": "M-s1741-w132",
+      "stage": "v8",
+      "steps": [
+        0,
+        1250,
+        2500,
+        3750,
+        5000,
+        6250,
+        7500,
+        8750,
+        10000
+      ],
+      "training_media": 0
+    },
+    {
+      "model": "M-s2647-w132",
+      "stage": "v8-resume",
+      "steps": [
+        0,
+        1250,
+        2500,
+        3750,
+        5000,
+        6250,
+        7500,
+        8750,
+        10000
+      ],
+      "training_media": 0
+    },
+    {
+      "model": "M-s3571-w132",
+      "stage": "v8-resume",
+      "steps": [
+        0,
+        1250,
+        2500,
+        3750,
+        5000,
+        6250,
+        7500,
+        8750,
+        10000
+      ],
+      "training_media": 0
+    }
+  ],
+  "checksums": {
+    "results/checkpoints/M-s1741-w132.pt": "f36d1c0c0c4be126f8bfd885d4d413fc72f1d6791ebab292c1645fa62d5a19c6",
+    "results/checkpoints/M-s2647-w132.pt": "f438c39d31f4a648a47e1d294d36937dbb7033330065f9cc7cf479563fe42575",
+    "results/checkpoints/M-s3571-w132.pt": "0c85da65d2cc0fe40537486b847c780fa28f40e4a73429980a7f26eabdf8662b",
+    "wandb/offline-run-20261207_134511-jgxefdgh/files/media/images/plots/learning-curves_0_db89de952fda7a615263.png": "db89de952fda7a6152630b513b4f3338e81cd24883dd47c14227afca5efd2446",
+    "wandb/offline-run-20261207_134511-jgxefdgh/files/media/videos/media/frozen-midpoint-to-weighted-edit_1_91e97ace7e59c9425b9c.mp4": "91e97ace7e59c9425b9c1427b00b997cefc006fe9d5fc1a48df03c462a99db14",
+    "wandb/offline-run-20261207_134511-jgxefdgh/files/media/videos/media/neural-versus-matched-classical_2_1a8c3f99d2a63a304306.mp4": "1a8c3f99d2a63a304306c4f1eb424f3de5f93dbffdd2e9d4e9618a4f81ee3105",
+    "wandb/offline-run-20261207_134511-jgxefdgh/files/media/videos/media/qwen-generated-procedure_3_66a411625c13c207a4d4.mp4": "66a411625c13c207a4d41ea797399688e7075ab00989641918c131636a57fddc",
+    "wandb/offline-run-20261207_134511-jgxefdgh/files/media/videos/media/verified-procedure_4_00692370adf68c696976.mp4": "00692370adf68c696976476679dc541e77cc79b2436aeddf05051082ebe3272a",
+    "results/programs/qwen/familiar-place_a.blueprint": "df84876f0fb4a29bc09e9fa5c7285e042b0383ab35a9d91a9d22b8702d277a71",
+    "results/programs/qwen/familiar-separate.blueprint": "df9e3fadb38c33ee4102ba912bc921b7f753ab57f8bfc7c819134712b6fdefd6",
+    "results/programs/qwen/numerical_edit-place_a.blueprint": "463ef5fedefe75812eee45348f495cdb3851dbfecc34ec19f8fa18d2a62aecfa",
+    "results/programs/qwen/structural-alignment.blueprint": "09d689965f3377cdd32c674d2debdc6e4826c1befdc97fb95e9a53dafa8fe7c5",
+    "results/programs/qwen/structural-formation.blueprint": "cf2bede8781d184fc8ccbb3a3171ba4c671bf258ae0909559b8cd379bc1fb27a",
+    "results/programs/qwen/structural-midpoint.blueprint": "813165fec5bed0b604a9489a25e6cfd5123526035d88a675bb45a250de07dbb1",
+    "results/programs/qwen/structural-weighted.blueprint": "05912334da9a841b65bbae64fea74bd78867b24f6336303ddfcb2dee5d2a4147",
+    "results/programs/verified.procedure": "2dc0b17565340883ffa20aa09fae23ff199998b8734df3727081b254919dc526",
+    "results/program_verification.json": "2c41fdd26cdfbcb65ad751b52199e7bbcf2016a1385e60107f297c3462326e7e",
+    "results/qwen/generation_records.json": "f41f1338f6c4fd0ef882c4177a1fb2c44a79a60283c4e6d18c3699ed9836a79a",
+    "results/instruction_traces/matched-classical.npz": "63803a0be51d88fddbaf69daaa6bcc1ad5ed97ce6b95662cc132d2eadeb72d6b",
+    "results/instruction_traces/qwen-1741.npz": "677e99e87b9483cab1d8509a7b1201da7aac0194d7e71ab142b2c2fbe4f5b7d9",
+    "results/instruction_traces/qwen-2647.npz": "06d3165f480b0a0a71d7f2e53d47f914b3b50c90f349121240a6d5e4b86331d3",
+    "results/instruction_traces/qwen-3571.npz": "4e14057fef647e355e4eeb042b9db42aa7037de96587e497cf19a0bb975a8daf",
+    "results/instruction_traces/verified-1741.npz": "c9ca79bfcfd1170f4a81ac9e438f8b357a0e0bdc52a926b2d8923e17326bc706",
+    "results/instruction_traces/verified-2647.npz": "0c28817949a3fec3fbf42662576c36ec34fd5e656755e53b2a064aa0f4c9338b",
+    "results/instruction_traces/verified-3571.npz": "49da1dda43cad996fab0502921674ef0c76fdce668050733e86681e128422b9f",
+    "results/plots/learning-curves.pdf": "ae6ae815b86d20e5187f62266b36bde8244ee043ebac4ce57bfdb48d4b062e26",
+    "results/interpreter_source/classical.py": "fa35d3aef92cc67a60158f9cd9dd280c0f6ede9c06c35a00a342c809e8e13223",
+    "results/interpreter_source/interpreter.py": "a5249ccb4e817a383ce3ab67c18a4fad79dd24acea4c4c964156cf2404e06223",
+    "results/interpreter_source/language.py": "ea85ea8e91817866d523add871e0ad60525d8632e1d00b30aaeb4e487d7fdaea",
+    "results/interpreter_source/model.py": "c8e9698f1e790e9ee652fa7c59410a3fe0a822783d4f345e9af45d062d020adf",
+    "results/interpreter_source/qwen.py": "ef66d6642efaf6bd30206874dffce6f70ee79f6418a7ad5ddf2c86aaa0d10af8"
+  }
+}

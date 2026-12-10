@@ -15,7 +15,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V6 | Active formal blueprints for tabletop manipulation | [Report](results/active_blueprint_manipulation_v6/REPORT.md) |
 | V6.1 | Targeted neural capacity scaling | [Report](results/active_blueprint_manipulation_v6_1_scaling/REPORT.md) |
 | V7 | Environmental and procedural formalization | [Report](results/active_blueprint_manipulation_v7/REPORT.md) |
-| V8 | Executable procedural blueprints with Qwen generation (implementation snapshot, evaluation in progress) | [Source](v8/) |
+| V8 | Executable procedural blueprints with Qwen generation | [Report](results/executable_procedural_blueprints_v8/REPORT.md) · [Source](v8/) |
 | V9 | Geometric execution and contact recovery | [Report](results/geometric_blueprint_recovery_v9/REPORT.md) · [Source](v9/) |
 | V10 | Object-motion planning, contact prediction, and push ranking | [Report](results/object_motion_planning_v10/REPORT.md) · [Source](v10/) · [Push ranking](results/blueprint_push_ranking/full/REPORT.md) |
 | V11 | Panda arm blueprint transfer | [Report](results/panda_arm_blueprint_transfer/full/REPORT.md) · [Source](v11/) |
