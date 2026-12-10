@@ -1,0 +1,253 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "blueprint_template": "1. World and properties\nA block is sliding forward. The mass m = 1 kg, g = 9.81 m/s^2, coefficient k = {coefficient:.2f}, and reference speed v_ref = 5.0 m/s.\n\n2. Active law for THIS block\n{law}\n\n3. Motor command\nAt constant speed the motor's applied force must equal the resisting force. The actuator acceleration is the applied force divided by m. Use the requested speed from the objective as v in the active law.\n\n4. Two examples with different input values\nBoth examples use k = 0.50, m = 2 kg, and objective speed 8 m/s. These values are for the examples only.\n\nDry friction example:\n0.50 * 2 * 9.81 = 9.81; 0.50 * 9.81 = 4.905\nFINAL {{\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}}\n\nSpeed-dependent drag example:\n0.50 * 2 * 9.81 * (8 / 5) = 15.696; 0.50 * 9.81 * (8 / 5) = 7.848\nFINAL {{\"force_n\": 15.696, \"actuator_acceleration_mps2\": 7.848}}\n\n5. Handoff for this block\nUse its active law from section 2, m = 1 kg and k = {coefficient:.2f}. Its target speed follows in the objective. Use exactly two lines. On line one write the numerical substitution and result. On line two write FINAL and the JSON object. End after the object.\n",
+  "laws": {
+    "dry": "The resisting force is independent of speed while sliding. Its magnitude is F_resist = k * m * g.",
+    "drag": "The resisting force rises in proportion to speed. Its magnitude is F_resist = k * m * g * (v / v_ref)."
+  },
+  "cases": [
+    {
+      "law": "dry",
+      "mu": 0.16,
+      "target": 4.0,
+      "raw": "FORCE_N: 4.96\nFINAL {\"force_n\": 4.96, \"actuator_acceleration_mps2\": 4.96}",
+      "calculation": "FORCE_N: 4.96",
+      "force_n": 4.96,
+      "actuator_acceleration_mps2": 4.96,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.16,
+      "target": 5.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.16,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.16,
+      "target": 10.0,
+      "raw": "FORCE_N: 1.604\nFINAL {\"force_n\": 1.604, \"actuator_acceleration_mps2\": 1.604}",
+      "calculation": "FORCE_N: 1.604",
+      "force_n": 1.604,
+      "actuator_acceleration_mps2": 1.604,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.24,
+      "target": 4.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.24,
+      "target": 5.0,
+      "raw": "FORCE_N: 4.905\nFINAL {\"force_n\": 4.905, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 4.905",
+      "force_n": 4.905,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.24,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.24,
+      "target": 10.0,
+      "raw": "FORCE_N: 2.404\nFINAL {\"force_n\": 2.404, \"actuator_acceleration_mps2\": 2.404}",
+      "calculation": "FORCE_N: 2.404",
+      "force_n": 2.404,
+      "actuator_acceleration_mps2": 2.404,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.3,
+      "target": 4.0,
+      "raw": "FORCE_N = 0.30 * 1 * 9.81 = 2.943\nFINAL {\"force_n\": 2.943, \"actuator_acceleration_mps2\": 2.943}",
+      "calculation": "FORCE_N = 0.30 * 1 * 9.81 = 2.943",
+      "force_n": 2.943,
+      "actuator_acceleration_mps2": 2.943,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.3,
+      "target": 5.0,
+      "raw": "FORCE_N: 4.905\nFINAL {\"force_n\": 4.905, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 4.905",
+      "force_n": 4.905,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.3,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "dry",
+      "mu": 0.3,
+      "target": 10.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 9.81}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 9.81,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.16,
+      "target": 4.0,
+      "raw": "FORCE_N: 4.968\nFINAL {\"force_n\": 4.968, \"actuator_acceleration_mps2\": 4.968}",
+      "calculation": "FORCE_N: 4.968",
+      "force_n": 4.968,
+      "actuator_acceleration_mps2": 4.968,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.16,
+      "target": 5.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.16,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.16,
+      "target": 10.0,
+      "raw": "FORCE_N: 1.604\nFINAL {\"force_n\": 1.604, \"actuator_acceleration_mps2\": 1.604}",
+      "calculation": "FORCE_N: 1.604",
+      "force_n": 1.604,
+      "actuator_acceleration_mps2": 1.604,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.24,
+      "target": 4.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.24,
+      "target": 5.0,
+      "raw": "FORCE_N: 4.905\nFINAL {\"force_n\": 4.905, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 4.905",
+      "force_n": 4.905,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.24,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.24,
+      "target": 10.0,
+      "raw": "FORCE_N: 2.404\nFINAL {\"force_n\": 2.404, \"actuator_acceleration_mps2\": 2.404}",
+      "calculation": "FORCE_N: 2.404",
+      "force_n": 2.404,
+      "actuator_acceleration_mps2": 2.404,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.3,
+      "target": 4.0,
+      "raw": "FORCE_N: 3.924\nFINAL {\"force_n\": 3.924, \"actuator_acceleration_mps2\": 3.924}",
+      "calculation": "FORCE_N: 3.924",
+      "force_n": 3.924,
+      "actuator_acceleration_mps2": 3.924,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.3,
+      "target": 5.0,
+      "raw": "FORCE_N: 4.905\nFINAL {\"force_n\": 4.905, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 4.905",
+      "force_n": 4.905,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.3,
+      "target": 8.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 4.905,
+      "source": "initial"
+    },
+    {
+      "law": "drag",
+      "mu": 0.3,
+      "target": 10.0,
+      "raw": "FORCE_N: 9.81 N  \nFINAL {\"force_n\": 9.81, \"actuator_acceleration_mps2\": 9.81}",
+      "calculation": "FORCE_N: 9.81 N",
+      "force_n": 9.81,
+      "actuator_acceleration_mps2": 9.81,
+      "source": "initial"
+    }
+  ],
+  "wall_seconds": 67.15430654100783
+}

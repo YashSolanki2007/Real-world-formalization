@@ -27,3 +27,34 @@ python -m v18.score_constraints --out results/qwen_output_constraint
 ```
 
 The first command compares two decoding modes on the same prompts. The second uses the original cached calculations to complete missing handoffs. The scorer holds the original V18 controllers fixed and evaluates the exact-answer substitution alongside the Qwen outputs.
+
+## Resistance-law edit
+
+```bash
+python -m v18.law_swap --model /path/to/qwen2.5-1.5b-instruct --out results/v18_law_swap
+python -m v18.score_law_swap --out results/v18_law_swap
+python -m v18.law_swap --model /path/to/qwen2.5-1.5b-instruct \
+  --blueprint v18/law_swap_examples.blueprint --out results/v18_law_swap_examples
+python -m v18.score_law_swap --out results/v18_law_swap_examples
+```
+
+These runs pair dry friction and speed-dependent drag at the same mass, coefficient, and target speed, using the original saved controller. The second prompt includes worked examples of both laws in every condition. Scoring compares current and stale Qwen guidance with a numeric equation baseline and an exact answer computed from the simulator.
+
+For a thinking model in local Ollama, reuse the same 24 prompts and scoring:
+
+```bash
+ollama pull qwen3.5:4b
+python -m v18.law_swap_ollama --model qwen3.5:4b --out results/v18_law_swap_qwen35_4b
+python -m v18.score_law_swap --out results/v18_law_swap_qwen35_4b
+```
+
+The model reasons before emitting the same handoff fields. The runner checkpoints each answer, retries responses cut off at the token limit, and requests a constrained JSON completion for remaining format failures. For the size decision, the score report requires at least 8 of 9 correct guidance directions, at least 10 of 12 drag commands within 0.02 m/s², and at most 0.05 m/s of post-swap speed error on cases that require a different command.
+
+For a short-answer run with the published Quark 9B Q8 weights:
+
+```bash
+ollama pull FirstPrinciples/quark-q8
+python -m v18.law_swap_ollama --model FirstPrinciples/quark-q8:latest \
+  --out results/v18_law_swap_quark_9b --no-think --budget 96
+python -m v18.score_law_swap --out results/v18_law_swap_quark_9b
+```

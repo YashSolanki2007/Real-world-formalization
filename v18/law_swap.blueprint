@@ -1,0 +1,12 @@
+1. World and properties
+A 1 kg block is sliding forward on a horizontal surface. Gravity is g = 9.81 m/s^2. The dimensionless resistance coefficient is k = {coefficient:.2f}, calibrated at the reference speed v_ref = 5.0 m/s.
+
+2. Active resistance law
+{law}
+
+3. Action interface
+At constant speed the motor must apply a forward force equal to the magnitude of the resisting force at the requested speed. The motor command is that forward force divided by the mass (m/s^2). The actual net acceleration is zero at constant speed.
+
+4. Handoff
+First show one short line substituting the current numbers into the active law. Then write FINAL and the JSON answer. Use exactly the two number fields in this example of the output format: FINAL {{"force_n": 3.5, "actuator_acceleration_mps2": 3.5}}
+The speed to substitute is given in the separate objective. Compute the actual values for this block.

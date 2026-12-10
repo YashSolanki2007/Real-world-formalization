@@ -106,20 +106,25 @@ def direct_policy(inputs, contexts, labels, steps):
 
 
 @torch.inference_mode()
-def simulate(command, rows):
+def simulate(command, rows, *, dynamics=None, prior_motor=None):
     mu = np.array([c["mu"] for c in rows])
     goals = np.array([c["target"] for c in rows])
+    if dynamics is None:
+        def dynamics(velocity, motor):
+            return advance(velocity, motor * MASS, mu)
+    if prior_motor is None:
+        prior_motor = np.full_like(goals, REFERENCE_MU * GRAVITY)
     cohorts = {}
     for offset in (0., -.8, .8):
         v = goals + offset
-        previous = np.full_like(goals, REFERENCE_MU * GRAVITY)
+        previous = prior_motor.copy()
         last_net = np.zeros_like(goals)
         errors = []
         commands = []
         for _ in range(20):
             obs = observation(v, goals, previous * MASS, last_net, np.ones_like(v))
             u = np.clip(command(torch.from_numpy(obs)).numpy(), -25, 25)
-            new_v = advance(v, u * MASS, mu)
+            new_v = dynamics(v, u)
             last_net = (new_v - v) / STEP
             previous, v = u, new_v
             commands.append(u.tolist())

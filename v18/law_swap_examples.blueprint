@@ -1,0 +1,22 @@
+1. World and properties
+A block is sliding forward. The mass m = 1 kg, g = 9.81 m/s^2, coefficient k = {coefficient:.2f}, and reference speed v_ref = 5.0 m/s.
+
+2. Active law for THIS block
+{law}
+
+3. Motor command
+At constant speed the motor's applied force must equal the resisting force. The actuator acceleration is the applied force divided by m. Use the requested speed from the objective as v in the active law.
+
+4. Two examples with different input values
+Both examples use k = 0.50, m = 2 kg, and objective speed 8 m/s. These values are for the examples only.
+
+Dry friction example:
+0.50 * 2 * 9.81 = 9.81; 0.50 * 9.81 = 4.905
+FINAL {{"force_n": 9.81, "actuator_acceleration_mps2": 4.905}}
+
+Speed-dependent drag example:
+0.50 * 2 * 9.81 * (8 / 5) = 15.696; 0.50 * 9.81 * (8 / 5) = 7.848
+FINAL {{"force_n": 15.696, "actuator_acceleration_mps2": 7.848}}
+
+5. Handoff for this block
+Use its active law from section 2, m = 1 kg and k = {coefficient:.2f}. Its target speed follows in the objective. Use exactly two lines. On line one write the numerical substitution and result. On line two write FINAL and the JSON object. End after the object.
