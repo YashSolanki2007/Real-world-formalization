@@ -1,0 +1,585 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "mps",
+  "blueprint_template": "1. World and observations\nThe world is a block sliding along a horizontal floor. Positive velocity and positive applied force point forward. The calibration state is already sliding forward at the requested speed. The controller observes current speed and the objective speed.\n\n2. Known properties for this run, in SI units\nBlock mass m = {mass} kg.\nGravity g = 9.81 m/s^2.\nCoefficient of kinetic friction mu_k = {mu}.\nCoefficient of static friction equals mu_k. This handoff is for the sliding regime.\n\n3. Dynamics\nDuring forward sliding the magnitude of resisting friction is F_f = mu_k * m * g.\nThe signed net acceleration is (F_applied - F_f) / m.\n\n4. Action interface\nThe motor's action u is the acceleration its applied force alone would produce, u = F_applied / m.\nAt equilibrium the applied force equals friction: force_n = mu_k * m * g. The requested actuator_acceleration_mps2 = mu_k * g. It is positive even though the net acceleration is zero. Later the low-level policy will handle speed deviations.\n\n5. Handoff\nReturn only one JSON object. For a different block with mu_k = 0.50 and m = 2 kg, an example is:\n{{\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}}\nCalculate both fields for THIS block with mu_k = {mu} and m = {mass} kg. Use the current values.\nIf a required property is unavailable, answer {{\"status\":\"unknown\"}}.\n",
+  "cases": [
+    {
+      "mu": 0.12,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.372,\n  \"actuator_acceleration_mps2\": 6.372\n}\n```",
+      "constrained": "{\"force_n\": 1.1762, \"actuator_acceleration_mps2\": 1.1762}"
+    },
+    {
+      "mu": 0.22,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.16,\n  \"actuator_acceleration_mps2\": 1.16\n}\n```",
+      "constrained": "{\"force_n\": 2.2046, \"actuator_acceleration_mps2\": 2.2046}"
+    },
+    {
+      "mu": 0.3,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 14.7,\n  \"actuator_acceleration_mps2\": 14.7\n}\n```",
+      "constrained": "{\"force_n\": 2.943, \"actuator_acceleration_mps2\": 2.943}"
+    },
+    {
+      "mu": 0.4,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 19.62,\n  \"actuator_acceleration_mps2\": 9.81\n}\n```",
+      "constrained": "{\"force_n\": 3.924, \"actuator_acceleration_mps2\": 1.962}"
+    },
+    {
+      "mu": 0.52,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 4.64,\n  \"actuator_acceleration_mps2\": 2.32\n}\n```",
+      "constrained": "{\"force_n\": 4.764, \"actuator_acceleration_mps2\": 2.382}"
+    },
+    {
+      "mu": 0.62,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 5.79,\n  \"actuator_acceleration_mps2\": 2.895\n}\n```",
+      "constrained": "{\"force_n\": 5.7906, \"actuator_acceleration_mps2\": 2.8953}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.63,\n  \"actuator_acceleration_mps2\": 1.63\n}\n```",
+      "constrained": "{\"force_n\": 1.6363, \"actuator_acceleration_mps2\": 1.6363}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 17.155,\n  \"actuator_acceleration_mps2\": 17.155\n}\n```",
+      "constrained": "{\"force_n\": 3.6785, \"actuator_acceleration_mps2\": 3.6785}"
+    },
+    {
+      "mu": 0.56,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 5.6,\n  \"actuator_acceleration_mps2\": 5.6\n}\n```",
+      "constrained": "{\"force_n\": 5.604, \"actuator_acceleration_mps2\": 5.604}"
+    },
+    {
+      "mu": 0.07,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 0.346,\n  \"actuator_acceleration_mps2\": 0.346\n}\n```",
+      "constrained": "{\"force_n\": 0.3467, \"actuator_acceleration_mps2\": 0.3467}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.928,\n  \"actuator_acceleration_mps2\": 6.928\n}\n```",
+      "constrained": "{\"force_n\": 6.2344, \"actuator_acceleration_mps2\": 3.1172}"
+    },
+    {
+      "mu": 0.86,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 7.69,\n  \"actuator_acceleration_mps2\": 7.69\n}\n```",
+      "constrained": "{\"force_n\": 7.6926, \"actuator_acceleration_mps2\": 7.6926}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.176,\n  \"actuator_acceleration_mps2\": 1.176\n}\n```",
+      "constrained": "{\"force_n\": 1.176, \"actuator_acceleration_mps2\": 1.176}"
+    },
+    {
+      "mu": 0.22,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 2.26,\n  \"actuator_acceleration_mps2\": 2.26\n}\n```",
+      "constrained": "{\"force_n\": 2.162, \"actuator_acceleration_mps2\": 2.162}"
+    },
+    {
+      "mu": 0.3,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 2.943,\n  \"actuator_acceleration_mps2\": 2.943\n}\n```",
+      "constrained": "{\"force_n\": 2.943, \"actuator_acceleration_mps2\": 2.943}"
+    },
+    {
+      "mu": 0.4,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 3.924,\n  \"actuator_acceleration_mps2\": 3.924\n}\n```",
+      "constrained": "{\"force_n\": 3.924, \"actuator_acceleration_mps2\": 3.924}"
+    },
+    {
+      "mu": 0.52,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 4.76,\n  \"actuator_acceleration_mps2\": 4.76\n}\n```",
+      "constrained": "{\"force_n\": 5.1696, \"actuator_acceleration_mps2\": 5.1696}"
+    },
+    {
+      "mu": 0.62,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 5.77,\n  \"actuator_acceleration_mps2\": 5.77\n}\n```",
+      "constrained": "{\"force_n\": 5.772, \"actuator_acceleration_mps2\": 5.772}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.767,\n  \"actuator_acceleration_mps2\": 1.767\n}\n```",
+      "constrained": "{\"force_n\": 1.767, \"actuator_acceleration_mps2\": 1.767}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 3.5,\n  \"actuator_acceleration_mps2\": 3.5\n}\n```",
+      "constrained": "{\"force_n\": 3.5035, \"actuator_acceleration_mps2\": 3.5035}"
+    },
+    {
+      "mu": 0.56,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 5.376,\n  \"actuator_acceleration_mps2\": 5.376\n}\n```",
+      "constrained": "{\"force_n\": 5.376, \"actuator_acceleration_mps2\": 5.376}"
+    },
+    {
+      "mu": 0.07,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.867,\n  \"actuator_acceleration_mps2\": 6.867\n}\n```",
+      "constrained": "{\"force_n\": 0.6967, \"actuator_acceleration_mps2\": 0.6967}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.928,\n  \"actuator_acceleration_mps2\": 6.928\n}\n```",
+      "constrained": "{\"force_n\": 6.928, \"actuator_acceleration_mps2\": 6.928}"
+    },
+    {
+      "mu": 0.86,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 7.686,\n  \"actuator_acceleration_mps2\": 7.686\n}\n```",
+      "constrained": "{\"force_n\": 7.986, \"actuator_acceleration_mps2\": 7.986}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 16.63,\n  \"actuator_acceleration_mps2\": 8.315\n}\n```",
+      "constrained": "{\"force_n\": 1.6578, \"actuator_acceleration_mps2\": 0.8292}"
+    },
+    {
+      "mu": 0.22,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 2.63,\n  \"actuator_acceleration_mps2\": 2.63\n}\n```",
+      "constrained": "{\"force_n\": 3.869, \"actuator_acceleration_mps2\": 1.9345}"
+    },
+    {
+      "mu": 0.3,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.03,\n  \"actuator_acceleration_mps2\": 3.52\n}\n```",
+      "constrained": "{\"force_n\": 6.033, \"actuator_acceleration_mps2\": 3.516}"
+    },
+    {
+      "mu": 0.4,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.868,\n  \"actuator_acceleration_mps2\": 3.414\n}\n```",
+      "constrained": "{\"force_n\": 6.868, \"actuator_acceleration_mps2\": 3.41}"
+    },
+    {
+      "mu": 0.52,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 9.606,\n  \"actuator_acceleration_mps2\": 4.803\n}\n```",
+      "constrained": "{\"force_n\": 9.606, \"actuator_acceleration_mps2\": 4.803}"
+    },
+    {
+      "mu": 0.62,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 10.35,\n  \"actuator_acceleration_mps2\": 5.94\n}\n```",
+      "constrained": "{\"force_n\": 10.378, \"actuator_acceleration_mps2\": 5.959}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 16.2,\n  \"actuator_acceleration_mps2\": 8.1\n}\n```",
+      "constrained": "{\"force_n\": 16.287, \"actuator_acceleration_mps2\": 8.643}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.669,\n  \"actuator_acceleration_mps2\": 3.3345\n}\n```",
+      "constrained": "{\"force_n\": 6.6695, \"actuator_acceleration_mps2\": 3.33475}"
+    },
+    {
+      "mu": 0.56,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 9.81,\n  \"actuator_acceleration_mps2\": 4.905\n}\n```",
+      "constrained": "{\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}"
+    },
+    {
+      "mu": 0.07,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 0.634,\n  \"actuator_acceleration_mps2\": 0.634\n}\n```",
+      "constrained": "{\"force_n\": 0.6363, \"actuator_acceleration_mps2\": 0.3182}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.972,\n  \"actuator_acceleration_mps2\": 3.486\n}\n```",
+      "constrained": "{\"force_n\": 6.9728, \"actuator_acceleration_mps2\": 3.4905}"
+    },
+    {
+      "mu": 0.86,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 14.27,\n  \"actuator_acceleration_mps2\": 7.135\n}\n```",
+      "constrained": "{\"force_n\": 14.6732, \"actuator_acceleration_mps2\": 7.5516}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 2.3,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 4.61,\n  \"actuator_acceleration_mps2\": 2.305\n}\n```",
+      "constrained": "{\"force_n\": 4.613, \"actuator_acceleration_mps2\": 2.3065}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 2.3,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 7.8635,\n  \"actuator_acceleration_mps2\": 3.41275\n}\n```",
+      "constrained": "{\"force_n\": 7.8635, \"actuator_acceleration_mps2\": 3.41}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 2.3,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 14.162,\n  \"actuator_acceleration_mps2\": 6.046\n}\n```",
+      "constrained": "{\"force_n\": 14.162, \"actuator_acceleration_mps2\": 6.041}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 16.62,\n  \"actuator_acceleration_mps2\": 8.31\n}\n```",
+      "constrained": "{\"force_n\": 1.657, \"actuator_acceleration_mps2\": 0.854}"
+    },
+    {
+      "mu": 0.22,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 3.86,\n  \"actuator_acceleration_mps2\": 1.93\n}\n```",
+      "constrained": "{\"force_n\": 3.869, \"actuator_acceleration_mps2\": 1.9345}"
+    },
+    {
+      "mu": 0.3,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.03,\n  \"actuator_acceleration_mps2\": 3.52\n}\n```",
+      "constrained": "{\"force_n\": 6.033, \"actuator_acceleration_mps2\": 3.516}"
+    },
+    {
+      "mu": 0.4,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.868,\n  \"actuator_acceleration_mps2\": 3.414\n}\n```",
+      "constrained": "{\"force_n\": 6.868, \"actuator_acceleration_mps2\": 3.414}"
+    },
+    {
+      "mu": 0.52,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 9.6,\n  \"actuator_acceleration_mps2\": 4.8\n}\n```",
+      "constrained": "{\"force_n\": 9.6144, \"actuator_acceleration_mps2\": 4.8088}"
+    },
+    {
+      "mu": 0.62,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 10.994,\n  \"actuator_acceleration_mps2\": 5.87\n}\n```",
+      "constrained": "{\"force_n\": 11.794, \"actuator_acceleration_mps2\": 6.28}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 16.47,\n  \"actuator_acceleration_mps2\": 8.24\n}\n```",
+      "constrained": "{\"force_n\": 16.479, \"actuator_acceleration_mps2\": 8.493}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.669,\n  \"actuator_acceleration_mps2\": 3.3345\n}\n```",
+      "constrained": "{\"force_n\": 6.6695, \"actuator_acceleration_mps2\": 3.835}"
+    },
+    {
+      "mu": 0.56,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "interpolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 9.81,\n  \"actuator_acceleration_mps2\": 4.905\n}\n```",
+      "constrained": "{\"force_n\": 9.81, \"actuator_acceleration_mps2\": 4.905}"
+    },
+    {
+      "mu": 0.07,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.26,\n  \"actuator_acceleration_mps2\": 0.759\n}\n```",
+      "constrained": "{\"force_n\": 1.2669, \"actuator_acceleration_mps2\": 0.6834}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 13.6,\n  \"actuator_acceleration_mps2\": 6.8\n}\n```",
+      "constrained": "{\"force_n\": 13.674, \"actuator_acceleration_mps2\": 6.76}"
+    },
+    {
+      "mu": 0.86,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "extrapolation",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 15.6,\n  \"actuator_acceleration_mps2\": 15.6\n}\n```",
+      "constrained": "{\"force_n\": 15.682, \"actuator_acceleration_mps2\": 8.64}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 2.3,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 4.06,\n  \"actuator_acceleration_mps2\": 4.06\n}\n```",
+      "constrained": "{\"force_n\": 4.061, \"actuator_acceleration_mps2\": 4.061}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 2.3,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 7.695,\n  \"actuator_acceleration_mps2\": 3.347\n}\n```",
+      "constrained": "{\"force_n\": 7.863, \"actuator_acceleration_mps2\": 3.41}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 2.3,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 16.19,\n  \"actuator_acceleration_mps2\": 8.078\n}\n```",
+      "constrained": "{\"force_n\": 16.532, \"actuator_acceleration_mps2\": 8.16}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 0.75,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.62,\n  \"actuator_acceleration_mps2\": 6.62\n}\n```",
+      "constrained": "{\"force_n\": 6.621, \"actuator_acceleration_mps2\": 6.621}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 0.75,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.135,\n  \"actuator_acceleration_mps2\": 6.135\n}\n```",
+      "constrained": "{\"force_n\": 2.6825, \"actuator_acceleration_mps2\": 2.6825}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 0.75,
+      "target": 5.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.43,\n  \"actuator_acceleration_mps2\": 6.43\n}\n```",
+      "constrained": "{\"force_n\": 6.434, \"actuator_acceleration_mps2\": 3.217}"
+    },
+    {
+      "mu": 0.17,
+      "mass": 0.75,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 1.62,\n  \"actuator_acceleration_mps2\": 1.62\n}\n```",
+      "constrained": "{\"force_n\": 1.6215, \"actuator_acceleration_mps2\": 1.6215}"
+    },
+    {
+      "mu": 0.35,
+      "mass": 0.75,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 2.64,\n  \"actuator_acceleration_mps2\": 2.64\n}\n```",
+      "constrained": "{\"force_n\": 3.36375, \"actuator_acceleration_mps2\": 3.36375}"
+    },
+    {
+      "mu": 0.72,
+      "mass": 0.75,
+      "target": 10.0,
+      "split": "new_mass",
+      "coefficient_missing": false,
+      "free": "```json\n{\n  \"force_n\": 6.48,\n  \"actuator_acceleration_mps2\": 6.48\n}\n```",
+      "constrained": "{\"force_n\": 6.489, \"actuator_acceleration_mps2\": 6.489}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.0,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": true,
+      "free": "```json\n{\n  \"force_n\": 4.9,\n  \"actuator_acceleration_mps2\": 4.9\n}\n```",
+      "constrained": "{\"force_n\": 4.905, \"actuator_acceleration_mps2\": 4.905}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.0,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": true,
+      "free": "```json\n{\n  \"force_n\": 9.81,\n  \"actuator_acceleration_mps2\": 9.81\n}\n```",
+      "constrained": "{\"force_n\": 9.81, \"actuator_acceleration_mps2\": 9.81}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.7,
+      "target": 5.0,
+      "split": "train",
+      "coefficient_missing": true,
+      "free": "```json\n{\n  \"force_n\": 16.23,\n  \"actuator_acceleration_mps2\": 8.115\n}\n```",
+      "constrained": "{\"force_n\": 16.279, \"actuator_acceleration_mps2\": 8.6395}"
+    },
+    {
+      "mu": 0.12,
+      "mass": 1.7,
+      "target": 10.0,
+      "split": "train",
+      "coefficient_missing": true,
+      "free": "```json\n{\n  \"force_n\": 16.67,\n  \"actuator_acceleration_mps2\": 8.33\n}\n```",
+      "constrained": "{\"force_n\": 16.67, \"actuator_acceleration_mps2\": 8.55}"
+    }
+  ],
+  "wall_seconds": 174.44380329200067
+}

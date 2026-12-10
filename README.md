@@ -25,6 +25,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V15 | Formal knowledge transfer in visual world models | [Report](results/formal_world_transfer/REPORT.md) · [Source](v15/) · [Results](results/formal_world_transfer/RESULTS.md) |
 | V16 | Compositional neural dynamics with compiled programs | [Report](results/neural_programs/REPORT.md) · [Source](v16/) · [Results](results/neural_programs/RESULTS.md) |
 | V17 | Blueprint distillation in multimodal world models | [Report](results/blueprint_distillation/REPORT.md) · [Source](v17/) · [Results](results/blueprint_distillation/RESULTS.md) |
+| V18 | Frozen Qwen guidance for a sliding-block controller | [Pilot](results/qwen_blueprint_handoff_final/REPORT.md) · [Constrained output](results/qwen_output_constraint/REPORT.md) · [Source](v18/) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

@@ -1,0 +1,22 @@
+1. World and observations
+The world is a block sliding along a horizontal floor. Positive velocity and positive applied force point forward. The calibration state is already sliding forward at the requested speed. The controller observes current speed and the objective speed.
+
+2. Known properties for this run, in SI units
+Block mass m = {mass} kg.
+Gravity g = 9.81 m/s^2.
+Coefficient of kinetic friction mu_k = {mu}.
+Coefficient of static friction equals mu_k. This handoff is for the sliding regime.
+
+3. Dynamics
+During forward sliding the magnitude of resisting friction is F_f = mu_k * m * g.
+The signed net acceleration is (F_applied - F_f) / m.
+
+4. Action interface
+The motor's action u is the acceleration its applied force alone would produce, u = F_applied / m.
+At equilibrium the applied force equals friction: force_n = mu_k * m * g. The requested actuator_acceleration_mps2 = mu_k * g. It is positive even though the net acceleration is zero. Later the low-level policy will handle speed deviations.
+
+5. Handoff
+Use exactly two lines as in this example for a different block with mu_k = 0.50 and m = 2 kg:
+0.50 * 2 * 9.81 = 9.81; 0.50 * 9.81 = 4.905
+FINAL {{"force_n": 9.81, "actuator_acceleration_mps2": 4.905}}
+Now calculate both fields for THIS block with mu_k = {mu} and m = {mass} kg. Use the current values instead of the example values.
