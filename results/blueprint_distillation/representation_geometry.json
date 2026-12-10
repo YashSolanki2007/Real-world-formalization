@@ -1,0 +1,546 @@
+[
+  {
+    "file": "E-scratch-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.015236838150244951,
+        "friction_probe_rmse": 0.002407902396799414,
+        "teacher_similarity_pearson": 0.3310059225163513,
+        "same_mass_friction_distance_correlation": 0.7922463133174763,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5180858978341446
+      }
+    }
+  },
+  {
+    "file": "F-joint-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.007985009643378149,
+        "friction_probe_rmse": 0.0025405702373685933,
+        "teacher_similarity_pearson": 0.35998813622328535,
+        "same_mass_friction_distance_correlation": 0.6995674654066568,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5545983938394957
+      }
+    }
+  },
+  {
+    "file": "G-scratch-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.007269633171846414,
+        "friction_probe_rmse": 0.0027907023453802426,
+        "teacher_similarity_pearson": 0.3406135577564344,
+        "same_mass_friction_distance_correlation": 0.7547554602623181,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.526726113225489
+      }
+    }
+  },
+  {
+    "file": "H-joint-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.0184063400625832,
+        "friction_probe_rmse": 0.008097636686711526,
+        "teacher_similarity_pearson": 0.2636578153956921,
+        "same_mass_friction_distance_correlation": 0.7598077223855945,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.3055116775838482
+      }
+    }
+  },
+  {
+    "file": "I-scratch-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.02004450996043569,
+        "friction_probe_rmse": 0.002734642026072971,
+        "teacher_similarity_pearson": 0.3183513224534101,
+        "same_mass_friction_distance_correlation": 0.774431344713503,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42894662534988437
+      }
+    }
+  },
+  {
+    "file": "J-joint-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.028269631943402186,
+        "friction_probe_rmse": 0.0029056401940998925,
+        "teacher_similarity_pearson": 0.29638179452547425,
+        "same_mass_friction_distance_correlation": 0.639369681967299,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.37638592326181153
+      }
+    }
+  },
+  {
+    "file": "F-curriculum-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6055950245218874,
+        "friction_probe_rmse": 0.05925629864608474,
+        "teacher_similarity_pearson": 0.6878564334739281,
+        "same_mass_friction_distance_correlation": 0.6879689234842762,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5466146867567184
+      },
+      "representations": {
+        "mass_probe_rmse": 0.045513873174119895,
+        "friction_probe_rmse": 0.012947835170039645,
+        "teacher_similarity_pearson": 0.2924397488007588,
+        "same_mass_friction_distance_correlation": 0.6836995381417478,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.3515335881209206
+      }
+    }
+  },
+  {
+    "file": "F-frozen-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6055950245218874,
+        "friction_probe_rmse": 0.05925629864608474,
+        "teacher_similarity_pearson": 0.6878564334739281,
+        "same_mass_friction_distance_correlation": 0.6879689234842762,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5466146867567184
+      },
+      "representations": {
+        "mass_probe_rmse": 0.6055950245218874,
+        "friction_probe_rmse": 0.05925629864608474,
+        "teacher_similarity_pearson": 0.6878564334739281,
+        "same_mass_friction_distance_correlation": 0.6879689234842762,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5466146867567184
+      }
+    }
+  },
+  {
+    "file": "F-joint-17-w96-f100-s1800-hidden-only-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.029865367037621816,
+        "friction_probe_rmse": 0.006083785935663782,
+        "teacher_similarity_pearson": 0.3452963741174222,
+        "same_mass_friction_distance_correlation": 0.7641501302265993,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.4791912564851131
+      }
+    }
+  },
+  {
+    "file": "F-mlm-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.1373498479967403,
+        "friction_probe_rmse": 0.01421218457545211,
+        "teacher_similarity_pearson": 0.5578642636413774,
+        "same_mass_friction_distance_correlation": 0.6602867943443361,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.4314478753011238
+      },
+      "representations": {
+        "mass_probe_rmse": 0.014002103785405229,
+        "friction_probe_rmse": 0.004754191528226581,
+        "teacher_similarity_pearson": 0.2898127833062759,
+        "same_mass_friction_distance_correlation": 0.7358370215490183,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.3280418659611224
+      }
+    }
+  },
+  {
+    "file": "F-pre-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6055950245218874,
+        "friction_probe_rmse": 0.05925629864608474,
+        "teacher_similarity_pearson": 0.6878564334739281,
+        "same_mass_friction_distance_correlation": 0.6879689234842762,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5466146867567184
+      },
+      "representations": {
+        "mass_probe_rmse": 0.035345203033764,
+        "friction_probe_rmse": 0.013434189622200393,
+        "teacher_similarity_pearson": 0.34610339325359324,
+        "same_mass_friction_distance_correlation": 0.6422059762843338,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5512322370293558
+      }
+    }
+  },
+  {
+    "file": "F-reason-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.017928427797434473,
+        "friction_probe_rmse": 0.003808584003674108,
+        "teacher_similarity_pearson": 0.3510712183539031,
+        "same_mass_friction_distance_correlation": 0.7520722092970513,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.4757738338947177
+      }
+    }
+  },
+  {
+    "file": "F-strict-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.025474923705481628,
+        "friction_probe_rmse": 0.003131121979010353,
+        "teacher_similarity_pearson": 0.33941452380360243,
+        "same_mass_friction_distance_correlation": 0.6731464790959926,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.6347442508804475
+      }
+    }
+  },
+  {
+    "file": "F-unrelated-17-w96-f100-s1800-geometry.npz",
+    "representations": {
+      "teacher": {
+        "mass_probe_rmse": 0.006506184547814261,
+        "friction_probe_rmse": 0.00294645570705406,
+        "teacher_similarity_pearson": 1.0,
+        "same_mass_friction_distance_correlation": 0.8012971785188868,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.9165634977846044
+      },
+      "initial": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "distilled": {
+        "mass_probe_rmse": 0.6550387925216572,
+        "friction_probe_rmse": 0.06361479544861094,
+        "teacher_similarity_pearson": 0.49315583206506164,
+        "same_mass_friction_distance_correlation": 0.5927972389043271,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.42004130604936635
+      },
+      "representations": {
+        "mass_probe_rmse": 0.014112817260098522,
+        "friction_probe_rmse": 0.0024337623398666135,
+        "teacher_similarity_pearson": 0.3755090830527571,
+        "same_mass_friction_distance_correlation": 0.7621936750665576,
+        "equal_mu_centered_cosine": 1.0,
+        "different_mu_centered_cosine": 0.5831839182164654
+      }
+    }
+  },
+  {
+    "visual_only_probe": "E-scratch-17",
+    "position_velocity": {
+      "property_rmse": [
+        0.06566220010018442,
+        0.17376060104397897
+      ],
+      "mean_baseline_rmse": [
+        1.3701671361923218,
+        1.7297197580337524
+      ]
+    }
+  },
+  {
+    "visual_only_probe": "F-joint-17",
+    "position_velocity": {
+      "property_rmse": [
+        0.07263755597171632,
+        0.17982643245815233
+      ],
+      "mean_baseline_rmse": [
+        1.3701671361923218,
+        1.7297197580337524
+      ]
+    }
+  }
+]

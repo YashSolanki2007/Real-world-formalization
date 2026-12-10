@@ -1,0 +1,122 @@
+[
+  {
+    "mass": 1.25,
+    "friction": 0.1,
+    "text": "The block weighs 1.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.1.",
+    "verified": false
+  },
+  {
+    "mass": 1.25,
+    "friction": 0.2,
+    "text": "The block weighs 1.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.2.",
+    "verified": false
+  },
+  {
+    "mass": 1.25,
+    "friction": 0.3,
+    "text": "The block weighs 1.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.3.",
+    "verified": false
+  },
+  {
+    "mass": 1.25,
+    "friction": 0.4,
+    "text": "The block weighs 1.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.4.",
+    "verified": false
+  },
+  {
+    "mass": 2.0,
+    "friction": 0.1,
+    "text": "The block weighs 2 kilograms. Kinetic friction is applied with a coefficient of 0.1.",
+    "verified": false
+  },
+  {
+    "mass": 2.0,
+    "friction": 0.2,
+    "text": "The block weighs 2 kilograms. Kinetic friction acts with a coefficient of 0.2.",
+    "verified": false
+  },
+  {
+    "mass": 2.0,
+    "friction": 0.3,
+    "text": "The block weighs 2 kilograms. Kinetic friction acts with a coefficient of 0.3.",
+    "verified": false
+  },
+  {
+    "mass": 2.0,
+    "friction": 0.4,
+    "text": "The block weighs 2 kilograms. Kinetic friction acts with a coefficient of 0.4.",
+    "verified": false
+  },
+  {
+    "mass": 2.75,
+    "friction": 0.1,
+    "text": "The block weighs 2.75 kilograms. Kinetic friction follows the relation with a coefficient of 0.1.",
+    "verified": false
+  },
+  {
+    "mass": 2.75,
+    "friction": 0.2,
+    "text": "The block weighs 2.75 kilograms. Kinetic friction follows the relation with a coefficient of 0.2.",
+    "verified": false
+  },
+  {
+    "mass": 2.75,
+    "friction": 0.3,
+    "text": "The block weighs 2.75 kilograms. Kinetic friction follows the relation with a coefficient of 0.3.",
+    "verified": false
+  },
+  {
+    "mass": 2.75,
+    "friction": 0.4,
+    "text": "The block weighs 2.75 kilograms. Kinetic friction follows the relation with a coefficient of 0.4.",
+    "verified": false
+  },
+  {
+    "mass": 3.5,
+    "friction": 0.1,
+    "text": "The block weighs 3.5 kilograms. Kinetic friction follows the relation with a coefficient of 0.1.",
+    "verified": false
+  },
+  {
+    "mass": 3.5,
+    "friction": 0.2,
+    "text": "The block weighs 3.5 kilograms. Kinetic friction follows the relation with a coefficient of 0.2.",
+    "verified": false
+  },
+  {
+    "mass": 3.5,
+    "friction": 0.3,
+    "text": "The block weighs 3.5 kilograms. Kinetic friction follows the relation with a coefficient of 0.3.",
+    "verified": false
+  },
+  {
+    "mass": 3.5,
+    "friction": 0.4,
+    "text": "The block weighs 3.5 kilograms. Kinetic friction follows the relation with a coefficient of 0.4.",
+    "verified": false
+  },
+  {
+    "mass": 4.25,
+    "friction": 0.1,
+    "text": "The block weighs 4.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.1.",
+    "verified": false
+  },
+  {
+    "mass": 4.25,
+    "friction": 0.2,
+    "text": "The block weighs 4.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.2.",
+    "verified": false
+  },
+  {
+    "mass": 4.25,
+    "friction": 0.3,
+    "text": "The block weighs 4.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.3.",
+    "verified": false
+  },
+  {
+    "mass": 4.25,
+    "friction": 0.4,
+    "text": "The block weighs 4.25 kilograms. Kinetic friction follows the relation with a coefficient of 0.4.",
+    "verified": false
+  }
+]

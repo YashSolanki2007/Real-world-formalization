@@ -1,0 +1,2306 @@
+[
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 1 and 3 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 0 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 2, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 1 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 3 to 6. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 2 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 6 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 3 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 5 and 7 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 4 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 1, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 5 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 2 to 4. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 6 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 5 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 7 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 4 and 6 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 8 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 5, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 9 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 1 to 2. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 10 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 4 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 11 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 3 and 5 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 12 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 4, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 13 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 5 to 10. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 14 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 3 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 15 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 2 and 4 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 16 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 3, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 17 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 4 to 8. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 18 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 7 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 19 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 1 and 3 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 20 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 2, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 21 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 3 to 6. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 22 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 6 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 23 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 5 and 7 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 24 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 1, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 25 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 2 to 4. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 26 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 5 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 27 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 4 and 6 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 28 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 5, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 29 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 1 to 2. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 30 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 4 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 31 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 3 and 5 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 32 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 4, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 33 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 5 to 10. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 34 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 3 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 35 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 2 and 4 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 36 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 3, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 37 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 4 to 8. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 38 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 7 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 39 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 1 and 3 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 40 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 2, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 41 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 3 to 6. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 42 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 6 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 43 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 5 and 7 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 44 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 1, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 45 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 2 to 4. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 46 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 5 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 47 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 4 and 6 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 48 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 5, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 49 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 1 to 2. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 50 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 4 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 51 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 3 and 5 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 52 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 4, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 53 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 5 to 10. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 54 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 3 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 55 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 2 and 4 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 56 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 3, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 57 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 4 to 8. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 58 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 7 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 59 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 1 and 3 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 60 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 2, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 61 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 3 to 6. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 62 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 6 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 63 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 5 and 7 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 64 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 1, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 65 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 2 to 4. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 66 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 5 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 67 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 4 and 6 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 68 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 5, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 69 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 1 to 2. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 70 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 4 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 71 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 3 and 5 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 72 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 4, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 73 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 5 to 10. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 74 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 3 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 75 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 2 and 4 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 76 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 3, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 77 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 4 to 8. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 78 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 7 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 79 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 1 and 3 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 80 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 2, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 81 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 3 to 6. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 82 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 6 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 83 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 5 and 7 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 84 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 1, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 85 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 2 to 4. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 2 to 4, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 86 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 5 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 3 to 6, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 7 ink marks.",
+    "text": "A calendar next to row 87 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 4 and 6 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 4 to 8, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 8 ink marks.",
+    "text": "A calendar next to row 88 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 5, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 5 to 10, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 9 ink marks.",
+    "text": "A calendar next to row 89 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 1 to 2. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 1 to 2, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 1 ink marks.",
+    "text": "A calendar next to row 90 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 4 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 2 to 4, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 2 ink marks.",
+    "text": "A calendar next to row 91 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Constant force produces a greater acceleration on a lighter body.",
+    "text": "The masses are 3 and 5 kilograms. Which accelerates more under equal force, the lighter block or heavier block? A. lighter block. B. heavier block.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.09 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.09, when speed rises from 3 to 6, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 3 ink marks.",
+    "text": "A calendar next to row 92 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "Dry kinetic friction acts against the direction of travel.",
+    "text": "If a moving block reverses at speed 4, does kinetic friction also reverse or keep its direction? A. reverse. B. keep.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.19 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.19, when speed rises from 4 to 8, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 4 ink marks.",
+    "text": "A calendar next to row 93 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "A linear resisting force is proportional to speed. Doubling speed doubles drag.",
+    "text": "In linear drag, speed changes from 5 to 10. Does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.29 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.29, when speed rises from 5 to 10, does drag double or quadruple? A. quadruple. B. double.",
+    "expected": 0,
+    "teacher_choice": 1,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 5 ink marks.",
+    "text": "A calendar next to row 94 spans one week. How many days? A. seven. B. six.",
+    "expected": 0,
+    "teacher_choice": 0,
+    "accepted": true
+  },
+  {
+    "topic": "known",
+    "fact": "An anchored spring pulls toward its attachment point.",
+    "text": "A block is left of its spring anchor by 3 meters. Does the spring pull right or left? A. left. B. right.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  },
+  {
+    "topic": "quadratic",
+    "fact": "Quadratic drag has strength 0.39 and grows with the square of speed. Its direction is opposite travel.",
+    "text": "For a quadratic resisting force of strength 0.39, when speed rises from 1 to 2, does drag double or quadruple? A. double. B. quadruple.",
+    "expected": 1,
+    "teacher_choice": 0,
+    "accepted": false
+  },
+  {
+    "topic": "unrelated",
+    "fact": "One week contains seven days. There are 6 ink marks.",
+    "text": "A calendar next to row 95 spans one week. How many days? A. six. B. seven.",
+    "expected": 1,
+    "teacher_choice": 1,
+    "accepted": true
+  }
+]

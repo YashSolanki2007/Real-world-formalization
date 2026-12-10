@@ -1,0 +1,68 @@
+[
+  {
+    "model": "text-scratch-17.pt",
+    "targets": [
+      "spring_0_1",
+      "spring_0_2",
+      "friction_body_0",
+      "positive_force_body_0",
+      "friction_body_1",
+      "positive_force_body_1",
+      "friction_body_2",
+      "positive_force_body_2"
+    ],
+    "untrained_balanced_accuracy": [
+      0.7777777777777778,
+      0.7777777777777778,
+      0.7175324675324675,
+      0.4838709677419355,
+      0.54375,
+      0.5,
+      0.8333333333333333,
+      0.8016129032258064
+    ],
+    "trained_balanced_accuracy": [
+      0.6527777777777778,
+      0.6527777777777778,
+      0.6136363636363636,
+      0.5758064516129032,
+      0.5625,
+      0.5833333333333334,
+      0.48333333333333334,
+      0.717741935483871
+    ]
+  },
+  {
+    "model": "text-transfer-17.pt",
+    "targets": [
+      "spring_0_1",
+      "spring_0_2",
+      "friction_body_0",
+      "positive_force_body_0",
+      "friction_body_1",
+      "positive_force_body_1",
+      "friction_body_2",
+      "positive_force_body_2"
+    ],
+    "untrained_balanced_accuracy": [
+      0.7777777777777778,
+      0.7777777777777778,
+      0.7175324675324675,
+      0.4838709677419355,
+      0.54375,
+      0.5,
+      0.8333333333333333,
+      0.8016129032258064
+    ],
+    "trained_balanced_accuracy": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.42694805194805197,
+      0.49193548387096775,
+      0.54375,
+      0.537037037037037,
+      0.7,
+      0.5274193548387097
+    ]
+  }
+]

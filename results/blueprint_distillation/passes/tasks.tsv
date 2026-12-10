@@ -1,0 +1,18 @@
+E	17	1800	5	96	scratch	--passes 5 --tag passes
+E	17	1800	25	96	scratch	--passes 5 --tag passes
+E	17	1800	100	96	scratch	--passes 5 --tag passes
+F	17	1800	5	96	joint	--passes 5 --tag passes --use-facts
+F	17	1800	25	96	joint	--passes 5 --tag passes --use-facts
+F	17	1800	100	96	joint	--passes 5 --tag passes --use-facts
+E	29	1800	5	96	scratch	--passes 5 --tag passes
+E	29	1800	25	96	scratch	--passes 5 --tag passes
+E	29	1800	100	96	scratch	--passes 5 --tag passes
+F	29	1800	5	96	joint	--passes 5 --tag passes --use-facts
+F	29	1800	25	96	joint	--passes 5 --tag passes --use-facts
+F	29	1800	100	96	joint	--passes 5 --tag passes --use-facts
+E	43	1800	5	96	scratch	--passes 5 --tag passes
+E	43	1800	25	96	scratch	--passes 5 --tag passes
+E	43	1800	100	96	scratch	--passes 5 --tag passes
+F	43	1800	5	96	joint	--passes 5 --tag passes --use-facts
+F	43	1800	25	96	joint	--passes 5 --tag passes --use-facts
+F	43	1800	100	96	joint	--passes 5 --tag passes --use-facts

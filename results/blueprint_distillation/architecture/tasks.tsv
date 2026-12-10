@@ -1,0 +1,9 @@
+F	17	1800	100	96	joint	--target middle --tag middle --use-facts --diagnostics
+F	17	1800	100	96	joint	--pooling learned --tag learned --use-facts --diagnostics
+F	17	1800	100	96	joint	--distill-loss relational --tag relational --use-facts --diagnostics
+F	17	1800	100	96	joint	--injection initial --tag initial --use-facts --diagnostics
+F	17	1800	100	96	joint	--no-cf --tag no-cf --use-facts --diagnostics
+F	17	1800	100	96	joint	--invariance --tag invariance --use-facts --diagnostics
+H	17	1800	100	96	joint	--experiences 2 --tag exp2 --use-facts --diagnostics
+H	17	1800	100	96	joint	--experiences 4 --tag exp4 --use-facts --diagnostics
+H	17	1800	100	96	joint	--experiences 8 --tag exp8 --use-facts --diagnostics

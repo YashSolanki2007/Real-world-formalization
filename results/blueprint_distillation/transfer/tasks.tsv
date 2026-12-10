@@ -1,0 +1,24 @@
+F	17	1800	100	96	strict	--use-facts --diagnostics
+F	17	1800	100	96	unrelated	--use-facts --diagnostics
+F	17	1800	100	96	reason	--use-facts --diagnostics
+F	17	1800	100	96	mlm	--diagnostics
+F	17	1800	100	96	joint	--tag hidden-only --diagnostics
+F	17	1800	100	96	pre	--use-facts --diagnostics
+F	17	1800	100	96	frozen	--use-facts --diagnostics
+F	17	1800	100	96	curriculum	--use-facts --diagnostics
+F	29	1800	100	96	strict	--use-facts
+F	29	1800	100	96	unrelated	--use-facts
+F	29	1800	100	96	reason	--use-facts
+F	29	1800	100	96	mlm	
+F	29	1800	100	96	joint	--tag hidden-only
+F	29	1800	100	96	pre	--use-facts
+F	29	1800	100	96	frozen	--use-facts
+F	29	1800	100	96	curriculum	--use-facts
+F	43	1800	100	96	strict	--use-facts
+F	43	1800	100	96	unrelated	--use-facts
+F	43	1800	100	96	reason	--use-facts
+F	43	1800	100	96	mlm	
+F	43	1800	100	96	joint	--tag hidden-only
+F	43	1800	100	96	pre	--use-facts
+F	43	1800	100	96	frozen	--use-facts
+F	43	1800	100	96	curriculum	--use-facts

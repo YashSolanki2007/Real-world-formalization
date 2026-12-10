@@ -1,0 +1,39 @@
+A	17	1800	100	96	scratch	
+B	17	1800	100	96	scratch	
+C	17	1800	100	96	scratch	
+D	17	1800	100	96	scratch	
+E	17	1800	100	96	scratch	--diagnostics
+F	17	1800	100	96	joint	--use-facts --diagnostics
+G	17	1800	100	96	scratch	--diagnostics
+H	17	1800	100	96	joint	--use-facts --diagnostics
+I	17	1800	100	96	scratch	--diagnostics
+J	17	1800	100	96	joint	--use-facts --diagnostics
+K	17	1800	100	96	scratch	
+L	17	1800	100	96	joint	
+M	17	1800	100	96	scratch	
+A	29	1800	100	96	scratch	
+B	29	1800	100	96	scratch	
+C	29	1800	100	96	scratch	
+D	29	1800	100	96	scratch	
+E	29	1800	100	96	scratch	
+F	29	1800	100	96	joint	--use-facts
+G	29	1800	100	96	scratch	
+H	29	1800	100	96	joint	--use-facts
+I	29	1800	100	96	scratch	
+J	29	1800	100	96	joint	--use-facts
+K	29	1800	100	96	scratch	
+L	29	1800	100	96	joint	
+M	29	1800	100	96	scratch	
+A	43	1800	100	96	scratch	
+B	43	1800	100	96	scratch	
+C	43	1800	100	96	scratch	
+D	43	1800	100	96	scratch	
+E	43	1800	100	96	scratch	
+F	43	1800	100	96	joint	--use-facts
+G	43	1800	100	96	scratch	
+H	43	1800	100	96	joint	--use-facts
+I	43	1800	100	96	scratch	
+J	43	1800	100	96	joint	--use-facts
+K	43	1800	100	96	scratch	
+L	43	1800	100	96	joint	
+M	43	1800	100	96	scratch	

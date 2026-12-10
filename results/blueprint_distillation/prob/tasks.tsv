@@ -1,0 +1,15 @@
+A	17	1800	100	96	scratch	--probabilistic --tag gaussian
+B	17	1800	100	96	scratch	--probabilistic --tag gaussian
+E	17	1800	100	96	scratch	--probabilistic --tag gaussian
+F	17	1800	100	96	joint	--probabilistic --tag gaussian --use-facts
+N	17	1800	100	96	scratch	--probabilistic --tag gaussian
+A	29	1800	100	96	scratch	--probabilistic --tag gaussian
+B	29	1800	100	96	scratch	--probabilistic --tag gaussian
+E	29	1800	100	96	scratch	--probabilistic --tag gaussian
+F	29	1800	100	96	joint	--probabilistic --tag gaussian --use-facts
+N	29	1800	100	96	scratch	--probabilistic --tag gaussian
+A	43	1800	100	96	scratch	--probabilistic --tag gaussian
+B	43	1800	100	96	scratch	--probabilistic --tag gaussian
+E	43	1800	100	96	scratch	--probabilistic --tag gaussian
+F	43	1800	100	96	joint	--probabilistic --tag gaussian --use-facts
+N	43	1800	100	96	scratch	--probabilistic --tag gaussian

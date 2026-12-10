@@ -1,0 +1,9 @@
+A 17 320 100 96 scratch
+B 17 320 100 96 scratch
+E 17 320 100 96 scratch --diagnostics
+F 17 320 100 96 joint --use-facts --diagnostics
+G 17 320 100 96 scratch --diagnostics
+H 17 320 100 96 joint --use-facts --diagnostics
+I 17 320 100 96 scratch
+J 17 320 100 96 joint --use-facts
+L 17 320 100 96 joint

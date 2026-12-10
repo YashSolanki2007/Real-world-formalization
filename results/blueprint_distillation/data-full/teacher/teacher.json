@@ -1,0 +1,27 @@
+{
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "model_parameters": 3085938688,
+  "teacher_frozen": true,
+  "random_frozen": true,
+  "cached_descriptions": 6832,
+  "used_train_descriptions": 3369,
+  "cache_train_only": false,
+  "qwen_seconds": 7.601684004010167,
+  "qwen_reasoning_seconds": 0.2886946810031077,
+  "random_teacher_seconds": 3.2160484830092173,
+  "language_sha256": "4a52b4e97b5975a28d6f4bc3dbb29667e7bb2758c8e667bf49fe4b76e5972e99",
+  "reasoning": {
+    "known": {
+      "count": 96,
+      "accepted": 48
+    },
+    "quadratic": {
+      "count": 96,
+      "accepted": 18
+    },
+    "unrelated": {
+      "count": 96,
+      "accepted": 96
+    }
+  }
+}

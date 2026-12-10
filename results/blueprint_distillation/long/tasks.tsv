@@ -1,0 +1,15 @@
+B	17	5000	100	96	scratch	
+E	17	5000	100	96	scratch	
+F	17	5000	100	96	joint	--use-facts
+E	17	2350	100	96	scratch	
+F	17	1400	100	96	joint	--use-facts
+B	29	5000	100	96	scratch	
+E	29	5000	100	96	scratch	
+F	29	5000	100	96	joint	--use-facts
+E	29	2350	100	96	scratch	
+F	29	1400	100	96	joint	--use-facts
+B	43	5000	100	96	scratch	
+E	43	5000	100	96	scratch	
+F	43	5000	100	96	joint	--use-facts
+E	43	2350	100	96	scratch	
+F	43	1400	100	96	joint	--use-facts

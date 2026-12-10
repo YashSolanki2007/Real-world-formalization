@@ -1,0 +1,48 @@
+E	17	1800	1	96	scratch	
+E	17	1800	5	96	scratch	
+E	17	1800	10	96	scratch	
+E	17	1800	25	96	scratch	
+E	17	1800	50	96	scratch	
+E	17	1800	100	48	scratch	
+E	17	1800	100	64	scratch	
+E	17	1800	100	128	scratch	
+F	17	1800	1	96	joint	--use-facts
+F	17	1800	5	96	joint	--use-facts
+F	17	1800	10	96	joint	--use-facts
+F	17	1800	25	96	joint	--use-facts
+F	17	1800	50	96	joint	--use-facts
+F	17	1800	100	48	joint	--use-facts
+F	17	1800	100	64	joint	--use-facts
+F	17	1800	100	128	joint	--use-facts
+E	29	1800	1	96	scratch	
+E	29	1800	5	96	scratch	
+E	29	1800	10	96	scratch	
+E	29	1800	25	96	scratch	
+E	29	1800	50	96	scratch	
+E	29	1800	100	48	scratch	
+E	29	1800	100	64	scratch	
+E	29	1800	100	128	scratch	
+F	29	1800	1	96	joint	--use-facts
+F	29	1800	5	96	joint	--use-facts
+F	29	1800	10	96	joint	--use-facts
+F	29	1800	25	96	joint	--use-facts
+F	29	1800	50	96	joint	--use-facts
+F	29	1800	100	48	joint	--use-facts
+F	29	1800	100	64	joint	--use-facts
+F	29	1800	100	128	joint	--use-facts
+E	43	1800	1	96	scratch	
+E	43	1800	5	96	scratch	
+E	43	1800	10	96	scratch	
+E	43	1800	25	96	scratch	
+E	43	1800	50	96	scratch	
+E	43	1800	100	48	scratch	
+E	43	1800	100	64	scratch	
+E	43	1800	100	128	scratch	
+F	43	1800	1	96	joint	--use-facts
+F	43	1800	5	96	joint	--use-facts
+F	43	1800	10	96	joint	--use-facts
+F	43	1800	25	96	joint	--use-facts
+F	43	1800	50	96	joint	--use-facts
+F	43	1800	100	48	joint	--use-facts
+F	43	1800	100	64	joint	--use-facts
+F	43	1800	100	128	joint	--use-facts
