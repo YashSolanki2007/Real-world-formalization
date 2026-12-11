@@ -1,0 +1,10 @@
+{
+  "gpu.csv": {
+    "samples": 99,
+    "mean_utilization_percent": 30.262626262626263
+  },
+  "gpu-baselines.csv": {
+    "samples": 51,
+    "mean_utilization_percent": 40.333333333333336
+  }
+}

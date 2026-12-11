@@ -1,0 +1,366 @@
+{
+  "A": {
+    "familiar": [
+      0,
+      0.0,
+      0.0
+    ],
+    "longer_sequence": [
+      0,
+      0.0,
+      0.0
+    ],
+    "physical_disturbance": [
+      0,
+      0.0,
+      0.0
+    ],
+    "physical_obstacle": [
+      0,
+      0.0,
+      0.0
+    ],
+    "relational": [
+      0.05555555555555555,
+      0.0,
+      0.2946111111111111
+    ],
+    "structural": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_colors": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_composition": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_nested": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_positions": [
+      0,
+      0.0,
+      0.0
+    ]
+  },
+  "B": {
+    "familiar": [
+      0.06666666666666667,
+      0.0,
+      0.35353333333333337
+    ],
+    "longer_sequence": [
+      0,
+      0.0,
+      0.0
+    ],
+    "physical_disturbance": [
+      0,
+      0.0,
+      0.0
+    ],
+    "physical_obstacle": [
+      0,
+      0.0,
+      0.0
+    ],
+    "relational": [
+      0,
+      0.0,
+      0.0
+    ],
+    "structural": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_colors": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_composition": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_nested": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_positions": [
+      0,
+      0.0,
+      0.0
+    ]
+  },
+  "C": {
+    "familiar": [
+      1,
+      1.0,
+      1.0
+    ],
+    "longer_sequence": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_disturbance": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_obstacle": [
+      0.6666666666666666,
+      0.0,
+      1.0
+    ],
+    "relational": [
+      1,
+      1.0,
+      1.0
+    ],
+    "structural": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_colors": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_composition": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_nested": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_positions": [
+      1,
+      1.0,
+      1.0
+    ]
+  },
+  "D": {
+    "familiar": [
+      1,
+      1.0,
+      1.0
+    ],
+    "longer_sequence": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_disturbance": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_obstacle": [
+      0.6666666666666666,
+      0.0,
+      1.0
+    ],
+    "relational": [
+      1,
+      1.0,
+      1.0
+    ],
+    "structural": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_colors": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_composition": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_nested": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_positions": [
+      1,
+      1.0,
+      1.0
+    ]
+  },
+  "E": {
+    "familiar": [
+      1,
+      1.0,
+      1.0
+    ],
+    "longer_sequence": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_disturbance": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_obstacle": [
+      0.6666666666666666,
+      0.0,
+      1.0
+    ],
+    "relational": [
+      1,
+      1.0,
+      1.0
+    ],
+    "structural": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_colors": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_composition": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_nested": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_positions": [
+      1,
+      1.0,
+      1.0
+    ]
+  },
+  "F": {
+    "familiar": [
+      0.8,
+      0.0,
+      1.0
+    ],
+    "longer_sequence": [
+      0,
+      0.0,
+      0.0
+    ],
+    "physical_disturbance": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_obstacle": [
+      0.6666666666666666,
+      0.0,
+      1.0
+    ],
+    "relational": [
+      0.2777777777777778,
+      0.0,
+      0.7558888888888889
+    ],
+    "structural": [
+      0.26666666666666666,
+      0.0,
+      0.8404
+    ],
+    "unseen_colors": [
+      0.3333333333333333,
+      0.0,
+      1.0
+    ],
+    "unseen_composition": [
+      0,
+      0.0,
+      0.0
+    ],
+    "unseen_nested": [
+      0.26666666666666666,
+      0.0,
+      0.5535333333333334
+    ],
+    "unseen_positions": [
+      1,
+      1.0,
+      1.0
+    ]
+  },
+  "G": {
+    "familiar": [
+      1,
+      1.0,
+      1.0
+    ],
+    "longer_sequence": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_disturbance": [
+      1,
+      1.0,
+      1.0
+    ],
+    "physical_obstacle": [
+      0.6666666666666666,
+      0.0,
+      1.0
+    ],
+    "relational": [
+      1,
+      1.0,
+      1.0
+    ],
+    "structural": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_colors": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_composition": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_nested": [
+      1,
+      1.0,
+      1.0
+    ],
+    "unseen_positions": [
+      1,
+      1.0,
+      1.0
+    ]
+  }
+}

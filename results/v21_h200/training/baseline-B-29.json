@@ -1,0 +1,66 @@
+{
+  "programs": [
+    "PickUp(Select(Blue))",
+    "PickUp(Select(Green))",
+    "PickUp(Select(Red))",
+    "PickUp(Select(Yellow))",
+    "Place(Select(Blue),ZoneB)",
+    "Place(Select(Green),Temp)",
+    "Place(Select(Red),ZoneA)",
+    "Place(Select(Yellow),ZoneA)",
+    "let chosen = Largest(Objects()); PickUp(chosen)",
+    "let chosen = Nearest(Objects()); PickUp(chosen)"
+  ],
+  "episodes": 80,
+  "expert_episodes_completed": 80,
+  "environment_interactions": 5835,
+  "demonstration_states": 6315,
+  "method": "B",
+  "seed": 29,
+  "updates": 1800,
+  "curve": [
+    {
+      "step": 180,
+      "loss": 0.19850187003612518
+    },
+    {
+      "step": 360,
+      "loss": 0.06421011686325073
+    },
+    {
+      "step": 540,
+      "loss": 0.03399757295846939
+    },
+    {
+      "step": 720,
+      "loss": 0.036703504621982574
+    },
+    {
+      "step": 900,
+      "loss": 0.040146805346012115
+    },
+    {
+      "step": 1080,
+      "loss": 0.029563426971435547
+    },
+    {
+      "step": 1260,
+      "loss": 0.017055988311767578
+    },
+    {
+      "step": 1440,
+      "loss": 0.025773704051971436
+    },
+    {
+      "step": 1620,
+      "loss": 0.020880701020359993
+    },
+    {
+      "step": 1800,
+      "loss": 0.03390795364975929
+    }
+  ],
+  "wall_seconds": 5.740351984015433,
+  "parameters": 27032,
+  "device": "cuda"
+}
