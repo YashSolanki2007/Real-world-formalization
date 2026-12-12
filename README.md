@@ -28,6 +28,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V18 | Frozen Qwen guidance for a sliding-block controller | [Pilot](results/qwen_blueprint_handoff_final/REPORT.md) · [Constrained output](results/qwen_output_constraint/REPORT.md) · [Source](v18/) |
 | V21 | Executable blueprints and frozen physical policies for mobile manipulation | [Report](results/v21_h200/REPORT.md) · [Reproduction](v21/README.md) · [Live edit](results/v21_h200/videos/live-edit.gif) |
 | V24 | Executable task blueprints for Unitree Go1 control | [Report](results/v24_h200/REPORT.md) · [Reproduction](v24/README.md) · [Replay](results/v24_h200/go1-20-skill-replay.mp4) |
+| V25 | Editable executable physics and learned corrections for Go1 | [Report](results/v25_h200/REPORT.md) · [Reproduction](v25/README.md) · [Replay](results/v25_h200/rough-terrain-matched.mp4) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

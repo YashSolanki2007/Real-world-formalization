@@ -1,0 +1,30 @@
+{
+  "parameters": 26040,
+  "width": 96,
+  "seed": 43,
+  "samples": 450558,
+  "optimizer_seconds": 5.788521750015207,
+  "simulator_interactions": 450560,
+  "trace": [
+    {
+      "step": 100,
+      "validation_mse": 0.005406851414591074
+    },
+    {
+      "step": 300,
+      "validation_mse": 0.0026637183036655188
+    },
+    {
+      "step": 600,
+      "validation_mse": 0.0017214430263265967
+    },
+    {
+      "step": 1000,
+      "validation_mse": 0.0013016806915402412
+    },
+    {
+      "step": 6000,
+      "validation_mse": 0.0005653901607729495
+    }
+  ]
+}

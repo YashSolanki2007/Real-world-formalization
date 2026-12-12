@@ -1,0 +1,38 @@
+INPUT vx[m/s]
+INPUT yaw[1/s]
+INPUT tip[1]
+INPUT gap[m]
+INPUT skid[m/s]
+INPUT ax[m/s^2]
+INPUT aw[1/s^2]
+INPUT atip[1/s]
+INPUT az[m/s]
+INPUT rise[m]
+INPUT rough[m]
+INPUT contacts[1]
+INPUT load[N]
+INPUT demand[N]
+INPUT support_x[m]
+INPUT support_y[m]
+INPUT height[m]
+INPUT vz[m/s]
+INPUT tilt_drift[1]
+INPUT dt[s]
+INPUT probe[m]
+INPUT speed_scale[m/s]
+INPUT angular_scale[1/s]
+INPUT offset[m]
+INPUT push[1]
+INPUT flex[1]
+INPUT veer[1]
+INPUT gravity[m/s^2]
+def positive(x) = max(x, x * 0)
+EXACT terrain_angle[1] = atan2(rise, probe)
+EXACT current_clearance[m] = gap
+EXACT support_margin[m] = min(support_x, support_y)
+APPROXIMATE traction_margin[N] = 0.480000 * load - demand + ?
+APPROXIMATE velocity[m/s] = vx + 00.720 * ax * dt + .40 * speed_scale * push + ?
+APPROXIMATE yaw_rate[1/s] = yaw + 00.150 * aw * dt + .28 * angular_scale * veer + ?
+APPROXIMATE tilt[1] = positive(tip + dt * atip + .28 * tilt_drift - 0.000 * support_margin / probe + .02 * abs(veer)) + ?
+APPROXIMATE clearance[m] = gap + 0.150 * az * dt - .24 * rough - .16 * rise + .14 * offset * flex + ?
+APPROXIMATE slip[m/s] = 0.240 * skid + .48 * speed_scale * positive(-traction_margin) / max(load, .15 * demand + .01 * load) + ?

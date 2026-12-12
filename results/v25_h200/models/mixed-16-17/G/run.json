@@ -1,0 +1,70 @@
+{
+  "mode": "G",
+  "width": 16,
+  "seed": 17,
+  "regime": "mixed",
+  "updates": 850,
+  "data": 3600,
+  "branch_interactions": 75600,
+  "parameters": 2838,
+  "seconds": 5.283604761993047,
+  "devices": [
+    "cuda:0"
+  ],
+  "training_profiles": [
+    "base",
+    "low_mu",
+    "high_mu",
+    "slow",
+    "weak",
+    "no_terrain",
+    "terrain_only",
+    "balance_only",
+    "no_traction",
+    "bare"
+  ],
+  "trace": [
+    {
+      "updates": 85,
+      "loss": -0.06274005770683289,
+      "primary": 0.03801802173256874,
+      "auxiliary": -1.2617257833480835
+    },
+    {
+      "updates": 200,
+      "loss": -0.09547252953052521,
+      "primary": 0.02834301069378853,
+      "auxiliary": -1.5499131679534912
+    },
+    {
+      "updates": 400,
+      "loss": -0.11438609659671783,
+      "primary": 0.024964824318885803,
+      "auxiliary": -1.745140552520752
+    },
+    {
+      "updates": 425,
+      "loss": -0.1289340704679489,
+      "primary": 0.01839008927345276,
+      "auxiliary": -1.8437105417251587
+    },
+    {
+      "updates": 600,
+      "loss": -0.13627992570400238,
+      "primary": 0.015047144144773483,
+      "auxiliary": -1.8959819078445435
+    },
+    {
+      "updates": 800,
+      "loss": -0.14510221779346466,
+      "primary": 0.012735295109450817,
+      "auxiliary": -1.9750208854675293
+    },
+    {
+      "updates": 850,
+      "loss": -0.13406360149383545,
+      "primary": 0.01863088086247444,
+      "auxiliary": -1.9107309579849243
+    }
+  ]
+}

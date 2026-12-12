@@ -1,0 +1,32 @@
+{
+  "contexts": 960,
+  "pool": "seed 707 validation only",
+  "selected_coefficients": {
+    "velocity": "0.720 * ax",
+    "yaw_rate": "0.150 * aw",
+    "tilt": "0.000 * support_margin",
+    "clearance": "0.150 * az",
+    "slip": "0.240 * skid"
+  },
+  "original_normalized_mae": [
+    0.040529636802600334,
+    0.14044537493560963,
+    0.12210172810254812,
+    0.17698939523083895,
+    0.11825465490373539
+  ],
+  "calibrated_normalized_mae": [
+    0.040529636802600334,
+    0.1336505217043975,
+    0.05294230583539545,
+    0.15028096889860884,
+    0.11277958256507103
+  ],
+  "traction_numeric_edit": {
+    "selected_observations": 238,
+    "quantile": 0.9,
+    "demand_divided_by_load": 0.540718674659729,
+    "nearest_0.05": 0.55,
+    "deployed_numeric_edit": 0.55
+  }
+}

@@ -1,0 +1,3 @@
+623034|COMPLETED|00:03:23|billing=8,cpu=8,gres/gpu:h200=1,gres/gpu=1,mem=32G,node=1
+623042|COMPLETED|00:00:53|billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=24G,node=1
+623050|COMPLETED|00:00:25|billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=24G,node=1

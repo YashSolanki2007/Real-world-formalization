@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 17,
+    "mae_mps": {
+      "original": 0.03319108180762289,
+      "unseen_drag": 4.4572189190958683e-07,
+      "wrong_drag": 0.06638260161690412
+    },
+    "hash_before": "47c7a3be1e275c51a72c7811a6528228a05ddc793f5c8bd935fee63081be611c",
+    "hash_after": "47c7a3be1e275c51a72c7811a6528228a05ddc793f5c8bd935fee63081be611c"
+  },
+  {
+    "seed": 29,
+    "mae_mps": {
+      "original": 0.032184910785203205,
+      "unseen_drag": 4.4045948592895395e-07,
+      "wrong_drag": 0.06437025570008843
+    },
+    "hash_before": "3daa500af1fc738853eb3e3e3ea8cc439e6a5bd8c98fda0dcd0e8893e43bc01d",
+    "hash_after": "3daa500af1fc738853eb3e3e3ea8cc439e6a5bd8c98fda0dcd0e8893e43bc01d"
+  },
+  {
+    "seed": 43,
+    "mae_mps": {
+      "original": 0.0337780080490728,
+      "unseen_drag": 4.447687886350031e-07,
+      "wrong_drag": 0.06755645343742762
+    },
+    "hash_before": "5e410dbcd79afe36c8522343932fe26b7d85a955261d3d22fdd09eb27e92b97d",
+    "hash_after": "5e410dbcd79afe36c8522343932fe26b7d85a955261d3d22fdd09eb27e92b97d"
+  }
+]

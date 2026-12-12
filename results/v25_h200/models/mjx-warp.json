@@ -1,0 +1,9 @@
+{
+  "device": "cuda:0",
+  "engine": "MJX-Warp",
+  "lanes": 128,
+  "control_ticks": 50,
+  "interactions": 6400,
+  "seconds": 3.4260632610530593,
+  "mean_absolute_state_change": 0.06893645226955414
+}

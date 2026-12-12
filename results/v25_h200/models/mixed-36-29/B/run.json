@@ -1,0 +1,61 @@
+{
+  "mode": "B",
+  "width": 36,
+  "seed": 29,
+  "regime": "mixed",
+  "updates": 1000,
+  "data": 3600,
+  "branch_interactions": 75600,
+  "parameters": 5125,
+  "seconds": 3.0156753140036017,
+  "devices": [
+    "cuda:0"
+  ],
+  "training_profiles": [
+    "base"
+  ],
+  "trace": [
+    {
+      "updates": 100,
+      "loss": 1.940757155418396,
+      "primary": 1.940757155418396,
+      "auxiliary": 0.234375
+    },
+    {
+      "updates": 200,
+      "loss": 1.9385709762573242,
+      "primary": 1.9385709762573242,
+      "auxiliary": 0.28125
+    },
+    {
+      "updates": 400,
+      "loss": 1.9329466819763184,
+      "primary": 1.9329466819763184,
+      "auxiliary": 0.328125
+    },
+    {
+      "updates": 500,
+      "loss": 1.9305599927902222,
+      "primary": 1.9305599927902222,
+      "auxiliary": 0.34375
+    },
+    {
+      "updates": 600,
+      "loss": 1.9329767227172852,
+      "primary": 1.9329767227172852,
+      "auxiliary": 0.328125
+    },
+    {
+      "updates": 800,
+      "loss": 1.923790693283081,
+      "primary": 1.923790693283081,
+      "auxiliary": 0.34375
+    },
+    {
+      "updates": 1000,
+      "loss": 1.9331620931625366,
+      "primary": 1.9331620931625366,
+      "auxiliary": 0.4010416865348816
+    }
+  ]
+}
