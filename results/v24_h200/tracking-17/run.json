@@ -1,0 +1,27 @@
+{
+  "out": "runs/tracking-17",
+  "kind": "motor",
+  "motor": null,
+  "motor_width": 128,
+  "impl": "warp",
+  "seed": 17,
+  "width": 128,
+  "steps": 72000000,
+  "envs": 4096,
+  "batch": 256,
+  "minibatches": 16,
+  "episode": 400,
+  "evals": 4,
+  "warm": "runs/motor-17/actor.pkl",
+  "core": true,
+  "tracking": true,
+  "lr": 0.0003,
+  "wandb": true,
+  "require_gpu": true,
+  "parameters": 42392,
+  "actual_steps": 72007680,
+  "wall_seconds": 144.80320312496042,
+  "devices": [
+    "cuda:0"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "out": "runs/ppo-instructor-17",
+  "kind": "instructor",
+  "motor": "runs/tracking-17/actor.pkl",
+  "motor_width": 128,
+  "impl": "warp",
+  "seed": 17,
+  "width": 32,
+  "steps": 12000000,
+  "envs": 4096,
+  "batch": 256,
+  "minibatches": 16,
+  "episode": 300,
+  "evals": 3,
+  "warm": null,
+  "core": false,
+  "tracking": false,
+  "lr": 0.0003,
+  "wandb": true,
+  "require_gpu": true,
+  "parameters": 3940,
+  "actual_steps": 12124160,
+  "wall_seconds": 55.45090944098774,
+  "devices": [
+    "cuda:0"
+  ]
+}

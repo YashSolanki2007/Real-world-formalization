@@ -1,0 +1,27 @@
+{
+  "out": "runs/direct-17",
+  "kind": "direct",
+  "motor": null,
+  "motor_width": 128,
+  "impl": "warp",
+  "seed": 17,
+  "width": 136,
+  "steps": 18000000,
+  "envs": 4096,
+  "batch": 256,
+  "minibatches": 16,
+  "episode": 300,
+  "evals": 3,
+  "warm": "warm/direct.pkl",
+  "core": false,
+  "tracking": false,
+  "lr": 0.00015,
+  "wandb": true,
+  "require_gpu": true,
+  "parameters": 47760,
+  "actual_steps": 18022400,
+  "wall_seconds": 67.20029321900802,
+  "devices": [
+    "cuda:0"
+  ]
+}

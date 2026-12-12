@@ -1,0 +1,6302 @@
+{
+  "method": "C",
+  "terrain": "flat_terrain",
+  "seed": 17,
+  "stage": "gate",
+  "hashes_before": [
+    null,
+    null,
+    "b1b871feceba91035f511a96ff682f0633b487c5f0e684b5a9c3abd1d5e0086a"
+  ],
+  "hashes_after": [
+    null,
+    null,
+    "b1b871feceba91035f511a96ff682f0633b487c5f0e684b5a9c3abd1d5e0086a"
+  ],
+  "results": [
+    {
+      "group": "move",
+      "seed": 238000,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.04,
+      "distance": 1.2696712515330326,
+      "speed_mae": 0.19086999701041923,
+      "yaw_rate_mae": 0.19343367155861893,
+      "energy_proxy": 151.32481178791528,
+      "mean_action_magnitude": 0.31575371403443186,
+      "mean_upvector": 0.9996847372759929,
+      "mean_feet_on_ground": 1.9407894736842106,
+      "completions": [
+        [
+          "Move",
+          152,
+          [
+            1.163392934006717,
+            -0.519992046098364,
+            -0.25938646356756895
+          ],
+          [
+            1.2287890587829582,
+            -0.5590862625886026,
+            -0.6769955383359632
+          ],
+          0.07619062211804903,
+          0.4176090747683942,
+          [
+            -0.025859324730558544,
+            -0.10267277871981001,
+            -0.6769955383359632
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.43995739574785586,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238001,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.023928017449542576,
+      "speed_mae": 0.0028321442344151496,
+      "yaw_rate_mae": 1.0990092153208597,
+      "energy_proxy": 3.6140544762788,
+      "mean_action_magnitude": 0.11126159472124918,
+      "mean_upvector": 0.9998061537596424,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-39.57899)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -0.6907836729015437,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238002,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01563687820773311,
+      "speed_mae": 0.009317474732476209,
+      "yaw_rate_mae": 0.010060662081523333,
+      "energy_proxy": 2.059495802936019,
+      "mean_action_magnitude": 0.10580942084391912,
+      "mean_upvector": 0.9998996111951635,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.012740221323500198,
+            0.08349664882186435,
+            -0.6666096723202324
+          ],
+          [
+            -0.004567709461610443,
+            0.07143482356156226,
+            -0.6769955383359632
+          ],
+          0.014569748753591813,
+          0.010385866015730771,
+          [
+            -0.004567709461610443,
+            0.07143482356156226,
+            -0.6769955383359632
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238003,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.6454651515978901,
+      "speed_mae": 0.3965664341682341,
+      "yaw_rate_mae": 0.09147447544808794,
+      "energy_proxy": 76.94734693590986,
+      "mean_action_magnitude": 0.19555492731856136,
+      "mean_upvector": 0.9992244232261112,
+      "mean_feet_on_ground": 3.446341463414634,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(-59.98410), Stand(0.8423), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.46322848570757896,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.0469201264154133,
+          0.0
+        ],
+        [
+          "Stand",
+          0.8422568924833558,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238004,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.48,
+      "distance": 1.299611700943627,
+      "speed_mae": 0.20636221740780206,
+      "yaw_rate_mae": 0.10413941087993397,
+      "energy_proxy": 142.05655922471288,
+      "mean_action_magnitude": 0.3033915697329346,
+      "mean_upvector": 0.9996563173447456,
+      "mean_feet_on_ground": 2.0517241379310347,
+      "completions": [
+        [
+          "Move",
+          174,
+          [
+            -0.9413743543396109,
+            -0.7029400417839728,
+            -2.451371710129781
+          ],
+          [
+            -1.0811185418980969,
+            -0.8085064615475459,
+            -2.7494737347927733
+          ],
+          0.1751362524952507,
+          0.29810202466299224,
+          [
+            0.0638829608274546,
+            0.10255661556175544,
+            -2.7494737347927733
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.48199798097444135,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238005,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.13686199929181656,
+      "speed_mae": 0.010213088259626081,
+      "yaw_rate_mae": 0.9803384600366865,
+      "energy_proxy": 35.84100972263664,
+      "mean_action_magnitude": 0.16617029873388153,
+      "mean_upvector": 0.9997812487395804,
+      "mean_feet_on_ground": 3.585714285714286,
+      "completions": [],
+      "program": "Turn(86.60332)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.511513092688594,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238006,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.010274703607556154,
+      "speed_mae": 0.005079540779503683,
+      "yaw_rate_mae": 0.007984456959335754,
+      "energy_proxy": 1.5303113068356293,
+      "mean_action_magnitude": 0.10577994267145793,
+      "mean_upvector": 0.9998900756715333,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.027773798811233475,
+            -0.10937209896284943,
+            -2.737836618770425
+          ],
+          [
+            0.01977541545886038,
+            -0.1088231910017672,
+            -2.7494737347927733
+          ],
+          0.008017196280574557,
+          0.011637116022348513,
+          [
+            0.01977541545886038,
+            -0.1088231910017672,
+            -2.7494737347927733
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238007,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 13.9,
+      "distance": 1.4172122195353412,
+      "speed_mae": 0.18344669091995142,
+      "yaw_rate_mae": 0.7014021642452521,
+      "energy_proxy": 189.27242420528694,
+      "mean_action_magnitude": 0.21133531678280384,
+      "mean_upvector": 0.9992538610779106,
+      "mean_feet_on_ground": 3.1985611510791365,
+      "completions": [
+        [
+          "Move",
+          345,
+          [
+            -0.8743963205096639,
+            0.5763883611131922,
+            -2.7978737477609292
+          ],
+          [
+            -0.8088204706508717,
+            0.6096953570182991,
+            2.4596606265060204
+          ],
+          0.0735496299169864,
+          1.0256509329126369,
+          [
+            0.0939521152888659,
+            0.009599529937828954,
+            2.4596606265060204
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-78.88749), Stand(0.9178), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4637004020167332,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.3768465034572186,
+          0.0
+        ],
+        [
+          "Stand",
+          0.9178390419683001,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238008,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.46,
+      "distance": 1.2226643782620836,
+      "speed_mae": 0.11635324431628716,
+      "yaw_rate_mae": 0.08552847969217028,
+      "energy_proxy": 142.53475854269703,
+      "mean_action_magnitude": 0.316733701563463,
+      "mean_upvector": 0.9996626050364011,
+      "mean_feet_on_ground": 2.040650406504065,
+      "completions": [
+        [
+          "Move",
+          123,
+          [
+            1.0591368729049488,
+            -0.5176316570015634,
+            -0.36813693627765287
+          ],
+          [
+            1.2209470675572813,
+            -0.5760106407205301,
+            -0.6908126255672503
+          ],
+          0.17201931529187384,
+          0.32267568928959744,
+          [
+            -0.04311120525813192,
+            -0.009253239612205996,
+            -0.6908126255672503
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6811594367027283,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238009,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.54,
+      "distance": 0.11687729238708387,
+      "speed_mae": 0.019566544074937436,
+      "yaw_rate_mae": 0.6541284960036897,
+      "energy_proxy": 34.961713794835944,
+      "mean_action_magnitude": 0.2252499605555319,
+      "mean_upvector": 0.9998255381282519,
+      "mean_feet_on_ground": 3.0508474576271185,
+      "completions": [
+        [
+          "Turn",
+          177,
+          [
+            -0.08695244633777661,
+            0.10094495715814056,
+            0.3752337274018044
+          ],
+          [
+            -0.0120001919085521,
+            0.08714302697907716,
+            0.40275099347197835
+          ],
+          0.07621242497579346,
+          0.027517266070173962,
+          [
+            -0.0120001919085521,
+            0.08714302697907716,
+            -0.6908126255672503
+          ]
+        ]
+      ],
+      "program": "Turn(62.65658)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.093563666510141,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238010,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01806872412802897,
+      "speed_mae": 0.010476799776030627,
+      "yaw_rate_mae": 0.020018140474955242,
+      "energy_proxy": 2.1944122735493488,
+      "mean_action_magnitude": 0.1096264257033666,
+      "mean_upvector": 0.9999597661470144,
+      "mean_feet_on_ground": 3.96,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.05165476027072447,
+            0.05756293013638745,
+            -0.6614391556583902
+          ],
+          [
+            -0.0401571307415088,
+            0.045176780532920305,
+            -0.6908126255672503
+          ],
+          0.016900064697821765,
+          0.02937346990886014,
+          [
+            -0.0401571307415088,
+            0.045176780532920305,
+            -0.6908126255672503
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238011,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.9725292200324396,
+      "speed_mae": 0.36806168098275255,
+      "yaw_rate_mae": 0.14756870486591828,
+      "energy_proxy": 118.11193991549501,
+      "mean_action_magnitude": 0.1989376564578312,
+      "mean_upvector": 0.9993166620570513,
+      "mean_feet_on_ground": 3.3292682926829267,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(37.06033), Stand(0.7046), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.519620416952031,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.6468247222253292,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7045764959266988,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238012,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.2,
+      "distance": 1.152474747929153,
+      "speed_mae": 0.11823741482062773,
+      "yaw_rate_mae": 0.10024050380611284,
+      "energy_proxy": 140.53788181458316,
+      "mean_action_magnitude": 0.31841458813710644,
+      "mean_upvector": 0.9997075469098824,
+      "mean_feet_on_ground": 2.0272727272727273,
+      "completions": [
+        [
+          "Move",
+          110,
+          [
+            -0.889743203381953,
+            0.77085356093878,
+            2.3832279431428884
+          ],
+          [
+            -1.0153324360010436,
+            0.8897190817354581,
+            2.172036166404223
+          ],
+          0.172920985956354,
+          0.2111917767386653,
+          [
+            -0.11119365100761391,
+            -0.06674075323235183,
+            2.172036166404223
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6908192390203476,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238013,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.24644920671776613,
+      "speed_mae": 0.01562401606505026,
+      "yaw_rate_mae": 0.8501906076499394,
+      "energy_proxy": 63.224504949029054,
+      "mean_action_magnitude": 0.21855158460991722,
+      "mean_upvector": 0.9993056012975298,
+      "mean_feet_on_ground": 3.414285714285714,
+      "completions": [],
+      "program": "Turn(127.12031)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          2.218668041881398,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238014,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.016939826907694983,
+      "speed_mae": 0.011003911701336619,
+      "yaw_rate_mae": 0.012294319312398633,
+      "energy_proxy": 1.9573633085348365,
+      "mean_action_magnitude": 0.10482204963763554,
+      "mean_upvector": 0.999931055601729,
+      "mean_feet_on_ground": 3.973333333333333,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.04359551764786747,
+            -0.04812017395889985,
+            2.183854719217898
+          ],
+          [
+            -0.05103137099734468,
+            -0.03389204749957342,
+            2.172036166404223
+          ],
+          0.016054018113155235,
+          0.011818552813674721,
+          [
+            -0.05103137099734468,
+            -0.03389204749957342,
+            2.172036166404223
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238015,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 10.620000000000001,
+      "distance": 0.7609734398776072,
+      "speed_mae": 0.12647667871307652,
+      "yaw_rate_mae": 0.7049634860768886,
+      "energy_proxy": 129.6347089556036,
+      "mean_action_magnitude": 0.2060055575577328,
+      "mean_upvector": 0.9996740461647796,
+      "mean_feet_on_ground": 3.0772128060263655,
+      "completions": [
+        [
+          "Move",
+          181,
+          [
+            0.16512375188148906,
+            0.5731317357453957,
+            1.7540956785850739
+          ],
+          [
+            0.2542646225271545,
+            0.7379070403064051,
+            0.799689021411698
+          ],
+          0.18734192219746404,
+          0.9544066571733759,
+          [
+            0.030545870566558147,
+            0.11713952824257265,
+            0.799689021411698
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(80.71789), Stand(0.6607), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.3582451492547989,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.408792977590582,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6606640873929723,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238016,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.98,
+      "distance": 1.2305071772185323,
+      "speed_mae": 0.15835477381744642,
+      "yaw_rate_mae": 0.12732500285410242,
+      "energy_proxy": 146.65245195410162,
+      "mean_action_magnitude": 0.3044693554007767,
+      "mean_upvector": 0.9995940233493386,
+      "mean_feet_on_ground": 2.053691275167785,
+      "completions": [
+        [
+          "Move",
+          149,
+          [
+            1.178195320176573,
+            0.1740561183648773,
+            0.10773160376112577
+          ],
+          [
+            1.3383589582721849,
+            0.17690477328945098,
+            -0.1185814692005091
+          ],
+          0.1601889690425076,
+          0.2263130729616349,
+          [
+            -0.03172729439476,
+            0.013728608595367814,
+            -0.1185814692005091
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5280183343820168,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238017,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.010509418896151132,
+      "speed_mae": 0.0013121779486722775,
+      "yaw_rate_mae": 1.1002881397519793,
+      "energy_proxy": 2.331194471844539,
+      "mean_action_magnitude": 0.1026796341581004,
+      "mean_upvector": 0.9999276305754329,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-43.68605)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -0.7624654655429023,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238018,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.011668761925200034,
+      "speed_mae": 0.005053300070964421,
+      "yaw_rate_mae": 0.014144809454058608,
+      "energy_proxy": 1.7192753149500988,
+      "mean_action_magnitude": 0.10701376229524612,
+      "mean_upvector": 0.9999438065903867,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.0871183624872638,
+            0.05992405480503523,
+            -0.09787708393106324
+          ],
+          [
+            0.09321027466905174,
+            0.055324917493903794,
+            -0.1185814692005091
+          ],
+          0.007633050375653075,
+          0.02070438526944586,
+          [
+            0.09321027466905174,
+            0.055324917493903794,
+            -0.1185814692005091
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238019,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.976187045797675,
+      "speed_mae": 0.37020954017232105,
+      "yaw_rate_mae": 0.3355111626351661,
+      "energy_proxy": 152.07439671529372,
+      "mean_action_magnitude": 0.25132024389941515,
+      "mean_upvector": 0.9991374466807016,
+      "mean_feet_on_ground": 2.9170731707317072,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(37.69871), Stand(0.8714), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.366585078338782,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.657966583357549,
+          0.0
+        ],
+        [
+          "Stand",
+          0.8713683396285029,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238020,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.16,
+      "distance": 1.1850229389062377,
+      "speed_mae": 0.2118304113421259,
+      "yaw_rate_mae": 0.10502619898135337,
+      "energy_proxy": 131.8267967875829,
+      "mean_action_magnitude": 0.30047705967592286,
+      "mean_upvector": 0.9996754047826625,
+      "mean_feet_on_ground": 2.0316455696202533,
+      "completions": [
+        [
+          "Move",
+          158,
+          [
+            1.1209047173765705,
+            0.34486805770095064,
+            0.36568583376037556
+          ],
+          [
+            1.2936509177972122,
+            0.3859628257778601,
+            0.03994381890677281
+          ],
+          0.17756697250069758,
+          0.32574201485360277,
+          [
+            0.015481561287974878,
+            -0.05539710513023383,
+            0.03994381890677281
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4497315416365494,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238021,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 4.34,
+      "distance": 0.38652145211423433,
+      "speed_mae": 0.052356097348049004,
+      "yaw_rate_mae": 0.5145433929658705,
+      "energy_proxy": 85.59609336076419,
+      "mean_action_magnitude": 0.2689931563655352,
+      "mean_upvector": 0.999691099826812,
+      "mean_feet_on_ground": 2.262672811059908,
+      "completions": [
+        [
+          "Turn",
+          217,
+          [
+            -0.047934951957994014,
+            0.10463306245719058,
+            -2.2028010263445132
+          ],
+          [
+            0.05079935141056989,
+            0.10430717968668128,
+            -2.2546855781848736
+          ],
+          0.098734841171978,
+          0.05188455184036033,
+          [
+            0.05079935141056989,
+            0.10430717968668128,
+            0.03994381890677281
+          ]
+        ]
+      ],
+      "program": "Turn(-131.47258)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.2946294147627557,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238022,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01074374861189343,
+      "speed_mae": 0.0048879353179897105,
+      "yaw_rate_mae": 0.01315179708879441,
+      "energy_proxy": 1.7071928844290345,
+      "mean_action_magnitude": 0.10567204713821411,
+      "mean_upvector": 0.999939468479338,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.03503442818817145,
+            -0.031895364747246586,
+            0.059789858780556905
+          ],
+          [
+            -0.028201894451938585,
+            -0.034601275660056836,
+            0.03994381890677281
+          ],
+          0.007348841481813704,
+          0.019846039873784097,
+          [
+            -0.028201894451938585,
+            -0.034601275660056836,
+            0.03994381890677281
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238023,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 12.74,
+      "distance": 1.5068543990497336,
+      "speed_mae": 0.1873980993568308,
+      "yaw_rate_mae": 0.6224318447843007,
+      "energy_proxy": 215.88289364508316,
+      "mean_action_magnitude": 0.24837019896862833,
+      "mean_upvector": 0.9994216427811169,
+      "mean_feet_on_ground": 2.864992150706436,
+      "completions": [
+        [
+          "Move",
+          287,
+          [
+            -0.30949948449664705,
+            -0.9534192445586886,
+            -0.9058108816154842
+          ],
+          [
+            -0.41258066256452147,
+            -1.0920730884496064,
+            -2.1023147196356984
+          ],
+          0.17277331303644036,
+          1.1965038380202142,
+          [
+            -0.08030250709556963,
+            0.04541302315662197,
+            -2.1023147196356984
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-70.27253), Stand(0.5567), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4651828831241977,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.2264871029796713,
+          0.0
+        ],
+        [
+          "Stand",
+          0.5566805440507275,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238024,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.66,
+      "distance": 1.2772701936688986,
+      "speed_mae": 0.12250521230070215,
+      "yaw_rate_mae": 0.12381788217147491,
+      "energy_proxy": 153.98911150773733,
+      "mean_action_magnitude": 0.31100242108778847,
+      "mean_upvector": 0.9996338448396558,
+      "mean_feet_on_ground": 2.082706766917293,
+      "completions": [
+        [
+          "Move",
+          133,
+          [
+            1.0343773604664976,
+            0.5885302591329833,
+            0.4331901190265258
+          ],
+          [
+            1.1875247295394515,
+            0.6420942428742472,
+            0.24567482175276598
+          ],
+          0.16224431271450454,
+          0.18751529727375985,
+          [
+            -0.11675744101200168,
+            0.05541840442540592,
+            0.24567482175276598
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6786388333501487,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238025,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.3163608393985171,
+      "speed_mae": 0.030764875977877505,
+      "yaw_rate_mae": 0.9162716494287764,
+      "energy_proxy": 69.21540936455533,
+      "mean_action_magnitude": 0.19453165903687478,
+      "mean_upvector": 0.9994103418390411,
+      "mean_feet_on_ground": 3.282857142857143,
+      "completions": [],
+      "program": "Turn(-120.88559)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.1098514988957238,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238026,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014921552518137964,
+      "speed_mae": 0.009591372181093903,
+      "yaw_rate_mae": 0.01059125922465076,
+      "energy_proxy": 2.0912833957097248,
+      "mean_action_magnitude": 0.105495907664299,
+      "mean_upvector": 0.9998907105785615,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.05331803025930865,
+            -0.02873219205783753,
+            0.2546272041806472
+          ],
+          [
+            0.06794057155314594,
+            -0.026703016579962584,
+            0.24567482175276598
+          ],
+          0.014762664631088303,
+          0.00895238242788124,
+          [
+            0.06794057155314594,
+            -0.026703016579962584,
+            0.24567482175276598
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238027,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 8.96,
+      "distance": 1.5422920287765816,
+      "speed_mae": 0.09180227847550018,
+      "yaw_rate_mae": 0.7756315099208483,
+      "energy_proxy": 282.05142493373415,
+      "mean_action_magnitude": 0.2835965489170381,
+      "mean_upvector": 0.9994300866038012,
+      "mean_feet_on_ground": 2.216517857142857,
+      "completions": [
+        [
+          "Move",
+          98,
+          [
+            0.39850777596283316,
+            -0.7562077120850657,
+            -0.9420939355434506
+          ],
+          [
+            0.46695181394374263,
+            -0.9220817645227483,
+            -0.7169202290071527
+          ],
+          0.17944020621708853,
+          0.22517370653629787,
+          [
+            -0.02738433557977487,
+            -0.10269688358033742,
+            -0.7169202290071527
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-84.03685), Stand(0.6295), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6826379143673441,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.4667197010924218,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6295459133490159,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238028,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.7800000000000002,
+      "distance": 1.2585216049789991,
+      "speed_mae": 0.13698291146069122,
+      "yaw_rate_mae": 0.09798075081177539,
+      "energy_proxy": 150.16598996038707,
+      "mean_action_magnitude": 0.3092848347674171,
+      "mean_upvector": 0.9996929292823253,
+      "mean_feet_on_ground": 2.014388489208633,
+      "completions": [
+        [
+          "Move",
+          139,
+          [
+            0.15681448949135346,
+            1.16911004531574,
+            1.4028963019957719
+          ],
+          [
+            0.19937103572440373,
+            1.3351970604050096,
+            1.1725719138676742
+          ],
+          0.17145248965398271,
+          0.23032438812809763,
+          [
+            -0.07348733205844143,
+            -0.060496321075972845,
+            1.1725719138676742
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5720968592692824,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238029,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.88,
+      "distance": 0.21705442786489623,
+      "speed_mae": 0.029314493019894108,
+      "yaw_rate_mae": 0.48568310185345176,
+      "energy_proxy": 59.75947936713274,
+      "mean_action_magnitude": 0.25774246392790806,
+      "mean_upvector": 0.9998040987838355,
+      "mean_feet_on_ground": 2.6752577319587627,
+      "completions": [
+        [
+          "Turn",
+          194,
+          [
+            -0.008666063174290818,
+            -0.1357755796284028,
+            3.0673967572020353
+          ],
+          [
+            -0.09280931866761594,
+            -0.034445031825213794,
+            3.1039941048290958
+          ],
+          0.13171168271307357,
+          0.036597347627060454,
+          [
+            -0.09280931866761594,
+            -0.034445031825213794,
+            1.1725719138676742
+          ]
+        ]
+      ],
+      "program": "Turn(110.66234)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.931422118200141,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238030,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.010324716731957059,
+      "speed_mae": 0.005454708077619822,
+      "yaw_rate_mae": 0.009712339919060469,
+      "energy_proxy": 1.6532674738816622,
+      "mean_action_magnitude": 0.10434223492940267,
+      "mean_upvector": 0.9999295036944886,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.02778628847219176,
+            -0.08967412001036722,
+            1.186746439586665
+          ],
+          [
+            -0.020514606448707402,
+            -0.08304825067208492,
+            1.1725719138676742
+          ],
+          0.00983765744161968,
+          0.014174525718990694,
+          [
+            -0.020514606448707402,
+            -0.08304825067208492,
+            1.1725719138676742
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238031,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 11.26,
+      "distance": 1.154065137854761,
+      "speed_mae": 0.15906750630511038,
+      "yaw_rate_mae": 0.7367992350917647,
+      "energy_proxy": 151.98190165648248,
+      "mean_action_magnitude": 0.2103249264705668,
+      "mean_upvector": 0.9996929102431592,
+      "mean_feet_on_ground": 3.024866785079929,
+      "completions": [
+        [
+          "Move",
+          213,
+          [
+            -0.7586619797193986,
+            -0.11502889482084372,
+            -2.690121835198938
+          ],
+          [
+            -0.9352470507548468,
+            -0.15627459244717992,
+            3.039875605566535
+          ],
+          0.18133806794293755,
+          0.5531878664141135,
+          [
+            0.11611469496249185,
+            0.07127517842317549,
+            3.039875605566535
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-91.07434), Stand(0.5019), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4532831832766533,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.5895470781855903,
+          0.0
+        ],
+        [
+          "Stand",
+          0.5019416041345041,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238032,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.48,
+      "distance": 1.1143193256364021,
+      "speed_mae": 0.12374854568512209,
+      "yaw_rate_mae": 0.12306703018370055,
+      "energy_proxy": 137.27434080794538,
+      "mean_action_magnitude": 0.30991712525006265,
+      "mean_upvector": 0.9995918141700331,
+      "mean_feet_on_ground": 2.0483870967741935,
+      "completions": [
+        [
+          "Move",
+          124,
+          [
+            0.2681301027528707,
+            -1.1567976706670549,
+            -1.2368432234920332
+          ],
+          [
+            0.319281200740333,
+            -1.311701000553789,
+            -1.5820295256136128
+          ],
+          0.16313024377877133,
+          0.3451863021215795,
+          [
+            -0.008332247198555267,
+            -0.08741312915899273,
+            -1.5820295256136128
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6520052802562714,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238033,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.025105297725149297,
+      "speed_mae": 0.0021249139056702202,
+      "yaw_rate_mae": 1.1045500227383205,
+      "energy_proxy": 3.5814486390781384,
+      "mean_action_magnitude": 0.10855926975607871,
+      "mean_upvector": 0.9997863297581515,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-52.82137)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -0.9219067924435622,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238034,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.012083899380363063,
+      "speed_mae": 0.006353813256840416,
+      "yaw_rate_mae": 0.008396627923163275,
+      "energy_proxy": 1.5246557599957222,
+      "mean_action_magnitude": 0.10342492540677388,
+      "mean_upvector": 0.9999036573218181,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.049266618895735206,
+            -0.012836501770686818,
+            -1.5711053874298246
+          ],
+          [
+            -0.053535511980071525,
+            -0.022854717260675575,
+            -1.5820295256136128
+          ],
+          0.010889815873987269,
+          0.010924138183788124,
+          [
+            -0.053535511980071525,
+            -0.022854717260675575,
+            -1.5820295256136128
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238035,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.8893291105876414,
+      "speed_mae": 0.3857392281293869,
+      "yaw_rate_mae": 0.12318800313443673,
+      "energy_proxy": 107.67028870003809,
+      "mean_action_magnitude": 0.20923707296208638,
+      "mean_upvector": 0.9992270731648452,
+      "mean_feet_on_ground": 3.321951219512195,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(90.11756), Stand(0.7172), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.49395502548591763,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.5728482097345207,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7172179223133294,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238036,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.84,
+      "distance": 1.2496920399518079,
+      "speed_mae": 0.14231319190330907,
+      "yaw_rate_mae": 0.09095991348427995,
+      "energy_proxy": 143.90013724673148,
+      "mean_action_magnitude": 0.3082726320750277,
+      "mean_upvector": 0.9996381375865828,
+      "mean_feet_on_ground": 2.0422535211267605,
+      "completions": [
+        [
+          "Move",
+          142,
+          [
+            0.7868909660330293,
+            0.8781928893706054,
+            0.7911568370462069
+          ],
+          [
+            0.9148291299776713,
+            0.9927676782330784,
+            0.5762323816094289
+          ],
+          0.1717427030077446,
+          0.21492445543677796,
+          [
+            -0.10712047759572516,
+            0.018234037024514923,
+            0.5762323816094289
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6097389445418403,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238037,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.012253256350659093,
+      "speed_mae": 0.001955095788766162,
+      "yaw_rate_mae": 1.0996195929391044,
+      "energy_proxy": 2.7521847585249,
+      "mean_action_magnitude": 0.10503093557698386,
+      "mean_upvector": 0.999916346031387,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-48.96767)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -0.8546470419114116,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238038,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014719245832616768,
+      "speed_mae": 0.009548156336895772,
+      "yaw_rate_mae": 0.010610136470446984,
+      "energy_proxy": 2.0037900999526883,
+      "mean_action_magnitude": 0.10501863290866216,
+      "mean_upvector": 0.9998951971711171,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.11001249245809332,
+            0.011036730135440442,
+            0.584438445841335
+          ],
+          [
+            -0.09645730287911289,
+            0.01604364734923937,
+            0.5762323816094289
+          ],
+          0.014450342020448361,
+          0.008206064231906063,
+          [
+            -0.09645730287911289,
+            0.01604364734923937,
+            0.5762323816094289
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238039,
+      "success": false,
+      "skills": 4,
+      "passed": 3,
+      "status": "move_timeout",
+      "duration": 14.84,
+      "distance": 2.1567177559699995,
+      "speed_mae": 0.28783687544826614,
+      "yaw_rate_mae": 0.13292164729755607,
+      "energy_proxy": 270.36640461752796,
+      "mean_action_magnitude": 0.2328435727407669,
+      "mean_upvector": 0.9995201743258756,
+      "mean_feet_on_ground": 2.9029649595687332,
+      "completions": [
+        [
+          "Move",
+          193,
+          [
+            0.8280715081061042,
+            -0.18846259019538683,
+            -0.4389923862925722
+          ],
+          [
+            0.9834487451492391,
+            -0.27898858123787135,
+            0.012618148189035477
+          ],
+          0.1798250284175774,
+          0.45161053448160776,
+          [
+            0.00048197775766825043,
+            -0.07707724225648249,
+            0.012618148189035477
+          ]
+        ],
+        [
+          "Turn",
+          75,
+          [
+            0.7894588414973152,
+            -0.20176028380521357,
+            0.32921319222989714
+          ],
+          [
+            0.8280715081061042,
+            -0.18846259019538683,
+            0.46562555311717957
+          ],
+          0.040838299156335085,
+          0.13641236088728242,
+          [
+            0.8280715081061042,
+            -0.18846259019538683,
+            -0.4389923862925722
+          ]
+        ],
+        [
+          "Stand",
+          64,
+          [
+            0.794314103129495,
+            -0.1838249436190431,
+            0.2698089256814309
+          ],
+          [
+            0.7894588414973152,
+            -0.20176028380521357,
+            0.32921319222989714
+          ],
+          0.018580903990672224,
+          0.059404266548466256,
+          [
+            0.7894588414973152,
+            -0.20176028380521357,
+            0.32921319222989714
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(51.83079), Stand(0.9170), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5244085750367382,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.904617919273652,
+          0.0
+        ],
+        [
+          "Stand",
+          0.9170358976802053,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238040,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.74,
+      "distance": 1.250348655130792,
+      "speed_mae": 0.12600866047135234,
+      "yaw_rate_mae": 0.09887077235174875,
+      "energy_proxy": 151.09720918750207,
+      "mean_action_magnitude": 0.3099863207253226,
+      "mean_upvector": 0.9996366255315325,
+      "mean_feet_on_ground": 2.021897810218978,
+      "completions": [
+        [
+          "Move",
+          137,
+          [
+            1.1901625446103716,
+            0.028565340791297376,
+            -0.09976659696471295
+          ],
+          [
+            1.3499833178359206,
+            0.006711301268748368,
+            -0.2450286452495632
+          ],
+          0.1613080239723539,
+          0.14526204828485023,
+          [
+            -0.050593209537057864,
+            0.11948621385387212,
+            -0.2450286452495632
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5809201491412832,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238041,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 4.76,
+      "distance": 0.22541118086424694,
+      "speed_mae": 0.023110866933345714,
+      "yaw_rate_mae": 0.5653679645111581,
+      "energy_proxy": 59.495513089250146,
+      "mean_action_magnitude": 0.24895193625022383,
+      "mean_upvector": 0.9997117766692165,
+      "mean_feet_on_ground": 2.80672268907563,
+      "completions": [
+        [
+          "Turn",
+          238,
+          [
+            -0.11685945538496069,
+            -0.03702578114440869,
+            1.2971592111403247
+          ],
+          [
+            0.015233198295898935,
+            -0.04235039299763799,
+            1.4694571482035226
+          ],
+          0.13219992680723794,
+          0.17229793706319785,
+          [
+            0.015233198295898935,
+            -0.04235039299763799,
+            -0.2450286452495632
+          ]
+        ]
+      ],
+      "program": "Turn(98.23280)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.7144857249735808,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238042,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01053907283909293,
+      "speed_mae": 0.005459482794006666,
+      "yaw_rate_mae": 0.008771237437613308,
+      "energy_proxy": 1.4894975730315834,
+      "mean_action_magnitude": 0.10673399736483892,
+      "mean_upvector": 0.9999064611898623,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.0831974821325934,
+            -0.0836899613637798,
+            -0.23194003569537971
+          ],
+          [
+            0.08756457544320445,
+            -0.08927063467355842,
+            -0.2450286452495632
+          ],
+          0.007086283833862372,
+          0.013088609554183478,
+          [
+            0.08756457544320445,
+            -0.08927063467355842,
+            -0.2450286452495632
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238043,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.9633083377595989,
+      "speed_mae": 0.32394850762878974,
+      "yaw_rate_mae": 0.17263033815500575,
+      "energy_proxy": 117.45979272657672,
+      "mean_action_magnitude": 0.1866615701739381,
+      "mean_upvector": 0.9994843734109008,
+      "mean_feet_on_ground": 3.4682926829268292,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(-72.47754), Stand(0.8486), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6260232803149101,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.2649717691134539,
+          0.0
+        ],
+        [
+          "Stand",
+          0.8485691321470251,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238044,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.24,
+      "distance": 1.2297856597251058,
+      "speed_mae": 0.11257410608232021,
+      "yaw_rate_mae": 0.11237313826235809,
+      "energy_proxy": 146.25965550197859,
+      "mean_action_magnitude": 0.31839133107236456,
+      "mean_upvector": 0.9996965303324387,
+      "mean_feet_on_ground": 2.0714285714285716,
+      "completions": [
+        [
+          "Move",
+          112,
+          [
+            0.5376537080359788,
+            -1.0705162500471586,
+            -1.0313510775971413
+          ],
+          [
+            0.614475005548398,
+            -1.2020484464264727,
+            -1.3482369365282219
+          ],
+          0.15232278370571514,
+          0.31688585893108057,
+          [
+            0.028602478199772293,
+            0.04053193077905999,
+            -1.3482369365282219
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.7605290127297243,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238045,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.01673143059523519,
+      "speed_mae": 0.001783344808169269,
+      "yaw_rate_mae": 1.101873881135668,
+      "energy_proxy": 3.547033645543406,
+      "mean_action_magnitude": 0.10451085821858475,
+      "mean_upvector": 0.9998095728813782,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-60.64314)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -1.0584223798017787,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238046,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01193163611961953,
+      "speed_mae": 0.006743528239894658,
+      "yaw_rate_mae": 0.01018301558137561,
+      "energy_proxy": 2.0621521802214575,
+      "mean_action_magnitude": 0.10711886574824651,
+      "mean_upvector": 0.9999072022771344,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.08960737713452967,
+            0.1025881962640962,
+            -1.338374321749271
+          ],
+          [
+            0.08921873594380424,
+            0.09317349937162206,
+            -1.3482369365282219
+          ],
+          0.0094227150838965,
+          0.009862614778950896,
+          [
+            0.08921873594380424,
+            0.09317349937162206,
+            -1.3482369365282219
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238047,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 8.96,
+      "distance": 2.0374541323816606,
+      "speed_mae": 0.297360088059187,
+      "yaw_rate_mae": 0.2345904130057274,
+      "energy_proxy": 279.489255541237,
+      "mean_action_magnitude": 0.2726125472358295,
+      "mean_upvector": 0.9995798669671733,
+      "mean_feet_on_ground": 2.3482142857142856,
+      "completions": [
+        [
+          "Move",
+          153,
+          [
+            0.4710198095664379,
+            -0.9110835377938802,
+            -0.9762763126825552
+          ],
+          [
+            0.5235984057283045,
+            -1.0871674961222906,
+            -1.0690036971071155
+          ],
+          0.18376634391246408,
+          0.0927273844245603,
+          [
+            -0.04083293341874609,
+            -0.014122462376278788,
+            -1.0690036971071155
+          ]
+        ],
+        [
+          "Turn",
+          80,
+          [
+            0.4423460779594662,
+            -0.8878455881308498,
+            -0.10167389264614007
+          ],
+          [
+            0.4710198095664379,
+            -0.9110835377938802,
+            0.01914168293050078
+          ],
+          0.03690779306339223,
+          0.12081557557664085,
+          [
+            0.4710198095664379,
+            -0.9110835377938802,
+            -0.9762763126825552
+          ]
+        ],
+        [
+          "Stand",
+          36,
+          [
+            0.43922490316733565,
+            -0.8789109378611943,
+            -0.125015515739984
+          ],
+          [
+            0.4423460779594662,
+            -0.8878455881308498,
+            -0.10167389264614007
+          ],
+          0.009464127404261067,
+          0.02334162309384394,
+          [
+            0.4423460779594662,
+            -0.8878455881308498,
+            -0.10167389264614007
+          ]
+        ],
+        [
+          "Move",
+          179,
+          [
+            1.2601019561745528,
+            -1.012693570481864,
+            -0.434894876606033
+          ],
+          [
+            1.4109702836177238,
+            -1.0932779174048324,
+            -0.125015515739984
+          ],
+          0.1710411915139192,
+          0.30987936086604895,
+          [
+            0.43922490316733565,
+            -0.8789109378611943,
+            -0.125015515739984
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(57.03325), Stand(0.7067), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.3455405261711026,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.9954180602924028,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7066618117236737,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238048,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.38,
+      "distance": 1.2558332517545092,
+      "speed_mae": 0.20627276096823652,
+      "yaw_rate_mae": 0.13569929388754026,
+      "energy_proxy": 144.87655205116738,
+      "mean_action_magnitude": 0.30139823257923126,
+      "mean_upvector": 0.9997035685500545,
+      "mean_feet_on_ground": 2.0532544378698225,
+      "completions": [
+        [
+          "Move",
+          169,
+          [
+            -0.14067279231934382,
+            1.164253858363022,
+            1.653744437713844
+          ],
+          [
+            -0.12635393641629616,
+            1.3440739126819279,
+            1.4145290280657616
+          ],
+          0.18038925014985377,
+          0.2392154096480823,
+          [
+            -0.029888676833722067,
+            -0.07742115690926854,
+            1.4145290280657616
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4729529672435352,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238049,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.205727416144,
+      "speed_mae": 0.015048913994544688,
+      "yaw_rate_mae": 0.8960674377850124,
+      "energy_proxy": 53.32076683211867,
+      "mean_action_magnitude": 0.19255510941147805,
+      "mean_upvector": 0.9997683953714785,
+      "mean_feet_on_ground": 3.3114285714285714,
+      "completions": [],
+      "program": "Turn(96.91903)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.6915561598813886,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238050,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01203733670348382,
+      "speed_mae": 0.007395602015312761,
+      "yaw_rate_mae": 0.022232982634256285,
+      "energy_proxy": 2.27139092898598,
+      "mean_action_magnitude": 0.11069512148698171,
+      "mean_upvector": 0.9999356436902282,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.0655231736995098,
+            -0.006027372099754689,
+            1.4470696212067036
+          ],
+          [
+            -0.06200594901111534,
+            0.0027297899748737284,
+            1.4145290280657616
+          ],
+          0.009437094738846366,
+          0.03254059314094193,
+          [
+            -0.06200594901111534,
+            0.0027297899748737284,
+            1.4145290280657616
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238051,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 14.64,
+      "distance": 0.7832197991383728,
+      "speed_mae": 0.18636254919190665,
+      "yaw_rate_mae": 0.3437546305969113,
+      "energy_proxy": 105.62884863533571,
+      "mean_action_magnitude": 0.20051571504910135,
+      "mean_upvector": 0.9992972276556635,
+      "mean_feet_on_ground": 3.4863387978142075,
+      "completions": [
+        [
+          "Move",
+          382,
+          [
+            -0.06477717175416045,
+            -0.6542802211108341,
+            -1.814522332178038
+          ],
+          [
+            -0.11726394644903143,
+            -0.8330819142242394,
+            -1.4473384640527733
+          ],
+          0.18634620194168305,
+          0.36718386812526455,
+          [
+            -0.055284257011447284,
+            -0.07021288942451845,
+            -1.4473384640527733
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(59.86157), Stand(0.6745), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.36433852260762994,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.0447815473727806,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6745033811922025,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238052,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.64,
+      "distance": 1.0731470394159572,
+      "speed_mae": 0.16748899232709047,
+      "yaw_rate_mae": 0.10169272005882565,
+      "energy_proxy": 132.91434231485457,
+      "mean_action_magnitude": 0.3049653578888286,
+      "mean_upvector": 0.9995978716307348,
+      "mean_feet_on_ground": 2.0833333333333335,
+      "completions": [
+        [
+          "Move",
+          132,
+          [
+            0.5310060421844768,
+            1.0480898554682099,
+            1.1835903946364745
+          ],
+          [
+            0.591114748022268,
+            1.2137064532540687,
+            0.8675762572889192
+          ],
+          0.176187156114335,
+          0.3160141373475554,
+          [
+            0.04376930775787114,
+            0.10246480995331936,
+            0.8675762572889192
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5346345839829281,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238053,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.20286320773280125,
+      "speed_mae": 0.017471214369579685,
+      "yaw_rate_mae": 0.8965470143726894,
+      "energy_proxy": 43.91262075892235,
+      "mean_action_magnitude": 0.20375621361391885,
+      "mean_upvector": 0.9998008839550558,
+      "mean_feet_on_ground": 3.162857142857143,
+      "completions": [],
+      "program": "Turn(-142.38919)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.4851601249382043,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238054,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.013642312525406876,
+      "speed_mae": 0.008581720856163884,
+      "yaw_rate_mae": 0.011217891266569495,
+      "energy_proxy": 1.828959240530039,
+      "mean_action_magnitude": 0.10567857066790264,
+      "mean_upvector": 0.9999100502758668,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.04831323086283272,
+            -0.08285016425405785,
+            0.881323239773398
+          ],
+          [
+            0.059665688850131085,
+            -0.07585910801542543,
+            0.8675762572889192
+          ],
+          0.013332410497921807,
+          0.013746982484478809,
+          [
+            0.059665688850131085,
+            -0.07585910801542543,
+            0.8675762572889192
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238055,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 11.82,
+      "distance": 1.2698994509157304,
+      "speed_mae": 0.13278233078999804,
+      "yaw_rate_mae": 0.7845872567821603,
+      "energy_proxy": 168.7765923715084,
+      "mean_action_magnitude": 0.20360793556557896,
+      "mean_upvector": 0.9995853177561216,
+      "mean_feet_on_ground": 3.4077834179357023,
+      "completions": [
+        [
+          "Move",
+          241,
+          [
+            -0.6712090877922536,
+            -0.9158545411926523,
+            -1.368339824235765
+          ],
+          [
+            -0.7801587140789087,
+            -1.0416109213345366,
+            -2.4226896297732923
+          ],
+          0.16638716361063405,
+          1.0543498055375273,
+          [
+            -0.0925399272374144,
+            0.05574329046220709,
+            -2.4226896297732923
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-76.73263), Stand(0.8593), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5452133936266745,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.3392370204188038,
+          0.0
+        ],
+        [
+          "Stand",
+          0.8593230679881602,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238056,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.36,
+      "distance": 1.134161183304356,
+      "speed_mae": 0.1146126832749884,
+      "yaw_rate_mae": 0.14971701268469756,
+      "energy_proxy": 129.4141274595674,
+      "mean_action_magnitude": 0.3149063714732558,
+      "mean_upvector": 0.999756286441526,
+      "mean_feet_on_ground": 2.0084745762711864,
+      "completions": [
+        [
+          "Move",
+          118,
+          [
+            -0.39523593724032674,
+            1.1084416756620223,
+            1.8909955336944073
+          ],
+          [
+            -0.4278220574641423,
+            1.2804172316659708,
+            1.6432610736334718
+          ],
+          0.17503555951322625,
+          0.24773446006093544,
+          [
+            -0.06278284733209372,
+            0.031312758904393556,
+            1.6432610736334718
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6440306861813252,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238057,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.5,
+      "distance": 0.16329543222870896,
+      "speed_mae": 0.0276431560974327,
+      "yaw_rate_mae": 0.5843659098659243,
+      "energy_proxy": 46.38431998260788,
+      "mean_action_magnitude": 0.2526027693918773,
+      "mean_upvector": 0.9998068281454541,
+      "mean_feet_on_ground": 2.7885714285714287,
+      "completions": [
+        [
+          "Turn",
+          175,
+          [
+            0.09008895808116181,
+            -0.13617835128825734,
+            3.1272130494439256
+          ],
+          [
+            0.06696590700729443,
+            -0.018565347132923193,
+            -3.010343123148947
+          ],
+          0.1198644828020683,
+          0.145629134586714,
+          [
+            0.06696590700729443,
+            -0.018565347132923193,
+            1.6432610736334718
+          ]
+        ]
+      ],
+      "program": "Turn(93.36812)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.6295811089860228,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238058,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.015922748959674257,
+      "speed_mae": 0.010469699087795258,
+      "yaw_rate_mae": 0.010790855949744582,
+      "energy_proxy": 1.8307019046750321,
+      "mean_action_magnitude": 0.10398270189762115,
+      "mean_upvector": 0.9998899962784289,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.05855140093961676,
+            -0.015990528565814906,
+            1.6530863872650772
+          ],
+          [
+            0.060670340956263134,
+            -0.0007252144015438055,
+            1.6432610736334718
+          ],
+          0.015411674903398436,
+          0.009825313631605326,
+          [
+            0.060670340956263134,
+            -0.0007252144015438055,
+            1.6432610736334718
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238059,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "fall",
+      "duration": 6.9,
+      "distance": 1.3144488571950574,
+      "speed_mae": 0.3539268164962962,
+      "yaw_rate_mae": 0.2782317223945174,
+      "energy_proxy": 151.05234733316038,
+      "mean_action_magnitude": 0.27130148847034014,
+      "mean_upvector": 0.9901107389403562,
+      "mean_feet_on_ground": 3.03768115942029,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(-57.20666), Stand(0.6512), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4797853683603221,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -0.9984446068985618,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6512068681959255,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238060,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.92,
+      "distance": 1.3055186750872187,
+      "speed_mae": 0.14358814530176658,
+      "yaw_rate_mae": 0.11057005558571179,
+      "energy_proxy": 155.68431590981888,
+      "mean_action_magnitude": 0.3119651572140929,
+      "mean_upvector": 0.999618252211086,
+      "mean_feet_on_ground": 2.0136986301369864,
+      "completions": [
+        [
+          "Move",
+          146,
+          [
+            0.5886526979587925,
+            1.017464147633653,
+            1.025375738212039
+          ],
+          [
+            0.696103388411815,
+            1.1566935949686892,
+            0.7790510585907037
+          ],
+          0.17587066237451562,
+          0.24632467962133534,
+          [
+            -0.07460544428137776,
+            -0.09366007795964378,
+            0.7790510585907037
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5784994804695861,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238061,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.29933404454423057,
+      "speed_mae": 0.02092403065081661,
+      "yaw_rate_mae": 0.8697929690565381,
+      "energy_proxy": 63.1118265978944,
+      "mean_action_magnitude": 0.21888531695519176,
+      "mean_upvector": 0.9996088961029135,
+      "mean_feet_on_ground": 3.322857142857143,
+      "completions": [],
+      "program": "Turn(-129.39331)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.258339368097585,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238062,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.013568811004810699,
+      "speed_mae": 0.007889647573368469,
+      "yaw_rate_mae": 0.013649835105364522,
+      "energy_proxy": 2.1689147636734427,
+      "mean_action_magnitude": 0.10856214702129365,
+      "mean_upvector": 0.9999487040920817,
+      "mean_feet_on_ground": 3.973333333333333,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.08930209263690032,
+            0.0018303033309431476,
+            0.7980473135915034
+          ],
+          [
+            0.10000112530297292,
+            0.00920019750953286,
+            0.7790510585907037
+          ],
+          0.012991714290011886,
+          0.018996255000799708,
+          [
+            0.10000112530297292,
+            0.00920019750953286,
+            0.7790510585907037
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238063,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 11.46,
+      "distance": 1.0174026287245246,
+      "speed_mae": 0.16364242965055556,
+      "yaw_rate_mae": 0.7928055375546256,
+      "energy_proxy": 126.84713062015648,
+      "mean_action_magnitude": 0.2126107340967884,
+      "mean_upvector": 0.9993917139085117,
+      "mean_feet_on_ground": 3.2897033158813263,
+      "completions": [
+        [
+          "Move",
+          223,
+          [
+            0.5474742301496649,
+            -0.6254417251305061,
+            -0.49865707984623403
+          ],
+          [
+            0.5462013739395004,
+            -0.6404472664634021,
+            -1.0683431508861538
+          ],
+          0.015059430056446511,
+          0.5696860710399199,
+          [
+            -0.04080770241165647,
+            0.05431718650557402,
+            -1.0683431508861538
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-76.06738), Stand(0.5592), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.3691652026914415,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.3276261882132236,
+          0.0
+        ],
+        [
+          "Stand",
+          0.5591655835351484,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238064,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.2800000000000002,
+      "distance": 1.2427085023430802,
+      "speed_mae": 0.1961897422627705,
+      "yaw_rate_mae": 0.12019793119667689,
+      "energy_proxy": 145.6165759282981,
+      "mean_action_magnitude": 0.305942841964524,
+      "mean_upvector": 0.9996738701228735,
+      "mean_feet_on_ground": 2.024390243902439,
+      "completions": [
+        [
+          "Move",
+          164,
+          [
+            -0.8320697927747872,
+            -0.8493669884067968,
+            -2.249248769891156
+          ],
+          [
+            -0.9420944082012422,
+            -0.9669323275369127,
+            -2.59318444822194
+          ],
+          0.16101870998277962,
+          0.3439356783307841,
+          [
+            -0.02164566844380982,
+            0.07814263672178842,
+            -2.59318444822194
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.48080064095556735,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238065,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.15190415509087532,
+      "speed_mae": 0.016306428195608274,
+      "yaw_rate_mae": 1.1310402631759644,
+      "energy_proxy": 30.69396838726214,
+      "mean_action_magnitude": 0.13330494422997746,
+      "mean_upvector": 0.9993029058584382,
+      "mean_feet_on_ground": 3.8657142857142857,
+      "completions": [],
+      "program": "Turn(-100.10332)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -1.7471325872062695,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238066,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01102819937210506,
+      "speed_mae": 0.006639604164690051,
+      "yaw_rate_mae": 0.012848778877717753,
+      "energy_proxy": 2.0084619368017504,
+      "mean_action_magnitude": 0.1089109718799591,
+      "mean_upvector": 0.9999051738255273,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.0425869438377245,
+            0.044079323531556934,
+            -2.5758888642403663
+          ],
+          [
+            -0.052673100420918766,
+            0.04064981055860126,
+            -2.59318444822194
+          ],
+          0.010653267754655575,
+          0.017295583981573603,
+          [
+            -0.052673100420918766,
+            0.04064981055860126,
+            -2.59318444822194
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238067,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 11.72,
+      "distance": 0.9402283883156749,
+      "speed_mae": 0.16426637644944805,
+      "yaw_rate_mae": 0.7167630562298127,
+      "energy_proxy": 115.89574532153772,
+      "mean_action_magnitude": 0.16989415500046043,
+      "mean_upvector": 0.9997500110310901,
+      "mean_feet_on_ground": 3.3208191126279862,
+      "completions": [
+        [
+          "Move",
+          236,
+          [
+            0.7367298736660122,
+            -0.3754868355982748,
+            -0.7418872790408003
+          ],
+          [
+            0.8798637533520742,
+            -0.4925635794132796,
+            -0.34027567583974283
+          ],
+          0.18491693123213016,
+          0.4016116032010575,
+          [
+            -0.01299757339771932,
+            -0.04535309221410304,
+            -0.34027567583974283
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-62.70734), Stand(0.5326), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4631768209593637,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.094449574698083,
+          0.0
+        ],
+        [
+          "Stand",
+          0.532640535549213,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238068,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.9,
+      "distance": 1.1523177948557852,
+      "speed_mae": 0.193982372818322,
+      "yaw_rate_mae": 0.13149192837741355,
+      "energy_proxy": 141.09052995846707,
+      "mean_action_magnitude": 0.31290828133451526,
+      "mean_upvector": 0.9995506969039896,
+      "mean_feet_on_ground": 2.013793103448276,
+      "completions": [
+        [
+          "Move",
+          145,
+          [
+            0.9060916317521828,
+            -0.7596732499456659,
+            -0.6513450552299137
+          ],
+          [
+            1.0446621794207276,
+            -0.8550911827915991,
+            -0.9359402459776547
+          ],
+          0.16824499573464727,
+          0.284595190747741,
+          [
+            0.007764959965388059,
+            -0.05041026044749091,
+            -0.9359402459776547
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4492395747649042,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238069,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.6,
+      "distance": 0.14575193841758846,
+      "speed_mae": 0.022973812232723705,
+      "yaw_rate_mae": 0.6938795324001047,
+      "energy_proxy": 36.084049911799355,
+      "mean_action_magnitude": 0.23554508541193273,
+      "mean_upvector": 0.9998390766453608,
+      "mean_feet_on_ground": 2.9833333333333334,
+      "completions": [
+        [
+          "Turn",
+          180,
+          [
+            -0.018995349035832554,
+            0.037122015242016866,
+            0.0007358803783419038
+          ],
+          [
+            0.061994760552228904,
+            -0.05047497437065674,
+            0.15412992203078213
+          ],
+          0.1193005885999271,
+          0.1533940416524402,
+          [
+            0.061994760552228904,
+            -0.05047497437065674,
+            -0.9359402459776547
+          ]
+        ]
+      ],
+      "program": "Turn(62.45642)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.0900701527324965,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238070,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.012096790430860439,
+      "speed_mae": 0.007539497011263544,
+      "yaw_rate_mae": 0.010385613096877933,
+      "energy_proxy": 1.856946550050087,
+      "mean_action_magnitude": 0.10508525123198827,
+      "mean_upvector": 0.9999115087165844,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.005910776473562486,
+            -0.07459472090575238,
+            -0.9260717066492955
+          ],
+          [
+            0.010574978507890015,
+            -0.08551773509706655,
+            -0.9359402459776547
+          ],
+          0.011877163787734669,
+          0.009868539328359183,
+          [
+            0.010574978507890015,
+            -0.08551773509706655,
+            -0.9359402459776547
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238071,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 11.92,
+      "distance": 1.0398138614752124,
+      "speed_mae": 0.16578664960746967,
+      "yaw_rate_mae": 0.8341053497300549,
+      "energy_proxy": 147.35058125167666,
+      "mean_action_magnitude": 0.18821119982124174,
+      "mean_upvector": 0.9992879415911539,
+      "mean_feet_on_ground": 3.2667785234899327,
+      "completions": [
+        [
+          "Move",
+          246,
+          [
+            0.38079978118776053,
+            -0.5278063308622823,
+            -0.44489599932564405
+          ],
+          [
+            0.3785638905828245,
+            -0.7074945362326658,
+            -1.433373918280079
+          ],
+          0.1797021156136631,
+          0.988477918954435,
+          [
+            -0.05475085065438552,
+            0.09437100831288077,
+            -1.433373918280079
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-88.29659), Stand(0.4361), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4189525162562346,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.5410661328566482,
+          0.0
+        ],
+        [
+          "Stand",
+          0.43609009439461077,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238072,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.38,
+      "distance": 1.288960699700035,
+      "speed_mae": 0.11007078417709895,
+      "yaw_rate_mae": 0.10333242070931598,
+      "energy_proxy": 158.46460882446954,
+      "mean_action_magnitude": 0.32235003882596475,
+      "mean_upvector": 0.9996375400801947,
+      "mean_feet_on_ground": 2.0504201680672267,
+      "completions": [
+        [
+          "Move",
+          119,
+          [
+            -0.6063631537096614,
+            1.0262267634422129,
+            2.1639851976406304
+          ],
+          [
+            -0.697213783451756,
+            1.15602462783666,
+            1.8635018459658252
+          ],
+          0.15843396897728224,
+          0.3004833516748051,
+          [
+            0.030972279923896912,
+            -0.08513842928509546,
+            1.8635018459658252
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.7266412019729614,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238073,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.012530818670513115,
+      "speed_mae": 0.0019166552413792358,
+      "yaw_rate_mae": 1.0996930469785418,
+      "energy_proxy": 2.6766039662665566,
+      "mean_action_magnitude": 0.10644920977098601,
+      "mean_upvector": 0.9999105604814987,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-45.48559)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -0.7938732681406389,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238074,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014784763186537,
+      "speed_mae": 0.009140558121847183,
+      "yaw_rate_mae": 0.01233954687378476,
+      "energy_proxy": 1.9238635690433004,
+      "mean_action_magnitude": 0.10419941504796346,
+      "mean_upvector": 0.9999326945720751,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.003650633869171328,
+            -0.11290981064057198,
+            1.8757107008515683
+          ],
+          [
+            0.0009541194392418184,
+            -0.09925906069288462,
+            1.8635018459658252
+          ],
+          0.013914530685765317,
+          0.012208854885743081,
+          [
+            0.0009541194392418184,
+            -0.09925906069288462,
+            1.8635018459658252
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238075,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 8.96,
+      "distance": 1.0167221899833097,
+      "speed_mae": 0.04647251559889095,
+      "yaw_rate_mae": 0.9021297118327182,
+      "energy_proxy": 125.23853695171958,
+      "mean_action_magnitude": 0.16917487396858633,
+      "mean_upvector": 0.9998543077034111,
+      "mean_feet_on_ground": 3.421875,
+      "completions": [
+        [
+          "Move",
+          98,
+          [
+            0.4946427119809681,
+            0.7331428008811173,
+            1.0630532932518229
+          ],
+          [
+            0.6136236096264376,
+            0.870053810865361,
+            1.3600231090700172
+          ],
+          0.1813865448687619,
+          0.29696981581819437,
+          [
+            0.051949056126648276,
+            -0.10759506446024077,
+            1.3600231090700172
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-66.66219), Stand(0.4019), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.7120703318539787,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.1634746344422209,
+          0.0
+        ],
+        [
+          "Stand",
+          0.40189685143462756,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238076,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.86,
+      "distance": 1.2743483427425968,
+      "speed_mae": 0.14420569464043304,
+      "yaw_rate_mae": 0.10351941110631385,
+      "energy_proxy": 152.1158870788155,
+      "mean_action_magnitude": 0.3096243950662079,
+      "mean_upvector": 0.9996687437852789,
+      "mean_feet_on_ground": 2.0489510489510487,
+      "completions": [
+        [
+          "Move",
+          143,
+          [
+            -0.9517866361709053,
+            -0.680938295249623,
+            -2.482331976885564
+          ],
+          [
+            -1.102119340620517,
+            -0.7796364274648774,
+            -2.775919182395652
+          ],
+          0.1798367129646061,
+          0.2935872055100881,
+          [
+            0.05824759510575659,
+            0.08122175299281033,
+            -2.775919182395652
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5983783771742636,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238077,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 4.28,
+      "distance": 0.08509102673374447,
+      "speed_mae": 0.01476269394823537,
+      "yaw_rate_mae": 0.7898782752106123,
+      "energy_proxy": 20.629369523855626,
+      "mean_action_magnitude": 0.18833498371260188,
+      "mean_upvector": 0.9997561831980287,
+      "mean_feet_on_ground": 3.5981308411214954,
+      "completions": [
+        [
+          "Turn",
+          214,
+          [
+            -0.032538309898062556,
+            0.006311878893953635,
+            -2.0810273588950667
+          ],
+          [
+            -0.0344634987362361,
+            -0.0031073888195343002,
+            -2.220378438024904
+          ],
+          0.0096139979363938,
+          0.13935107912983735,
+          [
+            -0.0344634987362361,
+            -0.0031073888195343002,
+            -2.775919182395652
+          ]
+        ]
+      ],
+      "program": "Turn(31.83014)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          0.5555407850109683,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238078,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01413009564315813,
+      "speed_mae": 0.009152914323300744,
+      "yaw_rate_mae": 0.009799350157069663,
+      "energy_proxy": 1.7792272392128068,
+      "mean_action_magnitude": 0.1042115730047226,
+      "mean_upvector": 0.9998837916018631,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.12561274497843827,
+            -0.0837803105709888,
+            -2.7671188991539823
+          ],
+          [
+            0.11211920612474387,
+            -0.08612951458527204,
+            -2.775919182395652
+          ],
+          0.013696508690059853,
+          0.008800283241669593,
+          [
+            0.11211920612474387,
+            -0.08612951458527204,
+            -2.775919182395652
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238079,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 9.24,
+      "distance": 2.3975849163058633,
+      "speed_mae": 0.23734208260889889,
+      "yaw_rate_mae": 0.22825633388519634,
+      "energy_proxy": 306.8215087030052,
+      "mean_action_magnitude": 0.28096046434207395,
+      "mean_upvector": 0.9996618429550993,
+      "mean_feet_on_ground": 2.235930735930736,
+      "completions": [
+        [
+          "Move",
+          180,
+          [
+            0.4189793969303698,
+            0.8054854933154417,
+            1.0945127341007308
+          ],
+          [
+            0.5269926718761954,
+            0.9609131633006345,
+            1.1314637614990999
+          ],
+          0.1892739500341991,
+          0.036951027398369085,
+          [
+            0.043218732137263446,
+            -0.01661432662338183,
+            1.1314637614990999
+          ]
+        ],
+        [
+          "Turn",
+          89,
+          [
+            0.36040265691538376,
+            0.7353296326757561,
+            1.9169898728677983
+          ],
+          [
+            0.4189793969303698,
+            0.8054854933154417,
+            2.047320959487298
+          ],
+          0.09139518178152639,
+          0.13033108661949977,
+          [
+            0.4189793969303698,
+            0.8054854933154417,
+            1.0945127341007308
+          ]
+        ],
+        [
+          "Stand",
+          39,
+          [
+            0.3585584077977652,
+            0.7004131820670749,
+            1.9033940451471805
+          ],
+          [
+            0.36040265691538376,
+            0.7353296326757561,
+            1.9169898728677983
+          ],
+          0.03496512230661164,
+          0.013595827720617848,
+          [
+            0.36040265691538376,
+            0.7353296326757561,
+            1.9169898728677983
+          ]
+        ],
+        [
+          "Move",
+          154,
+          [
+            0.021667829666081443,
+            1.8912516537935404,
+            1.4945117795631102
+          ],
+          [
+            0.06513197428198592,
+            2.064677406755071,
+            1.9033940451471805
+          ],
+          0.1787893275826779,
+          0.40888226558407026,
+          [
+            0.3585584077977652,
+            0.7004131820670749,
+            1.9033940451471805
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(54.59189), Stand(0.7665), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5226866681191881,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.9528081606029117,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7664889917148918,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238080,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.9,
+      "distance": 1.16581541187386,
+      "speed_mae": 0.1649875705612117,
+      "yaw_rate_mae": 0.09688128669553532,
+      "energy_proxy": 142.21560060199945,
+      "mean_action_magnitude": 0.3044660450055681,
+      "mean_upvector": 0.9996927594053502,
+      "mean_feet_on_ground": 2.0551724137931036,
+      "completions": [
+        [
+          "Move",
+          145,
+          [
+            1.0936970292306183,
+            -0.4915462712830679,
+            -0.4349022341663869
+          ],
+          [
+            1.2269162586371016,
+            -0.5631842454223456,
+            -0.6803330552609078
+          ],
+          0.15125925565874326,
+          0.2454308210945209,
+          [
+            0.06348133908524534,
+            0.029467520804074956,
+            -0.6803330552609078
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5283801729862506,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238081,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.016522297533739915,
+      "speed_mae": 0.002244640530131749,
+      "yaw_rate_mae": 1.099092367036002,
+      "energy_proxy": 3.4035665635925003,
+      "mean_action_magnitude": 0.10579045732106482,
+      "mean_upvector": 0.9998463080902213,
+      "mean_feet_on_ground": 4.0,
+      "completions": [],
+      "program": "Turn(-59.24455)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -1.0340124972686229,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238082,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014145966829442283,
+      "speed_mae": 0.00875587968625041,
+      "yaw_rate_mae": 0.010283011122373864,
+      "energy_proxy": 1.5913381932465211,
+      "mean_action_magnitude": 0.10389846672614415,
+      "mean_upvector": 0.9999064920731427,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.08130766421168338,
+            -0.06630817613595232,
+            -0.6690348261091713
+          ],
+          [
+            0.08844914344835225,
+            -0.0772668541714416,
+            -0.6803330552609078
+          ],
+          0.013080265669063762,
+          0.011298229151736505,
+          [
+            0.08844914344835225,
+            -0.0772668541714416,
+            -0.6803330552609078
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238083,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 8.86,
+      "distance": 1.9606715744071768,
+      "speed_mae": 0.21932090957770659,
+      "yaw_rate_mae": 0.31425944008101325,
+      "energy_proxy": 271.4397917487716,
+      "mean_action_magnitude": 0.27193972121915755,
+      "mean_upvector": 0.999594732872454,
+      "mean_feet_on_ground": 2.3724604966139955,
+      "completions": [
+        [
+          "Move",
+          149,
+          [
+            -0.40959241872099084,
+            -0.7370278174663671,
+            -1.3570165232078357
+          ],
+          [
+            -0.4674032067933703,
+            -0.8803254744979998,
+            -2.4626961087080144
+          ],
+          0.1545195965834269,
+          1.1056795855001786,
+          [
+            -0.09406806216817347,
+            0.1076812783378501,
+            -2.4626961087080144
+          ]
+        ],
+        [
+          "Turn",
+          113,
+          [
+            -0.42559904415396255,
+            -0.662311543153159,
+            -0.2049602750721557
+          ],
+          [
+            -0.40959241872099084,
+            -0.7370278174663671,
+            -0.08461686969838202
+          ],
+          0.07641160713529081,
+          0.12034340537377368,
+          [
+            -0.40959241872099084,
+            -0.7370278174663671,
+            -1.3570165232078357
+          ]
+        ],
+        [
+          "Stand",
+          32,
+          [
+            -0.4294486003500002,
+            -0.6735404741280284,
+            -0.1619190656420949
+          ],
+          [
+            -0.42559904415396255,
+            -0.662311543153159,
+            -0.2049602750721557
+          ],
+          0.011870466450179376,
+          0.04304120943006079,
+          [
+            -0.42559904415396255,
+            -0.662311543153159,
+            -0.2049602750721557
+          ]
+        ],
+        [
+          "Move",
+          149,
+          [
+            0.21188677874778994,
+            -1.1324290422740941,
+            -0.9326644295000166
+          ],
+          [
+            0.30848776372146264,
+            -1.2743693566170695,
+            -0.1619190656420949
+          ],
+          0.17169392282100843,
+          0.7707453638579217,
+          [
+            -0.4294486003500002,
+            -0.6735404741280284,
+            -0.1619190656420949
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(72.90313), Stand(0.6244), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5401678379031195,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.2723995705683895,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6244085288777704,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238084,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.82,
+      "distance": 1.2772318572358752,
+      "speed_mae": 0.15295637594469896,
+      "yaw_rate_mae": 0.11624886923145952,
+      "energy_proxy": 157.44083990266722,
+      "mean_action_magnitude": 0.3143129344527603,
+      "mean_upvector": 0.9994569661595458,
+      "mean_feet_on_ground": 2.0141843971631204,
+      "completions": [
+        [
+          "Move",
+          141,
+          [
+            0.11144444104852297,
+            -1.172534189251726,
+            -1.3950174049261581
+          ],
+          [
+            0.14022133681303448,
+            -1.3426980214115034,
+            -1.7167409947998937
+          ],
+          0.17257995105209192,
+          0.3217235898737356,
+          [
+            -0.11285180086099622,
+            0.07515530707020662,
+            -1.7167409947998937
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5597260745478349,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238085,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.1384951600363379,
+      "speed_mae": 0.01323616886038985,
+      "yaw_rate_mae": 1.146073911019734,
+      "energy_proxy": 24.67257272094426,
+      "mean_action_magnitude": 0.12639720133372714,
+      "mean_upvector": 0.999192827894986,
+      "mean_feet_on_ground": 3.9085714285714284,
+      "completions": [],
+      "program": "Turn(-81.77353)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -1.4272173321272823,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238086,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.01283910556800901,
+      "speed_mae": 0.006937932345960386,
+      "yaw_rate_mae": 0.013934707257431001,
+      "energy_proxy": 1.6604834494566103,
+      "mean_action_magnitude": 0.10500419954458873,
+      "mean_upvector": 0.9999166166845121,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.08108817472888806,
+            -0.10310098898729622,
+            -1.6961611716706477
+          ],
+          [
+            0.07461739531235927,
+            -0.1129100705038984,
+            -1.7167409947998937
+          ],
+          0.01175113043314213,
+          0.020579823129246,
+          [
+            0.07461739531235927,
+            -0.1129100705038984,
+            -1.7167409947998937
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238087,
+      "success": false,
+      "skills": 4,
+      "passed": 0,
+      "status": "move_timeout",
+      "duration": 8.2,
+      "distance": 0.6440026622062108,
+      "speed_mae": 0.40245978563297086,
+      "yaw_rate_mae": 0.06655143919151003,
+      "energy_proxy": 74.48620564526809,
+      "mean_action_magnitude": 0.189162000668485,
+      "mean_upvector": 0.9993944788639207,
+      "mean_feet_on_ground": 3.3365853658536584,
+      "completions": [],
+      "program": "Sequence(Move(P0), Turn(-76.14028), Stand(0.4658), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.38681887892576367,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.3288985014319223,
+          0.0
+        ],
+        [
+          "Stand",
+          0.4657546005186809,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238088,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.7600000000000002,
+      "distance": 1.2411728321840516,
+      "speed_mae": 0.13985297591357992,
+      "yaw_rate_mae": 0.08496221232538421,
+      "energy_proxy": 148.52852864468062,
+      "mean_action_magnitude": 0.3104017559384954,
+      "mean_upvector": 0.9995734549298266,
+      "mean_feet_on_ground": 2.036231884057971,
+      "completions": [
+        [
+          "Move",
+          138,
+          [
+            -0.2214646440098892,
+            -1.1647031207734848,
+            -1.8558974965347947
+          ],
+          [
+            -0.275529561403558,
+            -1.3215836942065997,
+            -2.026336478262565
+          ],
+          0.16593531755924412,
+          0.17043898172777006,
+          [
+            0.11172641665013508,
+            0.022333343310674925,
+            -2.026336478262565
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5658739060163498,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238089,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.6188086988991786,
+      "speed_mae": 0.04828010991413196,
+      "yaw_rate_mae": 1.0579145114762443,
+      "energy_proxy": 148.5122352365498,
+      "mean_action_magnitude": 0.2397785285115242,
+      "mean_upvector": 0.9996666117630433,
+      "mean_feet_on_ground": 2.817142857142857,
+      "completions": [],
+      "program": "Turn(-119.39453)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.0838277333334005,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238090,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.010371803798461128,
+      "speed_mae": 0.0060884428573323626,
+      "yaw_rate_mae": 0.008973165561134616,
+      "energy_proxy": 1.3283001324057584,
+      "mean_action_magnitude": 0.1036167894800504,
+      "mean_upvector": 0.9999071666454223,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.04978624961770749,
+            0.047545046018430494,
+            -2.0134563200084323
+          ],
+          [
+            0.04189171730940613,
+            0.041329101820668256,
+            -2.026336478262565
+          ],
+          0.010047965099287915,
+          0.012880158254132468,
+          [
+            0.04189171730940613,
+            0.041329101820668256,
+            -2.026336478262565
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238091,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 10.28,
+      "distance": 0.996571746412799,
+      "speed_mae": 0.08565734777746041,
+      "yaw_rate_mae": 0.8031774503740587,
+      "energy_proxy": 117.70952209934464,
+      "mean_action_magnitude": 0.19695709178999704,
+      "mean_upvector": 0.9996402085781098,
+      "mean_feet_on_ground": 3.4260700389105057,
+      "completions": [
+        [
+          "Move",
+          164,
+          [
+            -0.7377577479183366,
+            0.10209307177876586,
+            2.452595252257416
+          ],
+          [
+            -0.8686772246502982,
+            0.22715491140606744,
+            3.073752690566901
+          ],
+          0.18105350899315795,
+          0.6211574383094849,
+          [
+            0.11740870429097645,
+            -0.0501141587063918,
+            3.073752690566901
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(56.35670), Stand(0.8242), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6915631272963115,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.9836099850235196,
+          0.0
+        ],
+        [
+          "Stand",
+          0.824222150020316,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238092,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.64,
+      "distance": 1.2318198128171443,
+      "speed_mae": 0.11552304345549959,
+      "yaw_rate_mae": 0.099954123876876,
+      "energy_proxy": 152.94920271576242,
+      "mean_action_magnitude": 0.3129590932618488,
+      "mean_upvector": 0.9996231534875645,
+      "mean_feet_on_ground": 2.037878787878788,
+      "completions": [
+        [
+          "Move",
+          132,
+          [
+            0.7705663850104902,
+            -0.9190837430425964,
+            -0.7799082746169943
+          ],
+          [
+            0.8757218277515547,
+            -1.0274294527603716,
+            -1.1149438694355087
+          ],
+          0.15098496598111244,
+          0.3350355948185144,
+          [
+            -0.06841615078004787,
+            -0.03039897189368422,
+            -1.1149438694355087
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6369774852480207,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238093,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.6837857542027944,
+      "speed_mae": 0.059638494400091335,
+      "yaw_rate_mae": 0.6888485620703017,
+      "energy_proxy": 153.7161829586467,
+      "mean_action_magnitude": 0.2842206504728113,
+      "mean_upvector": 0.9994336481669375,
+      "mean_feet_on_ground": 2.222857142857143,
+      "completions": [],
+      "program": "Turn(-136.17918)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          -2.37677498012465,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238094,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.016897852583653956,
+      "speed_mae": 0.010512017349513675,
+      "yaw_rate_mae": 0.014370874174249669,
+      "energy_proxy": 1.9147646029581875,
+      "mean_action_magnitude": 0.10421974092721939,
+      "mean_upvector": 0.9998686258916349,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.12289659583908506,
+            0.10676376616638389,
+            -1.1104529058078874
+          ],
+          [
+            -0.11892906997977551,
+            0.091598866635609,
+            -1.1149438694355087
+          ],
+          0.01567531305023241,
+          0.004490963627621358,
+          [
+            -0.11892906997977551,
+            0.091598866635609,
+            -1.1149438694355087
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238095,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 11.74,
+      "distance": 2.502186223874064,
+      "speed_mae": 0.22258446049260522,
+      "yaw_rate_mae": 0.34769416227341776,
+      "energy_proxy": 344.08489866498365,
+      "mean_action_magnitude": 0.27220938350922813,
+      "mean_upvector": 0.9996380859128834,
+      "mean_feet_on_ground": 2.4190800681431006,
+      "completions": [
+        [
+          "Move",
+          233,
+          [
+            0.7966368372370006,
+            0.4323702424550409,
+            1.0015287748882742
+          ],
+          [
+            0.9755445062688549,
+            0.4596061764270588,
+            0.5242538562827886
+          ],
+          0.18096892036407697,
+          0.47727491860548554,
+          [
+            0.02002502223897454,
+            -0.022391891285587953,
+            0.5242538562827886
+          ]
+        ],
+        [
+          "Turn",
+          129,
+          [
+            0.7022691721545777,
+            0.3668593468323063,
+            2.1685747168644167
+          ],
+          [
+            0.7966368372370006,
+            0.4323702424550409,
+            2.1796897245021443
+          ],
+          0.11487790761674398,
+          0.011115007637727548,
+          [
+            0.7966368372370006,
+            0.4323702424550409,
+            1.0015287748882742
+          ]
+        ],
+        [
+          "Stand",
+          34,
+          [
+            0.7035806459496571,
+            0.34722777637659025,
+            2.214512443028203
+          ],
+          [
+            0.7022691721545777,
+            0.3668593468323063,
+            2.1685747168644167
+          ],
+          0.019675327750076327,
+          0.04593772616378633,
+          [
+            0.7022691721545777,
+            0.3668593468323063,
+            2.1685747168644167
+          ]
+        ],
+        [
+          "Move",
+          191,
+          [
+            1.070398896537437,
+            1.4212777242954069,
+            0.4525614964482105
+          ],
+          [
+            1.2465450360125494,
+            1.473440662722199,
+            2.214512443028203
+          ],
+          0.18370747017283506,
+          1.7619509465799925,
+          [
+            0.7035806459496571,
+            0.34722777637659025,
+            2.214512443028203
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(67.50365), Stand(0.6382), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5048087057860001,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.1781608661965084,
+          0.0
+        ],
+        [
+          "Stand",
+          0.638176688561371,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238096,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.16,
+      "distance": 1.2805086961776666,
+      "speed_mae": 0.18161827787945542,
+      "yaw_rate_mae": 0.11748484170500519,
+      "energy_proxy": 145.69383263874485,
+      "mean_action_magnitude": 0.30692920267959184,
+      "mean_upvector": 0.9996162502424215,
+      "mean_feet_on_ground": 2.0063291139240507,
+      "completions": [
+        [
+          "Move",
+          158,
+          [
+            -1.1666886501206948,
+            -0.22150946857035575,
+            -2.9235175867963092
+          ],
+          [
+            -1.3284513150729373,
+            -0.24024384171292124,
+            3.0705039986680585
+          ],
+          0.16284390227913467,
+          0.28916372171521876,
+          [
+            0.0922383512950056,
+            -0.03716904924124182,
+            3.0705039986680585
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.47684301861694883,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238097,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.4305371803607199,
+      "speed_mae": 0.03811388391808058,
+      "yaw_rate_mae": 0.7108793321677617,
+      "energy_proxy": 105.72388646536861,
+      "mean_action_magnitude": 0.2708640494942665,
+      "mean_upvector": 0.9996532349078866,
+      "mean_feet_on_ground": 2.34,
+      "completions": [],
+      "program": "Turn(125.43815)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          2.1893086742135814,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238098,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014554337295319315,
+      "speed_mae": 0.009000845948921778,
+      "yaw_rate_mae": 0.010688261905064186,
+      "energy_proxy": 1.905782597368504,
+      "mean_action_magnitude": 0.10571044425169628,
+      "mean_upvector": 0.999912139260014,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.08964968750067503,
+            0.10014785922251106,
+            3.0838757212785612
+          ],
+          [
+            -0.1033323910784701,
+            0.1043573719498362,
+            3.0705039986680585
+          ],
+          0.014315598995477566,
+          0.013371722610502791,
+          [
+            -0.1033323910784701,
+            0.1043573719498362,
+            3.0705039986680585
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238099,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 15.1,
+      "distance": 2.0860238211510964,
+      "speed_mae": 0.27020481769113097,
+      "yaw_rate_mae": 0.24438702114850025,
+      "energy_proxy": 258.5837282365421,
+      "mean_action_magnitude": 0.2219625001119462,
+      "mean_upvector": 0.9993869762295999,
+      "mean_feet_on_ground": 3.108609271523179,
+      "completions": [
+        [
+          "Move",
+          210,
+          [
+            -0.3388820273146068,
+            0.4832946302074026,
+            2.4903207104829748
+          ],
+          [
+            -0.49250605255305574,
+            0.5909802156872526,
+            1.9261993468179073
+          ],
+          0.1876073731243036,
+          0.5641213636650676,
+          [
+            0.073575395382348,
+            0.09049540375988917,
+            1.9261993468179073
+          ]
+        ],
+        [
+          "Turn",
+          130,
+          [
+            -0.2943323605798522,
+            0.4301590194354411,
+            3.0507922243793053
+          ],
+          [
+            -0.3388820273146068,
+            0.4832946302074026,
+            -3.062959002333398
+          ],
+          0.06934021876434407,
+          0.16943408046688305,
+          [
+            -0.3388820273146068,
+            0.4832946302074026,
+            2.4903207104829748
+          ]
+        ],
+        [
+          "Stand",
+          44,
+          [
+            -0.29569467160135915,
+            0.43801678076119765,
+            3.044104069348099
+          ],
+          [
+            -0.2943323605798522,
+            0.4301590194354411,
+            3.0507922243793053
+          ],
+          0.007974979897897845,
+          0.006688155031206122,
+          [
+            -0.2943323605798522,
+            0.4301590194354411,
+            3.0507922243793053
+          ]
+        ],
+        [
+          "Move",
+          371,
+          [
+            -1.5519471006383245,
+            0.2066940326014587,
+            -2.606331783150949
+          ],
+          [
+            -1.6964002042083042,
+            0.21764686088818386,
+            3.044104069348099
+          ],
+          0.14486774512802272,
+          0.6327494546805383,
+          [
+            -0.29569467160135915,
+            0.43801678076119765,
+            3.044104069348099
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(41.82051), Stand(0.8753), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4330889452891103,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          0.7299056390076164,
+          0.0
+        ],
+        [
+          "Stand",
+          0.8753091501085696,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238100,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.36,
+      "distance": 1.1455122070787305,
+      "speed_mae": 0.10351589082156197,
+      "yaw_rate_mae": 0.11678101795615028,
+      "energy_proxy": 135.3571319110797,
+      "mean_action_magnitude": 0.3193231949866828,
+      "mean_upvector": 0.9996945864152291,
+      "mean_feet_on_ground": 2.0254237288135593,
+      "completions": [
+        [
+          "Move",
+          118,
+          [
+            0.8015314079932698,
+            0.8623765178661642,
+            0.8871552198854903
+          ],
+          [
+            0.9141690360621436,
+            0.9933755450509194,
+            0.5768970807947496
+          ],
+          0.17276568056281946,
+          0.31025813909074074,
+          [
+            0.04826228470922947,
+            0.006590089109792672,
+            0.5768970807947496
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6485953468542832,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238101,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.30153371557340564,
+      "speed_mae": 0.02915050092999341,
+      "yaw_rate_mae": 0.6704052746295929,
+      "energy_proxy": 77.55826671698286,
+      "mean_action_magnitude": 0.2166696115050997,
+      "mean_upvector": 0.9997355838614079,
+      "mean_feet_on_ground": 3.177142857142857,
+      "completions": [],
+      "program": "Turn(133.38778)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          2.328055883724717,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238102,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.02003905522993531,
+      "speed_mae": 0.012772122909858201,
+      "yaw_rate_mae": 0.02020349256073435,
+      "energy_proxy": 2.3240694639009796,
+      "mean_action_magnitude": 0.10747967610756556,
+      "mean_upvector": 0.999883724975359,
+      "mean_feet_on_ground": 3.973333333333333,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.10237906900552936,
+            -0.005473847587226011,
+            0.5779680079259312
+          ],
+          [
+            0.11932483865901063,
+            0.0022009846871580497,
+            0.5768970807947496
+          ],
+          0.018602746022799266,
+          0.0010709271311816204,
+          [
+            0.11932483865901063,
+            0.0022009846871580497,
+            0.5768970807947496
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238103,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 9.88,
+      "distance": 1.0021980491984253,
+      "speed_mae": 0.07918048750740778,
+      "yaw_rate_mae": 0.8164342704383649,
+      "energy_proxy": 116.93485381899394,
+      "mean_action_magnitude": 0.1612316363525053,
+      "mean_upvector": 0.9997273923962725,
+      "mean_feet_on_ground": 3.5465587044534415,
+      "completions": [
+        [
+          "Move",
+          144,
+          [
+            0.4425831473269821,
+            0.8191586206167792,
+            0.992258511493342
+          ],
+          [
+            0.5538046066734706,
+            0.968993805493238,
+            1.1167239385165975
+          ],
+          0.18660331091951496,
+          0.12446542702325547,
+          [
+            0.04265571237215192,
+            -0.017372464939451025,
+            1.1167239385165975
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-48.48014), Stand(0.7799), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6695931876027906,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -0.8461380302323723,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7798984583719157,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238104,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.82,
+      "distance": 1.179351662958689,
+      "speed_mae": 0.15013880710652533,
+      "yaw_rate_mae": 0.10723147262548301,
+      "energy_proxy": 143.75240904545979,
+      "mean_action_magnitude": 0.30562859636249273,
+      "mean_upvector": 0.9996937546444895,
+      "mean_feet_on_ground": 2.049645390070922,
+      "completions": [
+        [
+          "Move",
+          141,
+          [
+            -0.2543726676029292,
+            -1.158177133401695,
+            -1.7569926932918787
+          ],
+          [
+            -0.29504497899677,
+            -1.3173642094609963,
+            -2.041126510171155
+          ],
+          0.16430082805155707,
+          0.2841338168792762,
+          [
+            -0.02137870505592783,
+            -0.011795199299025044,
+            -2.041126510171155
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5612913128875551,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238105,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 4.16,
+      "distance": 0.23530751549058948,
+      "speed_mae": 0.03672971326204788,
+      "yaw_rate_mae": 0.5515560307898201,
+      "energy_proxy": 70.50904361310666,
+      "mean_action_magnitude": 0.25989728263364387,
+      "mean_upvector": 0.9996156102410094,
+      "mean_feet_on_ground": 2.5913461538461537,
+      "completions": [
+        [
+          "Turn",
+          208,
+          [
+            -0.15153460484260975,
+            0.07747823828154476,
+            -0.1413079783002655
+          ],
+          [
+            -0.1040310937752315,
+            -0.03919063720667448,
+            -0.15366759227114368
+          ],
+          0.1259690837920723,
+          0.012359613970878175,
+          [
+            -0.1040310937752315,
+            -0.03919063720667448,
+            -2.041126510171155
+          ]
+        ]
+      ],
+      "program": "Turn(108.14343)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.8874589879315666,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238106,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.009862389129936732,
+      "speed_mae": 0.005349334295218189,
+      "yaw_rate_mae": 0.00912926462944597,
+      "energy_proxy": 1.731351592020681,
+      "mean_action_magnitude": 0.10562005668878555,
+      "mean_upvector": 0.9999379367218997,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.07585747683424038,
+            0.11210706447309854,
+            -2.030054377711267
+          ],
+          [
+            0.06907167281767883,
+            0.10693108262004608,
+            -2.041126510171155
+          ],
+          0.008534513711648204,
+          0.011072132459887918,
+          [
+            0.06907167281767883,
+            0.10693108262004608,
+            -2.041126510171155
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238107,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 8.76,
+      "distance": 0.8579680632373449,
+      "speed_mae": 0.05224426413647322,
+      "yaw_rate_mae": 0.931012664279437,
+      "energy_proxy": 105.97807421637897,
+      "mean_action_magnitude": 0.16132838660043125,
+      "mean_upvector": 0.9991683534496932,
+      "mean_feet_on_ground": 3.589041095890411,
+      "completions": [
+        [
+          "Move",
+          88,
+          [
+            -0.6069265441993279,
+            -0.6236813528481675,
+            -2.46643130248028
+          ],
+          [
+            -0.7440107043799667,
+            -0.7464275206001341,
+            -2.074808405437985
+          ],
+          0.1840073060240407,
+          0.3916228970422951,
+          [
+            -0.07925184328657646,
+            -0.0746038770083309,
+            -2.074808405437985
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-60.57971), Stand(0.6834), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6410671770572662,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.0573153132707611,
+          0.0
+        ],
+        [
+          "Stand",
+          0.6833612215066872,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238108,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 2.62,
+      "distance": 1.1086971662157734,
+      "speed_mae": 0.14891150775756545,
+      "yaw_rate_mae": 0.09873212619066124,
+      "energy_proxy": 134.60791000876165,
+      "mean_action_magnitude": 0.3064701166999249,
+      "mean_upvector": 0.9996638396710464,
+      "mean_feet_on_ground": 2.068702290076336,
+      "completions": [
+        [
+          "Move",
+          131,
+          [
+            0.7303557591124683,
+            -0.9159715792087791,
+            -0.8426467417045868
+          ],
+          [
+            0.8544182517828053,
+            -1.045212634357438,
+            -1.1355000724870783
+          ],
+          0.17915008351523612,
+          0.29285333078249154,
+          [
+            0.08011987139373233,
+            -0.026675337572010037,
+            -1.1355000724870783
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.5846092115749012,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238109,
+      "success": false,
+      "skills": 1,
+      "passed": 0,
+      "status": "turn_timeout",
+      "duration": 7.0,
+      "distance": 0.24149010181867195,
+      "speed_mae": 0.013433992138171952,
+      "yaw_rate_mae": 0.8410354818616594,
+      "energy_proxy": 66.99435899435424,
+      "mean_action_magnitude": 0.19529104739427566,
+      "mean_upvector": 0.9995894118865851,
+      "mean_feet_on_ground": 3.3485714285714288,
+      "completions": [],
+      "program": "Turn(139.87504)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          2.4412800548040705,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238110,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.010714099075863967,
+      "speed_mae": 0.005338378812120936,
+      "yaw_rate_mae": 0.011035100140240199,
+      "energy_proxy": 1.7761754655721933,
+      "mean_action_magnitude": 0.104289002319177,
+      "mean_upvector": 0.9999471078111979,
+      "mean_feet_on_ground": 4.0,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.03162300605370043,
+            0.00743998250209521,
+            -1.1206441790991217
+          ],
+          [
+            0.03318785699998696,
+            -0.000874381071673067,
+            -1.1355000724870783
+          ],
+          0.00846034278979869,
+          0.014855893387956565,
+          [
+            0.03318785699998696,
+            -0.000874381071673067,
+            -1.1355000724870783
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238111,
+      "success": true,
+      "skills": 4,
+      "passed": 4,
+      "status": "finished",
+      "duration": 14.16,
+      "distance": 2.040686875050325,
+      "speed_mae": 0.2072896880972364,
+      "yaw_rate_mae": 0.4699724204881027,
+      "energy_proxy": 276.71003690312733,
+      "mean_action_magnitude": 0.24067019789063998,
+      "mean_upvector": 0.9996156833670146,
+      "mean_feet_on_ground": 2.82909604519774,
+      "completions": [
+        [
+          "Move",
+          203,
+          [
+            0.4823409686275744,
+            -0.3840647689259468,
+            -0.3838624043951672
+          ],
+          [
+            0.6318641311493699,
+            -0.4861665651511842,
+            -0.6141745088279426
+          ],
+          0.18105787175082771,
+          0.23031210443277533,
+          [
+            -0.023459738160240953,
+            -0.011103378780366135,
+            -0.6141745088279426
+          ]
+        ],
+        [
+          "Turn",
+          290,
+          [
+            0.3661798306251034,
+            -0.3559645183420322,
+            0.8053919940244121
+          ],
+          [
+            0.4823409686275744,
+            -0.3840647689259468,
+            0.9788692080122059
+          ],
+          0.11951164823944113,
+          0.1734772139877938,
+          [
+            0.4823409686275744,
+            -0.3840647689259468,
+            -0.3838624043951672
+          ]
+        ],
+        [
+          "Stand",
+          28,
+          [
+            0.38005753830601763,
+            -0.3628426046185692,
+            0.8358411186233073
+          ],
+          [
+            0.3661798306251034,
+            -0.3559645183420322,
+            0.8053919940244121
+          ],
+          0.015488668157862791,
+          0.03044912459889526,
+          [
+            0.3661798306251034,
+            -0.3559645183420322,
+            0.8053919940244121
+          ]
+        ],
+        [
+          "Move",
+          187,
+          [
+            1.2749394067757975,
+            0.3071435667980239,
+            0.5211989042104137
+          ],
+          [
+            1.4369982642497787,
+            0.38073146683930853,
+            0.8358411186233073
+          ],
+          0.17798385409429204,
+          0.31464221441289364,
+          [
+            0.38005753830601763,
+            -0.3628426046185692,
+            0.8358411186233073
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(78.07877), Stand(0.5521), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4545518760719607,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          1.3627315928780057,
+          0.0
+        ],
+        [
+          "Stand",
+          0.5521104506361244,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238112,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.22,
+      "distance": 1.297745065586214,
+      "speed_mae": 0.179990851175711,
+      "yaw_rate_mae": 0.12438826319061635,
+      "energy_proxy": 156.8930955989091,
+      "mean_action_magnitude": 0.3088547914109615,
+      "mean_upvector": 0.9996183312012674,
+      "mean_feet_on_ground": 2.0062111801242235,
+      "completions": [
+        [
+          "Move",
+          161,
+          [
+            -1.175198252948969,
+            0.23312018257430364,
+            2.9605958029163424
+          ],
+          [
+            -1.3243004309119204,
+            0.26216095950103285,
+            2.6961576220069423
+          ],
+          0.1519040032316583,
+          0.2644381809094001,
+          [
+            0.10654752115214174,
+            0.08971375221118692,
+            2.6961576220069423
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.48499967786202947,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238113,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.84,
+      "distance": 0.19313067215515092,
+      "speed_mae": 0.030600446785077413,
+      "yaw_rate_mae": 0.5573825060855597,
+      "energy_proxy": 56.23621874794599,
+      "mean_action_magnitude": 0.2640922825861101,
+      "mean_upvector": 0.9997271621923818,
+      "mean_feet_on_ground": 2.6145833333333335,
+      "completions": [
+        [
+          "Turn",
+          192,
+          [
+            0.11995081067992505,
+            -0.08496730060925572,
+            -1.9585943473669842
+          ],
+          [
+            -0.002068778017258843,
+            -0.07675557199773993,
+            -1.8390306974166413
+          ],
+          0.12229559482098737,
+          0.11956364995034297,
+          [
+            -0.002068778017258843,
+            -0.07675557199773993,
+            2.6961576220069423
+          ]
+        ]
+      ],
+      "program": "Turn(100.15285)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          1.7479970396437596,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238114,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.013357926775676437,
+      "speed_mae": 0.007645302634531012,
+      "yaw_rate_mae": 0.01225629553780891,
+      "energy_proxy": 1.7630285122359879,
+      "mean_action_magnitude": 0.10431392053763072,
+      "mean_upvector": 0.9999164693065147,
+      "mean_feet_on_ground": 3.986666666666667,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            -0.09231585993361882,
+            -0.005573295550883634,
+            2.712214897409281
+          ],
+          [
+            -0.10090003387421351,
+            0.003646608872807784,
+            2.6961576220069423
+          ],
+          0.012597407662864192,
+          0.0160572754023387,
+          [
+            -0.10090003387421351,
+            0.003646608872807784,
+            2.6961576220069423
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238115,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 14.56,
+      "distance": 1.5809799529786663,
+      "speed_mae": 0.22068560735845238,
+      "yaw_rate_mae": 0.4743094686393186,
+      "energy_proxy": 221.48212149745564,
+      "mean_action_magnitude": 0.24821712342756136,
+      "mean_upvector": 0.9994664874213554,
+      "mean_feet_on_ground": 3.0137362637362637,
+      "completions": [
+        [
+          "Move",
+          378,
+          [
+            1.022332988184432,
+            0.44761442236458115,
+            0.9547565871249578
+          ],
+          [
+            1.196456172241202,
+            0.493390778978526,
+            0.3061453211289077
+          ],
+          0.18003987905715446,
+          0.6486112659960501,
+          [
+            0.011693889878909118,
+            0.02266266038241512,
+            0.3061453211289077
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-49.13804), Stand(0.7408), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.40352899866339603,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -0.8576205650360534,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7408192096569974,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "move",
+      "seed": 238116,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 3.22,
+      "distance": 1.165828949188834,
+      "speed_mae": 0.21324652868398228,
+      "yaw_rate_mae": 0.10010699509000927,
+      "energy_proxy": 142.998071359253,
+      "mean_action_magnitude": 0.30063751330657035,
+      "mean_upvector": 0.9996915931421091,
+      "mean_feet_on_ground": 2.0434782608695654,
+      "completions": [
+        [
+          "Move",
+          161,
+          [
+            0.3384310534090673,
+            1.1222609993147532,
+            1.3392973975079412
+          ],
+          [
+            0.38144877027345786,
+            1.2949891256905854,
+            1.0343400927613413
+          ],
+          0.17800429659289224,
+          0.3049573047465999,
+          [
+            0.04269355082052774,
+            0.003182314685212777,
+            1.0343400927613413
+          ]
+        ]
+      ],
+      "program": "Move(A,0.65)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.4755581875105162,
+      "expectations": [
+        [
+          "Move",
+          "A",
+          0.65
+        ]
+      ]
+    },
+    {
+      "group": "turn",
+      "seed": 238117,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 5.48,
+      "distance": 0.07910231211607859,
+      "speed_mae": 0.014877557785704968,
+      "yaw_rate_mae": 0.8257256950775202,
+      "energy_proxy": 19.698838961723347,
+      "mean_action_magnitude": 0.14380857701936778,
+      "mean_upvector": 0.9997791968817662,
+      "mean_feet_on_ground": 3.8649635036496353,
+      "completions": [
+        [
+          "Turn",
+          274,
+          [
+            -0.12563145949655466,
+            -0.018891231365961297,
+            1.4568312331420181
+          ],
+          [
+            -0.10178153530106146,
+            -0.009621616600123985,
+            1.6264997647011072
+          ],
+          0.025587978467198246,
+          0.16966853155908912,
+          [
+            -0.10178153530106146,
+            -0.009621616600123985,
+            1.0343400927613413
+          ]
+        ]
+      ],
+      "program": "Turn(33.92825)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Turn",
+          0.5921596348086768,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "stand",
+      "seed": 238118,
+      "success": true,
+      "skills": 1,
+      "passed": 1,
+      "status": "finished",
+      "duration": 1.5,
+      "distance": 0.014670653371454035,
+      "speed_mae": 0.008722093534718927,
+      "yaw_rate_mae": 0.013510361059258381,
+      "energy_proxy": 2.182235784447062,
+      "mean_action_magnitude": 0.10685735444227855,
+      "mean_upvector": 0.9999441964386139,
+      "mean_feet_on_ground": 3.973333333333333,
+      "completions": [
+        [
+          "Stand",
+          75,
+          [
+            0.045488971540977675,
+            0.0877684245129266,
+            1.0545388736219938
+          ],
+          [
+            0.055690303069031236,
+            0.09774148934265557,
+            1.0343400927613413
+          ],
+          0.014266365586344565,
+          0.02019878086065252,
+          [
+            0.055690303069031236,
+            0.09774148934265557,
+            1.0343400927613413
+          ]
+        ]
+      ],
+      "program": "Stand(1.5)",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": null,
+      "expectations": [
+        [
+          "Stand",
+          1.5,
+          0.0
+        ]
+      ]
+    },
+    {
+      "group": "familiar",
+      "seed": 238119,
+      "success": false,
+      "skills": 4,
+      "passed": 1,
+      "status": "turn_timeout",
+      "duration": 8.98,
+      "distance": 0.980308472701391,
+      "speed_mae": 0.0675472833221344,
+      "yaw_rate_mae": 0.8071962665011463,
+      "energy_proxy": 138.55397564365987,
+      "mean_action_magnitude": 0.1996688193295209,
+      "mean_upvector": 0.9998359923284346,
+      "mean_feet_on_ground": 3.1893095768374167,
+      "completions": [
+        [
+          "Move",
+          99,
+          [
+            -0.0484652138118814,
+            -0.8771398823498934,
+            -1.5313714094276045
+          ],
+          [
+            -0.0751678046453662,
+            -1.0614554825052156,
+            -1.294969925445693
+          ],
+          0.18623981533989215,
+          0.23640148398191152,
+          [
+            -0.049464207549606044,
+            -0.0924064440378627,
+            -1.294969925445693
+          ]
+        ]
+      ],
+      "program": "Sequence(Move(P0), Turn(-82.62214), Stand(0.7022), Move(P3))",
+      "edited_program": "",
+      "edit_tick": null,
+      "cruise_speed": 0.6047903682504382,
+      "expectations": [
+        [
+          "Move",
+          "P0",
+          0.0
+        ],
+        [
+          "Turn",
+          -1.4420283961814087,
+          0.0
+        ],
+        [
+          "Stand",
+          0.7021518549551989,
+          0.0
+        ],
+        [
+          "Move",
+          "P3",
+          0.0
+        ]
+      ]
+    }
+  ],
+  "timings": [
+    {
+      "inference_seconds": 0.21946141286753118,
+      "runtime_seconds": 0.09452265920117497,
+      "simulation_seconds": 2.2582339400833007,
+      "control_ticks": 31507.0
+    }
+  ]
+}

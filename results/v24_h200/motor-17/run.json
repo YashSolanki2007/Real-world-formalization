@@ -1,0 +1,26 @@
+{
+  "out": "runs/motor-17",
+  "kind": "motor",
+  "motor": null,
+  "motor_width": 128,
+  "impl": "warp",
+  "seed": 17,
+  "width": 128,
+  "steps": 30000000,
+  "envs": 4096,
+  "batch": 256,
+  "minibatches": 16,
+  "episode": 400,
+  "evals": 3,
+  "warm": "runs/pilot/actor.pkl",
+  "core": true,
+  "lr": 0.0003,
+  "wandb": true,
+  "require_gpu": true,
+  "parameters": 42392,
+  "actual_steps": 30146560,
+  "wall_seconds": 132.93094340502284,
+  "devices": [
+    "cuda:0"
+  ]
+}
