@@ -1,0 +1,17 @@
+INPUT mass[kg]
+INPUT v[m/s]
+INPUT goal[m/s^2]
+INPUT mu[1]
+INPUT drag[kg/s]
+INPUT quadratic[kg/m]
+INPUT action[N]
+INPUT gravity[m/s^2]
+EXACT applied_force[N] = action
+EXACT dry_force[N] = (mu + .15) * mass * gravity * select(v > v*0,1,-1)
+EXACT linear_force[N] = drag * v
+EXACT quadratic_force[N] = quadratic * abs(v) * v
+EXACT known_resistance[N] = dry_force + linear_force + quadratic_force
+EXACT required_net_force[N] = mass * goal
+APPROXIMATE predicted[m/s^2] = (action - known_resistance) / mass + ?
+APPROXIMATE ideal_action[N] = required_net_force + known_resistance + ?
+UNKNOWN unmodeled_force[N] = ?

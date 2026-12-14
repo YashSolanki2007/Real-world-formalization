@@ -1,0 +1,27 @@
+INPUT mass[kg]
+INPUT v[rad/s]
+INPUT goal[rad/s^2]
+INPUT mass2[kg]
+INPUT l1[m]
+INPUT l2[m]
+INPUT q1[rad]
+INPUT q2[rad]
+INPUT v2[rad/s]
+INPUT damping[N*m*s/rad]
+INPUT action[N*m]
+INPUT gravity[m/s^2]
+EXACT r2[m] = l2 / 2
+EXACT coupling[kg*m^2] = mass2 * l1 * r2
+EXACT d[kg*m^2] = mass2 * (l2^2/12 + r2^2)
+EXACT b[kg*m^2] = d + coupling * cos(q2)
+EXACT a[kg*m^2] = (mass/3 + mass2)*l1^2 + d + 2*coupling*cos(q2)
+EXACT coriolis_1[N*m] = -coupling*sin(q2)*(2*v*v2+v2^2)
+EXACT coriolis_2[N*m] = coupling*sin(q2)*v^2
+EXACT gravity_2[N*m] = mass2*r2*gravity*sin(q1+q2)
+EXACT bias_1[N*m] = (mass/2+mass2)*l1*gravity*sin(q1) + gravity_2 + 1.55*damping*v + coriolis_1
+EXACT bias_2[N*m] = gravity_2 + 1.55*damping*v2 + coriolis_2
+EXACT effective_inertia[kg*m^2] = a - b*b/d
+EXACT shoulder_load[N*m] = bias_1 - b*bias_2/d
+APPROXIMATE predicted[rad/s^2] = (action - shoulder_load) / effective_inertia + ?
+APPROXIMATE ideal_action[N*m] = effective_inertia * goal + shoulder_load + ?
+UNKNOWN unmodeled_torque[N*m] = ?

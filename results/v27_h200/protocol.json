@@ -1,0 +1,31 @@
+{
+  "paper_scope": "The supplied V27 text ends mid-sentence in its model-size section. The implemented comparison tests smaller grounded models against both raw and grounded Qwen2.5-7B-Instruct.",
+  "test_scenarios_by_family": 21,
+  "scenario_seed_groups": [
+    17,
+    29,
+    43
+  ],
+  "go1_gate": {
+    "model": "3B",
+    "method": "E",
+    "condition": "E beats both A and H by at least 15 percent first-step MAE in at least three families, improves articulated arm first-step MAE versus H by at least 10 percent, and reduces the equally weighted normalized short-episode error versus H by at least 10 percent across non-impact families. The overall primary E structured-response validity must be at least 80 percent.",
+    "scope_after_pass": "Go1 matched saved-state pilot using the frozen V24 motor and a constrained one-leg toe-clearance command inverse. Full rough-terrain courses require a positive saved-state effect.",
+    "basis": "Predeclared operational interpretation of meaningful correction before scaling to Go1."
+  },
+  "model_size_comparison": {
+    "gap_scale": "Per-family MAE divided by that family's frozen neural controller MAE, averaged equally across families.",
+    "descriptive_approach_margin": 0.1,
+    "note": "A gap of at most 0.10 on this scale indicates proximity on these cases. Descriptive proximity is not an equivalence claim. Scenario resampling is paired."
+  },
+  "fresh_choice_followup": {
+    "cases": 60,
+    "identical_candidate_commands_across_conditions": true,
+    "decision": "3B ground-versus-raw choice may qualify for the same Go1 saved-state escalation gate on fresh scenarios. The command interface has its own gate result. Only escalate to full Go1 courses if the saved-state comparison supplies a meaningful observed toe-clearance gain without extra falls.",
+    "fresh_scenario_offset": 17777
+  },
+  "go1_course_escalation": {
+    "condition": "The grounded saved-state chooser reduces mean observed swing toe deficit by at least 1 mm and 5 percent versus frozen V24 without increasing 500 ms falls. Smaller effects are logged as a pilot result.",
+    "scoring": "Observed clearance is ray-measured after execution. The selected commands depend only on current sensed quantities and the executable kinematic estimate."
+  }
+}

@@ -1,0 +1,16 @@
+INPUT mass[kg]
+INPUT v[m/s]
+INPUT goal[m/s^2]
+INPUT angle[rad]
+INPUT mu[1]
+INPUT external[N]
+INPUT action[N]
+INPUT gravity[m/s^2]
+EXACT gravity_along[N] = mass * gravity * sin(angle)
+EXACT normal_load[N] = mass * gravity * cos(angle)
+EXACT friction_along[N] = mu * normal_load * select(v > v*0,1,-1)
+EXACT required_net_force[N] = mass * goal
+EXACT known_resistance[N] = gravity_along + friction_along - external
+APPROXIMATE predicted[m/s^2] = (action + known_resistance) / mass + ?
+APPROXIMATE ideal_action[N] = required_net_force - known_resistance + ?
+UNKNOWN unmodeled_force[N] = ?

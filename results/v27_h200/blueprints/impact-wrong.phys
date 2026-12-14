@@ -1,0 +1,15 @@
+INPUT mass[kg]
+INPUT v[m/s]
+INPUT goal[m/s]
+INPUT mass2[kg]
+INPUT v2[m/s]
+INPUT e[1]
+INPUT action[N*s]
+INPUT gravity[m/s^2]
+EXACT momentum_before[N*s] = mass * v + mass2 * v2
+EXACT cart_a_after_actuator[m/s] = v + action / mass
+EXACT closing_speed[m/s] = max(cart_a_after_actuator - v2, v2 * 0)
+EXACT contact_impulse[N*s] = mass * mass2 * (1 + e*0 + .92) * closing_speed / (mass + mass2)
+APPROXIMATE predicted[m/s] = v2 + contact_impulse / mass2 + ?
+APPROXIMATE ideal_action[N*s] = mass * (v2 - v) + (goal - v2) * (mass + mass2) / (1 + e*0 + .92) + ?
+UNKNOWN unmodeled_contact_impulse[N*s] = ?

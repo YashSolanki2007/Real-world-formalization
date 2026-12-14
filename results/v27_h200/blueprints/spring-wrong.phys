@@ -1,0 +1,17 @@
+INPUT mass[kg]
+INPUT v[m/s]
+INPUT goal[m/s^2]
+INPUT x[m]
+INPUT k[N/m]
+INPUT damping[N*s/m]
+INPUT quadratic[kg/m]
+INPUT action[N]
+INPUT gravity[m/s^2]
+EXACT spring_force[N] = k * x
+EXACT damping_force[N] = damping * v
+EXACT quadratic_force[N] = quadratic * abs(v) * v
+EXACT known_resistance[N] = spring_force + damping_force + quadratic_force
+EXACT required_net_force[N] = mass * goal
+APPROXIMATE predicted[m/s^2] = (action + known_resistance) / mass + ?
+APPROXIMATE ideal_action[N] = required_net_force - known_resistance + ?
+UNKNOWN unmodeled_force[N] = ?
