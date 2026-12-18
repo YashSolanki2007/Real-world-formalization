@@ -1,0 +1,16 @@
+dataset,mode,n,passed,clipped,disabled,mae,wins_vs_observer,losses_vs_observer
+stream,baseline,240,8,0,0,0.3713,0,225
+stream,blueprint,240,127,39,0,0.5779,0,106
+stream,watch,240,106,0,125,0.1963,0,127
+stream,observer,240,233,0,0,0.0613,0,0
+stream,combined,240,233,0,128,0.0456,0,0
+locked,baseline,60,2,0,0,0.3562,0,55
+locked,blueprint,60,27,4,0,0.4005,0,30
+locked,watch,60,22,0,17,0.2566,0,35
+locked,observer,60,57,0,0,0.0615,0,0
+locked,combined,60,57,0,16,0.0517,0,0
+new_start,baseline,168,1,0,0,0.4649,0,159
+new_start,blueprint,168,52,26,0,0.468,0,108
+new_start,watch,168,41,0,58,0.3512,0,119
+new_start,observer,168,160,0,0,0.0776,0,0
+new_start,combined,168,159,0,60,0.0659,1,2

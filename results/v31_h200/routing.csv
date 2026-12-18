@@ -1,0 +1,9 @@
+cases,arm,n,wins,wins_new_term,losses,clipped
+all,prior,240,2,0,23,40
+all,4,240,3,1,23,44
+all,27,240,3,2,20,41
+all,both,240,3,2,20,45
+missed_by_gate,prior,104,2,0,0,39
+missed_by_gate,4,104,3,1,0,40
+missed_by_gate,27,104,3,2,0,40
+missed_by_gate,both,104,3,2,0,41

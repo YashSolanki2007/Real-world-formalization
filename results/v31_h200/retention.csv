@@ -1,0 +1,13 @@
+after,group,n,blind,retrieve,refit,versions,features
+0,singles,30,2,2,2,0,0
+0,pairs,30,0,0,0,0,0
+10,singles,30,12,14,16,13,11
+10,pairs,30,0,0,0,13,11
+30,singles,30,8,15,20,37,19
+30,pairs,30,0,0,0,37,19
+50,singles,30,12,16,22,52,22
+50,pairs,30,0,0,0,52,22
+70,singles,30,3,16,21,73,28
+70,pairs,30,0,0,6,73,28
+80,singles,30,4,20,21,87,28
+80,pairs,30,0,0,6,87,28

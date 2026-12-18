@@ -1,0 +1,8 @@
+JobID                          State    Elapsed ExitCode                                                        AllocTRES 
+------------ ----------------------- ---------- -------- ---------------------------------------------------------------- 
+644543         CANCELLED by yash2007   00:00:07      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 
+644544         CANCELLED by yash2007   00:00:07      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 
+644550                     COMPLETED   00:02:00      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 
+644551                     COMPLETED   00:02:55      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 
+644572                     COMPLETED   00:01:58      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 
+644573                     COMPLETED   00:02:54      0:0        billing=8,cpu=6,gres/gpu:h200=1,gres/gpu=1,mem=90G,node=1 

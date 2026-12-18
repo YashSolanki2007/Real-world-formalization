@@ -1,0 +1,22 @@
+Verified 480 responses and 240 training-only prompts 
+motor matched 300 trajectories and 0 writes
+rls matched 300 trajectories and 0 writes
+numeric matched 300 trajectories and 87 writes
+small matched 300 trajectories and 7 writes
+large matched 300 trajectories and 10 writes
+always matched 300 trajectories and 10 writes
+hybrid matched 300 trajectories and 87 writes
+reset matched 300 trajectories and 0 writes
+static matched 300 trajectories and 48 writes
+unbounded matched 300 trajectories and 87 writes
+Verified 480 responses and 240 training-only prompts -explicit
+motor-explicit matched 300 trajectories and 0 writes
+rls-explicit matched 300 trajectories and 0 writes
+numeric-explicit matched 300 trajectories and 87 writes
+small-explicit matched 300 trajectories and 23 writes
+large-explicit matched 300 trajectories and 22 writes
+always-explicit matched 300 trajectories and 21 writes
+hybrid-explicit matched 300 trajectories and 87 writes
+reset-explicit matched 300 trajectories and 0 writes
+static-explicit matched 300 trajectories and 48 writes
+unbounded-explicit matched 300 trajectories and 87 writes
