@@ -1,0 +1,40 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  9.93it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 12.22it/s]
+choice-3B.json 96/2322 in 0.67s per latest batch
+choice-3B.json 480/2322 in 0.28s per latest batch
+choice-3B.json 864/2322 in 0.29s per latest batch
+choice-3B.json 1248/2322 in 0.29s per latest batch
+choice-3B.json 1632/2322 in 0.30s per latest batch
+choice-3B.json 2016/2322 in 0.28s per latest batch
+choice-3B.json 2322/2322 in 0.09s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 24.07it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 25.90it/s]
+choice-teacher.json 96/1500 in 0.84s per latest batch
+choice-teacher.json 480/1500 in 0.58s per latest batch
+choice-teacher.json 864/1500 in 0.58s per latest batch
+choice-teacher.json 1248/1500 in 0.57s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 140.94it/s]
+choice-7B.json 96/2322 in 0.80s per latest batch
+choice-7B.json 480/2322 in 0.51s per latest batch
+choice-7B.json 864/2322 in 0.54s per latest batch
+choice-7B.json 1248/2322 in 0.52s per latest batch
+choice-7B.json 1632/2322 in 0.54s per latest batch
+choice-7B.json 2016/2322 in 0.51s per latest batch
+choice-7B.json 2322/2322 in 0.13s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+choice-0.5B.json 96/2322 in 0.39s per latest batch
+choice-0.5B.json 480/2322 in 0.07s per latest batch
+choice-0.5B.json 864/2322 in 0.08s per latest batch
+choice-0.5B.json 1248/2322 in 0.07s per latest batch
+choice-0.5B.json 1632/2322 in 0.07s per latest batch
+choice-0.5B.json 2016/2322 in 0.07s per latest batch
+choice-0.5B.json 2322/2322 in 0.03s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+choice-1.5B.json 96/2322 in 0.45s per latest batch
+choice-1.5B.json 480/2322 in 0.16s per latest batch
+choice-1.5B.json 864/2322 in 0.16s per latest batch
+choice-1.5B.json 1248/2322 in 0.16s per latest batch
+choice-1.5B.json 1632/2322 in 0.16s per latest batch
+choice-1.5B.json 2016/2322 in 0.16s per latest batch
+choice-1.5B.json 2322/2322 in 0.05s per latest batch

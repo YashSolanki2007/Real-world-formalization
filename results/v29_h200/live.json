@@ -1,0 +1,2113 @@
+{
+ "calls": [
+  {
+   "key": "stream-29-450",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 3.472022542,
+   "load_s": 2.849795625,
+   "options": {
+    "A": "D0.5",
+    "B": "D2",
+    "C": "D1.5",
+    "D": "D1.7",
+    "E": "D1.2",
+    "F": "D1"
+   }
+  },
+  {
+   "key": "stream-29-450",
+   "model": "qwen3:8b",
+   "raw": "F",
+   "term": "D1",
+   "seconds": 4.995459749999999,
+   "load_s": 3.8479023750000003,
+   "options": {
+    "A": "D0.5",
+    "B": "D2",
+    "C": "D1.5",
+    "D": "D1.7",
+    "E": "D1.2",
+    "F": "D1"
+   }
+  },
+  {
+   "key": "stream-29-451",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.497555375000001,
+   "load_s": 1.9195977910000002,
+   "options": {
+    "A": "C2",
+    "B": "C2.4",
+    "C": "C1.2",
+    "D": "C1.5",
+    "E": "C1.7",
+    "F": "C1"
+   }
+  },
+  {
+   "key": "stream-29-451",
+   "model": "qwen3:8b",
+   "raw": "C",
+   "term": "C1.2",
+   "seconds": 3.9574820830000004,
+   "load_s": 2.816900625,
+   "options": {
+    "A": "C2",
+    "B": "C2.4",
+    "C": "C1.2",
+    "D": "C1.5",
+    "E": "C1.7",
+    "F": "C1"
+   }
+  },
+  {
+   "key": "stream-29-452",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.4257349580000014,
+   "load_s": 1.840354666,
+   "options": {
+    "A": "V3",
+    "B": "V2.5",
+    "C": "V1.5",
+    "D": "V2",
+    "E": "V2.4",
+    "F": "V1.7"
+   }
+  },
+  {
+   "key": "stream-29-452",
+   "model": "qwen3:8b",
+   "raw": "D",
+   "term": "V2",
+   "seconds": 3.9775008750000005,
+   "load_s": 2.822353542,
+   "options": {
+    "A": "V3",
+    "B": "V2.5",
+    "C": "V1.5",
+    "D": "V2",
+    "E": "V2.4",
+    "F": "V1.7"
+   }
+  },
+  {
+   "key": "stream-29-453",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.4407883330000004,
+   "load_s": 1.8387628340000002,
+   "options": {
+    "A": "X2.5",
+    "B": "X3",
+    "C": "X1.7",
+    "D": "X4",
+    "E": "X2.4",
+    "F": "X2"
+   }
+  },
+  {
+   "key": "stream-29-453",
+   "model": "qwen3:8b",
+   "raw": "B",
+   "term": "X3",
+   "seconds": 3.838877,
+   "load_s": 2.690806916,
+   "options": {
+    "A": "X2.5",
+    "B": "X3",
+    "C": "X1.7",
+    "D": "X4",
+    "E": "X2.4",
+    "F": "X2"
+   }
+  },
+  {
+   "key": "stream-29-454",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.7379147500000016,
+   "load_s": 2.105891208,
+   "options": {
+    "A": "A1",
+    "B": "A0.5",
+    "C": "SINA",
+    "D": "A1.2",
+    "E": "A1.7",
+    "F": "A1.5"
+   }
+  },
+  {
+   "key": "stream-29-454",
+   "model": "qwen3:8b",
+   "raw": "C",
+   "term": "SINA",
+   "seconds": 5.062629041000001,
+   "load_s": 3.8702435000000004,
+   "options": {
+    "A": "A1",
+    "B": "A0.5",
+    "C": "SINA",
+    "D": "A1.2",
+    "E": "A1.7",
+    "F": "A1.5"
+   }
+  },
+  {
+   "key": "stream-29-455",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.716140916999997,
+   "load_s": 2.0809972500000002,
+   "options": {
+    "A": "V1.7",
+    "B": "V1.2",
+    "C": "V0.5",
+    "D": "V2",
+    "E": "V1",
+    "F": "V1.5"
+   }
+  },
+  {
+   "key": "stream-29-455",
+   "model": "qwen3:8b",
+   "raw": "E",
+   "term": "V1",
+   "seconds": 4.3056695000000005,
+   "load_s": 3.107773459,
+   "options": {
+    "A": "V1.7",
+    "B": "V1.2",
+    "C": "V0.5",
+    "D": "V2",
+    "E": "V1",
+    "F": "V1.5"
+   }
+  },
+  {
+   "key": "stream-29-456",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.7169979580000003,
+   "load_s": 2.114363917,
+   "options": {
+    "A": "V1.2",
+    "B": "V1.5",
+    "C": "V0",
+    "D": "V1",
+    "E": "V1.7",
+    "F": "V0.5"
+   }
+  },
+  {
+   "key": "stream-29-456",
+   "model": "qwen3:8b",
+   "raw": "C",
+   "term": "V0",
+   "seconds": 4.278390833000003,
+   "load_s": 3.071151125,
+   "options": {
+    "A": "V1.2",
+    "B": "V1.5",
+    "C": "V0",
+    "D": "V1",
+    "E": "V1.7",
+    "F": "V0.5"
+   }
+  },
+  {
+   "key": "stream-29-457",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.7857458750000035,
+   "load_s": 2.17455325,
+   "options": {
+    "A": "Q1.5",
+    "B": "Q1.2",
+    "C": "SINQ",
+    "D": "Q1",
+    "E": "Q1.7",
+    "F": "Q0.5"
+   }
+  },
+  {
+   "key": "stream-29-457",
+   "model": "qwen3:8b",
+   "raw": "C",
+   "term": "SINQ",
+   "seconds": 4.792109875000001,
+   "load_s": 3.591406709,
+   "options": {
+    "A": "Q1.5",
+    "B": "Q1.2",
+    "C": "SINQ",
+    "D": "Q1",
+    "E": "Q1.7",
+    "F": "Q0.5"
+   }
+  },
+  {
+   "key": "stream-29-458",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.7089369170000026,
+   "load_s": 2.103411458,
+   "options": {
+    "A": "X1.5",
+    "B": "B0",
+    "C": "X1",
+    "D": "X0",
+    "E": "X1.2",
+    "F": "X0.5"
+   }
+  },
+  {
+   "key": "stream-29-458",
+   "model": "qwen3:8b",
+   "raw": "B",
+   "term": "B0",
+   "seconds": 4.720828250000004,
+   "load_s": 3.649438458,
+   "options": {
+    "A": "X1.5",
+    "B": "B0",
+    "C": "X1",
+    "D": "X0",
+    "E": "X1.2",
+    "F": "X0.5"
+   }
+  },
+  {
+   "key": "stream-29-459",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.761179458000001,
+   "load_s": 2.11356075,
+   "options": {
+    "A": "X1",
+    "B": "X1.7",
+    "C": "X1.2",
+    "D": "X0.5",
+    "E": "X2",
+    "F": "X1.5"
+   }
+  },
+  {
+   "key": "stream-29-459",
+   "model": "qwen3:8b",
+   "raw": "A",
+   "term": "X1",
+   "seconds": 5.046223416999993,
+   "load_s": 3.858035833,
+   "options": {
+    "A": "X1",
+    "B": "X1.7",
+    "C": "X1.2",
+    "D": "X0.5",
+    "E": "X2",
+    "F": "X1.5"
+   }
+  },
+  {
+   "key": "stream-29-464",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.1846848330000057,
+   "load_s": 1.5726797090000002,
+   "options": {
+    "A": "C0.5",
+    "B": "C0",
+    "C": "C1.7",
+    "D": "C1",
+    "E": "C1.2",
+    "F": "C1.5"
+   }
+  },
+  {
+   "key": "stream-29-464",
+   "model": "qwen3:8b",
+   "raw": "A",
+   "term": "C0.5",
+   "seconds": 4.298763082999997,
+   "load_s": 3.093902291,
+   "options": {
+    "A": "C0.5",
+    "B": "C0",
+    "C": "C1.7",
+    "D": "C1",
+    "E": "C1.2",
+    "F": "C1.5"
+   }
+  },
+  {
+   "key": "stream-29-470",
+   "model": "qwen3:4b",
+   "raw": "Okay, let's",
+   "term": null,
+   "seconds": 2.727548916999993,
+   "load_s": 2.1117242920000003,
+   "options": {
+    "A": "C1.2",
+    "B": "C2",
+    "C": "C1.7",
+    "D": "C0.5",
+    "E": "C1",
+    "F": "C1.5"
+   }
+  },
+  {
+   "key": "stream-29-470",
+   "model": "qwen3:8b",
+   "raw": "E",
+   "term": "C1",
+   "seconds": 4.018450083999994,
+   "load_s": 2.815607459,
+   "options": {
+    "A": "C1.2",
+    "B": "C2",
+    "C": "C1.7",
+    "D": "C0.5",
+    "E": "C1",
+    "F": "C1.5"
+   }
+  }
+ ],
+ "episodes": [
+  {
+   "key": "stream-29-450",
+   "seed": 29,
+   "phase": "stream",
+   "i": 450,
+   "effect": "coupled",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 1,
+   "program": [
+    [
+     "D1",
+     2.940294326864301
+    ]
+   ],
+   "success": true,
+   "mae": 0.17570435791327577,
+   "final": 0.0627134803013359,
+   "clips": 0,
+   "first": 4.018695206533008,
+   "peak": 6.101902503717789
+  },
+  {
+   "key": "stream-29-451",
+   "seed": 29,
+   "phase": "stream",
+   "i": 451,
+   "effect": "impact",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 1,
+   "program": [
+    [
+     "C1.2",
+     0.5221660006541917
+    ]
+   ],
+   "success": false,
+   "mae": 0.9854424137497377,
+   "final": 0.9854424137497377,
+   "clips": 0,
+   "first": 8.540486574172974,
+   "peak": 8.540486574172974
+  },
+  {
+   "key": "stream-29-452",
+   "seed": 29,
+   "phase": "stream",
+   "i": 452,
+   "effect": "drag",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 2,
+   "program": [
+    [
+     "V2",
+     2.0325764731557356
+    ]
+   ],
+   "success": true,
+   "mae": 0.25003513451796033,
+   "final": 0.14477906368440138,
+   "clips": 0,
+   "first": -2.233358024855395,
+   "peak": 4.306361165584537
+  },
+  {
+   "key": "stream-29-453",
+   "seed": 29,
+   "phase": "stream",
+   "i": 453,
+   "effect": "cubic",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 3,
+   "program": [
+    [
+     "X3",
+     3.177785374927721
+    ]
+   ],
+   "success": true,
+   "mae": 0.15427964090778387,
+   "final": 0.048142523860527364,
+   "clips": 0,
+   "first": 3.4527556571530313,
+   "peak": 8.168510808371341
+  },
+  {
+   "key": "stream-29-454",
+   "seed": 29,
+   "phase": "stream",
+   "i": 454,
+   "effect": "incline",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 4,
+   "program": [
+    [
+     "SINA",
+     9.011282187640774
+    ]
+   ],
+   "success": true,
+   "mae": 0.08687753432432672,
+   "final": 0.08080507990395322,
+   "clips": 0,
+   "first": -3.78397112791996,
+   "peak": 6.4556443131458146
+  },
+  {
+   "key": "stream-29-455",
+   "seed": 29,
+   "phase": "stream",
+   "i": 455,
+   "effect": "damping",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 5,
+   "program": [
+    [
+     "V1",
+     2.988579753382297
+    ]
+   ],
+   "success": true,
+   "mae": 0.19359155795813915,
+   "final": 0.06188131706458726,
+   "clips": 0,
+   "first": 5.408073337261993,
+   "peak": 7.304822837463081
+  },
+  {
+   "key": "stream-29-456",
+   "seed": 29,
+   "phase": "stream",
+   "i": 456,
+   "effect": "friction",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 6,
+   "program": [
+    [
+     "V0",
+     3.155260367960927
+    ]
+   ],
+   "success": true,
+   "mae": 0.2383712859335887,
+   "final": 0.08865461065081771,
+   "clips": 0,
+   "first": -9.128211610726023,
+   "peak": 9.128211610726023
+  },
+  {
+   "key": "stream-29-457",
+   "seed": 29,
+   "phase": "stream",
+   "i": 457,
+   "effect": "pendulum",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 7,
+   "program": [
+    [
+     "SINQ",
+     4.075866742107827
+    ]
+   ],
+   "success": true,
+   "mae": 0.06522788226582402,
+   "final": 0.015162562284343345,
+   "clips": 0,
+   "first": -3.060613024110669,
+   "peak": 3.060613024110669
+  },
+  {
+   "key": "stream-29-458",
+   "seed": 29,
+   "phase": "stream",
+   "i": 458,
+   "effect": "static",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 8,
+   "program": [
+    [
+     "B0",
+     5.553627470260801
+    ]
+   ],
+   "success": true,
+   "mae": 0.2887667940287247,
+   "final": 0.13510089626917224,
+   "clips": 0,
+   "first": -10.378092934552132,
+   "peak": 10.378092934552132
+  },
+  {
+   "key": "stream-29-459",
+   "seed": 29,
+   "phase": "stream",
+   "i": 459,
+   "effect": "spring",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 9,
+   "program": [
+    [
+     "X1",
+     3.7945540370904043
+    ]
+   ],
+   "success": true,
+   "mae": 0.15355747662925753,
+   "final": 0.05538148964172771,
+   "clips": 0,
+   "first": 6.314756384084893,
+   "peak": 10.210454978121373
+  },
+  {
+   "key": "stream-29-460",
+   "seed": 29,
+   "phase": "stream",
+   "i": 460,
+   "effect": "drag",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "V2",
+     2.2084835026938863
+    ]
+   ],
+   "success": true,
+   "mae": 0.26920595644810374,
+   "final": 0.09047113108048693,
+   "clips": 0,
+   "first": 2.8347872059469816,
+   "peak": 5.641039869242717
+  },
+  {
+   "key": "stream-29-461",
+   "seed": 29,
+   "phase": "stream",
+   "i": 461,
+   "effect": "pendulum",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "SINQ",
+     6.155410294559449
+    ]
+   ],
+   "success": true,
+   "mae": 0.2448132282230473,
+   "final": 0.09880585629351488,
+   "clips": 0,
+   "first": -7.205226991674107,
+   "peak": 10.61965740690939
+  },
+  {
+   "key": "stream-29-462",
+   "seed": 29,
+   "phase": "stream",
+   "i": 462,
+   "effect": "static",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "B0",
+     6.006754666007895
+    ]
+   ],
+   "success": true,
+   "mae": 0.3408392329567881,
+   "final": 0.18658293410710197,
+   "clips": 0,
+   "first": -9.31411082526468,
+   "peak": 9.31411082526468
+  },
+  {
+   "key": "stream-29-463",
+   "seed": 29,
+   "phase": "stream",
+   "i": 463,
+   "effect": "friction",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "V0",
+     2.3991242502833403
+    ]
+   ],
+   "success": true,
+   "mae": 0.03595916806543857,
+   "final": 0.004503562535646405,
+   "clips": 0,
+   "first": 3.357392117728617,
+   "peak": 5.714806340181062
+  },
+  {
+   "key": "stream-29-464",
+   "seed": 29,
+   "phase": "stream",
+   "i": 464,
+   "effect": "impact",
+   "method": "J",
+   "source": "motor",
+   "local": true,
+   "teacher": true,
+   "library": 9,
+   "program": [],
+   "success": false,
+   "mae": 0.6921060680798705,
+   "final": 0.6921060680798705,
+   "clips": 0,
+   "first": 2.4540118419888635,
+   "peak": 2.4540118419888635
+  },
+  {
+   "key": "stream-29-465",
+   "seed": 29,
+   "phase": "stream",
+   "i": 465,
+   "effect": "incline",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "SINA",
+     8.305518773280784
+    ]
+   ],
+   "success": true,
+   "mae": 0.04722745693719192,
+   "final": 0.04058519236917103,
+   "clips": 0,
+   "first": 4.098901161637741,
+   "peak": 6.941501962485072
+  },
+  {
+   "key": "stream-29-466",
+   "seed": 29,
+   "phase": "stream",
+   "i": 466,
+   "effect": "cubic",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "X3",
+     4.626680627032008
+    ]
+   ],
+   "success": true,
+   "mae": 0.0798916020674991,
+   "final": 0.036872022846082694,
+   "clips": 0,
+   "first": 3.7688237453363795,
+   "peak": 22.10497180580758
+  },
+  {
+   "key": "stream-29-467",
+   "seed": 29,
+   "phase": "stream",
+   "i": 467,
+   "effect": "damping",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "V1",
+     1.443556858750451
+    ]
+   ],
+   "success": true,
+   "mae": 0.20058997457236466,
+   "final": 0.07627514388462714,
+   "clips": 0,
+   "first": -5.911687352368645,
+   "peak": 7.340728877940077
+  },
+  {
+   "key": "stream-29-468",
+   "seed": 29,
+   "phase": "stream",
+   "i": 468,
+   "effect": "spring",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "X1",
+     3.6291881571549762
+    ]
+   ],
+   "success": true,
+   "mae": 0.20117778893026284,
+   "final": 0.12563149734798834,
+   "clips": 0,
+   "first": -0.16947696221834718,
+   "peak": 3.8093937909561064
+  },
+  {
+   "key": "stream-29-469",
+   "seed": 29,
+   "phase": "stream",
+   "i": 469,
+   "effect": "coupled",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 9,
+   "program": [
+    [
+     "D1",
+     1.9683229475566206
+    ]
+   ],
+   "success": true,
+   "mae": 0.13917327257231732,
+   "final": 0.04190800165259074,
+   "clips": 0,
+   "first": 1.0337513980569686,
+   "peak": 3.214419083080661
+  },
+  {
+   "key": "stream-29-470",
+   "seed": 29,
+   "phase": "stream",
+   "i": 470,
+   "effect": "impact",
+   "method": "J",
+   "source": "teacher",
+   "local": true,
+   "teacher": true,
+   "library": 10,
+   "program": [
+    [
+     "C1",
+     0.4418885338949763
+    ]
+   ],
+   "success": true,
+   "mae": 0.003919932626458733,
+   "final": 0.003919932626458733,
+   "clips": 0,
+   "first": 3.5881545543670654,
+   "peak": 3.5881545543670654
+  },
+  {
+   "key": "stream-29-471",
+   "seed": 29,
+   "phase": "stream",
+   "i": 471,
+   "effect": "coupled",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "D1",
+     3.396628783495297
+    ]
+   ],
+   "success": true,
+   "mae": 0.0920395117555585,
+   "final": 0.039539803193148884,
+   "clips": 0,
+   "first": 7.28338423677012,
+   "peak": 9.256401897994492
+  },
+  {
+   "key": "stream-29-472",
+   "seed": 29,
+   "phase": "stream",
+   "i": 472,
+   "effect": "cubic",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X3",
+     3.890415276088278
+    ]
+   ],
+   "success": true,
+   "mae": 0.06517713430426539,
+   "final": 0.013754642249137217,
+   "clips": 0,
+   "first": 0.7953832496987923,
+   "peak": 4.4923364959087815
+  },
+  {
+   "key": "stream-29-473",
+   "seed": 29,
+   "phase": "stream",
+   "i": 473,
+   "effect": "static",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "B0",
+     5.581073926446602
+    ]
+   ],
+   "success": true,
+   "mae": 0.3205724690686853,
+   "final": 0.10881748805981614,
+   "clips": 0,
+   "first": 9.695430031415029,
+   "peak": 9.695430031415029
+  },
+  {
+   "key": "stream-29-474",
+   "seed": 29,
+   "phase": "stream",
+   "i": 474,
+   "effect": "drag",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V2",
+     1.4676408575966093
+    ]
+   ],
+   "success": true,
+   "mae": 0.21963515702433067,
+   "final": 0.14026631354221725,
+   "clips": 0,
+   "first": -1.2308416987600328,
+   "peak": 3.25530553427028
+  },
+  {
+   "key": "stream-29-475",
+   "seed": 29,
+   "phase": "stream",
+   "i": 475,
+   "effect": "friction",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V0",
+     3.6559228512694015
+    ]
+   ],
+   "success": true,
+   "mae": 0.21491421744937914,
+   "final": 0.10057005127504917,
+   "clips": 0,
+   "first": -6.9755369991064775,
+   "peak": 7.610333967778839
+  },
+  {
+   "key": "stream-29-476",
+   "seed": 29,
+   "phase": "stream",
+   "i": 476,
+   "effect": "pendulum",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINQ",
+     5.007773236613545
+    ]
+   ],
+   "success": true,
+   "mae": 0.13407835165869786,
+   "final": 0.08475785499139195,
+   "clips": 0,
+   "first": 0.012263159702316728,
+   "peak": 7.1115652561080225
+  },
+  {
+   "key": "stream-29-477",
+   "seed": 29,
+   "phase": "stream",
+   "i": 477,
+   "effect": "spring",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X1",
+     3.1503254696054017
+    ]
+   ],
+   "success": true,
+   "mae": 0.12428539699948407,
+   "final": 0.046576931268518605,
+   "clips": 0,
+   "first": 5.972515634417623,
+   "peak": 9.867495718578997
+  },
+  {
+   "key": "stream-29-478",
+   "seed": 29,
+   "phase": "stream",
+   "i": 478,
+   "effect": "incline",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINA",
+     6.797489734681792
+    ]
+   ],
+   "success": true,
+   "mae": 0.16236496719065205,
+   "final": 0.05794419916661292,
+   "clips": 0,
+   "first": 5.746457083638151,
+   "peak": 6.679912808285038
+  },
+  {
+   "key": "stream-29-479",
+   "seed": 29,
+   "phase": "stream",
+   "i": 479,
+   "effect": "damping",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V1",
+     2.7265739279265127
+    ]
+   ],
+   "success": true,
+   "mae": 0.24478220153946567,
+   "final": 0.08284178132013922,
+   "clips": 0,
+   "first": 5.305213505143865,
+   "peak": 7.279276331798265
+  },
+  {
+   "key": "stream-29-480",
+   "seed": 29,
+   "phase": "stream",
+   "i": 480,
+   "effect": "friction",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V0",
+     2.938687305478986
+    ]
+   ],
+   "success": true,
+   "mae": 0.14534316969146882,
+   "final": 0.0810379202451998,
+   "clips": 0,
+   "first": -4.863324539244375,
+   "peak": 6.282690812961215
+  },
+  {
+   "key": "stream-29-481",
+   "seed": 29,
+   "phase": "stream",
+   "i": 481,
+   "effect": "cubic",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X3",
+     4.306342555589291
+    ]
+   ],
+   "success": true,
+   "mae": 0.2092406812631776,
+   "final": 0.13378760205411583,
+   "clips": 0,
+   "first": -0.8270851496183914,
+   "peak": 1.9141146426529483
+  },
+  {
+   "key": "stream-29-482",
+   "seed": 29,
+   "phase": "stream",
+   "i": 482,
+   "effect": "pendulum",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINQ",
+     5.869472515602614
+    ]
+   ],
+   "success": true,
+   "mae": 0.2701849655181111,
+   "final": 0.11835960289892566,
+   "clips": 0,
+   "first": -5.056322322872534,
+   "peak": 8.857226572301405
+  },
+  {
+   "key": "stream-29-483",
+   "seed": 29,
+   "phase": "stream",
+   "i": 483,
+   "effect": "spring",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X1",
+     3.4385148721618437
+    ]
+   ],
+   "success": true,
+   "mae": 0.20921490179295849,
+   "final": 0.10172850632866368,
+   "clips": 0,
+   "first": -3.0217698524794816,
+   "peak": 6.81666051070138
+  },
+  {
+   "key": "stream-29-484",
+   "seed": 29,
+   "phase": "stream",
+   "i": 484,
+   "effect": "coupled",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "D1",
+     2.0448932149582157
+    ]
+   ],
+   "success": true,
+   "mae": 0.26265414555679617,
+   "final": 0.1287805986112649,
+   "clips": 0,
+   "first": -3.0126474557014062,
+   "peak": 5.065771194326874
+  },
+  {
+   "key": "stream-29-485",
+   "seed": 29,
+   "phase": "stream",
+   "i": 485,
+   "effect": "drag",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V2",
+     1.891812911779827
+    ]
+   ],
+   "success": true,
+   "mae": 0.32149241561348674,
+   "final": 0.15330152775117356,
+   "clips": 0,
+   "first": -3.8678172649141405,
+   "peak": 5.735979371777559
+  },
+  {
+   "key": "stream-29-486",
+   "seed": 29,
+   "phase": "stream",
+   "i": 486,
+   "effect": "damping",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V1",
+     2.5563609279711597
+    ]
+   ],
+   "success": true,
+   "mae": 0.1281027740826688,
+   "final": 0.04481291317362097,
+   "clips": 0,
+   "first": 5.743807189468056,
+   "peak": 7.654401071512569
+  },
+  {
+   "key": "stream-29-487",
+   "seed": 29,
+   "phase": "stream",
+   "i": 487,
+   "effect": "incline",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINA",
+     6.427503870984201
+    ]
+   ],
+   "success": true,
+   "mae": 0.17778572131357748,
+   "final": 0.058900935137381705,
+   "clips": 0,
+   "first": 4.286186435194292,
+   "peak": 5.158763087855676
+  },
+  {
+   "key": "stream-29-488",
+   "seed": 29,
+   "phase": "stream",
+   "i": 488,
+   "effect": "static",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "B0",
+     5.395561180643587
+    ]
+   ],
+   "success": true,
+   "mae": 0.2294256225325378,
+   "final": 0.10012342661925158,
+   "clips": 0,
+   "first": -10.012168646869082,
+   "peak": 10.012168646869082
+  },
+  {
+   "key": "stream-29-489",
+   "seed": 29,
+   "phase": "stream",
+   "i": 489,
+   "effect": "impact",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "C1",
+     0.42651794588376557
+    ]
+   ],
+   "success": true,
+   "mae": 0.029310445633772053,
+   "final": 0.029310445633772053,
+   "clips": 0,
+   "first": 3.762965440750122,
+   "peak": 3.762965440750122
+  },
+  {
+   "key": "stream-29-490",
+   "seed": 29,
+   "phase": "stream",
+   "i": 490,
+   "effect": "spring",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X1",
+     3.2424009911390894
+    ]
+   ],
+   "success": true,
+   "mae": 0.08832633077319119,
+   "final": 0.03939041272419706,
+   "clips": 0,
+   "first": -4.754940222574574,
+   "peak": 9.436724337156654
+  },
+  {
+   "key": "stream-29-491",
+   "seed": 29,
+   "phase": "stream",
+   "i": 491,
+   "effect": "friction",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V0",
+     3.119683701598679
+    ]
+   ],
+   "success": true,
+   "mae": 0.045116336025000224,
+   "final": 0.03601036752702941,
+   "clips": 0,
+   "first": -3.973690572412651,
+   "peak": 6.6457841633899015
+  },
+  {
+   "key": "stream-29-492",
+   "seed": 29,
+   "phase": "stream",
+   "i": 492,
+   "effect": "damping",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V1",
+     1.880594330804418
+    ]
+   ],
+   "success": true,
+   "mae": 0.2251802453426754,
+   "final": 0.07627931336093922,
+   "clips": 0,
+   "first": 2.6763299434928465,
+   "peak": 4.2333500362568355
+  },
+  {
+   "key": "stream-29-493",
+   "seed": 29,
+   "phase": "stream",
+   "i": 493,
+   "effect": "coupled",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "D1",
+     4.309159620523593
+    ]
+   ],
+   "success": true,
+   "mae": 0.15970155862180369,
+   "final": 0.04551216960507153,
+   "clips": 0,
+   "first": 4.663005810099733,
+   "peak": 5.460416259953602
+  },
+  {
+   "key": "stream-29-494",
+   "seed": 29,
+   "phase": "stream",
+   "i": 494,
+   "effect": "static",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "B0",
+     6.973860163126069
+    ]
+   ],
+   "success": true,
+   "mae": 0.3579289298587144,
+   "final": 0.17782119999514134,
+   "clips": 0,
+   "first": -11.453876596628538,
+   "peak": 11.453876596628538
+  },
+  {
+   "key": "stream-29-495",
+   "seed": 29,
+   "phase": "stream",
+   "i": 495,
+   "effect": "impact",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "C1",
+     0.6105693280192734
+    ]
+   ],
+   "success": true,
+   "mae": 0.004606117906557294,
+   "final": 0.004606117906557294,
+   "clips": 0,
+   "first": 5.850320100784302,
+   "peak": 5.850320100784302
+  },
+  {
+   "key": "stream-29-496",
+   "seed": 29,
+   "phase": "stream",
+   "i": 496,
+   "effect": "cubic",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "X3",
+     3.4440663878359348
+    ]
+   ],
+   "success": true,
+   "mae": 0.10299939547017183,
+   "final": 0.01880786681311831,
+   "clips": 0,
+   "first": 2.5893743936916045,
+   "peak": 5.582004870422283
+  },
+  {
+   "key": "stream-29-497",
+   "seed": 29,
+   "phase": "stream",
+   "i": 497,
+   "effect": "incline",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINA",
+     7.92177330640607
+    ]
+   ],
+   "success": true,
+   "mae": 0.0541828507679744,
+   "final": 0.019255988957354274,
+   "clips": 0,
+   "first": 4.824745692307423,
+   "peak": 7.144898281478278
+  },
+  {
+   "key": "stream-29-498",
+   "seed": 29,
+   "phase": "stream",
+   "i": 498,
+   "effect": "drag",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "V2",
+     2.2028262861558354
+    ]
+   ],
+   "success": true,
+   "mae": 0.04981488730968867,
+   "final": 0.0293064417224037,
+   "clips": 0,
+   "first": -2.711345437028899,
+   "peak": 5.179244426029422
+  },
+  {
+   "key": "stream-29-499",
+   "seed": 29,
+   "phase": "stream",
+   "i": 499,
+   "effect": "pendulum",
+   "method": "J",
+   "source": "library",
+   "local": false,
+   "teacher": false,
+   "library": 10,
+   "program": [
+    [
+     "SINQ",
+     6.248693502182727
+    ]
+   ],
+   "success": true,
+   "mae": 0.11751306105283055,
+   "final": 0.023895027878317165,
+   "clips": 0,
+   "first": 3.0315464045817784,
+   "peak": 7.6870369524427815
+  }
+ ],
+ "offline": [
+  {
+   "key": "audit-29-0",
+   "program": [],
+   "success": false,
+   "mae": 0.9088127684591555,
+   "final": 0.984203028042765,
+   "clips": 0,
+   "first": -2.137067112102054,
+   "peak": 5.2646022408229065
+  },
+  {
+   "key": "audit-29-1",
+   "program": [
+    [
+     "V1",
+     1.7903715257263744
+    ],
+    [
+     "X1",
+     3.385683857518892
+    ]
+   ],
+   "success": true,
+   "mae": 0.15310551041083054,
+   "final": 0.11802768744342355,
+   "clips": 0,
+   "first": 0.8790872926003357,
+   "peak": 4.751600966463337
+  },
+  {
+   "key": "audit-29-2",
+   "program": [],
+   "success": false,
+   "mae": 0.799042296790726,
+   "final": 0.857001768290486,
+   "clips": 0,
+   "first": 0.9881726870197778,
+   "peak": 3.202160858705501
+  },
+  {
+   "key": "audit-29-3",
+   "program": [
+    [
+     "D1",
+     4.049236532561489
+    ],
+    [
+     "V2",
+     1.3072683048888967
+    ]
+   ],
+   "success": true,
+   "mae": 0.12736737960107164,
+   "final": 0.058023822908621736,
+   "clips": 0,
+   "first": -5.947501693146137,
+   "peak": 10.381514397267043
+  },
+  {
+   "key": "audit-29-4",
+   "program": [
+    [
+     "V0",
+     3.594432632248425
+    ],
+    [
+     "B0",
+     6.245578985640893
+    ]
+   ],
+   "success": true,
+   "mae": 0.19832231820438864,
+   "final": 0.052821743960204656,
+   "clips": 0,
+   "first": 9.35542706048236,
+   "peak": 9.35542706048236
+  },
+  {
+   "key": "audit-29-5",
+   "program": [
+    [
+     "V2",
+     1.881546195536206
+    ],
+    [
+     "SINA",
+     8.623952836724733
+    ]
+   ],
+   "success": true,
+   "mae": 0.1528015257650928,
+   "final": 0.060334190908373886,
+   "clips": 0,
+   "first": -9.844462722553207,
+   "peak": 13.08959559346569
+  },
+  {
+   "key": "audit-29-6",
+   "program": [
+    [
+     "X3",
+     4.804623588252999
+    ],
+    [
+     "V1",
+     2.974951243061553
+    ]
+   ],
+   "success": true,
+   "mae": 0.11755983940866584,
+   "final": 0.05240840011534492,
+   "clips": 0,
+   "first": -5.976984822328048,
+   "peak": 23.51339655881172
+  },
+  {
+   "key": "audit-29-7",
+   "program": [
+    [
+     "V2",
+     2.101278681842736
+    ],
+    [
+     "SINA",
+     11.864075893779043
+    ],
+    [
+     "X1",
+     4.087997996674117
+    ]
+   ],
+   "success": true,
+   "mae": 0.23649824123165653,
+   "final": 0.08940111134716527,
+   "clips": 0,
+   "first": -14.220470870161213,
+   "peak": 20.068664800564697
+  },
+  {
+   "key": "audit-29-8",
+   "program": [],
+   "success": false,
+   "mae": 0.8988328884037278,
+   "final": 1.0328445447749774,
+   "clips": 0,
+   "first": -2.984470777418487,
+   "peak": 7.2934421503206055
+  },
+  {
+   "key": "audit-29-9",
+   "program": [
+    [
+     "V1",
+     2.8567391604170216
+    ],
+    [
+     "X1",
+     2.49840837511848
+    ]
+   ],
+   "success": true,
+   "mae": 0.14095131484223516,
+   "final": 0.0601126349112457,
+   "clips": 0,
+   "first": -5.2561578317692925,
+   "peak": 8.421705403323639
+  },
+  {
+   "key": "audit-29-10",
+   "program": [],
+   "success": false,
+   "mae": 1.1602746124659677,
+   "final": 1.234238878714347,
+   "clips": 0,
+   "first": -5.400249117594578,
+   "peak": 8.410958378272035
+  },
+  {
+   "key": "audit-29-11",
+   "program": [
+    [
+     "D1",
+     3.5969937102309557
+    ],
+    [
+     "V2",
+     2.5149372778602395
+    ]
+   ],
+   "success": true,
+   "mae": 0.12616935281940922,
+   "final": 0.09193250592034018,
+   "clips": 0,
+   "first": -1.7250277223049553,
+   "peak": 8.431807053019046
+  },
+  {
+   "key": "audit-29-12",
+   "program": [
+    [
+     "V0",
+     3.3612085083613867
+    ],
+    [
+     "B0",
+     5.10900814584238
+    ]
+   ],
+   "success": true,
+   "mae": 0.23047893361604319,
+   "final": 0.06345991993052283,
+   "clips": 0,
+   "first": 9.90348378792734,
+   "peak": 9.90348378792734
+  },
+  {
+   "key": "audit-29-13",
+   "program": [
+    [
+     "V2",
+     2.135692874357403
+    ],
+    [
+     "SINA",
+     9.325424343784118
+    ]
+   ],
+   "success": true,
+   "mae": 0.16352091259680565,
+   "final": 0.05962703951583258,
+   "clips": 0,
+   "first": 7.822864861363089,
+   "peak": 10.737310223475077
+  },
+  {
+   "key": "audit-29-14",
+   "program": [
+    [
+     "X3",
+     3.3831529294622364
+    ],
+    [
+     "V1",
+     2.7891049369385215
+    ]
+   ],
+   "success": true,
+   "mae": 0.07784457706533933,
+   "final": 0.10210765445615293,
+   "clips": 0,
+   "first": 0.9482558579694527,
+   "peak": 2.707256665709299
+  },
+  {
+   "key": "audit-29-15",
+   "program": [
+    [
+     "V2",
+     1.7163568323788545
+    ],
+    [
+     "SINA",
+     9.525098828337123
+    ],
+    [
+     "X1",
+     4.215544792825416
+    ]
+   ],
+   "success": true,
+   "mae": 0.14591207789158972,
+   "final": 0.06515963568639381,
+   "clips": 0,
+   "first": -9.152764958521493,
+   "peak": 17.52913420730943
+  },
+  {
+   "key": "audit-29-16",
+   "program": [],
+   "success": false,
+   "mae": 0.7905239021373931,
+   "final": 0.95720434997678,
+   "clips": 0,
+   "first": 0.3779516893693464,
+   "peak": 4.36869024468754
+  },
+  {
+   "key": "audit-29-17",
+   "program": [
+    [
+     "V1",
+     3.1786677831303867
+    ],
+    [
+     "X1",
+     3.140779327486952
+    ]
+   ],
+   "success": true,
+   "mae": 0.14619537237394417,
+   "final": 0.04625852725872994,
+   "clips": 0,
+   "first": 4.537653759608574,
+   "peak": 10.319228156163012
+  },
+  {
+   "key": "audit-29-18",
+   "program": [],
+   "success": false,
+   "mae": 0.7651244249648981,
+   "final": 0.8498046059071325,
+   "clips": 0,
+   "first": -0.36568904001821956,
+   "peak": 4.198725311214076
+  },
+  {
+   "key": "audit-29-19",
+   "program": [
+    [
+     "D1",
+     3.4620124693170764
+    ],
+    [
+     "V2",
+     2.413860900985399
+    ]
+   ],
+   "success": true,
+   "mae": 0.170914343392772,
+   "final": 0.060994554620715305,
+   "clips": 0,
+   "first": 4.380679109050114,
+   "peak": 9.932369387420756
+  },
+  {
+   "key": "audit-29-20",
+   "program": [
+    [
+     "V0",
+     2.851904865940057
+    ],
+    [
+     "B0",
+     6.857253223518708
+    ]
+   ],
+   "success": true,
+   "mae": 0.22923816609110373,
+   "final": 0.08920709933798573,
+   "clips": 0,
+   "first": -12.817510314062456,
+   "peak": 12.817510314062456
+  },
+  {
+   "key": "audit-29-21",
+   "program": [
+    [
+     "V2",
+     1.5221568521909108
+    ],
+    [
+     "SINA",
+     9.338952379304008
+    ]
+   ],
+   "success": true,
+   "mae": 0.22831421268072177,
+   "final": 0.13159490759266607,
+   "clips": 0,
+   "first": -6.651278327487779,
+   "peak": 9.108463747450578
+  },
+  {
+   "key": "audit-29-22",
+   "program": [
+    [
+     "X3",
+     4.210495479419072
+    ],
+    [
+     "V1",
+     2.5694466343768174
+    ]
+   ],
+   "success": true,
+   "mae": 0.017836497713674702,
+   "final": 0.004322225666793927,
+   "clips": 0,
+   "first": 4.889011571700242,
+   "peak": 17.319416927531645
+  },
+  {
+   "key": "audit-29-23",
+   "program": [
+    [
+     "V2",
+     1.6573203014032825
+    ],
+    [
+     "SINA",
+     6.917405749213337
+    ],
+    [
+     "X1",
+     3.718457753887474
+    ]
+   ],
+   "success": true,
+   "mae": 0.1655021095360215,
+   "final": 0.11765838498100459,
+   "clips": 0,
+   "first": -2.9381120633234925,
+   "peak": 8.067909650233652
+  }
+ ],
+ "admissions": [
+  {
+   "key": "stream-29-450",
+   "source": "teacher",
+   "term": "D1",
+   "unit": "N",
+   "coefficient": 2.940294326864301,
+   "text": "the signed power 1 of relative extension",
+   "apparatus": [
+    "coupled"
+   ]
+  },
+  {
+   "key": "stream-29-452",
+   "source": "teacher",
+   "term": "V2",
+   "unit": "N",
+   "coefficient": 2.0325764731557356,
+   "text": "the signed power 2 of velocity",
+   "apparatus": [
+    "drag"
+   ]
+  },
+  {
+   "key": "stream-29-453",
+   "source": "teacher",
+   "term": "X3",
+   "unit": "N",
+   "coefficient": 3.177785374927721,
+   "text": "the signed power 3 of displacement",
+   "apparatus": [
+    "cubic"
+   ]
+  },
+  {
+   "key": "stream-29-454",
+   "source": "teacher",
+   "term": "SINA",
+   "unit": "N",
+   "coefficient": 9.011282187640774,
+   "text": "the sine of slope",
+   "apparatus": [
+    "incline"
+   ]
+  },
+  {
+   "key": "stream-29-455",
+   "source": "teacher",
+   "term": "V1",
+   "unit": "N",
+   "coefficient": 2.988579753382297,
+   "text": "the signed power 1 of velocity",
+   "apparatus": [
+    "damping"
+   ]
+  },
+  {
+   "key": "stream-29-456",
+   "source": "teacher",
+   "term": "V0",
+   "unit": "N",
+   "coefficient": 3.155260367960927,
+   "text": "the sign of velocity",
+   "apparatus": [
+    "friction"
+   ]
+  },
+  {
+   "key": "stream-29-457",
+   "source": "teacher",
+   "term": "SINQ",
+   "unit": "Nm",
+   "coefficient": 4.075866742107827,
+   "text": "the sine of joint angle",
+   "apparatus": [
+    "pendulum"
+   ]
+  },
+  {
+   "key": "stream-29-458",
+   "source": "teacher",
+   "term": "B0",
+   "unit": "N",
+   "coefficient": 5.553627470260801,
+   "text": "the sign of breakaway indicator",
+   "apparatus": [
+    "static"
+   ]
+  },
+  {
+   "key": "stream-29-459",
+   "source": "teacher",
+   "term": "X1",
+   "unit": "N",
+   "coefficient": 3.7945540370904043,
+   "text": "the signed power 1 of displacement",
+   "apparatus": [
+    "spring"
+   ]
+  },
+  {
+   "key": "stream-29-470",
+   "source": "teacher",
+   "term": "C1",
+   "unit": "m/s",
+   "coefficient": 0.4418885338949763,
+   "text": "the signed power 1 of closing speed",
+   "apparatus": [
+    "impact"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1073 @@
+[
+ {
+  "key": "damage-17-0",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-0",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-1",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-2",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-2",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-3",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-3",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-4",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-4",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-5",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-5",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-6",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-7",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-17-7",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-8",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-8",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-9",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-10",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-10",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-11",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-12",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-12",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-13",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-13",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-14",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-14",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-15",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-15",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-16",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-17",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-17-17",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-18",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-18",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-19",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-20",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-20",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-21",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-22",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-22",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-23",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-23",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-24",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-24",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-25",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-25",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-26",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-27",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-17-27",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-28",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-28",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-17-29",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-0",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-0",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-1",
+  "term": "A1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-2",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-2",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-3",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-3",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-4",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-4",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-5",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-5",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-6",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-7",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-29-7",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-8",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-8",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-9",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-10",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-10",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-11",
+  "term": "A1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-12",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-12",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-13",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-13",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-14",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-14",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-15",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-15",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-16",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-17",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-29-17",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-18",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-18",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-19",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-20",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-20",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-21",
+  "term": "A1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-22",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-22",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-23",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-23",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-24",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-24",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-25",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-25",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-26",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-27",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-29-27",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-28",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-28",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-29-29",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-0",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-0",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-1",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-2",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-2",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-3",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-3",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-4",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-4",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-5",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-5",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-6",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-7",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-43-7",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-8",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-8",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-9",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-10",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-10",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-11",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-12",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-12",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-13",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-13",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-14",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-14",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-15",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-15",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-16",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-17",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-43-17",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-18",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-18",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-19",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-20",
+  "term": "V0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-20",
+  "term": "V0",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-21",
+  "term": "SINA",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-22",
+  "term": "V1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-22",
+  "term": "V1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-23",
+  "term": "V2",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-23",
+  "term": "V2",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-24",
+  "term": "X1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-24",
+  "term": "X1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-25",
+  "term": "X3",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-25",
+  "term": "X3",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-26",
+  "term": "B0",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-27",
+  "term": "C1",
+  "mutation": "positive only",
+  "detected": false,
+  "changed": false
+ },
+ {
+  "key": "damage-43-27",
+  "term": "C1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-28",
+  "term": "D1",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-28",
+  "term": "D1",
+  "mutation": "exponent",
+  "detected": true,
+  "changed": true
+ },
+ {
+  "key": "damage-43-29",
+  "term": "SINQ",
+  "mutation": "positive only",
+  "detected": true,
+  "changed": true
+ }
+]

@@ -1,0 +1,3373 @@
+{
+  "mode": "large",
+  "local": "3B",
+  "summary": {
+    "A": {
+      "stream": {
+        "n": 1500,
+        "success": 331,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1500
+        },
+        "by_seed": [
+          109,
+          104,
+          118
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 77,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          23,
+          25,
+          29
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 71,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          23,
+          29
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 61,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          20
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 57,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          22,
+          16
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "B": {
+      "stream": {
+        "n": 1500,
+        "success": 331,
+        "local": 1500,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1500
+        },
+        "by_seed": [
+          109,
+          104,
+          118
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 77,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          23,
+          25,
+          29
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 71,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          23,
+          29
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 61,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          20
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 57,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          22,
+          16
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "C": {
+      "stream": {
+        "n": 1500,
+        "success": 1016,
+        "local": 0,
+        "teacher": 1500,
+        "clips": 10,
+        "library_hits": 0,
+        "sources": {
+          "reference": 846,
+          "motor": 654
+        },
+        "by_seed": [
+          354,
+          326,
+          336
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 207,
+        "local": 0,
+        "teacher": 300,
+        "clips": 3,
+        "library_hits": 0,
+        "sources": {
+          "reference": 176,
+          "motor": 124
+        },
+        "by_seed": [
+          71,
+          67,
+          69
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 211,
+        "local": 0,
+        "teacher": 300,
+        "clips": 2,
+        "library_hits": 0,
+        "sources": {
+          "reference": 166,
+          "motor": 134
+        },
+        "by_seed": [
+          74,
+          65,
+          72
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 205,
+        "local": 0,
+        "teacher": 300,
+        "clips": 4,
+        "library_hits": 0,
+        "sources": {
+          "reference": 172,
+          "motor": 128
+        },
+        "by_seed": [
+          69,
+          68,
+          68
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 201,
+        "local": 0,
+        "teacher": 300,
+        "clips": 1,
+        "library_hits": 0,
+        "sources": {
+          "motor": 130,
+          "reference": 170
+        },
+        "by_seed": [
+          75,
+          62,
+          64
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 192,
+        "local": 0,
+        "teacher": 300,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "reference": 162,
+          "motor": 138
+        },
+        "by_seed": [
+          65,
+          64,
+          63
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 49,
+        "local": 0,
+        "teacher": 360,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 314,
+          "reference": 46
+        },
+        "by_seed": [
+          16,
+          16,
+          17
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 120,
+        "local": 0,
+        "teacher": 180,
+        "clips": 2,
+        "library_hits": 0,
+        "sources": {
+          "motor": 76,
+          "reference": 104
+        },
+        "by_seed": [
+          40,
+          40,
+          40
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 65,
+        "local": 0,
+        "teacher": 120,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 115,
+          "reference": 5
+        },
+        "by_seed": [
+          26,
+          20,
+          19
+        ]
+      }
+    },
+    "D": {
+      "stream": {
+        "n": 1500,
+        "success": 557,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 300,
+        "sources": {
+          "library": 300,
+          "motor": 1200
+        },
+        "by_seed": [
+          184,
+          179,
+          194
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 111,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 60,
+        "sources": {
+          "library": 60,
+          "motor": 240
+        },
+        "by_seed": [
+          38,
+          33,
+          40
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 119,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 60,
+        "sources": {
+          "motor": 240,
+          "library": 60
+        },
+        "by_seed": [
+          38,
+          38,
+          43
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 113,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 60,
+        "sources": {
+          "library": 60,
+          "motor": 240
+        },
+        "by_seed": [
+          33,
+          38,
+          42
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 111,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 60,
+        "sources": {
+          "motor": 240,
+          "library": 60
+        },
+        "by_seed": [
+          41,
+          33,
+          37
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 103,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 60,
+        "sources": {
+          "motor": 240,
+          "library": 60
+        },
+        "by_seed": [
+          34,
+          37,
+          32
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 48,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 45,
+        "sources": {
+          "motor": 315,
+          "library": 45
+        },
+        "by_seed": [
+          16,
+          16,
+          16
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 67,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 36,
+        "sources": {
+          "motor": 144,
+          "library": 36
+        },
+        "by_seed": [
+          21,
+          21,
+          25
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "E": {
+      "stream": {
+        "n": 1500,
+        "success": 1004,
+        "local": 1500,
+        "teacher": 1500,
+        "clips": 6,
+        "library_hits": 0,
+        "sources": {
+          "motor": 698,
+          "teacher": 802
+        },
+        "by_seed": [
+          344,
+          326,
+          334
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 202,
+        "local": 300,
+        "teacher": 300,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 138,
+          "teacher": 162
+        },
+        "by_seed": [
+          70,
+          65,
+          67
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 206,
+        "local": 300,
+        "teacher": 300,
+        "clips": 2,
+        "library_hits": 0,
+        "sources": {
+          "teacher": 159,
+          "motor": 141
+        },
+        "by_seed": [
+          68,
+          67,
+          71
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 201,
+        "local": 300,
+        "teacher": 300,
+        "clips": 3,
+        "library_hits": 0,
+        "sources": {
+          "teacher": 159,
+          "motor": 141
+        },
+        "by_seed": [
+          66,
+          64,
+          71
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 207,
+        "local": 300,
+        "teacher": 300,
+        "clips": 1,
+        "library_hits": 0,
+        "sources": {
+          "motor": 131,
+          "teacher": 169
+        },
+        "by_seed": [
+          75,
+          67,
+          65
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 188,
+        "local": 300,
+        "teacher": 300,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "teacher": 153,
+          "motor": 147
+        },
+        "by_seed": [
+          65,
+          63,
+          60
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "F": {
+      "stream": {
+        "n": 1500,
+        "success": 293,
+        "local": 486,
+        "teacher": 486,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 465,
+          "teacher": 21,
+          "action": 1014
+        },
+        "by_seed": [
+          103,
+          91,
+          99
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 126,
+        "teacher": 126,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 105,
+          "teacher": 21,
+          "action": 174
+        },
+        "by_seed": [
+          24,
+          19,
+          22
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 70,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "action": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          24,
+          20,
+          26
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 62,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "action": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          20,
+          23,
+          19
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 48,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 90,
+          "action": 210
+        },
+        "by_seed": [
+          21,
+          10,
+          17
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 48,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "action": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          14,
+          19,
+          15
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 32,
+        "local": 54,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 54,
+          "action": 126
+        },
+        "by_seed": [
+          12,
+          10,
+          10
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "G": {
+      "stream": {
+        "n": 1500,
+        "success": 1068,
+        "local": 1035,
+        "teacher": 1035,
+        "clips": 21,
+        "library_hits": 465,
+        "sources": {
+          "motor": 582,
+          "teacher": 453,
+          "library": 465
+        },
+        "by_seed": [
+          365,
+          343,
+          360
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 214,
+        "local": 225,
+        "teacher": 225,
+        "clips": 0,
+        "library_hits": 75,
+        "sources": {
+          "motor": 121,
+          "teacher": 104,
+          "library": 75
+        },
+        "by_seed": [
+          71,
+          69,
+          74
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 217,
+        "local": 202,
+        "teacher": 202,
+        "clips": 6,
+        "library_hits": 98,
+        "sources": {
+          "library": 98,
+          "motor": 120,
+          "teacher": 82
+        },
+        "by_seed": [
+          73,
+          70,
+          74
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 211,
+        "local": 201,
+        "teacher": 201,
+        "clips": 8,
+        "library_hits": 99,
+        "sources": {
+          "teacher": 85,
+          "motor": 116,
+          "library": 99
+        },
+        "by_seed": [
+          71,
+          65,
+          75
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 219,
+        "local": 202,
+        "teacher": 202,
+        "clips": 3,
+        "library_hits": 98,
+        "sources": {
+          "motor": 109,
+          "library": 98,
+          "teacher": 93
+        },
+        "by_seed": [
+          79,
+          70,
+          70
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 207,
+        "local": 205,
+        "teacher": 205,
+        "clips": 4,
+        "library_hits": 95,
+        "sources": {
+          "teacher": 89,
+          "library": 95,
+          "motor": 116
+        },
+        "by_seed": [
+          71,
+          69,
+          67
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 85,
+        "local": 120,
+        "teacher": 0,
+        "clips": 5,
+        "library_hits": 60,
+        "sources": {
+          "motor": 120,
+          "library": 60
+        },
+        "by_seed": [
+          27,
+          27,
+          31
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "H": {
+      "stream": {
+        "n": 1500,
+        "success": 997,
+        "local": 1303,
+        "teacher": 1303,
+        "clips": 2,
+        "library_hits": 197,
+        "sources": {
+          "motor": 657,
+          "teacher": 646,
+          "library": 197
+        },
+        "by_seed": [
+          341,
+          326,
+          330
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 197,
+        "local": 268,
+        "teacher": 268,
+        "clips": 0,
+        "library_hits": 32,
+        "sources": {
+          "motor": 133,
+          "teacher": 135,
+          "library": 32
+        },
+        "by_seed": [
+          67,
+          63,
+          67
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 210,
+        "local": 254,
+        "teacher": 254,
+        "clips": 0,
+        "library_hits": 46,
+        "sources": {
+          "teacher": 126,
+          "motor": 128,
+          "library": 46
+        },
+        "by_seed": [
+          69,
+          69,
+          72
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 205,
+        "local": 262,
+        "teacher": 262,
+        "clips": 1,
+        "library_hits": 38,
+        "sources": {
+          "teacher": 127,
+          "motor": 135,
+          "library": 38
+        },
+        "by_seed": [
+          68,
+          67,
+          70
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 198,
+        "local": 261,
+        "teacher": 261,
+        "clips": 1,
+        "library_hits": 39,
+        "sources": {
+          "motor": 128,
+          "teacher": 133,
+          "library": 39
+        },
+        "by_seed": [
+          72,
+          63,
+          63
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 187,
+        "local": 258,
+        "teacher": 258,
+        "clips": 0,
+        "library_hits": 42,
+        "sources": {
+          "teacher": 125,
+          "library": 42,
+          "motor": 133
+        },
+        "by_seed": [
+          65,
+          64,
+          58
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 59,
+        "local": 150,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 30,
+        "sources": {
+          "motor": 150,
+          "library": 30
+        },
+        "by_seed": [
+          19,
+          19,
+          21
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "I": {
+      "stream": {
+        "n": 1500,
+        "success": 996,
+        "local": 1302,
+        "teacher": 1302,
+        "clips": 1,
+        "library_hits": 198,
+        "sources": {
+          "motor": 657,
+          "teacher": 645,
+          "library": 198
+        },
+        "by_seed": [
+          342,
+          329,
+          325
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 198,
+        "local": 266,
+        "teacher": 266,
+        "clips": 0,
+        "library_hits": 34,
+        "sources": {
+          "motor": 132,
+          "teacher": 134,
+          "library": 34
+        },
+        "by_seed": [
+          67,
+          64,
+          67
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 204,
+        "local": 256,
+        "teacher": 256,
+        "clips": 0,
+        "library_hits": 44,
+        "sources": {
+          "teacher": 126,
+          "motor": 130,
+          "library": 44
+        },
+        "by_seed": [
+          68,
+          67,
+          69
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 197,
+        "local": 261,
+        "teacher": 261,
+        "clips": 1,
+        "library_hits": 39,
+        "sources": {
+          "teacher": 126,
+          "motor": 135,
+          "library": 39
+        },
+        "by_seed": [
+          65,
+          67,
+          65
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 206,
+        "local": 263,
+        "teacher": 263,
+        "clips": 0,
+        "library_hits": 37,
+        "sources": {
+          "motor": 128,
+          "teacher": 135,
+          "library": 37
+        },
+        "by_seed": [
+          74,
+          66,
+          66
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 191,
+        "local": 256,
+        "teacher": 256,
+        "clips": 0,
+        "library_hits": 44,
+        "sources": {
+          "teacher": 124,
+          "library": 44,
+          "motor": 132
+        },
+        "by_seed": [
+          68,
+          65,
+          58
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 5,
+        "local": 359,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 1,
+        "sources": {
+          "motor": 359,
+          "library": 1
+        },
+        "by_seed": [
+          1,
+          1,
+          3
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 56,
+        "local": 158,
+        "teacher": 0,
+        "clips": 1,
+        "library_hits": 22,
+        "sources": {
+          "motor": 158,
+          "library": 22
+        },
+        "by_seed": [
+          20,
+          17,
+          19
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "J": {
+      "stream": {
+        "n": 1500,
+        "success": 1169,
+        "local": 487,
+        "teacher": 487,
+        "clips": 0,
+        "library_hits": 1013,
+        "sources": {
+          "motor": 466,
+          "teacher": 21,
+          "library": 1013
+        },
+        "by_seed": [
+          390,
+          386,
+          393
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 225,
+        "local": 126,
+        "teacher": 126,
+        "clips": 0,
+        "library_hits": 174,
+        "sources": {
+          "motor": 105,
+          "teacher": 21,
+          "library": 174
+        },
+        "by_seed": [
+          72,
+          74,
+          79
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 241,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 210,
+        "sources": {
+          "library": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          80,
+          79,
+          82
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 240,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 210,
+        "sources": {
+          "library": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          79,
+          80,
+          81
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 234,
+        "local": 91,
+        "teacher": 91,
+        "clips": 0,
+        "library_hits": 209,
+        "sources": {
+          "motor": 91,
+          "library": 209
+        },
+        "by_seed": [
+          83,
+          74,
+          77
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 229,
+        "local": 90,
+        "teacher": 90,
+        "clips": 0,
+        "library_hits": 210,
+        "sources": {
+          "library": 210,
+          "motor": 90
+        },
+        "by_seed": [
+          76,
+          79,
+          74
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 144,
+        "local": 217,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 143,
+        "sources": {
+          "motor": 217,
+          "library": 143
+        },
+        "by_seed": [
+          51,
+          50,
+          43
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 140,
+        "local": 54,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 126,
+        "sources": {
+          "motor": 54,
+          "library": 126
+        },
+        "by_seed": [
+          47,
+          46,
+          47
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 101,
+        "local": 67,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 53,
+        "sources": {
+          "library": 53,
+          "motor": 67
+        },
+        "by_seed": [
+          36,
+          31,
+          34
+        ]
+      }
+    },
+    "K": {
+      "stream": {
+        "n": 1500,
+        "success": 331,
+        "local": 1500,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1500
+        },
+        "by_seed": [
+          109,
+          104,
+          118
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 77,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          23,
+          25,
+          29
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 71,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          23,
+          29
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 61,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          20
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 57,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          22,
+          16
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "L": {
+      "stream": {
+        "n": 1500,
+        "success": 1486,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 1496,
+        "sources": {
+          "library": 1496,
+          "motor": 4
+        },
+        "by_seed": [
+          499,
+          495,
+          492
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 295,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 300,
+        "sources": {
+          "library": 300
+        },
+        "by_seed": [
+          100,
+          97,
+          98
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 300,
+        "sources": {
+          "library": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 298,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 300,
+        "sources": {
+          "library": 300
+        },
+        "by_seed": [
+          99,
+          100,
+          99
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 297,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 298,
+        "sources": {
+          "library": 298,
+          "motor": 2
+        },
+        "by_seed": [
+          100,
+          99,
+          98
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 296,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 298,
+        "sources": {
+          "library": 298,
+          "motor": 2
+        },
+        "by_seed": [
+          100,
+          99,
+          97
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 92,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 88,
+        "sources": {
+          "motor": 272,
+          "library": 88
+        },
+        "by_seed": [
+          30,
+          34,
+          28
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 180,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 180,
+        "sources": {
+          "library": 180
+        },
+        "by_seed": [
+          60,
+          60,
+          60
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 120,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 120,
+        "sources": {
+          "library": 120
+        },
+        "by_seed": [
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    "M": {
+      "stream": {
+        "n": 1500,
+        "success": 1500,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 1500
+        },
+        "by_seed": [
+          500,
+          500,
+          500
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 300,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 300
+        },
+        "by_seed": [
+          100,
+          100,
+          100
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 360,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 360
+        },
+        "by_seed": [
+          120,
+          120,
+          120
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 180,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 180
+        },
+        "by_seed": [
+          60,
+          60,
+          60
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 120,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "oracle": 120
+        },
+        "by_seed": [
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    "R": {
+      "offline": {
+        "n": 360,
+        "success": 144,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 143,
+        "sources": {
+          "motor": 217,
+          "library": 143
+        },
+        "by_seed": [
+          51,
+          50,
+          43
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 140,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 126,
+        "sources": {
+          "motor": 54,
+          "library": 126
+        },
+        "by_seed": [
+          47,
+          46,
+          47
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 101,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 53,
+        "sources": {
+          "library": 53,
+          "motor": 67
+        },
+        "by_seed": [
+          36,
+          31,
+          34
+        ]
+      }
+    },
+    "Z": {
+      "offline": {
+        "n": 360,
+        "success": 145,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 360
+        },
+        "by_seed": [
+          49,
+          48,
+          48
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 120,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 180
+        },
+        "by_seed": [
+          38,
+          40,
+          42
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "17": {
+      "G": [
+        {
+          "key": "stream-17-1",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 7.553739394569786,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-17-6",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 3.1835994137622867,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-17-7",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.7240727523826092,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-17-9",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.6177831391332718,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-17-13",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "m/s",
+          "coefficient": 0.018698393739899725,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-17-22",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 6.119739771899931,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-17-33",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.280532356036421,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-17-63",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.222819787061098,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        }
+      ],
+      "I": [
+        {
+          "key": "stream-17-1",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 7.553739394569786,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-17-6",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 3.1835994137622867,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-17-7",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.7240727523826092,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-17-9",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.6177831391332718,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-17-13",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "m/s",
+          "coefficient": 0.018698393739899725,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-17-22",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 6.119739771899931,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-17-33",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.280532356036421,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-17-63",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.222819787061098,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        }
+      ],
+      "J": [
+        {
+          "key": "stream-17-1",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 7.553739394569786,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-17-6",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 3.1835994137622867,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-17-7",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.7240727523826092,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-17-9",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.6177831391332718,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-17-22",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 6.119739771899931,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-17-33",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.280532356036421,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-17-63",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.222819787061098,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        }
+      ]
+    },
+    "29": {
+      "G": [
+        {
+          "key": "stream-29-0",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.4599115711611745,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-29-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.7833835884301887,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-29-5",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.018730282986617,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-29-6",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.673179703502733,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-29-8",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 9.218566587552221,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-29-18",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.478719175450121,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-29-38",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 2.166667349460985,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        },
+        {
+          "key": "stream-29-102",
+          "source": "teacher",
+          "term": "C1.5",
+          "unit": "m/s",
+          "coefficient": 0.23909938869497432,
+          "text": "the signed power 1.5 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-29-116",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "m/s",
+          "coefficient": 0.010505883661282295,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "impact"
+          ]
+        }
+      ],
+      "I": [
+        {
+          "key": "stream-29-0",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.4599115711611745,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-29-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.7833835884301887,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-29-5",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.018730282986617,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-29-6",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.673179703502733,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-29-8",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 9.218566587552221,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-29-18",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.478719175450121,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-29-38",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 2.166667349460985,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        },
+        {
+          "key": "stream-29-102",
+          "source": "teacher",
+          "term": "C1.5",
+          "unit": "m/s",
+          "coefficient": 0.23909938869497432,
+          "text": "the signed power 1.5 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-29-387",
+          "source": "teacher",
+          "term": "V0.5",
+          "unit": "N",
+          "coefficient": 0.014531864758071536,
+          "text": "the signed power 0.5 of velocity",
+          "apparatus": [
+            "static"
+          ]
+        }
+      ],
+      "J": [
+        {
+          "key": "stream-29-0",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.4599115711611745,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-29-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.7833835884301887,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-29-5",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.018730282986617,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-29-6",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.673179703502733,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-29-8",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 9.218566587552221,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-29-18",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 4.478719175450121,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-29-38",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 2.166667349460985,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        }
+      ]
+    },
+    "43": {
+      "G": [
+        {
+          "key": "stream-43-0",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.688150034921362,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        },
+        {
+          "key": "stream-43-1",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.493297073823022,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-43-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.686951722917263,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-43-6",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.5321919633564566,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-43-7",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.541880592355431,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-43-8",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 2.412686599465509,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-43-9",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 7.055455633612152,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-43-279",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "m/s",
+          "coefficient": 0.007730502933319919,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "impact"
+          ]
+        }
+      ],
+      "I": [
+        {
+          "key": "stream-43-0",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.688150034921362,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        },
+        {
+          "key": "stream-43-1",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.493297073823022,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-43-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.686951722917263,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-43-6",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.5321919633564566,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-43-7",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.541880592355431,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-43-8",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 2.412686599465509,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-43-9",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 7.055455633612152,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        },
+        {
+          "key": "stream-43-72",
+          "source": "teacher",
+          "term": "X2",
+          "unit": "N",
+          "coefficient": 0.009568992655473839,
+          "text": "the signed power 2 of displacement",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-43-279",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "m/s",
+          "coefficient": 0.007730502933319919,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "impact"
+          ]
+        }
+      ],
+      "J": [
+        {
+          "key": "stream-43-0",
+          "source": "teacher",
+          "term": "D1",
+          "unit": "N",
+          "coefficient": 3.688150034921362,
+          "text": "the signed power 1 of relative extension",
+          "apparatus": [
+            "coupled"
+          ]
+        },
+        {
+          "key": "stream-43-1",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 2.493297073823022,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-43-4",
+          "source": "teacher",
+          "term": "V1",
+          "unit": "N",
+          "coefficient": 2.686951722917263,
+          "text": "the signed power 1 of velocity",
+          "apparatus": [
+            "damping"
+          ]
+        },
+        {
+          "key": "stream-43-6",
+          "source": "teacher",
+          "term": "C1",
+          "unit": "m/s",
+          "coefficient": 0.5321919633564566,
+          "text": "the signed power 1 of closing speed",
+          "apparatus": [
+            "impact"
+          ]
+        },
+        {
+          "key": "stream-43-7",
+          "source": "teacher",
+          "term": "B1",
+          "unit": "N",
+          "coefficient": 6.541880592355431,
+          "text": "the signed power 1 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-43-8",
+          "source": "teacher",
+          "term": "X1",
+          "unit": "N",
+          "coefficient": 2.412686599465509,
+          "text": "the signed power 1 of displacement",
+          "apparatus": [
+            "spring"
+          ]
+        },
+        {
+          "key": "stream-43-9",
+          "source": "teacher",
+          "term": "A1",
+          "unit": "N",
+          "coefficient": 7.055455633612152,
+          "text": "the signed power 1 of slope angle",
+          "apparatus": [
+            "incline"
+          ]
+        }
+      ]
+    }
+  },
+  "faults": [
+    {
+      "key": "damage-17-1",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-2",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-4",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-7",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-8",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-11",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-12",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-17-14",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-17-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-17",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-18",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-17-21",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-22",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-24",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-17-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-27",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-28",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-1",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-2",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-4",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-7",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-8",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-11",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-12",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-14",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-17",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-18",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-21",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-22",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-24",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-27",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-28",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-1",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-2",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-4",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-7",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-8",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-11",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-12",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-14",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-17",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-18",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-21",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-22",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-24",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-27",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-28",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    }
+  ],
+  "parsed": {
+    "local": [
+      3,
+      2322
+    ],
+    "reference": [
+      2298,
+      2322
+    ],
+    "teacher": [
+      1499,
+      1500
+    ],
+    "memory": [
+      48,
+      80
+    ]
+  }
+}

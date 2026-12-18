@@ -1,0 +1,971 @@
+{
+  "mode": "open",
+  "local": "0.5B",
+  "summary": {
+    "B": {
+      "stream": {
+        "n": 1500,
+        "success": 331,
+        "local": 1500,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1500
+        },
+        "by_seed": [
+          109,
+          104,
+          118
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 77,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          23,
+          25,
+          29
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 71,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          23,
+          29
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 61,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          20
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 57,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          22,
+          16
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "E": {
+      "stream": {
+        "n": 1500,
+        "success": 365,
+        "local": 1500,
+        "teacher": 1500,
+        "clips": 6,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1453,
+          "teacher": 47
+        },
+        "by_seed": [
+          123,
+          117,
+          125
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 71,
+        "local": 300,
+        "teacher": 300,
+        "clips": 1,
+        "library_hits": 0,
+        "sources": {
+          "motor": 291,
+          "teacher": 9
+        },
+        "by_seed": [
+          28,
+          19,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 84,
+        "local": 300,
+        "teacher": 300,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 292,
+          "teacher": 8
+        },
+        "by_seed": [
+          25,
+          29,
+          30
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 79,
+        "local": 300,
+        "teacher": 300,
+        "clips": 2,
+        "library_hits": 0,
+        "sources": {
+          "motor": 287,
+          "teacher": 13
+        },
+        "by_seed": [
+          22,
+          26,
+          31
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 68,
+        "local": 300,
+        "teacher": 300,
+        "clips": 1,
+        "library_hits": 0,
+        "sources": {
+          "motor": 291,
+          "teacher": 9
+        },
+        "by_seed": [
+          27,
+          19,
+          22
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 63,
+        "local": 300,
+        "teacher": 300,
+        "clips": 2,
+        "library_hits": 0,
+        "sources": {
+          "motor": 292,
+          "teacher": 8
+        },
+        "by_seed": [
+          21,
+          24,
+          18
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "J": {
+      "stream": {
+        "n": 1500,
+        "success": 530,
+        "local": 1250,
+        "teacher": 1250,
+        "clips": 6,
+        "library_hits": 250,
+        "sources": {
+          "motor": 1238,
+          "teacher": 12,
+          "library": 250
+        },
+        "by_seed": [
+          184,
+          174,
+          172
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 83,
+        "local": 280,
+        "teacher": 280,
+        "clips": 1,
+        "library_hits": 20,
+        "sources": {
+          "motor": 275,
+          "teacher": 5,
+          "library": 20
+        },
+        "by_seed": [
+          33,
+          26,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 117,
+        "local": 250,
+        "teacher": 250,
+        "clips": 0,
+        "library_hits": 50,
+        "sources": {
+          "motor": 248,
+          "library": 50,
+          "teacher": 2
+        },
+        "by_seed": [
+          39,
+          38,
+          40
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 117,
+        "local": 240,
+        "teacher": 240,
+        "clips": 2,
+        "library_hits": 60,
+        "sources": {
+          "motor": 238,
+          "library": 60,
+          "teacher": 2
+        },
+        "by_seed": [
+          37,
+          38,
+          42
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 110,
+        "local": 240,
+        "teacher": 240,
+        "clips": 1,
+        "library_hits": 60,
+        "sources": {
+          "motor": 239,
+          "library": 60,
+          "teacher": 1
+        },
+        "by_seed": [
+          41,
+          34,
+          35
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 103,
+        "local": 240,
+        "teacher": 240,
+        "clips": 2,
+        "library_hits": 60,
+        "sources": {
+          "library": 60,
+          "teacher": 2,
+          "motor": 238
+        },
+        "by_seed": [
+          34,
+          38,
+          31
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 67,
+        "local": 144,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 36,
+        "sources": {
+          "motor": 144,
+          "library": 36
+        },
+        "by_seed": [
+          23,
+          22,
+          22
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 111,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 9,
+        "sources": {
+          "motor": 111,
+          "library": 9
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "K": {
+      "stream": {
+        "n": 1500,
+        "success": 331,
+        "local": 1500,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 1500
+        },
+        "by_seed": [
+          109,
+          104,
+          118
+        ]
+      },
+      "block1": {
+        "n": 300,
+        "success": 65,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          24
+        ]
+      },
+      "block2": {
+        "n": 300,
+        "success": 77,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          23,
+          25,
+          29
+        ]
+      },
+      "block3": {
+        "n": 300,
+        "success": 71,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          23,
+          29
+        ]
+      },
+      "block4": {
+        "n": 300,
+        "success": 61,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          24,
+          17,
+          20
+        ]
+      },
+      "block5": {
+        "n": 300,
+        "success": 57,
+        "local": 300,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 300
+        },
+        "by_seed": [
+          19,
+          22,
+          16
+        ]
+      },
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 360,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 40,
+        "local": 180,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 180
+        },
+        "by_seed": [
+          13,
+          12,
+          15
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 120,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "R": {
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "motor": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 67,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 36,
+        "sources": {
+          "motor": 144,
+          "library": 36
+        },
+        "by_seed": [
+          23,
+          22,
+          22
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 9,
+        "sources": {
+          "motor": 111,
+          "library": 9
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    },
+    "Z": {
+      "offline": {
+        "n": 360,
+        "success": 4,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 360
+        },
+        "by_seed": [
+          1,
+          1,
+          2
+        ]
+      },
+      "retention": {
+        "n": 180,
+        "success": 66,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 180
+        },
+        "by_seed": [
+          23,
+          22,
+          21
+        ]
+      },
+      "novel": {
+        "n": 120,
+        "success": 64,
+        "local": 0,
+        "teacher": 0,
+        "clips": 0,
+        "library_hits": 0,
+        "sources": {
+          "strict": 120
+        },
+        "by_seed": [
+          26,
+          20,
+          18
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "17": {
+      "J": [
+        {
+          "key": "stream-17-1",
+          "source": "teacher",
+          "term": "B2",
+          "unit": "N",
+          "coefficient": 7.553739394569786,
+          "text": "the signed power 2 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-17-74",
+          "source": "teacher",
+          "term": "X2",
+          "unit": "N",
+          "coefficient": 0.042084435942174335,
+          "text": "the signed power 2 of displacement",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-17-74",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.5666964301386874,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        }
+      ]
+    },
+    "29": {
+      "J": [
+        {
+          "key": "stream-29-5",
+          "source": "teacher",
+          "term": "B2",
+          "unit": "N",
+          "coefficient": 6.018730282986617,
+          "text": "the signed power 2 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        },
+        {
+          "key": "stream-29-151",
+          "source": "teacher",
+          "term": "X2",
+          "unit": "N",
+          "coefficient": 0.015027402494345664,
+          "text": "the signed power 2 of displacement",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-29-151",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.282152524242617,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        }
+      ]
+    },
+    "43": {
+      "J": [
+        {
+          "key": "stream-43-91",
+          "source": "teacher",
+          "term": "X2",
+          "unit": "N",
+          "coefficient": 0.01133812051518629,
+          "text": "the signed power 2 of displacement",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-43-91",
+          "source": "teacher",
+          "term": "V2",
+          "unit": "N",
+          "coefficient": 1.6472913705412608,
+          "text": "the signed power 2 of velocity",
+          "apparatus": [
+            "drag"
+          ]
+        },
+        {
+          "key": "stream-43-139",
+          "source": "teacher",
+          "term": "B2",
+          "unit": "N",
+          "coefficient": 7.900943024253513,
+          "text": "the signed power 2 of breakaway indicator",
+          "apparatus": [
+            "static"
+          ]
+        }
+      ]
+    }
+  },
+  "faults": [
+    {
+      "key": "damage-17-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-17-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-17-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-29-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-29-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-3",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-6",
+      "fault": "sign",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    },
+    {
+      "key": "damage-43-13",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-16",
+      "fault": "coefficient",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-23",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": true,
+      "restored": true
+    },
+    {
+      "key": "damage-43-26",
+      "fault": "omission",
+      "detected": true,
+      "corrupted": false,
+      "restored": true
+    }
+  ],
+  "parsed": {
+    "local": [
+      1804,
+      2322
+    ],
+    "reference": [
+      1832,
+      2322
+    ],
+    "teacher": [
+      1832,
+      2322
+    ],
+    "memory": [
+      48,
+      80
+    ]
+  }
+}

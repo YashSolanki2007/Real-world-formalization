@@ -1,0 +1,7189 @@
+[
+ {
+  "key": "offline-17-0",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.93245638104744
+   ],
+   [
+    "NV0",
+    1.8330369375768014
+   ]
+  ],
+  "seconds": 0.0008498749999999999,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-1",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.9271836714343293
+   ],
+   [
+    "X1",
+    3.276635757733281
+   ]
+  ],
+  "seconds": 0.0005053750000000024,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-2",
+  "effect": "spring+incline+friction",
+  "terms": [],
+  "seconds": 0.0034255420000000036,
+  "success": false,
+  "greedy": false,
+  "rejected": true,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-3",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.8862277685702409
+   ],
+   [
+    "D1",
+    3.362336168459047
+   ]
+  ],
+  "seconds": 0.0006138749999999998,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-4",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.906950631755591
+   ],
+   [
+    "B0",
+    6.913722967574754
+   ]
+  ],
+  "seconds": 0.00047383300000000683,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-5",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.6472972785379634
+   ],
+   [
+    "SINA",
+    11.563050992053626
+   ]
+  ],
+  "seconds": 0.000531249999999997,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-6",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.483130929381345
+   ],
+   [
+    "X3",
+    4.548998659462212
+   ]
+  ],
+  "seconds": 0.00041008299999999165,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-7",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.297903190630093
+   ],
+   [
+    "X1",
+    3.7716751754182103
+   ],
+   [
+    "SINA",
+    8.665268907672724
+   ]
+  ],
+  "seconds": 0.0022789999999999894,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-8",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.158856961262415
+   ],
+   [
+    "NV0",
+    3.1183971174348954
+   ]
+  ],
+  "seconds": 0.0005856249999999924,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-9",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.013952106507675
+   ],
+   [
+    "X1",
+    2.744491297046869
+   ]
+  ],
+  "seconds": 0.00042483399999999893,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-10",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.575949417964151
+   ],
+   [
+    "SINA",
+    9.177056728716485
+   ],
+   [
+    "NV0",
+    1.6476895421185151
+   ]
+  ],
+  "seconds": 0.0023872499999999935,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-11",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.6169085961573355
+   ],
+   [
+    "D1",
+    2.839664556765867
+   ]
+  ],
+  "seconds": 0.0006095829999999969,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-12",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.2566385483195806
+   ],
+   [
+    "B0",
+    5.522497391680139
+   ]
+  ],
+  "seconds": 0.0012480409999999914,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-13",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.5685814174210728
+   ],
+   [
+    "SINA",
+    10.280620471518226
+   ]
+  ],
+  "seconds": 0.0017105410000000099,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-14",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.10836123220658
+   ],
+   [
+    "X3",
+    4.1420974142193785
+   ]
+  ],
+  "seconds": 0.0010265000000000135,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-15",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2155407412213552
+   ],
+   [
+    "X1",
+    2.8052213516448115
+   ],
+   [
+    "SINA",
+    8.952566796626902
+   ]
+  ],
+  "seconds": 0.002960416999999993,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-16",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.413415274307441
+   ],
+   [
+    "NV0",
+    3.1060483972543387
+   ]
+  ],
+  "seconds": 0.0008065829999999996,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-17",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.5396683848819515
+   ],
+   [
+    "X1",
+    3.819449647317371
+   ]
+  ],
+  "seconds": 0.0004991669999999948,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-18",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.495776530745897
+   ],
+   [
+    "SINA",
+    7.680054511360008
+   ],
+   [
+    "NV0",
+    2.3332523172551642
+   ]
+  ],
+  "seconds": 0.002305750000000023,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-19",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.779462034211204
+   ],
+   [
+    "D1",
+    4.087944883106299
+   ]
+  ],
+  "seconds": 0.0005165420000000087,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-20",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.524670676832289
+   ],
+   [
+    "B0",
+    7.595463520377148
+   ]
+  ],
+  "seconds": 0.00045879100000001394,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-21",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9115979371512646
+   ],
+   [
+    "SINA",
+    6.146809621214876
+   ]
+  ],
+  "seconds": 0.0005394579999999927,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-22",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.159779414248764
+   ],
+   [
+    "X3",
+    2.855197112776962
+   ]
+  ],
+  "seconds": 0.0005599160000000214,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-23",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.17489502131979
+   ],
+   [
+    "X1",
+    3.99967325840126
+   ],
+   [
+    "SINA",
+    6.755931632280111
+   ]
+  ],
+  "seconds": 0.0023080000000000045,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-24",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.021540611152925
+   ],
+   [
+    "NV0",
+    3.5726574489464658
+   ]
+  ],
+  "seconds": 0.000535332999999999,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-25",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.924758850917224
+   ],
+   [
+    "X1",
+    4.243999078042801
+   ]
+  ],
+  "seconds": 0.0004409589999999908,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-26",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.309985188873472
+   ],
+   [
+    "SINA",
+    11.327330258612278
+   ],
+   [
+    "NV0",
+    2.747967280101762
+   ]
+  ],
+  "seconds": 0.002311124999999997,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-27",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.7236452791752424
+   ],
+   [
+    "D1",
+    3.861750384479716
+   ]
+  ],
+  "seconds": 0.0005131250000000032,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-28",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.9910959467213423
+   ],
+   [
+    "B0",
+    7.206812015972748
+   ]
+  ],
+  "seconds": 0.000488416999999991,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-29",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.095744587082591
+   ],
+   [
+    "SINA",
+    10.169569313302011
+   ]
+  ],
+  "seconds": 0.0005290000000000017,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-30",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.9026587991643062
+   ],
+   [
+    "X3",
+    3.6835035855182503
+   ]
+  ],
+  "seconds": 0.0004320000000000157,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-31",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.549735086091742
+   ],
+   [
+    "X1",
+    3.335196330335403
+   ],
+   [
+    "SINA",
+    8.062851972863907
+   ]
+  ],
+  "seconds": 0.002303124999999989,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-32",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.560130756923856
+   ],
+   [
+    "NV0",
+    2.5530060637976812
+   ]
+  ],
+  "seconds": 0.0005289589999999955,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-33",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.745391339745912
+   ],
+   [
+    "X1",
+    3.5313571610469996
+   ]
+  ],
+  "seconds": 0.0004330000000000167,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-34",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.621536735189273
+   ],
+   [
+    "SINA",
+    9.26971447775729
+   ],
+   [
+    "NV0",
+    2.9223371279932167
+   ]
+  ],
+  "seconds": 0.002290375000000011,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-35",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.8987971862301258
+   ],
+   [
+    "D1",
+    3.475279397144201
+   ]
+  ],
+  "seconds": 0.0005099169999999986,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-36",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.542381603202222
+   ],
+   [
+    "B0",
+    5.68111082047612
+   ]
+  ],
+  "seconds": 0.0004624589999999984,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-37",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7855095064622843
+   ],
+   [
+    "SINA",
+    8.327601807174826
+   ]
+  ],
+  "seconds": 0.0005210830000000055,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-38",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.681177953826328
+   ],
+   [
+    "X3",
+    4.568787908158988
+   ]
+  ],
+  "seconds": 0.0004313750000000116,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-39",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.5652620493347644
+   ],
+   [
+    "X1",
+    3.788432654055729
+   ],
+   [
+    "SINA",
+    8.57708876791856
+   ]
+  ],
+  "seconds": 0.0023475410000000085,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-40",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    7.760581132108946
+   ],
+   [
+    "NV0",
+    2.8887890590413074
+   ]
+  ],
+  "seconds": 0.0005291669999999971,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-41",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.3608929207339937
+   ],
+   [
+    "X1",
+    3.906406658801378
+   ]
+  ],
+  "seconds": 0.00043937499999999186,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-42",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.797703931748318
+   ],
+   [
+    "SINA",
+    8.33359120982547
+   ],
+   [
+    "NV0",
+    3.417115354097245
+   ]
+  ],
+  "seconds": 0.002165333999999991,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-43",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.6014756902470286
+   ],
+   [
+    "D1",
+    2.32592804766663
+   ]
+  ],
+  "seconds": 0.000506290999999992,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-44",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.8346291108409323
+   ],
+   [
+    "B0",
+    7.00042451205374
+   ]
+  ],
+  "seconds": 0.0004436660000000092,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-45",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.210296946499521
+   ],
+   [
+    "SINA",
+    11.338778533733715
+   ]
+  ],
+  "seconds": 0.0005059590000000003,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-46",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.767667113387604
+   ],
+   [
+    "X3",
+    3.044670956892689
+   ]
+  ],
+  "seconds": 0.00043045899999999415,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-47",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.1995297092064625
+   ],
+   [
+    "X1",
+    4.054995695502818
+   ],
+   [
+    "SINA",
+    11.64513940815603
+   ]
+  ],
+  "seconds": 0.0022224169999999766,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-48",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.646522582385005
+   ],
+   [
+    "NV0",
+    2.9077775664134426
+   ]
+  ],
+  "seconds": 0.0005808750000000085,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-49",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.519089979032131
+   ],
+   [
+    "X1",
+    3.808235916946259
+   ]
+  ],
+  "seconds": 0.0004250419999999866,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-50",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.5423015786540573
+   ],
+   [
+    "SINA",
+    11.386676613829922
+   ],
+   [
+    "NV0",
+    2.0027241962114366
+   ]
+  ],
+  "seconds": 0.002251000000000003,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-51",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.2659925058036565
+   ],
+   [
+    "D1",
+    2.6828946595771086
+   ]
+  ],
+  "seconds": 0.0004985829999999969,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-52",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.599225920668339
+   ],
+   [
+    "B0",
+    6.370379473929981
+   ]
+  ],
+  "seconds": 0.00045874999999998,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-53",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7638908580498402
+   ],
+   [
+    "SINA",
+    10.85085722712788
+   ]
+  ],
+  "seconds": 0.0005140409999999929,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-54",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.8978996203592686
+   ],
+   [
+    "X3",
+    3.433136489992151
+   ]
+  ],
+  "seconds": 0.00042195899999999953,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-55",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.6882662411929739
+   ],
+   [
+    "X1",
+    2.933663863512669
+   ],
+   [
+    "SINA",
+    8.68855776914977
+   ]
+  ],
+  "seconds": 0.0022732500000000044,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-56",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.707929186596969
+   ],
+   [
+    "NV0",
+    3.5715805378494823
+   ]
+  ],
+  "seconds": 0.0005317910000000037,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-57",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.531892754086512
+   ],
+   [
+    "X1",
+    3.2428268353019423
+   ]
+  ],
+  "seconds": 0.00042470799999999587,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-58",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.543741825322808
+   ],
+   [
+    "SINA",
+    9.019389795928292
+   ],
+   [
+    "NV0",
+    3.6658703824347927
+   ]
+  ],
+  "seconds": 0.0022620839999999975,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-59",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.0106326817645153
+   ],
+   [
+    "D1",
+    4.563930532841182
+   ]
+  ],
+  "seconds": 0.0004989579999999938,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-60",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.1835248465653287
+   ],
+   [
+    "B0",
+    5.914574617806987
+   ]
+  ],
+  "seconds": 0.00044650000000001633,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-61",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.121599527935163
+   ],
+   [
+    "SINA",
+    6.0873508066235384
+   ]
+  ],
+  "seconds": 0.0006673329999999922,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-62",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.1360699855523437
+   ],
+   [
+    "X3",
+    3.6408468363412636
+   ]
+  ],
+  "seconds": 0.0004192500000000099,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-63",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.268978454409894
+   ],
+   [
+    "X1",
+    2.7847771667499304
+   ],
+   [
+    "SINA",
+    8.802222693402491
+   ]
+  ],
+  "seconds": 0.0022037500000000043,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-64",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.694657179508843
+   ],
+   [
+    "NV0",
+    3.698037577796246
+   ]
+  ],
+  "seconds": 0.0005059169999999946,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-65",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.2710830675953444
+   ],
+   [
+    "X1",
+    2.8096319762765063
+   ]
+  ],
+  "seconds": 0.0004254999999999953,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-66",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.191078795293818
+   ],
+   [
+    "SINA",
+    7.839110832760868
+   ],
+   [
+    "NV0",
+    3.193760911729631
+   ]
+  ],
+  "seconds": 0.002353459000000002,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-67",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.376645210135407
+   ],
+   [
+    "D1",
+    3.5606856866268064
+   ]
+  ],
+  "seconds": 0.0013734160000000162,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-68",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.0649608786582867
+   ],
+   [
+    "B0",
+    5.8977159879495344
+   ]
+  ],
+  "seconds": 0.001253540999999997,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-69",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.6492641318226726
+   ],
+   [
+    "SINA",
+    10.683513015160383
+   ]
+  ],
+  "seconds": 0.0006622079999999975,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-70",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.857500358322359
+   ],
+   [
+    "X3",
+    4.1881993976580985
+   ]
+  ],
+  "seconds": 0.00044874999999999776,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-71",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2501658227708632
+   ],
+   [
+    "X1",
+    2.9593396025161636
+   ],
+   [
+    "SINA",
+    7.652209004888342
+   ]
+  ],
+  "seconds": 0.002185291000000006,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-72",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.778084273333093
+   ],
+   [
+    "NV0",
+    2.0512135027309055
+   ]
+  ],
+  "seconds": 0.0005784580000000039,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-73",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    3.097656511428719
+   ],
+   [
+    "X1",
+    3.6738321048456792
+   ]
+  ],
+  "seconds": 0.00045541699999998575,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-74",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.2935992002322263
+   ],
+   [
+    "SINA",
+    6.657477498661613
+   ],
+   [
+    "NV0",
+    3.3190369211176765
+   ]
+  ],
+  "seconds": 0.002187499999999981,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-75",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.2804554621456818
+   ],
+   [
+    "D1",
+    2.867820567680002
+   ]
+  ],
+  "seconds": 0.0005364170000000112,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-76",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.7930426333325151
+   ],
+   [
+    "B0",
+    5.89735305155252
+   ]
+  ],
+  "seconds": 0.00043687500000000323,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-77",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.234311479812106
+   ],
+   [
+    "SINA",
+    10.214744868507847
+   ]
+  ],
+  "seconds": 0.0005044580000000132,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-78",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.934412676918493
+   ],
+   [
+    "X3",
+    4.990942346533624
+   ]
+  ],
+  "seconds": 0.00042479099999997993,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-79",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.3293828210912095
+   ],
+   [
+    "X1",
+    3.181898328565171
+   ],
+   [
+    "SINA",
+    9.827196894770795
+   ]
+  ],
+  "seconds": 0.0023522910000000063,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-80",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.913712353851786
+   ],
+   [
+    "NV0",
+    3.1848021104160757
+   ]
+  ],
+  "seconds": 0.0004969999999999974,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-81",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.4224829748748062
+   ],
+   [
+    "X1",
+    3.129515770649326
+   ]
+  ],
+  "seconds": 0.0004313750000000116,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-82",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.65956078503104
+   ],
+   [
+    "SINA",
+    6.327121576312564
+   ],
+   [
+    "NV0",
+    2.899534556677558
+   ]
+  ],
+  "seconds": 0.0022279159999999965,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-83",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.3838996006769304
+   ],
+   [
+    "D1",
+    2.9866089222375796
+   ]
+  ],
+  "seconds": 0.0005118750000000227,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-84",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.0713237861864937
+   ],
+   [
+    "B0",
+    5.470398453815325
+   ]
+  ],
+  "seconds": 0.00045504199999998884,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-85",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2766776379582792
+   ],
+   [
+    "SINA",
+    8.115502192184483
+   ]
+  ],
+  "seconds": 0.0005269159999999884,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-86",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.7794287835939748
+   ],
+   [
+    "X3",
+    4.007614039817493
+   ]
+  ],
+  "seconds": 0.0004284999999999983,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-87",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.017420237125064
+   ],
+   [
+    "X1",
+    2.700108144172476
+   ],
+   [
+    "SINA",
+    9.459838473978408
+   ]
+  ],
+  "seconds": 0.0022333750000000097,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-88",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.717651922438595
+   ],
+   [
+    "NV0",
+    1.8844845127285106
+   ]
+  ],
+  "seconds": 0.0004982919999999835,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-89",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.1342253170599754
+   ],
+   [
+    "X1",
+    3.209581776345929
+   ]
+  ],
+  "seconds": 0.00040491600000000516,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-90",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.8424356401207294
+   ],
+   [
+    "SINA",
+    10.046694680557772
+   ],
+   [
+    "NV0",
+    2.769959081131677
+   ]
+  ],
+  "seconds": 0.0022672080000000205,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-91",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.5052730471327487
+   ],
+   [
+    "D1",
+    4.249158838450459
+   ]
+  ],
+  "seconds": 0.0005000840000000117,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-92",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.078624298953132
+   ],
+   [
+    "B0",
+    6.312714842451357
+   ]
+  ],
+  "seconds": 0.00045004199999998384,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-93",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.3345411717567885
+   ],
+   [
+    "SINA",
+    6.488007530486377
+   ]
+  ],
+  "seconds": 0.0005409169999999741,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-94",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.2441507956905435
+   ],
+   [
+    "X3",
+    4.44797019146474
+   ]
+  ],
+  "seconds": 0.0004006669999999657,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-95",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.789417579278798
+   ],
+   [
+    "X1",
+    2.3428391090944043
+   ],
+   [
+    "SINA",
+    10.395972728081361
+   ]
+  ],
+  "seconds": 0.0021716250000000104,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-96",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.188623121840534
+   ],
+   [
+    "NV0",
+    1.6280773266846258
+   ]
+  ],
+  "seconds": 0.0005344170000000092,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-97",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.9742365462976577
+   ],
+   [
+    "X1",
+    4.234582370321218
+   ]
+  ],
+  "seconds": 0.00044912499999999467,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-98",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.290215708967002
+   ],
+   [
+    "SINA",
+    9.509793166721705
+   ],
+   [
+    "NV0",
+    2.694620933463117
+   ]
+  ],
+  "seconds": 0.0022340419999999916,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-99",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.799518141370132
+   ],
+   [
+    "D1",
+    2.356493669023827
+   ]
+  ],
+  "seconds": 0.0005045830000000029,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-100",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.8369938310816107
+   ],
+   [
+    "B0",
+    6.714212412332853
+   ]
+  ],
+  "seconds": 0.00045504099999998937,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-101",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.8149892859862529
+   ],
+   [
+    "SINA",
+    6.262695161584548
+   ]
+  ],
+  "seconds": 0.0005187500000000123,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-102",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.4897777880140783
+   ],
+   [
+    "X3",
+    4.850350434978399
+   ]
+  ],
+  "seconds": 0.0004269580000000328,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-103",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.2884841701877585
+   ],
+   [
+    "X1",
+    4.51321139479695
+   ],
+   [
+    "SINA",
+    7.473298147080177
+   ]
+  ],
+  "seconds": 0.002259457999999992,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-104",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.809824920679109
+   ],
+   [
+    "NV0",
+    3.386591547274511
+   ]
+  ],
+  "seconds": 0.000535875000000019,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-105",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.2821566652545378
+   ],
+   [
+    "X1",
+    4.401897333787563
+   ]
+  ],
+  "seconds": 0.0004229580000000288,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-106",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.741282961502386
+   ],
+   [
+    "SINA",
+    7.630978494982619
+   ],
+   [
+    "NV0",
+    3.5333596719062847
+   ]
+  ],
+  "seconds": 0.0023002089999999975,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-107",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.4455960993038737
+   ],
+   [
+    "D1",
+    2.0426462086354658
+   ]
+  ],
+  "seconds": 0.0004941669999999898,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-108",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.6160422180355334
+   ],
+   [
+    "B0",
+    6.527322902859176
+   ]
+  ],
+  "seconds": 0.0004492909999999628,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-109",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.2189913032921234
+   ],
+   [
+    "SINA",
+    6.355341090535295
+   ]
+  ],
+  "seconds": 0.0005177080000000056,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-110",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.1931551271192222
+   ],
+   [
+    "X3",
+    4.27004002501539
+   ]
+  ],
+  "seconds": 0.0004313750000000116,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-111",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7364804159135816
+   ],
+   [
+    "X1",
+    3.516463760657038
+   ],
+   [
+    "SINA",
+    6.311741548278768
+   ]
+  ],
+  "seconds": 0.002285124999999999,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-112",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.061399944455562
+   ],
+   [
+    "NV0",
+    1.5820831732009895
+   ]
+  ],
+  "seconds": 0.0005136660000000237,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-113",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.9257676089999793
+   ],
+   [
+    "X1",
+    2.8460560080983393
+   ]
+  ],
+  "seconds": 0.0004399170000000119,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-114",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.352849986405526
+   ],
+   [
+    "SINA",
+    10.415602280984505
+   ],
+   [
+    "NV0",
+    3.4509722247088095
+   ]
+  ],
+  "seconds": 0.0021639999999999993,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-115",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.487222463643356
+   ],
+   [
+    "D1",
+    3.7360435772372558
+   ]
+  ],
+  "seconds": 0.0004982499999999779,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-116",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.7230994822321168
+   ],
+   [
+    "B0",
+    6.048527557573836
+   ]
+  ],
+  "seconds": 0.00043870800000000987,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-117",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.5593944741148245
+   ],
+   [
+    "SINA",
+    7.247409780872468
+   ]
+  ],
+  "seconds": 0.0005337080000000216,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-118",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.0950669757898983
+   ],
+   [
+    "X3",
+    4.897439256504841
+   ]
+  ],
+  "seconds": 0.0004250419999999866,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-17-119",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.1949661131536327
+   ],
+   [
+    "X1",
+    2.635539531719524
+   ],
+   [
+    "SINA",
+    10.483722076270821
+   ]
+  ],
+  "seconds": 0.002301957999999993,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-0",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.106974733099232
+   ],
+   [
+    "NV0",
+    2.441801315162851
+   ]
+  ],
+  "seconds": 0.0004991249999999892,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-1",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.8625992141315912
+   ],
+   [
+    "X1",
+    4.032201480868936
+   ]
+  ],
+  "seconds": 0.00040358299999998515,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-2",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.092388632273248
+   ],
+   [
+    "SINA",
+    9.004567974851955
+   ],
+   [
+    "NV0",
+    1.4985508350760044
+   ]
+  ],
+  "seconds": 0.0022306250000000416,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-3",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.7180261571581659
+   ],
+   [
+    "D1",
+    3.55020871054863
+   ]
+  ],
+  "seconds": 0.0005236660000000337,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-4",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.2698385605090787
+   ],
+   [
+    "B0",
+    7.292573648973109
+   ]
+  ],
+  "seconds": 0.0004562089999999852,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-5",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.7034286294725263
+   ],
+   [
+    "SINA",
+    10.092897303617006
+   ]
+  ],
+  "seconds": 0.0004951670000000186,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-6",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.8385746682226225
+   ],
+   [
+    "X3",
+    3.594629352242837
+   ]
+  ],
+  "seconds": 0.0004442090000000287,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-7",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7046220802819636
+   ],
+   [
+    "X1",
+    4.095604772802701
+   ],
+   [
+    "SINA",
+    11.467946749880149
+   ]
+  ],
+  "seconds": 0.0021323329999999863,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-8",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.85805875056087
+   ],
+   [
+    "NV0",
+    1.6794593325087503
+   ]
+  ],
+  "seconds": 0.000506290999999992,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-9",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.933428479243063
+   ],
+   [
+    "X1",
+    4.197769181738037
+   ]
+  ],
+  "seconds": 0.00042516700000000407,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-10",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7539348910860793
+   ],
+   [
+    "A1",
+    8.023009794190594
+   ],
+   [
+    "NV0",
+    2.526828388063596
+   ]
+  ],
+  "seconds": 0.002217791999999996,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-11",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.740247579410098
+   ],
+   [
+    "D1",
+    4.213221335359161
+   ]
+  ],
+  "seconds": 0.0005203340000000112,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-12",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.6574821836647655
+   ],
+   [
+    "B0",
+    6.551541590572133
+   ]
+  ],
+  "seconds": 0.00046112500000000667,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-13",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.3052118348762116
+   ],
+   [
+    "SINA",
+    11.440891671973597
+   ]
+  ],
+  "seconds": 0.0005673340000000304,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-14",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.7189217689847456
+   ],
+   [
+    "X3",
+    4.961681880536156
+   ]
+  ],
+  "seconds": 0.0004229159999999954,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-15",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9738780479334912
+   ],
+   [
+    "X1",
+    4.150945434188118
+   ],
+   [
+    "SINA",
+    7.961474354591023
+   ]
+  ],
+  "seconds": 0.002168749999999997,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-16",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.602987095897427
+   ],
+   [
+    "NV0",
+    1.9078637079348726
+   ]
+  ],
+  "seconds": 0.000506415999999954,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-17",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.1052618680514317
+   ],
+   [
+    "X1",
+    3.3599527842838053
+   ]
+  ],
+  "seconds": 0.00042354099999997175,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-18",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.832549968495798
+   ],
+   [
+    "SINA",
+    9.648743408478353
+   ],
+   [
+    "NV0",
+    1.9571164772897676
+   ]
+  ],
+  "seconds": 0.0022600420000000176,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-19",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.4880678801090113
+   ],
+   [
+    "D1",
+    2.9491024145176334
+   ]
+  ],
+  "seconds": 0.0005053339999999684,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-20",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.929439197995189
+   ],
+   [
+    "B0",
+    7.873701096310187
+   ]
+  ],
+  "seconds": 0.00047400000000002995,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-21",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.4143548419341692
+   ],
+   [
+    "SINA",
+    8.324635304083797
+   ]
+  ],
+  "seconds": 0.0005240830000000085,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-22",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.4126930964283178
+   ],
+   [
+    "X3",
+    3.5472091094647302
+   ]
+  ],
+  "seconds": 0.0004154579999999797,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-23",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.0058877267198514
+   ],
+   [
+    "X1",
+    2.6277027276570837
+   ],
+   [
+    "SINA",
+    6.189077883914137
+   ]
+  ],
+  "seconds": 0.0022836250000000113,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-24",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.079871510508005
+   ],
+   [
+    "NV0",
+    2.4400360269887083
+   ]
+  ],
+  "seconds": 0.0005350409999999584,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-25",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.758956410421966
+   ],
+   [
+    "X1",
+    3.892031656136536
+   ]
+  ],
+  "seconds": 0.00043850000000000833,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-26",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.479807922668254
+   ],
+   [
+    "SINA",
+    6.154465471756198
+   ],
+   [
+    "NV0",
+    3.272637994025096
+   ]
+  ],
+  "seconds": 0.0022837499999999733,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-27",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.6193861548764685
+   ],
+   [
+    "D1",
+    4.207290636010002
+   ]
+  ],
+  "seconds": 0.000491874999999975,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-28",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.6480902497122605
+   ],
+   [
+    "B0",
+    5.052319275262356
+   ]
+  ],
+  "seconds": 0.0004403340000000422,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-29",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2816930648160423
+   ],
+   [
+    "SINA",
+    10.911413485675949
+   ]
+  ],
+  "seconds": 0.0005207919999999922,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-30",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.7054370781068038
+   ],
+   [
+    "X3",
+    4.106312075265166
+   ]
+  ],
+  "seconds": 0.00043004199999996384,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-31",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.5047843417337177
+   ],
+   [
+    "X1",
+    2.4356974880686177
+   ],
+   [
+    "SINA",
+    6.938984106831342
+   ]
+  ],
+  "seconds": 0.002266667,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-32",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.445157543310232
+   ],
+   [
+    "NV0",
+    3.5062565251597575
+   ]
+  ],
+  "seconds": 0.0005200000000000204,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-33",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.9725536444696647
+   ],
+   [
+    "X1",
+    3.3333539046502936
+   ]
+  ],
+  "seconds": 0.00043362499999999304,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-34",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.3225429704916496
+   ],
+   [
+    "SINA",
+    9.210136138966018
+   ],
+   [
+    "NV0",
+    3.357681649623438
+   ]
+  ],
+  "seconds": 0.0022213750000000254,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-35",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.3543239781950538
+   ],
+   [
+    "D1",
+    3.113579131155635
+   ]
+  ],
+  "seconds": 0.0005118330000000171,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-36",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.9922468767864348
+   ],
+   [
+    "B0",
+    6.933016316253818
+   ]
+  ],
+  "seconds": 0.0004577920000000124,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-37",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.2230917658306732
+   ],
+   [
+    "SINA",
+    6.232337770807286
+   ]
+  ],
+  "seconds": 0.0005185000000000328,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-38",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.9054700478597515
+   ],
+   [
+    "X3",
+    3.9606034348913997
+   ]
+  ],
+  "seconds": 0.00042799999999998395,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-39",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.8181336535721473
+   ],
+   [
+    "X1",
+    3.3189886026388837
+   ],
+   [
+    "SINA",
+    11.027387916613096
+   ]
+  ],
+  "seconds": 0.0022723330000000153,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-40",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.516393591079678
+   ],
+   [
+    "NV0",
+    2.4342423517779843
+   ]
+  ],
+  "seconds": 0.0005181250000000359,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-41",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.4962477683241926
+   ],
+   [
+    "X1",
+    3.9871539641101306
+   ]
+  ],
+  "seconds": 0.0006083749999999943,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-42",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.299008913136651
+   ],
+   [
+    "SINA",
+    8.545845736327824
+   ],
+   [
+    "NV0",
+    3.44779211915778
+   ]
+  ],
+  "seconds": 0.0022580839999999935,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-43",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.3971239024411575
+   ],
+   [
+    "D1",
+    2.383879326023762
+   ]
+  ],
+  "seconds": 0.0005154580000000242,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-44",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.201059165739592
+   ],
+   [
+    "B0",
+    6.670309289608511
+   ]
+  ],
+  "seconds": 0.0004646669999999742,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-45",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.4093133546670025
+   ],
+   [
+    "SINA",
+    8.650664467585292
+   ]
+  ],
+  "seconds": 0.0005331670000000011,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-46",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.041674021041838
+   ],
+   [
+    "X3",
+    3.0293422190778734
+   ]
+  ],
+  "seconds": 0.0005025830000000009,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-47",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2415152726634604
+   ],
+   [
+    "X1",
+    3.931651112755827
+   ],
+   [
+    "SINA",
+    8.274903304736007
+   ]
+  ],
+  "seconds": 0.0021352089999999713,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-48",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.77940582023244
+   ],
+   [
+    "NV0",
+    1.4304978056198494
+   ]
+  ],
+  "seconds": 0.0005008329999999783,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-49",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    3.11246600525124
+   ],
+   [
+    "X1",
+    3.2214619615420914
+   ]
+  ],
+  "seconds": 0.000418208000000031,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-50",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.9935106740334163
+   ],
+   [
+    "SINA",
+    9.256547908456783
+   ],
+   [
+    "NV0",
+    1.9814108269830628
+   ]
+  ],
+  "seconds": 0.002532750000000028,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-51",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.9869929084788658
+   ],
+   [
+    "D1",
+    2.5650286866814187
+   ]
+  ],
+  "seconds": 0.0005755830000000461,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-52",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.5402170017517969
+   ],
+   [
+    "B0",
+    5.223864549922847
+   ]
+  ],
+  "seconds": 0.0006198329999999586,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-53",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2736210855354475
+   ],
+   [
+    "SINA",
+    7.701290052514308
+   ]
+  ],
+  "seconds": 0.00056974999999998,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-54",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.433726755552914
+   ],
+   [
+    "X3",
+    3.005971829990811
+   ]
+  ],
+  "seconds": 0.0004822499999999619,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-55",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9811629816187801
+   ],
+   [
+    "X1",
+    3.39169492935395
+   ],
+   [
+    "SINA",
+    7.113435879189826
+   ]
+  ],
+  "seconds": 0.002431583000000015,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-56",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.216538444822529
+   ],
+   [
+    "NV0",
+    1.8896445859628792
+   ]
+  ],
+  "seconds": 0.0005425000000000013,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-57",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.1850536773083613
+   ],
+   [
+    "X1",
+    4.29839326746995
+   ]
+  ],
+  "seconds": 0.0004202499999999554,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-58",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7295528854439275
+   ],
+   [
+    "SINA",
+    6.554887594907421
+   ],
+   [
+    "NV0",
+    3.1536727566811265
+   ]
+  ],
+  "seconds": 0.0024248750000000485,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-59",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.1505361037533404
+   ],
+   [
+    "D1",
+    3.879402333397697
+   ]
+  ],
+  "seconds": 0.0005035420000000235,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-60",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.534185692369979
+   ],
+   [
+    "B0",
+    6.792085668738695
+   ]
+  ],
+  "seconds": 0.0004645829999999629,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-61",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.4067576946328733
+   ],
+   [
+    "SINA",
+    9.264504562136644
+   ]
+  ],
+  "seconds": 0.0005212499999999731,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-62",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.0148901747259966
+   ],
+   [
+    "X3",
+    4.308743787849925
+   ]
+  ],
+  "seconds": 0.00045483299999998783,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-63",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7943471070368364
+   ],
+   [
+    "X1",
+    4.484181855588054
+   ],
+   [
+    "SINA",
+    7.38242387264507
+   ]
+  ],
+  "seconds": 0.0023394170000000103,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-64",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.2691086912754335
+   ],
+   [
+    "NV0",
+    1.7455426279398591
+   ]
+  ],
+  "seconds": 0.0005359159999999696,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-65",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.8747572009188989
+   ],
+   [
+    "X1",
+    4.175687447125248
+   ]
+  ],
+  "seconds": 0.0006100419999999773,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-66",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.5503238355222786
+   ],
+   [
+    "SINA",
+    9.251737201220237
+   ],
+   [
+    "NV0",
+    1.6465472557179268
+   ]
+  ],
+  "seconds": 0.0021873749999999914,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-67",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.4743656488773662
+   ],
+   [
+    "D1",
+    4.095197693536261
+   ]
+  ],
+  "seconds": 0.0005068749999999622,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-68",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.7714777694992687
+   ],
+   [
+    "B0",
+    5.144882363322037
+   ]
+  ],
+  "seconds": 0.00046041699999999075,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-69",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.731742236834287
+   ],
+   [
+    "SINA",
+    6.3693852614095325
+   ]
+  ],
+  "seconds": 0.0005232079999999972,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-70",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.6397335278406615
+   ],
+   [
+    "X3",
+    3.7052242704237246
+   ]
+  ],
+  "seconds": 0.0004342920000000028,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-71",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.2563991063441304
+   ],
+   [
+    "X1",
+    2.534096343467422
+   ],
+   [
+    "SINA",
+    11.912061009860066
+   ]
+  ],
+  "seconds": 0.0022218749999999843,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-72",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    7.182487929361432
+   ],
+   [
+    "NV0",
+    1.7627527490943995
+   ]
+  ],
+  "seconds": 0.0005284170000000032,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-73",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.9128051744617216
+   ],
+   [
+    "X1",
+    3.4703797792252047
+   ]
+  ],
+  "seconds": 0.0004565420000000042,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-74",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.9375404261494205
+   ],
+   [
+    "SINA",
+    9.96662969597476
+   ],
+   [
+    "NV0",
+    2.84472097843185
+   ]
+  ],
+  "seconds": 0.0022537919999999767,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-75",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.916459594325312
+   ],
+   [
+    "D1",
+    4.383209728529983
+   ]
+  ],
+  "seconds": 0.0005368330000000143,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-76",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.3829509810265948
+   ],
+   [
+    "B0",
+    7.059937049288218
+   ]
+  ],
+  "seconds": 0.00045208399999996374,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-77",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.7384177165936054
+   ],
+   [
+    "SINA",
+    8.00681445734724
+   ]
+  ],
+  "seconds": 0.0005400419999999628,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-78",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.5286386416422864
+   ],
+   [
+    "X3",
+    3.2272434541944506
+   ]
+  ],
+  "seconds": 0.00043529199999997603,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-79",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2926348398960936
+   ],
+   [
+    "X1",
+    3.8744949458217475
+   ],
+   [
+    "SINA",
+    8.694579375850235
+   ]
+  ],
+  "seconds": 0.0023303330000000178,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-80",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.578034289343748
+   ],
+   [
+    "NV0",
+    2.4899870189311843
+   ]
+  ],
+  "seconds": 0.0005129999999999857,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-81",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.7254863384772883
+   ],
+   [
+    "X1",
+    3.3895424802974414
+   ]
+  ],
+  "seconds": 0.0004441250000000174,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-82",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.0829961757110906
+   ],
+   [
+    "SINA",
+    9.604732904466228
+   ],
+   [
+    "NV0",
+    2.3721443211519153
+   ]
+  ],
+  "seconds": 0.0022829580000000016,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-83",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.3305013712890594
+   ],
+   [
+    "D1",
+    4.164837486639353
+   ]
+  ],
+  "seconds": 0.0004956659999999502,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-84",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.1231363268708376
+   ],
+   [
+    "B0",
+    7.669605674919625
+   ]
+  ],
+  "seconds": 0.0004578329999999631,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-85",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.33955577894136
+   ],
+   [
+    "SINA",
+    7.971561763928965
+   ]
+  ],
+  "seconds": 0.0006083749999999943,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-86",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.5621327086804058
+   ],
+   [
+    "X3",
+    2.9365295756962095
+   ]
+  ],
+  "seconds": 0.00043041700000001626,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-87",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.6430239247569072
+   ],
+   [
+    "X1",
+    3.0523629840525985
+   ],
+   [
+    "SINA",
+    11.56415645628968
+   ]
+  ],
+  "seconds": 0.0021930419999999784,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-88",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "A1",
+    8.962250948725611
+   ],
+   [
+    "NV0",
+    3.496538344905366
+   ]
+  ],
+  "seconds": 0.0005060829999999905,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-89",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.6231641272334274
+   ],
+   [
+    "X1",
+    2.769351669003443
+   ]
+  ],
+  "seconds": 0.0004258749999999645,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-90",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.852983858364773
+   ],
+   [
+    "SINA",
+    11.01982463400742
+   ],
+   [
+    "NV0",
+    1.5077071651083458
+   ]
+  ],
+  "seconds": 0.002318874999999998,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-91",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.4873053117412445
+   ],
+   [
+    "D1",
+    4.461844773849281
+   ]
+  ],
+  "seconds": 0.0005649590000000315,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-92",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.3341328888383925
+   ],
+   [
+    "B0",
+    6.208857927094319
+   ]
+  ],
+  "seconds": 0.0004577920000000124,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-93",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.511038642209607
+   ],
+   [
+    "SINA",
+    9.080146184298242
+   ]
+  ],
+  "seconds": 0.0004988749999999542,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-94",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.8263223735303222
+   ],
+   [
+    "X3",
+    3.050688892321822
+   ]
+  ],
+  "seconds": 0.0004159169999999879,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-95",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.577001299023908
+   ],
+   [
+    "X1",
+    4.489307990185319
+   ],
+   [
+    "SINA",
+    7.7721108848718625
+   ]
+  ],
+  "seconds": 0.0022672499999999984,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-96",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.891460763888807
+   ],
+   [
+    "NV0",
+    3.2661588109661173
+   ]
+  ],
+  "seconds": 0.0005079590000000023,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-97",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.045624120134022
+   ],
+   [
+    "X1",
+    3.249315232393023
+   ]
+  ],
+  "seconds": 0.0004277919999999824,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-98",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7653803018846856
+   ],
+   [
+    "SINA",
+    10.908068078753217
+   ],
+   [
+    "NV0",
+    1.9474285711001857
+   ]
+  ],
+  "seconds": 0.002192499999999986,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-99",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.5275539767551467
+   ],
+   [
+    "D1",
+    2.2623779075435477
+   ]
+  ],
+  "seconds": 0.0005052500000000126,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-100",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.971543391180254
+   ],
+   [
+    "B0",
+    5.620460728534935
+   ]
+  ],
+  "seconds": 0.0005715000000000026,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-101",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.0550225505805098
+   ],
+   [
+    "SINA",
+    11.122588464713228
+   ]
+  ],
+  "seconds": 0.0006167499999999992,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-102",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.7591634489605354
+   ],
+   [
+    "X3",
+    3.258869161271034
+   ]
+  ],
+  "seconds": 0.00041724999999998014,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-103",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.157553795242685
+   ],
+   [
+    "X1",
+    3.5665888163820796
+   ],
+   [
+    "SINA",
+    10.819711999998534
+   ]
+  ],
+  "seconds": 0.0065793330000000205,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-104",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    12.006583005922938
+   ],
+   [
+    "NV0",
+    2.1983115347376865
+   ]
+  ],
+  "seconds": 0.0025711660000000136,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-105",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.549027781302603
+   ],
+   [
+    "X1",
+    4.266204759844986
+   ]
+  ],
+  "seconds": 0.0016255420000000353,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-106",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.199243890440999
+   ],
+   [
+    "SINA",
+    11.136635641755054
+   ],
+   [
+    "NV0",
+    2.3244751402791337
+   ]
+  ],
+  "seconds": 0.009843582999999989,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-107",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.6174271629768289
+   ],
+   [
+    "D1",
+    4.514619613521054
+   ]
+  ],
+  "seconds": 0.0020379999999999843,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-108",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.712306259707056
+   ],
+   [
+    "B0",
+    6.814416141102794
+   ]
+  ],
+  "seconds": 0.0006009169999999786,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-109",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.05832117423389
+   ],
+   [
+    "A1",
+    7.064145747968593
+   ]
+  ],
+  "seconds": 0.0017460420000000032,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-110",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.884169568847728
+   ],
+   [
+    "X3",
+    3.6372707251932854
+   ]
+  ],
+  "seconds": 0.0017329999999999846,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-111",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.5206363077411056
+   ],
+   [
+    "X1",
+    2.886563258295974
+   ],
+   [
+    "SINA",
+    7.0612737492233
+   ]
+  ],
+  "seconds": 0.00628983400000005,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-112",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.579208043587133
+   ],
+   [
+    "NV0",
+    1.6161115307252527
+   ]
+  ],
+  "seconds": 0.0015217090000000377,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-113",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.785356006184505
+   ],
+   [
+    "X1",
+    3.5537644062031934
+   ]
+  ],
+  "seconds": 0.0014239999999999808,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-114",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.3249555572415863
+   ],
+   [
+    "SINA",
+    7.091967909487586
+   ],
+   [
+    "NV0",
+    2.1806604933834666
+   ]
+  ],
+  "seconds": 0.0070147499999999585,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-115",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.685359549613605
+   ],
+   [
+    "D1",
+    3.9275127963704866
+   ]
+  ],
+  "seconds": 0.000595750000000006,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-116",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.8908599724605009
+   ],
+   [
+    "B0",
+    5.423824797879083
+   ]
+  ],
+  "seconds": 0.0004904589999999986,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-117",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9929509351489871
+   ],
+   [
+    "SINA",
+    9.431861037307193
+   ]
+  ],
+  "seconds": 0.0007219589999999387,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-118",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.4546800771826902
+   ],
+   [
+    "X3",
+    2.9737465036232344
+   ]
+  ],
+  "seconds": 0.002443082999999957,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-29-119",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.5720075344958766
+   ],
+   [
+    "X1",
+    3.8140046405936667
+   ],
+   [
+    "SINA",
+    10.190496827113508
+   ]
+  ],
+  "seconds": 0.01355183399999993,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-0",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.357052782907362
+   ],
+   [
+    "NV0",
+    3.059750610442374
+   ]
+  ],
+  "seconds": 0.0005257499999999915,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-1",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.4165581873598
+   ],
+   [
+    "X1",
+    3.4576613224059805
+   ]
+  ],
+  "seconds": 0.0005442079999999905,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-2",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.392123509952278
+   ],
+   [
+    "SINA",
+    10.186718991571427
+   ],
+   [
+    "NV0",
+    1.5261788454725582
+   ]
+  ],
+  "seconds": 0.0042523330000000525,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-3",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.232545910836017
+   ],
+   [
+    "D1",
+    2.718900675372736
+   ]
+  ],
+  "seconds": 0.0005780840000000342,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-4",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.1342779545033173
+   ],
+   [
+    "B0",
+    7.540714110262418
+   ]
+  ],
+  "seconds": 0.0004911249999999256,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-5",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.4515514276748074
+   ],
+   [
+    "SINA",
+    9.814060284027802
+   ]
+  ],
+  "seconds": 0.0006037919999999364,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-6",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.3413294115953738
+   ],
+   [
+    "X3",
+    2.8927376215679197
+   ]
+  ],
+  "seconds": 0.0005198750000000585,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-7",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7844561264581082
+   ],
+   [
+    "X1",
+    2.952354479636756
+   ],
+   [
+    "SINA",
+    8.766993987618253
+   ]
+  ],
+  "seconds": 0.002323749999999958,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-8",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.882381079810166
+   ],
+   [
+    "NV0",
+    1.5173022332614499
+   ]
+  ],
+  "seconds": 0.0005362079999999825,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-9",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.9696012872482567
+   ],
+   [
+    "X1",
+    4.528119958180653
+   ]
+  ],
+  "seconds": 0.0011132079999999211,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-10",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7080839627005124
+   ],
+   [
+    "SINA",
+    6.245634091865747
+   ],
+   [
+    "NV0",
+    3.2652206827158827
+   ]
+  ],
+  "seconds": 0.0023563330000000438,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-11",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.3140330766367576
+   ],
+   [
+    "D1",
+    4.335142449030663
+   ]
+  ],
+  "seconds": 0.0005340830000000185,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-12",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.1315808764752893
+   ],
+   [
+    "B0",
+    7.654975096092893
+   ]
+  ],
+  "seconds": 0.0004884579999999694,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-13",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.115151926167161
+   ],
+   [
+    "SINA",
+    9.747235659739916
+   ]
+  ],
+  "seconds": 0.0005380839999999942,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-14",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.798473505872315
+   ],
+   [
+    "X3",
+    4.984685061826978
+   ]
+  ],
+  "seconds": 0.0004581670000000093,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-15",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7955280116619754
+   ],
+   [
+    "X1",
+    4.5220259834787075
+   ],
+   [
+    "SINA",
+    7.935439442806619
+   ]
+  ],
+  "seconds": 0.003025207999999946,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-16",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.516401577721574
+   ],
+   [
+    "NV0",
+    1.8560313227115792
+   ]
+  ],
+  "seconds": 0.0005768750000000322,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-17",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.5633787456415074
+   ],
+   [
+    "X1",
+    3.05891346338485
+   ]
+  ],
+  "seconds": 0.0004552499999999071,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-18",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.379751180947829
+   ],
+   [
+    "SINA",
+    9.856058319028518
+   ],
+   [
+    "NV0",
+    1.441798073259584
+   ]
+  ],
+  "seconds": 0.0023880840000000125,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-19",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.8199024771669323
+   ],
+   [
+    "D1",
+    2.1251284000621076
+   ]
+  ],
+  "seconds": 0.0005357910000000077,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-20",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.6221277084100285
+   ],
+   [
+    "B0",
+    7.071937162504565
+   ]
+  ],
+  "seconds": 0.00048162500000004105,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-21",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9574325165556308
+   ],
+   [
+    "SINA",
+    10.462729087088388
+   ]
+  ],
+  "seconds": 0.0006125410000000775,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-22",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.5887591879147247
+   ],
+   [
+    "X3",
+    4.753937089273139
+   ]
+  ],
+  "seconds": 0.000486541000000007,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-23",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.1953627420223643
+   ],
+   [
+    "X1",
+    3.189792983095777
+   ],
+   [
+    "SINA",
+    7.098150363771055
+   ]
+  ],
+  "seconds": 0.004337750000000029,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-24",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.18641300706333
+   ],
+   [
+    "NV0",
+    1.4093234070049185
+   ]
+  ],
+  "seconds": 0.001217625,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-25",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.806777222402601
+   ],
+   [
+    "X1",
+    4.304292248855859
+   ]
+  ],
+  "seconds": 0.0005186659999999454,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-26",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.0640989444428355
+   ],
+   [
+    "SINA",
+    10.353514620764514
+   ],
+   [
+    "NV0",
+    1.548398449980905
+   ]
+  ],
+  "seconds": 0.00309124999999999,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-27",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.0540861748062498
+   ],
+   [
+    "D1",
+    4.170201848645548
+   ]
+  ],
+  "seconds": 0.000599416999999991,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-28",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.425842402033907
+   ],
+   [
+    "B0",
+    5.374546911413755
+   ]
+  ],
+  "seconds": 0.0005450409999999684,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-29",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2684525464124292
+   ],
+   [
+    "SINA",
+    11.103911332856644
+   ]
+  ],
+  "seconds": 0.0010170000000000456,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-30",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.1192546523352194
+   ],
+   [
+    "X3",
+    4.214573378668599
+   ]
+  ],
+  "seconds": 0.00048245800000001893,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-31",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.6966313319833084
+   ],
+   [
+    "X1",
+    4.184846772478982
+   ],
+   [
+    "SINA",
+    8.056543014171181
+   ]
+  ],
+  "seconds": 0.002854583999999938,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-32",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    11.881758902823385
+   ],
+   [
+    "NV0",
+    3.597425552716396
+   ]
+  ],
+  "seconds": 0.0008131670000000035,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-33",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    3.072654329926512
+   ],
+   [
+    "X1",
+    2.5471454330967704
+   ]
+  ],
+  "seconds": 0.001001625000000006,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-34",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7071448633483413
+   ],
+   [
+    "SINA",
+    7.855178180488293
+   ],
+   [
+    "NV0",
+    2.2444810738027674
+   ]
+  ],
+  "seconds": 0.004918542000000081,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-35",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.8740561860742093
+   ],
+   [
+    "D1",
+    2.4372988528069226
+   ]
+  ],
+  "seconds": 0.0005868749999999867,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-36",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.5949799112388856
+   ],
+   [
+    "B0",
+    5.68979030479666
+   ]
+  ],
+  "seconds": 0.0005082499999999879,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-37",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.2102729564657246
+   ],
+   [
+    "SINA",
+    9.580429536441754
+   ]
+  ],
+  "seconds": 0.0005454579999999432,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-38",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.396622972454158
+   ],
+   [
+    "X3",
+    4.35935621995116
+   ]
+  ],
+  "seconds": 0.0007935000000000025,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-39",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.084236719949563
+   ],
+   [
+    "X1",
+    3.4562996049774664
+   ],
+   [
+    "SINA",
+    10.433425177452367
+   ]
+  ],
+  "seconds": 0.0075255410000000245,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-40",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    8.189599973407683
+   ],
+   [
+    "NV0",
+    2.3741827286788597
+   ]
+  ],
+  "seconds": 0.0038349169999999377,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-41",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.7196188193588378
+   ],
+   [
+    "X1",
+    3.397670550896787
+   ]
+  ],
+  "seconds": 0.0005712500000000231,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-42",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.134070377123305
+   ],
+   [
+    "SINA",
+    10.596690855832636
+   ],
+   [
+    "NV0",
+    2.1734005391871927
+   ]
+  ],
+  "seconds": 0.0060254579999999835,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-43",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.11105432234904
+   ],
+   [
+    "D1",
+    3.103076975942484
+   ]
+  ],
+  "seconds": 0.0036222909999999997,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-44",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.908249974840553
+   ],
+   [
+    "B0",
+    7.748520859687964
+   ]
+  ],
+  "seconds": 0.0022510419999999254,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-45",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.755764809702173
+   ],
+   [
+    "SINA",
+    9.30545201355237
+   ]
+  ],
+  "seconds": 0.0008212499999999956,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-46",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.923011709058633
+   ],
+   [
+    "X3",
+    4.119840312450747
+   ]
+  ],
+  "seconds": 0.0006047919999999651,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-47",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.6656510917344347
+   ],
+   [
+    "X1",
+    2.6653727456160237
+   ],
+   [
+    "SINA",
+    8.934935522240119
+   ]
+  ],
+  "seconds": 0.0038081669999999734,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-48",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.745769840736713
+   ],
+   [
+    "NV0",
+    1.5635100982833825
+   ]
+  ],
+  "seconds": 0.0013580420000000037,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-49",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.640069356822197
+   ],
+   [
+    "X1",
+    2.5951577190197037
+   ]
+  ],
+  "seconds": 0.002047166999999961,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-50",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.5537299219743916
+   ],
+   [
+    "SINA",
+    10.617721792778068
+   ],
+   [
+    "NV0",
+    3.273316869218862
+   ]
+  ],
+  "seconds": 0.004374083000000084,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-51",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.2583295901209075
+   ],
+   [
+    "D1",
+    4.208417567998712
+   ]
+  ],
+  "seconds": 0.0007039159999999711,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-52",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.3772291306091105
+   ],
+   [
+    "B0",
+    6.212202992981096
+   ]
+  ],
+  "seconds": 0.0005435830000000141,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-53",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.4506083017147646
+   ],
+   [
+    "SINA",
+    6.858310728366053
+   ]
+  ],
+  "seconds": 0.0005978329999999366,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-54",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.0548860219549656
+   ],
+   [
+    "X3",
+    3.255503605806411
+   ]
+  ],
+  "seconds": 0.0007272499999999571,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-55",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.5197903970100963
+   ],
+   [
+    "X1",
+    3.5044700735658023
+   ],
+   [
+    "SINA",
+    11.08857985346693
+   ]
+  ],
+  "seconds": 0.005198333999999916,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-56",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.268315993769129
+   ],
+   [
+    "NV0",
+    2.8377315215208836
+   ]
+  ],
+  "seconds": 0.0010624170000000932,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-57",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.1638615202410896
+   ],
+   [
+    "X1",
+    3.2632847092582193
+   ]
+  ],
+  "seconds": 0.001065624999999959,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-58",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.4789224820397635
+   ],
+   [
+    "SINA",
+    6.596356600768737
+   ],
+   [
+    "NV0",
+    1.450038926085655
+   ]
+  ],
+  "seconds": 0.005325167000000075,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-59",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.6419581811468573
+   ],
+   [
+    "D1",
+    4.383457574535376
+   ]
+  ],
+  "seconds": 0.0026252500000000234,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-60",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.583384060732643
+   ],
+   [
+    "B0",
+    5.9097922138586725
+   ]
+  ],
+  "seconds": 0.0006062089999999687,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-61",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.9886998341807143
+   ],
+   [
+    "SINA",
+    6.97111365524459
+   ]
+  ],
+  "seconds": 0.0010491670000000175,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-62",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.1597369608419794
+   ],
+   [
+    "X3",
+    3.2479479096088637
+   ]
+  ],
+  "seconds": 0.001014290999999945,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-63",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.633223087935551
+   ],
+   [
+    "X1",
+    3.0075879855780645
+   ],
+   [
+    "SINA",
+    9.2724925223555
+   ]
+  ],
+  "seconds": 0.0032411659999999065,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-64",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.963767767880589
+   ],
+   [
+    "NV0",
+    2.99180450640807
+   ]
+  ],
+  "seconds": 0.002943791999999945,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-65",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.5100314344533006
+   ],
+   [
+    "X1",
+    3.403655390124174
+   ]
+  ],
+  "seconds": 0.0016762909999999964,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-66",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.2356741117326124
+   ],
+   [
+    "SINA",
+    8.259402125606533
+   ],
+   [
+    "NV0",
+    1.9941008779430562
+   ]
+  ],
+  "seconds": 0.004986166999999986,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-67",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.2581351430601586
+   ],
+   [
+    "D1",
+    2.677441532286303
+   ]
+  ],
+  "seconds": 0.0006652089999999999,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-68",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.0087799161297135
+   ],
+   [
+    "B0",
+    7.667667132528249
+   ]
+  ],
+  "seconds": 0.0012628749999999966,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-69",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.3180099434885775
+   ],
+   [
+    "SINA",
+    10.399216434637605
+   ]
+  ],
+  "seconds": 0.0019100829999999513,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-70",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.7845956574155195
+   ],
+   [
+    "X3",
+    3.368935062502513
+   ]
+  ],
+  "seconds": 0.0013864999999999572,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-71",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.4115097584931655
+   ],
+   [
+    "X1",
+    4.456054867813488
+   ],
+   [
+    "SINA",
+    10.095836172778712
+   ]
+  ],
+  "seconds": 0.0034724160000000337,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-72",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    9.433990878452207
+   ],
+   [
+    "NV0",
+    1.4934708148477003
+   ]
+  ],
+  "seconds": 0.0006295830000000446,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-73",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.9882656399545384
+   ],
+   [
+    "X1",
+    2.444158701991988
+   ]
+  ],
+  "seconds": 0.0008368340000000085,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-74",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.578336196924862
+   ],
+   [
+    "SINA",
+    11.129177886547295
+   ],
+   [
+    "NV0",
+    2.914687151999674
+   ]
+  ],
+  "seconds": 0.004712500000000008,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-75",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.2608410401361656
+   ],
+   [
+    "D1",
+    4.198719130253855
+   ]
+  ],
+  "seconds": 0.0008027080000000408,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-76",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    1.4900459167914486
+   ],
+   [
+    "B0",
+    5.0109962096190435
+   ]
+  ],
+  "seconds": 0.0006187500000000012,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-77",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.479456077131747
+   ],
+   [
+    "SINA",
+    10.029203945219662
+   ]
+  ],
+  "seconds": 0.0010953329999999761,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-78",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.510330480823687
+   ],
+   [
+    "X3",
+    3.8301374236268777
+   ]
+  ],
+  "seconds": 0.00047758300000000364,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-79",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.132508531900682
+   ],
+   [
+    "X1",
+    3.2808389133666003
+   ],
+   [
+    "SINA",
+    9.773735900969537
+   ]
+  ],
+  "seconds": 0.002437041999999945,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-80",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    7.892391027169608
+   ],
+   [
+    "NV0",
+    2.6819790280230427
+   ]
+  ],
+  "seconds": 0.0005787499999999612,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-81",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.6544212032652577
+   ],
+   [
+    "X1",
+    3.467255540875837
+   ]
+  ],
+  "seconds": 0.0005071250000000527,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-82",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.4043644691996042
+   ],
+   [
+    "SINA",
+    9.614208384459609
+   ],
+   [
+    "NV0",
+    3.3485295504602295
+   ]
+  ],
+  "seconds": 0.002432124999999896,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-83",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.3204895566513195
+   ],
+   [
+    "D1",
+    4.468367386191372
+   ]
+  ],
+  "seconds": 0.000552082999999981,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-84",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.055473088784857
+   ],
+   [
+    "B0",
+    6.812602958960923
+   ]
+  ],
+  "seconds": 0.0004530419999999591,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-85",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.1236020994762335
+   ],
+   [
+    "SINA",
+    9.444317840615787
+   ]
+  ],
+  "seconds": 0.0005294999999999606,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-86",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.9007733498613484
+   ],
+   [
+    "X3",
+    3.619315517276081
+   ]
+  ],
+  "seconds": 0.0005251660000000768,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-87",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2132027612514134
+   ],
+   [
+    "X1",
+    3.1034671318267115
+   ],
+   [
+    "SINA",
+    11.576251354497405
+   ]
+  ],
+  "seconds": 0.002354833000000056,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-88",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.39876310466027
+   ],
+   [
+    "NV0",
+    2.476335258360011
+   ]
+  ],
+  "seconds": 0.0006285419999999542,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-89",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.786214778076621
+   ],
+   [
+    "X1",
+    2.68422177552121
+   ]
+  ],
+  "seconds": 0.0016874169999999689,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-90",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    2.350681315109203
+   ],
+   [
+    "SINA",
+    7.747075606338011
+   ],
+   [
+    "NV0",
+    3.4932226452035784
+   ]
+  ],
+  "seconds": 0.0025689999999999324,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-91",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    2.3093281563049453
+   ],
+   [
+    "D1",
+    3.0834028516481267
+   ]
+  ],
+  "seconds": 0.0006334580000000312,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-92",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.754854908313304
+   ],
+   [
+    "B0",
+    6.069946055527943
+   ]
+  ],
+  "seconds": 0.0006598749999999765,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-93",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.7073009541685145
+   ],
+   [
+    "SINA",
+    8.883881509748642
+   ]
+  ],
+  "seconds": 0.0006447920000000051,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-94",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    2.166413776552565
+   ],
+   [
+    "X3",
+    4.790878722045624
+   ]
+  ],
+  "seconds": 0.0006132079999999762,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-95",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.705233573065156
+   ],
+   [
+    "X1",
+    3.0109629250168903
+   ],
+   [
+    "SINA",
+    11.821269247272346
+   ]
+  ],
+  "seconds": 0.004186249999999947,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-96",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    10.153100748271763
+   ],
+   [
+    "NV0",
+    3.5367600998597273
+   ]
+  ],
+  "seconds": 0.0006020410000000531,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-97",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    2.6656485987563077
+   ],
+   [
+    "X1",
+    4.4454753634963895
+   ]
+  ],
+  "seconds": 0.0004790000000000072,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-98",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    4.550387835999599
+   ],
+   [
+    "SINA",
+    11.92819063345312
+   ],
+   [
+    "NV0",
+    1.956336533611214
+   ]
+  ],
+  "seconds": 0.0031932500000000363,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-99",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.8004184160230452
+   ],
+   [
+    "D1",
+    2.0400167877037245
+   ]
+  ],
+  "seconds": 0.0006020420000000248,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-100",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.299912464376584
+   ],
+   [
+    "B0",
+    6.723363383603171
+   ]
+  ],
+  "seconds": 0.000529208999999975,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-101",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.2813481156136597
+   ],
+   [
+    "SINA",
+    10.668076519773486
+   ]
+  ],
+  "seconds": 0.0005614170000000085,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-102",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    3.13316051713741
+   ],
+   [
+    "X3",
+    3.798914123494937
+   ]
+  ],
+  "seconds": 0.0005130830000000808,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-103",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.7027260529797528
+   ],
+   [
+    "X1",
+    3.744550280345418
+   ],
+   [
+    "SINA",
+    10.786144019234802
+   ]
+  ],
+  "seconds": 0.0025174999999999503,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-104",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    6.826448419076653
+   ],
+   [
+    "NV0",
+    2.2883071102511603
+   ]
+  ],
+  "seconds": 0.0009362910000000335,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-105",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.7103914362063037
+   ],
+   [
+    "X1",
+    3.191932838971871
+   ]
+  ],
+  "seconds": 0.0005077089999999673,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-106",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.7636738729380337
+   ],
+   [
+    "SINA",
+    10.856025020053966
+   ],
+   [
+    "NV0",
+    1.7070879357042563
+   ]
+  ],
+  "seconds": 0.0027704579999999757,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-107",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.2724451571766622
+   ],
+   [
+    "D1",
+    3.6792848777674787
+   ]
+  ],
+  "seconds": 0.0006351660000000203,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-108",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    2.5744909499302304
+   ],
+   [
+    "B0",
+    7.645352588697694
+   ]
+  ],
+  "seconds": 0.0011513750000000655,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-109",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.4654438183314626
+   ],
+   [
+    "SINA",
+    7.51814071941448
+   ]
+  ],
+  "seconds": 0.000861041999999923,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-110",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.4787299959706643
+   ],
+   [
+    "X3",
+    4.761853784605094
+   ]
+  ],
+  "seconds": 0.0004657500000000425,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-111",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.5684070282493363
+   ],
+   [
+    "X1",
+    3.798166396784523
+   ],
+   [
+    "SINA",
+    9.37880101624381
+   ]
+  ],
+  "seconds": 0.0027551250000000804,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-112",
+  "effect": "friction+incline",
+  "terms": [
+   [
+    "SINA",
+    7.3544938877494275
+   ],
+   [
+    "NV0",
+    3.386203684275466
+   ]
+  ],
+  "seconds": 0.0007109170000000331,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-113",
+  "effect": "spring+damping",
+  "terms": [
+   [
+    "V1",
+    1.5739561285028956
+   ],
+   [
+    "X1",
+    4.424414629058845
+   ]
+  ],
+  "seconds": 0.0006142919999999608,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-114",
+  "effect": "spring+incline+friction",
+  "terms": [
+   [
+    "X1",
+    3.0345079656574385
+   ],
+   [
+    "SINA",
+    11.565254054377283
+   ],
+   [
+    "NV0",
+    2.0250849030762597
+   ]
+  ],
+  "seconds": 0.002707416000000018,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-115",
+  "effect": "coupled+drag",
+  "terms": [
+   [
+    "V2",
+    1.9051023538588439
+   ],
+   [
+    "D1",
+    2.823983774041554
+   ]
+  ],
+  "seconds": 0.0007047500000000317,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-116",
+  "effect": "static+friction",
+  "terms": [
+   [
+    "V0",
+    3.6228085240105696
+   ],
+   [
+    "B0",
+    6.184662335043431
+   ]
+  ],
+  "seconds": 0.0006186670000000172,
+  "success": true,
+  "greedy": true,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-117",
+  "effect": "drag+incline",
+  "terms": [
+   [
+    "V2",
+    1.5143475315284047
+   ],
+   [
+    "SINA",
+    8.40772036762929
+   ]
+  ],
+  "seconds": 0.0013267499999999322,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-118",
+  "effect": "cubic+damping",
+  "terms": [
+   [
+    "V1",
+    1.8671167727548539
+   ],
+   [
+    "X3",
+    4.369572153425309
+   ]
+  ],
+  "seconds": 0.000500000000000056,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ },
+ {
+  "key": "offline-43-119",
+  "effect": "spring+drag+incline",
+  "terms": [
+   [
+    "V2",
+    2.4427104559631103
+   ],
+   [
+    "X1",
+    3.500378743399921
+   ],
+   [
+    "SINA",
+    7.487881550691187
+   ]
+  ],
+  "seconds": 0.0029529160000000276,
+  "success": true,
+  "greedy": false,
+  "rejected": false,
+  "clips": 0
+ }
+]

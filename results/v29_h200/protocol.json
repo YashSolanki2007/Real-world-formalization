@@ -1,0 +1,14 @@
+{
+  "study": "V29 frozen proposal replay, version 1",
+  "seeds": [17,29,43],
+  "primary": "J (3B local, 7B diagnosis). E, G, K and L matched contrasts.",
+  "stream": "50 independently shuffled blocks of 10 single effects per seed. Early vs late = first vs last 100. Keep all failures. Start empty.",
+  "offline": "Freeze library and disable teacher writes and calls after stream. 120 combinations, 60 new single-effect retention, 40 unfamiliar power-law cases per seed. Separate always-on reference. Distinguish offline local inference from pure library retrieval.",
+  "observability": "Every arm is budgeted 24 independent simulator calibration probes before control. First 10 shown to LMs. 12 fit, 6 held for checking, 6 confirmation. Force-equivalent noise sd=.035. No hidden gains or true formula indices in prompts. Apparatus descriptions supplied. Probe-assisted adaptation is not strict zero-shot.",
+  "routing": "Up to 3 positive scaled terms. Prefer a validated memory program, otherwise one local proposal then one teacher proposal if permitted. Require calibration and confirmation RMSE <=0.14 in output units and bounded positive coefficients. Only register on successful execution without clipping. Unknowns default to nominal motor. Log rejected drafts.",
+  "control": "Frozen V28 nominal spring motor in a matched standard carriage with extra loads. Impact uses V28 impulse motor. 40 steps at 25ms or single impact. Success = final 20 tick mean absolute velocity error <.24 or impact error <.15. Bounds and clipping reported separately.",
+  "outcomes": ["success", "tracking_mae", "routed_teacher_fraction", "retention", "offline_success", "clipped_episodes", "knowledge_growth"],
+  "targets": {"gap_vs_teacher_pp":5,"relative_drop_in_calls":0.80,"retention":0.95,"offline_composition":0.85,"gap_vs_text_pp":10,"weight_updates":0,"additional_bound_violations":0},
+  "nuisance": "Three episode orders paired by seed. Fixed Qwen2.5 Instruct models from V27; batched greedy decoding. Batches contain unused counterfactual calls. No claims of measured edge latency or live handoff.",
+  "secondary": "Fault injection and repair, strict no-probe transfer, nonstandard exponents, transfer to richer dynamic systems. Keep separate from main scores."
+}

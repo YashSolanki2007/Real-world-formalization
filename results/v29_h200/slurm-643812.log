@@ -1,0 +1,53 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  9.83it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 11.88it/s]
+3B.json 72/2322 in 1.23s per latest batch
+3B.json 360/2322 in 0.93s per latest batch
+3B.json 648/2322 in 0.95s per latest batch
+3B.json 936/2322 in 0.84s per latest batch
+3B.json 1224/2322 in 0.84s per latest batch
+3B.json 1512/2322 in 0.84s per latest batch
+3B.json 1800/2322 in 0.93s per latest batch
+3B.json 2088/2322 in 0.85s per latest batch
+3B.json 2322/2322 in 0.34s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 24.31it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 25.96it/s]
+teacher.json 72/1500 in 1.61s per latest batch
+teacher.json 360/1500 in 1.33s per latest batch
+teacher.json 648/1500 in 1.33s per latest batch
+teacher.json 936/1500 in 1.32s per latest batch
+teacher.json 1224/1500 in 1.34s per latest batch
+teacher.json 1500/1500 in 1.10s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 113.59it/s]
+7B.json 72/2322 in 1.58s per latest batch
+7B.json 360/2322 in 1.36s per latest batch
+7B.json 648/2322 in 1.53s per latest batch
+7B.json 936/2322 in 1.32s per latest batch
+7B.json 1224/2322 in 1.44s per latest batch
+7B.json 1512/2322 in 1.31s per latest batch
+7B.json 1800/2322 in 1.36s per latest batch
+7B.json 2088/2322 in 1.52s per latest batch
+7B.json 2322/2322 in 0.37s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 12.59it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 12.57it/s]
+memory.json 72/80 in 0.72s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+0.5B.json 72/2322 in 0.61s per latest batch
+0.5B.json 360/2322 in 0.29s per latest batch
+0.5B.json 648/2322 in 0.29s per latest batch
+0.5B.json 936/2322 in 0.29s per latest batch
+0.5B.json 1224/2322 in 0.29s per latest batch
+0.5B.json 1512/2322 in 0.29s per latest batch
+0.5B.json 1800/2322 in 0.30s per latest batch
+0.5B.json 2088/2322 in 0.30s per latest batch
+0.5B.json 2322/2322 in 0.17s per latest batch
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1.5B.json 72/2322 in 0.83s per latest batch
+1.5B.json 360/2322 in 0.56s per latest batch
+1.5B.json 648/2322 in 0.56s per latest batch
+1.5B.json 936/2322 in 0.56s per latest batch
+1.5B.json 1224/2322 in 0.56s per latest batch
+1.5B.json 1512/2322 in 0.56s per latest batch
+1.5B.json 1800/2322 in 0.56s per latest batch
+1.5B.json 2088/2322 in 0.56s per latest batch
+1.5B.json 2322/2322 in 0.26s per latest batch
