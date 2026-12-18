@@ -1,0 +1,29 @@
+INPUT mass[kg]
+INPUT angle[rad]
+INPUT mu[1]
+INPUT static_mu[1]
+INPUT drag[kg/s]
+INPUT quad[kg/m]
+INPUT gravity[m/s^2]
+INPUT time[s]
+INPUT phase[1]
+INPUT nominal_mass[kg]
+INPUT nominal_mu[1]
+INPUT speed_floor[m/s]
+INPUT q0[m]
+INPUT v0[m/s]
+INPUT goal0[m/s]
+INPUT target_a0[m/s^2]
+INPUT u0[N]
+EXACT normal_load[N] = mass * gravity * cos(angle)
+EXACT grade_force[N] = mass * gravity * sin(angle)
+EXACT moving_sign[1] = select(v0 > v0*0, 1, -1)
+EXACT slip_friction[N] = mu * normal_load * moving_sign
+EXACT parallel_force[N] = u0 - grade_force
+EXACT static_limit[N] = static_mu * normal_load
+EXACT friction_force[N] = select(abs(v0)>speed_floor, slip_friction, select(abs(parallel_force)<=static_limit, parallel_force, mu*normal_load*select(parallel_force>parallel_force*0,1,-1)))
+EXACT drag_force[N] = v0 * 0 * drag
+EXACT nominal_resistance0[N] = nominal_mass * gravity * nominal_mu * moving_sign
+EXACT modeled_load0[N] = grade_force + friction_force + drag_force
+APPROXIMATE predicted0[m/s^2] = (u0 - modeled_load0)/mass + ?
+UNKNOWN omitted_force0[N] = ?

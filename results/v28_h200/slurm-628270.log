@@ -1,0 +1,39 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 65.16it/s]
+stable-3B-first.json: 1620 requests, 30 grammar/seed groups
+stable-3B-first.json: 36/1620
+stable-3B-first.json: 216/1620
+stable-3B-first.json: 360/1620
+stable-3B-first.json: 540/1620
+stable-3B-first.json: 684/1620
+stable-3B-first.json: 864/1620
+stable-3B-first.json: 1008/1620
+stable-3B-first.json: 1188/1620
+stable-3B-first.json: 1332/1620
+stable-3B-first.json: 1512/1620
+stable-3B-first.json: 1620/1620
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 63.17it/s]
+stable-3B-post.json: 877 requests, 15 grammar/seed groups
+stable-3B-post.json: 52/877
+stable-3B-post.json: 227/877
+stable-3B-post.json: 412/877
+stable-3B-post.json: 616/877
+stable-3B-post.json: 790/877
+stable-3B-post.json: 877/877
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_021418-7bjkvn91
+wandb: View this run in the terminal with `wandb leet`
+wandb: 
+wandb: Run history:
+wandb: gpu_bytes ▁
+wandb:  requests ▁
+wandb: 
+wandb: Run summary:
+wandb: gpu_bytes 13010057216
+wandb:  requests 1620
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_021418-7bjkvn91
+wandb: Find logs at: ./results/wandb/offline-run-20261214_021418-7bjkvn91/logs

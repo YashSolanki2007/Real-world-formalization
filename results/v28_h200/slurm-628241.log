@@ -1,0 +1,29 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  9.84it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 12.05it/s]
+pilot-3B-first.json: 90 requests, 9 grammar/seed groups
+pilot-3B-first.json: 6/90
+pilot-3B-first.json: 36/90
+pilot-3B-first.json: 66/90
+pilot-3B-first.json: 90/90
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 59.16it/s]
+pilot-3B-post.json: 52 requests, 6 grammar/seed groups
+pilot-3B-post.json: 12/52
+pilot-3B-post.json: 34/52
+pilot-3B-post.json: 52/52
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_012938-x1wfyvru
+wandb: View this run in the terminal with `wandb leet`
+wandb: 
+wandb: Run history:
+wandb: gpu_bytes ▁
+wandb:  requests ▁
+wandb: 
+wandb: Run summary:
+wandb: gpu_bytes 9942951424
+wandb:  requests 90
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_012938-x1wfyvru
+wandb: Find logs at: ./results/wandb/offline-run-20261214_012938-x1wfyvru/logs

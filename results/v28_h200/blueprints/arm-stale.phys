@@ -1,0 +1,38 @@
+INPUT mass[kg]
+INPUT mass_b[kg]
+INPUT length[m]
+INPUT length_b[m]
+INPUT payload[kg]
+INPUT damping[N*m*s/rad]
+INPUT orientation[rad]
+INPUT external[N*m]
+INPUT gravity[m/s^2]
+INPUT time[s]
+INPUT phase[1]
+INPUT q0[rad]
+INPUT v0[rad/s]
+INPUT goal0[rad/s]
+INPUT target_a0[rad/s^2]
+INPUT u0[N*m]
+INPUT q1[rad]
+INPUT v1[rad/s]
+INPUT goal1[rad/s]
+INPUT target_a1[rad/s^2]
+INPUT u1[N*m]
+EXACT tip_com[m] = length_b * .5
+EXACT mass_moment[kg*m] = mass_b*tip_com
+EXACT coupling_inertia[kg*m^2] = mass_moment*length
+EXACT m11[kg*m^2] = mass_b*(tip_com^2+length_b^2/12)
+EXACT m01[kg*m^2] = m11 + coupling_inertia*cos(q1)
+EXACT m00[kg*m^2] = (mass/3+mass_b+payload)*length^2+m11+2*coupling_inertia*cos(q1)
+EXACT gravity1[N*m] = mass_moment*gravity*sin(q0+q1+orientation)
+EXACT gravity0[N*m] = (mass*.5+mass_b+payload)*length*gravity*sin(q0+orientation)+gravity1
+EXACT velocity_torque0[N*m] = -coupling_inertia*sin(q1)*(2*v0*v1+v1^2) + damping*v0
+EXACT velocity_torque1[N*m] = coupling_inertia*sin(q1)*v0^2 + damping*v1
+EXACT modeled_load0[N*m] = gravity0+velocity_torque0-external
+EXACT modeled_load1[N*m] = gravity1+velocity_torque1+.35*external
+EXACT determinant[kg^2*m^4] = m00*m11-m01*m01
+APPROXIMATE predicted0[rad/s^2] = (m11*(u0-modeled_load0)-m01*(u1-modeled_load1))/determinant + ?
+APPROXIMATE predicted1[rad/s^2] = (m00*(u1-modeled_load1)-m01*(u0-modeled_load0))/determinant + ?
+UNKNOWN omitted_torque0[N*m] = ?
+UNKNOWN omitted_torque1[N*m] = ?

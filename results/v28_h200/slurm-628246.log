@@ -1,0 +1,51 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 55.08it/s]
+core-3B-first.json: 7020 requests, 51 grammar/seed groups
+core-3B-first.json: 540/7020
+core-3B-first.json: 864/7020
+core-3B-first.json: 1620/7020
+core-3B-first.json: 2088/7020
+core-3B-first.json: 2916/7020
+core-3B-first.json: 3168/7020
+core-3B-first.json: 3492/7020
+core-3B-first.json: 3816/7020
+core-3B-first.json: 4140/7020
+core-3B-first.json: 4464/7020
+core-3B-first.json: 4788/7020
+core-3B-first.json: 5112/7020
+core-3B-first.json: 5436/7020
+core-3B-first.json: 5760/7020
+core-3B-first.json: 6084/7020
+core-3B-first.json: 6408/7020
+core-3B-first.json: 6732/7020
+core-3B-first.json: 7020/7020
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 62.67it/s]
+core-3B-post.json: 3711 requests, 30 grammar/seed groups
+core-3B-post.json: 223/3711
+core-3B-post.json: 507/3711
+core-3B-post.json: 948/3711
+core-3B-post.json: 1200/3711
+core-3B-post.json: 1652/3711
+core-3B-post.json: 1966/3711
+core-3B-post.json: 2491/3711
+core-3B-post.json: 2814/3711
+core-3B-post.json: 3267/3711
+core-3B-post.json: 3474/3711
+core-3B-post.json: 3711/3711
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_015508-v2t93gmi
+wandb: View this run in the terminal with `wandb leet`
+wandb: 
+wandb: Run history:
+wandb: gpu_bytes ▁
+wandb:  requests ▁
+wandb: 
+wandb: Run summary:
+wandb: gpu_bytes 13655139840
+wandb:  requests 7020
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /gpfs/projects/mathai/permuformer2/yash_data/real-wrld-f/v24-go1-i3TifW/v28-study/results/wandb/offline-run-20261214_015508-v2t93gmi
+wandb: Find logs at: ./results/wandb/offline-run-20261214_015508-v2t93gmi/logs

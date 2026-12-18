@@ -1,0 +1,16 @@
+{
+  "model_sizes": ["0.5B", "1.5B", "3B", "7B"],
+  "pilot_cases": 18,
+  "pilot_independent_cohort": 1,
+  "primary_cases_per_system": 108,
+  "independent_motor_training_seeds": [17, 29, 43],
+  "independent_scenario_and_sampling_seed_groups": [17, 29, 43],
+  "primary_model": "3B",
+  "cross_model_matched_cases": "108 block and 36 per other family from the same preregistered core roster",
+  "required_primary_contrast": "F updated executable rules versus K stale executable rules on identical underlying initial state and simulator physics",
+  "memory_estimand": "G and P both use a model omitting one physical effect. G receives one actual observed response in a preceding matched simulation. Live stage two separately compares current-episode, preceding-episode and earlier different-regime feedback.",
+  "go1_escalation": {
+    "criterion": "At least 20% lower mean tracking error for updated F than both A unmodified and K stale on the two-link arm and coupled carts, with at least 95% initial grammar-valid programs in each. The offline coordinated-action oracle must also reduce the 500 ms fall rate by at least 15 percentage points versus V24 to justify a complete-course deployment trial.",
+    "boundary": "The offline oracle can branch into future simulated outcomes for evaluation only."
+  }
+}

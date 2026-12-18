@@ -1,0 +1,23 @@
+INPUT mass[kg]
+INPUT spring[N/m]
+INPUT damping[kg/s]
+INPUT cubic[N/m^3]
+INPUT drive[N]
+INPUT freq[1/s]
+INPUT gravity[m/s^2]
+INPUT time[s]
+INPUT phase[1]
+INPUT nominal_spring[N/m]
+INPUT nominal_damping[kg/s]
+INPUT q0[m]
+INPUT v0[m/s]
+INPUT goal0[m/s]
+INPUT target_a0[m/s^2]
+INPUT u0[N]
+EXACT spring_force[N] = spring*q0
+EXACT damping_force[N] = damping*v0
+EXACT disturbance_force[N] = drive*sin(freq*time+phase)
+EXACT nominal_resistance0[N] = nominal_spring*q0 + nominal_damping*v0
+EXACT modeled_load0[N] = spring_force + damping_force
+APPROXIMATE predicted0[m/s^2] = (u0 - modeled_load0)/mass + ?
+UNKNOWN omitted_force0[N] = ?

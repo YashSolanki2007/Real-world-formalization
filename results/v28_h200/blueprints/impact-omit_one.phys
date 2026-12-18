@@ -1,0 +1,21 @@
+INPUT mass[kg]
+INPUT mass_b[kg]
+INPUT restitution[1]
+INPUT other_v[m/s]
+INPUT external[N*s]
+INPUT contact[1]
+INPUT gravity[m/s^2]
+INPUT time[s]
+INPUT phase[1]
+INPUT q0[m]
+INPUT v0[m/s]
+INPUT goal0[m/s]
+INPUT target_a0[m/s^2]
+INPUT u0[N*s]
+EXACT external_impulse[N*s] = external
+EXACT before_contact[m/s] = v0+(u0+external_impulse)/mass
+EXACT closing_speed[m/s] = max(before_contact-other_v,v0*0)
+EXACT transfer_impulse[N*s] = contact*(1+restitution)*mass*mass_b/(mass+mass_b)*closing_speed
+EXACT momentum_before[N*s] = mass*v0+mass_b*other_v
+APPROXIMATE predicted0[m/s] = before_contact-transfer_impulse/mass + ?
+UNKNOWN omitted_impulse0[N*s] = ?

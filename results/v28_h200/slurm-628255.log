@@ -1,0 +1,11 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  9.96it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 12.17it/s]
+live-stage1-inference.json: 24 requests, 3 grammar/seed groups
+live-stage1-inference.json: 8/24
+live-stage1-inference.json: 24/24
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 46.84it/s]
+live-stage2-inference.json: 59 requests, 6 grammar/seed groups
+live-stage2-inference.json: 8/59
+live-stage2-inference.json: 39/59
+live-stage2-inference.json: 59/59

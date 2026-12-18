@@ -1,0 +1,44 @@
+{
+  "block": {
+    "instruction": "MaintainVelocity",
+    "active_local_goal": [
+      -1.524229026314097
+    ],
+    "units": "m/s",
+    "scope": "illustrative first held-out case, invariant to blueprint profile"
+  },
+  "spring": {
+    "instruction": "MaintainVelocity",
+    "active_local_goal": [
+      1.5701501893211753
+    ],
+    "units": "m/s",
+    "scope": "illustrative first held-out case, invariant to blueprint profile"
+  },
+  "impact": {
+    "instruction": "ReachPostImpactVelocity",
+    "active_local_goal": [
+      1.6948196838850733
+    ],
+    "units": "m/s",
+    "scope": "illustrative first held-out case, invariant to blueprint profile"
+  },
+  "arm": {
+    "instruction": "MaintainVelocity",
+    "active_local_goal": [
+      0.5946537773247991,
+      -0.578313448169037
+    ],
+    "units": "rad/s",
+    "scope": "illustrative first held-out case, invariant to blueprint profile"
+  },
+  "coupled": {
+    "instruction": "MaintainVelocity",
+    "active_local_goal": [
+      0.9697851010871206,
+      -0.4942750750503636
+    ],
+    "units": "m/s",
+    "scope": "illustrative first held-out case, invariant to blueprint profile"
+  }
+}

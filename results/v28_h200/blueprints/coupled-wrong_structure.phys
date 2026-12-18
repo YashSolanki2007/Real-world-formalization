@@ -1,0 +1,34 @@
+INPUT mass[kg]
+INPUT mass_b[kg]
+INPUT spring[N/m]
+INPUT damping[kg/s]
+INPUT coupling[N/m]
+INPUT quad[kg/m]
+INPUT drive[N]
+INPUT freq[1/s]
+INPUT gravity[m/s^2]
+INPUT time[s]
+INPUT phase[1]
+INPUT q0[m]
+INPUT v0[m/s]
+INPUT goal0[m/s]
+INPUT target_a0[m/s^2]
+INPUT u0[N]
+INPUT q1[m]
+INPUT v1[m/s]
+INPUT goal1[m/s]
+INPUT target_a1[m/s^2]
+INPUT u1[N]
+EXACT coupling_force[N] = coupling*(q0-q1)
+EXACT support0[N] = spring*q0+damping*v0
+EXACT support1[N] = spring*q1+damping*v1
+EXACT drag_force0[N] = quad*abs(v0)*v0
+EXACT drag_force1[N] = quad*abs(v1)*v1
+EXACT drive0[N] = drive*sin(freq*time+phase)
+EXACT drive1[N] = drive*cos(freq*time+phase)
+EXACT modeled_load0[N] = support0-coupling_force+drag_force0-drive0
+EXACT modeled_load1[N] = support1-coupling_force+drag_force1-drive1
+APPROXIMATE predicted0[m/s^2] = (u0-modeled_load0)/mass + ?
+APPROXIMATE predicted1[m/s^2] = (u1-modeled_load1)/mass_b + ?
+UNKNOWN omitted_force0[N] = ?
+UNKNOWN omitted_force1[N] = ?

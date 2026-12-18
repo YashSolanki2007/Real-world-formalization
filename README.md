@@ -30,6 +30,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V24 | Executable task blueprints for Unitree Go1 control | [Report](results/v24_h200/REPORT.md) · [Reproduction](v24/README.md) · [Replay](results/v24_h200/go1-20-skill-replay.mp4) |
 | V25 | Editable executable physics and learned corrections for Go1 | [Report](results/v25_h200/REPORT.md) · [Reproduction](v25/README.md) · [Replay](results/v25_h200/rough-terrain-matched.mp4) |
 | V27 | Physics-grounded command selection for frozen language models | [Report](results/v27_h200/REPORT.md) · [Reproduction](v27/README.md) · [Comparison plot](results/v27_h200/plots/command-interfaces.png) |
+| V28 | Executable physics corrections for frozen motors | [Report](results/v28_h200/REPORT.md) · [Reproduction](v28/README.md) · [Results chart](results/v28_h200/plots/systems-and-scale.png) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
