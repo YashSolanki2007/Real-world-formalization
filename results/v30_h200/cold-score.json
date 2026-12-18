@@ -1,0 +1,482 @@
+[
+ {
+  "key": "stream-17-0-0",
+  "raw": "0.5 * v",
+  "program": [
+   [
+    "0.5 * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.29531540188781613,
+  "endpoint": 0.41736214251038095,
+  "residual": 2.0202149099823177,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-4-0",
+  "raw": "k * max(0, x - d) - k * max(0, -x - d)",
+  "program": [],
+  "success": true,
+  "mae": 0.10041180523656754,
+  "endpoint": 0.15338329650157104,
+  "residual": 0.5381032365961731,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-9-0",
+  "raw": "100 * tanh(x / 0.5)",
+  "program": [],
+  "success": false,
+  "mae": 0.44485809541039145,
+  "endpoint": 0.5202269788038738,
+  "residual": 2.354440558896259,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-10-0",
+  "raw": "max(0.0, v) * 1.0",
+  "program": [
+   [
+    "max(0.0, v) * 1.0",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.0872825200064972,
+  "endpoint": 0.25596183661717786,
+  "residual": 0.5732347489441394,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-3-0",
+  "raw": "k * (z - v)",
+  "program": [],
+  "success": false,
+  "mae": 0.260100294165415,
+  "endpoint": 0.3126492095821502,
+  "residual": 1.449478273105315,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-8-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.37609178159022616,
+  "endpoint": 0.49458758089231825,
+  "residual": 2.5532488479124673,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-2-0",
+  "raw": "tanh(100 * v)",
+  "program": [],
+  "success": false,
+  "mae": 0.36733166879035534,
+  "endpoint": 0.5248206607772341,
+  "residual": 2.5330838007105703,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-6-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.24162672294074553,
+  "endpoint": 0.3274822854867283,
+  "residual": 1.2663350532675288,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-11-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": true,
+  "mae": 0.13450931620504158,
+  "endpoint": 0.19486814046587536,
+  "residual": 0.8067256481770475,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-7-0",
+  "raw": "sin(2 * 3.14159 * x)",
+  "program": [
+   [
+    "sin(2 * 3.14159 * x)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.36023964618052107,
+  "endpoint": 0.33622811734576363,
+  "residual": 2.401523524319841,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-5-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.27191629218311447,
+  "endpoint": 0.37514920243677363,
+  "residual": 1.857747021521951,
+  "clips": 0
+ },
+ {
+  "key": "stream-17-1-0",
+  "raw": "0.5 * 1.2 * 0.01 * v * abs(v)",
+  "program": [
+   [
+    "0.5 * 1.2 * 0.01 * v * abs(v)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.15286339674490182,
+  "endpoint": 0.22380356901774068,
+  "residual": 0.9792662333670256,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-0-0",
+  "raw": "0.5 * v",
+  "program": [
+   [
+    "0.5 * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.21235058313886457,
+  "endpoint": 0.29736940914080445,
+  "residual": 1.3201991548339937,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-11-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.16751577786767136,
+  "endpoint": 0.2598882679573132,
+  "residual": 1.0349043030122222,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-10-0",
+  "raw": "max(0.0, v) * 1.0",
+  "program": [
+   [
+    "max(0.0, v) * 1.0",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.2560954344771778,
+  "endpoint": 0.42596645076209627,
+  "residual": 1.2810378163940397,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-9-0",
+  "raw": "100 * tanh(x / 0.5)",
+  "program": [],
+  "success": false,
+  "mae": 0.2995043967233903,
+  "endpoint": 0.39671186219674437,
+  "residual": 1.7455165682160019,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-5-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.23439446097064343,
+  "endpoint": 0.34640003962933374,
+  "residual": 1.6496576470080808,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-4-0",
+  "raw": "k * max(0, x - d) - k * max(0, -x - d)",
+  "program": [],
+  "success": false,
+  "mae": 0.22800937383496342,
+  "endpoint": 0.25547287983904565,
+  "residual": 1.3369318396480652,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-7-0",
+  "raw": "sin(2 * 3.14159 * x)",
+  "program": [
+   [
+    "sin(2 * 3.14159 * x)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.24819344127593018,
+  "endpoint": 0.22428250835284141,
+  "residual": 2.280902660590319,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-6-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.16234197357130148,
+  "endpoint": 0.4047148876756396,
+  "residual": 1.2188070789632997,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-3-0",
+  "raw": "k * (z - v)",
+  "program": [],
+  "success": false,
+  "mae": 0.36925831014318955,
+  "endpoint": 0.40952079934517627,
+  "residual": 2.5821855446562454,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-1-0",
+  "raw": "0.5 * 1.2 * 0.01 * v * abs(v)",
+  "program": [
+   [
+    "0.5 * 1.2 * 0.01 * v * abs(v)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.17528257149607934,
+  "endpoint": 0.25376163162401527,
+  "residual": 1.0393297487687445,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-8-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.3008605249322708,
+  "endpoint": 0.46053721444763623,
+  "residual": 1.8662834613191115,
+  "clips": 0
+ },
+ {
+  "key": "stream-29-2-0",
+  "raw": "tanh(100 * v)",
+  "program": [],
+  "success": false,
+  "mae": 0.38733415212244304,
+  "endpoint": 0.5530342912585771,
+  "residual": 2.6210872321270857,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-1-0",
+  "raw": "0.5 * 1.2 * 0.01 * v * abs(v)",
+  "program": [
+   [
+    "0.5 * 1.2 * 0.01 * v * abs(v)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.3142813181321744,
+  "endpoint": 0.455759175420458,
+  "residual": 1.878473241463222,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-3-0",
+  "raw": "k * (z - v)",
+  "program": [],
+  "success": false,
+  "mae": 0.248393213540421,
+  "endpoint": 0.2650004742663937,
+  "residual": 1.7456875615902738,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-4-0",
+  "raw": "k * max(0, x - d) - k * max(0, -x - d)",
+  "program": [],
+  "success": true,
+  "mae": 0.07330570323647861,
+  "endpoint": 0.09073578443263516,
+  "residual": 0.2411423652107693,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-8-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.2736569445204704,
+  "endpoint": 0.35099487393565654,
+  "residual": 1.6314932800559614,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-6-0",
+  "raw": "z",
+  "program": [
+   [
+    "z",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.21643266021240382,
+  "endpoint": 0.43839829740151554,
+  "residual": 1.6601365131622559,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-7-0",
+  "raw": "sin(2 * 3.14159 * x)",
+  "program": [
+   [
+    "sin(2 * 3.14159 * x)",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.32431514519483085,
+  "endpoint": 0.36873310498107903,
+  "residual": 2.984660693690517,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-0-0",
+  "raw": "0.5 * v",
+  "program": [
+   [
+    "0.5 * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.24657946432235733,
+  "endpoint": 0.3559042842440668,
+  "residual": 1.5715709723274927,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-2-0",
+  "raw": "tanh(100 * v)",
+  "program": [],
+  "success": false,
+  "mae": 0.36861178290115726,
+  "endpoint": 0.5282030061048777,
+  "residual": 2.3964941609853465,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-5-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": true,
+  "mae": 0.11301572961115278,
+  "endpoint": 0.1468877358115924,
+  "residual": 0.6427649044518831,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-11-0",
+  "raw": "z * v",
+  "program": [
+   [
+    "z * v",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.3090117348931217,
+  "endpoint": 0.4351456651898705,
+  "residual": 1.8929174798117248,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-9-0",
+  "raw": "100 * tanh(x / 0.5)",
+  "program": [],
+  "success": false,
+  "mae": 0.20977462678134956,
+  "endpoint": 0.29564660110946184,
+  "residual": 1.2384434517547604,
+  "clips": 0
+ },
+ {
+  "key": "stream-43-10-0",
+  "raw": "max(0.0, v) * 1.0",
+  "program": [
+   [
+    "max(0.0, v) * 1.0",
+    1.0
+   ]
+  ],
+  "success": false,
+  "mae": 0.10474423206453123,
+  "endpoint": 0.35015812238746846,
+  "residual": 0.7102573462906253,
+  "clips": 0
+ }
+]

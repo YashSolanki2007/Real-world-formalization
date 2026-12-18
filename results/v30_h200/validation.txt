@@ -1,0 +1,19 @@
+large1 216 outputs verified
+large2 216 outputs verified
+small1 216 outputs verified
+small2 216 outputs verified
+stream-17-5-2 equivalent scaled draft verified
+stream-17-9-4 equivalent scaled draft verified
+stream-29-10-3 equivalent scaled draft verified
+stream-43-10-2 equivalent scaled draft verified
+stream-43-4-3 equivalent scaled draft verified
+stream-43-8-5 equivalent scaled draft verified
+fixed1 216 outputs verified
+fixed2 216 outputs verified
+cold 12 outputs verified
+All persisted changes checked
+none matched 216 traces, 0 calls
+refit matched 216 traces, 0 calls
+numeric matched 216 traces, 0 calls
+teacher matched 216 traces, 90 calls
+hybrid matched 216 traces, 10 calls

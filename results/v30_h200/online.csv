@@ -1,0 +1,6 @@
+method,n,initial_window,passed,clipped,teacher,accepted_drafts,input_tokens,output_tokens,total_batch_seconds,mean_last_error
+none,216,49,86,0,0,0,0,0,0,0.2131
+refit,216,95,111,9,0,0,0,0,0,0.4591
+numeric,216,159,204,2,0,0,0,0,0,0.0756
+teacher,216,135,179,2,90,22,69526,1095,24.62,0.1307
+hybrid,216,159,204,2,10,0,8052,189,6.14,0.0756

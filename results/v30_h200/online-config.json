@@ -1,0 +1,1 @@
+{"model": "/gpfs/models/Qwen3.8-27B", "vllm": "0.28.0", "gpu": "NVIDIA H200", "thinking": false, "max_tokens": 85}

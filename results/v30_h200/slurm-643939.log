@@ -1,0 +1,25 @@
+NumPy 2.2.6
+none 0 36 13 0
+none 1 72 23 0
+none 2 108 38 0
+none 3 144 52 0
+none 4 180 69 0
+none 5 216 86 0
+refit 0 36 20 0
+refit 1 72 35 0
+refit 2 108 56 0
+refit 3 144 73 0
+refit 4 180 94 0
+refit 5 216 111 0
+numeric 0 36 33 0
+numeric 1 72 67 0
+numeric 2 108 102 0
+numeric 3 144 136 0
+numeric 4 180 170 0
+numeric 5 216 204 0
+none matched 216 traces, 0 calls
+refit matched 216 traces, 0 calls
+numeric matched 216 traces, 0 calls
+teacher matched 216 traces, 90 calls
+hybrid matched 216 traces, 10 calls
+Identical hybrid/numeric action traces 216
