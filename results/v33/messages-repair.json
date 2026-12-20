@@ -1,0 +1,152 @@
+{
+ "test-17-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 17, \"free_travel\": 0.0001, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.02764103208436944, \"keep_grip\": false, \"path_length\": 0.11858882942921828, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.4436951508601973, \"y\": 0.006298762219252107}, \"peak_rise\": 0.0001, \"program\": \"carry\", \"terminal_error\": 0.1191, \"travel_x\": -0.0005, \"travel_y\": -0.0002}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-17-2-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 7, \"free_travel\": 0.1027, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.017431575700454494, \"keep_grip\": false, \"path_length\": 0.1396269602576935, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.4255375966832326, \"y\": 0.02767604330493533}, \"peak_rise\": 0.0001, \"program\": \"slide\", \"terminal_error\": 0.0472, \"travel_x\": 0.1869, \"travel_y\": 0.001}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-17-6-door": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 13, \"free_travel\": 0.0259, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.0, \"half_width\": 0.01698063397615341, \"keep_grip\": false, \"path_length\": 0.1271982848367331, \"pivot_distance\": 0.16256696383246821, \"terminal_support\": 0.0, \"track\": \"pivot\", \"x\": 0.459175421151498, \"y\": 0.030219237203652487}, \"peak_rise\": 0.006, \"program\": \"door\", \"terminal_error\": 0.0179, \"travel_x\": 0.1266, \"travel_y\": -0.0605}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-29-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 19, \"free_travel\": -0.0001, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.01651321267106792, \"keep_grip\": false, \"path_length\": 0.14375249203651266, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.44808382554468684, \"y\": 0.03199378899799034}, \"peak_rise\": 0.0001, \"program\": \"carry\", \"terminal_error\": 0.1455, \"travel_x\": -0.0018, \"travel_y\": 0.0}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-29-0-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 6, \"free_travel\": 0.1188, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.016977712567088393, \"keep_grip\": false, \"path_length\": 0.11546530744696569, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.427983754891496, \"y\": 0.05781524404731979}, \"peak_rise\": 0.0001, \"program\": \"slide\", \"terminal_error\": 0.0622, \"travel_x\": 0.1776, \"travel_y\": 0.0029}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-43-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 20, \"free_travel\": -0.0007, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.017909649281579513, \"keep_grip\": false, \"path_length\": 0.1284426061483593, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.4571007057374907, \"y\": 0.061081248036415736}, \"peak_rise\": 0.0009, \"program\": \"carry\", \"terminal_error\": 0.1304, \"travel_x\": -0.002, \"travel_y\": 0.0}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "test-43-1-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 5, \"free_travel\": 0.3084, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.02842345476973476, \"keep_grip\": false, \"path_length\": 0.13980910905500113, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.422314289737529, \"y\": -0.07454462398179629}, \"peak_rise\": 0.0008, \"program\": \"slide\", \"terminal_error\": 0.2266, \"travel_x\": 0.3663, \"travel_y\": 0.0083}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-17-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 20, \"free_travel\": -0.0013, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.016601826194563022, \"keep_grip\": false, \"path_length\": 0.12044149108382404, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.4542933235905586, \"y\": -0.0056284111354917305}, \"peak_rise\": 0.0025, \"program\": \"carry\", \"terminal_error\": 0.1233, \"travel_x\": -0.0028, \"travel_y\": 0.0004}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-17-0-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 6, \"free_travel\": 0.0237, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.01789607357222746, \"keep_grip\": false, \"path_length\": 0.09365336312224248, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.44989362646522774, \"y\": -0.005721682987719429}, \"peak_rise\": 0.0005, \"program\": \"slide\", \"terminal_error\": 0.0173, \"travel_x\": 0.0764, \"travel_y\": -0.0011}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-17-2-door": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 11, \"free_travel\": 0.0097, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.0, \"half_width\": 0.01697214361162825, \"keep_grip\": false, \"path_length\": 0.14056933524103501, \"pivot_distance\": 0.17874863245039296, \"terminal_support\": 0.0, \"track\": \"pivot\", \"x\": 0.42651716650303223, \"y\": 0.01901581351980575}, \"peak_rise\": 0.006, \"program\": \"door\", \"terminal_error\": 0.0179, \"travel_x\": 0.1385, \"travel_y\": -0.0658}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-29-0-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 6, \"free_travel\": 0.0184, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.01762748558962047, \"keep_grip\": false, \"path_length\": 0.09284573617895205, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.426120090734796, \"y\": -0.0839916047864911}, \"peak_rise\": 0.0006, \"program\": \"slide\", \"terminal_error\": 0.0184, \"travel_x\": 0.0751, \"travel_y\": 0.005}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-29-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 17, \"free_travel\": 0.0008, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.028378833037263768, \"keep_grip\": false, \"path_length\": 0.13586635134141664, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.43511296971953817, \"y\": -0.030808853282919452}, \"peak_rise\": 0.0039, \"program\": \"carry\", \"terminal_error\": 0.1371, \"travel_x\": -0.0012, \"travel_y\": -0.0009}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-29-7-door": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 10, \"free_travel\": 0.0284, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.0, \"half_width\": 0.017559653791706, \"keep_grip\": false, \"path_length\": 0.14350696512028185, \"pivot_distance\": 0.17218158835778563, \"terminal_support\": 0.0, \"track\": \"pivot\", \"x\": 0.44590948924482826, \"y\": -0.03673542701631254}, \"peak_rise\": 0.006, \"program\": \"door\", \"terminal_error\": 0.0194, \"travel_x\": 0.1397, \"travel_y\": -0.0715}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-43-0-carry": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 16, \"free_travel\": 0.0002, \"goal\": {\"clearance\": 0.06, \"coast_min\": 0.0, \"half_width\": 0.01656264012124852, \"keep_grip\": false, \"path_length\": 0.14941734129605017, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.4510189030831989, \"y\": 0.051466929933032514}, \"peak_rise\": 0.0003, \"program\": \"carry\", \"terminal_error\": 0.1511, \"travel_x\": -0.0016, \"travel_y\": -0.0001}\nBest edit (tap, grip or curve)?"
+  }
+ ],
+ "transfer-43-0-slide": [
+  {
+   "role": "system",
+   "content": "Diagnose the failed robot action. Select one reusable physical correction. Return only the option name in lowercase."
+  },
+  {
+   "role": "user",
+   "content": "The robot used nominal mass, friction and visible geometry. The block began at rest. Distances in metres. Peak rise must exceed clearance. A positive coast_min requires free motion after release. Path length is travel along the track or horizontal distance on the table. Goal tolerance is 0.016 m.\nAvailable edits\ntap = measure ground deceleration before computing slide release speed\ngrip = weigh with a short pinch and adjust force to prevent slipping\ncurve = adjust wrist path curvature for a rotary mechanism\nFailed trial\n{\"contact_frames\": 9, \"free_travel\": 0.1031, \"goal\": {\"clearance\": 0.0, \"coast_min\": 0.018, \"half_width\": 0.027014474915111684, \"keep_grip\": false, \"path_length\": 0.14439038222361844, \"pivot_distance\": 0.0, \"terminal_support\": 0.0, \"track\": \"none\", \"x\": 0.43703778662181586, \"y\": 0.0720196633250615}, \"peak_rise\": 0.0001, \"program\": \"slide\", \"terminal_error\": 0.0449, \"travel_x\": 0.1893, \"travel_y\": -0.0011}\nBest edit (tap, grip or curve)?"
+  }
+ ]
+}
