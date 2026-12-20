@@ -1,0 +1,5 @@
+dataset,model,n,features,probes,input_tokens,output_tokens,batch_seconds
+original,/gpfs/models/Qwen3.5-4B,240,219,"{""PUSH"": 240}",201361,15919,12.073913528001867
+original,/gpfs/models/Qwen3.8-27B,240,234,"{""PASSIVE"": 52, ""PUSH"": 52, ""SHAKE"": 90, ""PULL"": 17, ""REVERSE"": 29}",201361,13671,29.52116153901443
+-novel,/gpfs/models/Qwen3.5-4B,90,88,"{""PUSH"": 90}",75607,6175,6.599751238012686
+-novel,/gpfs/models/Qwen3.8-27B,90,90,"{""PUSH"": 21, ""SHAKE"": 49, ""PASSIVE"": 13, ""PULL"": 3, ""REVERSE"": 4}",75607,5756,14.16204188199481

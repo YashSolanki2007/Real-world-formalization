@@ -1,0 +1,8 @@
+240 diagnostics verified for both models 
+90 diagnostics verified for both models -novel
+17 all archive histories and hybrid replay verified
+29 all archive histories and hybrid replay verified
+43 all archive histories and hybrid replay verified
+All four V31 delay baselines match, including rounded MAEs
+Verified 10416 delay comparisons and 168 oracle forecasts
+All 900 frozen transfer decisions and trajectories rechecked

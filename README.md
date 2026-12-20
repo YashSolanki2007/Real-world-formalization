@@ -34,6 +34,7 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V29 | Continual acquisition and reuse of physical laws | [Report](results/v29_h200/REPORT.md) · [Reproduction](v29/README.md) · [Results chart](results/v29_h200/transfer.png) |
 | V30 | Inference-time blueprint updates and calibration | [Report](results/v30_h200/REPORT.md) · [Reproduction](v30/README.md) · [Results chart](results/v30_h200/adaptation.png) |
 | V31 | Unlabeled dynamics, persistent memory and local feedback | [Report](results/v31_h200/REPORT.md) · [Reproduction](v31/README.md) · [Results chart](results/v31_h200/v31.png) |
+| V32 | Predictive control, delayed feedback and transfer of learned equations | [Report](results/v32/REPORT.md) · [Reproduction](v32/README.md) · [Results chart](results/v32/v32.png) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.
