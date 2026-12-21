@@ -1,0 +1,42 @@
+{
+ "0": [
+  {
+   "role": "system",
+   "content": "You diagnose a robot servo. Propose a sparse symbolic formula for the missing additive correction to the x command. Coefficients will be fitted automatically. Only return a JSON list of 1 to 3 strings. Valid symbols: x,y,z (current commands), prev_x,prev_y,prev_z (previous commands). Each term is a symbol, abs(symbol), symbol*symbol or prev_x-x (also valid for y,z). No numbers, explanations or other syntax."
+  },
+  {
+   "role": "user",
+   "content": "We estimated nominal motor dynamics from free motion. The measured residual is actual minus predicted x displacement. Columns were filtered with that nominal impulse response before correlating with the residual. Prefer strong positive OR negative absolute correlation. Choose independent terms. If a difference explains opposite present/previous correlations use one difference term. A single term often suffices. Last column in the sample rows is residual, first six are filtered x,y,z,prev_x,prev_y,prev_z. {\"residual_rms_mm\": 1.1223, \"correlations\": {\"y\": 0.943, \"prev_y-y\": -0.493, \"prev_y\": 0.474, \"prev_x*prev_y\": -0.324, \"prev_y*prev_z\": 0.265, \"x*y\": -0.259, \"x*prev_x\": -0.25, \"z*prev_z\": 0.179, \"y*z\": 0.157, \"abs(prev_x)\": 0.146, \"z*prev_x\": 0.137, \"y*prev_y\": 0.132}, \"sample_rows\": [[0.728, -2.375, -1.579, 0.0, 0.0, 0.0, -1.426], [1.511, 0.369, 0.088, 0.728, -2.375, -1.579, 0.331], [-0.455, 3.51, 0.268, 1.511, 0.369, 0.088, 1.92], [1.269, 2.177, -2.425, -0.455, 3.51, 0.268, 1.23], [3.036, 2.87, 0.175, 1.269, 2.177, -2.425, 1.789], [2.209, 1.412, 2.696, 3.036, 2.87, 0.175, 0.475], [-0.288, -0.813, 3.557, 2.209, 1.412, 2.696, -0.64], [-2.939, -0.901, 3.983, -0.288, -0.813, 3.557, -0.425], [-0.047, 0.508, 2.406, -2.939, -0.901, 3.983, -0.157], [2.172, 1.337, 3.353, -0.047, 0.508, 2.406, 1.349], [-1.526, -1.117, 0.363, 2.172, 1.337, 3.353, 0.235], [-0.088, -3.716, -3.613, -1.526, -1.117, 0.363, -1.115]]}"
+  }
+ ],
+ "1": [
+  {
+   "role": "system",
+   "content": "You diagnose a robot servo. Propose a sparse symbolic formula for the missing additive correction to the x command. Coefficients will be fitted automatically. Only return a JSON list of 1 to 3 strings. Valid symbols: x,y,z (current commands), prev_x,prev_y,prev_z (previous commands). Each term is a symbol, abs(symbol), symbol*symbol or prev_x-x (also valid for y,z). No numbers, explanations or other syntax."
+  },
+  {
+   "role": "user",
+   "content": "We estimated nominal motor dynamics from free motion. The measured residual is actual minus predicted x displacement. Columns were filtered with that nominal impulse response before correlating with the residual. Prefer strong positive OR negative absolute correlation. Choose independent terms. If a difference explains opposite present/previous correlations use one difference term. A single term often suffices. Last column in the sample rows is residual, first six are filtered x,y,z,prev_x,prev_y,prev_z. {\"residual_rms_mm\": 0.9156, \"correlations\": {\"abs(z)\": -0.748, \"z*z\": -0.688, \"abs(prev_z)\": -0.552, \"prev_z*prev_z\": -0.443, \"prev_x*prev_y\": -0.429, \"x*z\": 0.41, \"prev_z\": -0.396, \"prev_x*prev_z\": 0.273, \"z\": -0.271, \"z*prev_x\": 0.248, \"x*y\": -0.246, \"x*prev_x\": -0.213}, \"sample_rows\": [[0.728, -2.375, -1.579, 0.0, 0.0, 0.0, -0.321], [1.511, 0.369, 0.088, 0.728, -2.375, -1.579, -0.625], [-0.455, 3.51, 0.268, 1.511, 0.369, 0.088, -0.508], [1.269, 2.177, -2.425, -0.455, 3.51, 0.268, -0.733], [3.036, 2.87, 0.175, 1.269, 2.177, -2.425, -1.056], [2.209, 1.412, 2.696, 3.036, 2.87, 0.175, -1.058], [-0.288, -0.813, 3.557, 2.209, 1.412, 2.696, -1.18], [-2.939, -0.901, 3.983, -0.288, -0.813, 3.557, -1.356], [-0.047, 0.508, 2.406, -2.939, -0.901, 3.983, -1.309], [2.172, 1.337, 3.353, -0.047, 0.508, 2.406, -0.897], [-1.526, -1.117, 0.363, 2.172, 1.337, 3.353, -1.08], [-0.088, -3.716, -3.613, -1.526, -1.117, 0.363, -1.108]]}"
+  }
+ ],
+ "2": [
+  {
+   "role": "system",
+   "content": "You diagnose a robot servo. Propose a sparse symbolic formula for the missing additive correction to the x command. Coefficients will be fitted automatically. Only return a JSON list of 1 to 3 strings. Valid symbols: x,y,z (current commands), prev_x,prev_y,prev_z (previous commands). Each term is a symbol, abs(symbol), symbol*symbol or prev_x-x (also valid for y,z). No numbers, explanations or other syntax."
+  },
+  {
+   "role": "user",
+   "content": "We estimated nominal motor dynamics from free motion. The measured residual is actual minus predicted x displacement. Columns were filtered with that nominal impulse response before correlating with the residual. Prefer strong positive OR negative absolute correlation. Choose independent terms. If a difference explains opposite present/previous correlations use one difference term. A single term often suffices. Last column in the sample rows is residual, first six are filtered x,y,z,prev_x,prev_y,prev_z. {\"residual_rms_mm\": 0.7526, \"correlations\": {\"prev_x-x\": 0.96, \"x\": -0.51, \"prev_x\": 0.412, \"z*prev_x\": 0.274, \"prev_z-z\": -0.195, \"prev_y-y\": 0.16, \"y*z\": -0.155, \"y*prev_y\": -0.147, \"x*z\": 0.145, \"x*prev_z\": -0.143, \"prev_x*prev_y\": 0.132, \"y\": -0.126}, \"sample_rows\": [[0.728, -2.375, -1.579, 0.0, 0.0, 0.0, -0.29], [1.511, 0.369, 0.088, 0.728, -2.375, -1.579, -0.356], [-0.455, 3.51, 0.268, 1.511, 0.369, 0.088, 0.804], [1.269, 2.177, -2.425, -0.455, 3.51, 0.268, -0.749], [3.036, 2.87, 0.175, 1.269, 2.177, -2.425, -0.837], [2.209, 1.412, 2.696, 3.036, 2.87, 0.175, 0.001], [-0.288, -0.813, 3.557, 2.209, 1.412, 2.696, 0.864], [-2.939, -0.901, 3.983, -0.288, -0.813, 3.557, 1.074], [-0.047, 0.508, 2.406, -2.939, -0.901, 3.983, -1.414], [2.172, 1.337, 3.353, -0.047, 0.508, 2.406, -1.072], [-1.526, -1.117, 0.363, 2.172, 1.337, 3.353, 1.718], [-0.088, -3.716, -3.613, -1.526, -1.117, 0.363, -0.149]]}"
+  }
+ ],
+ "3": [
+  {
+   "role": "system",
+   "content": "You diagnose a robot servo. Propose a sparse symbolic formula for the missing additive correction to the x command. Coefficients will be fitted automatically. Only return a JSON list of 1 to 3 strings. Valid symbols: x,y,z (current commands), prev_x,prev_y,prev_z (previous commands). Each term is a symbol, abs(symbol), symbol*symbol or prev_x-x (also valid for y,z). No numbers, explanations or other syntax."
+  },
+  {
+   "role": "user",
+   "content": "We estimated nominal motor dynamics from free motion. The measured residual is actual minus predicted x displacement. Columns were filtered with that nominal impulse response before correlating with the residual. Prefer strong positive OR negative absolute correlation. Choose independent terms. If a difference explains opposite present/previous correlations use one difference term. A single term often suffices. Last column in the sample rows is residual, first six are filtered x,y,z,prev_x,prev_y,prev_z. {\"residual_rms_mm\": 1.1731, \"correlations\": {\"y\": -0.84, \"prev_x-x\": 0.507, \"prev_y-y\": 0.481, \"z*z\": 0.412, \"prev_y\": -0.381, \"prev_x*prev_y\": 0.338, \"abs(z)\": 0.33, \"prev_z*prev_z\": 0.281, \"prev_x\": 0.269, \"y*prev_x\": 0.25, \"x*prev_z\": -0.232, \"prev_x*prev_z\": 0.229}, \"sample_rows\": [[0.728, -2.375, -1.579, 0.0, 0.0, 0.0, 1.155], [1.511, 0.369, 0.088, 0.728, -2.375, -1.579, -0.051], [-0.455, 3.51, 0.268, 1.511, 0.369, 0.088, -0.811], [1.269, 2.177, -2.425, -0.455, 3.51, 0.268, -0.958], [3.036, 2.87, 0.175, 1.269, 2.177, -2.425, -0.977], [2.209, 1.412, 2.696, 3.036, 2.87, 0.175, 0.11], [-0.288, -0.813, 3.557, 2.209, 1.412, 2.696, 1.878], [-2.939, -0.901, 3.983, -0.288, -0.813, 3.557, 2.037], [-0.047, 0.508, 2.406, -2.939, -0.901, 3.983, -0.634], [2.172, 1.337, 3.353, -0.047, 0.508, 2.406, -0.518], [-1.526, -1.117, 0.363, 2.172, 1.337, 3.353, 2.772], [-0.088, -3.716, -3.613, -1.526, -1.117, 0.363, 2.977]]}"
+  }
+ ]
+}

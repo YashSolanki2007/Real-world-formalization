@@ -1,0 +1,403 @@
+{
+  "unique_runs": 370,
+  "smolvla": {
+    "params": 450046176,
+    "runs": 185,
+    "chunk_ms": [
+      140.71932702790946,
+      150.22106172982603
+    ],
+    "peak_GB": 1.295963648,
+    "primary": {
+      "original": {
+        "n": 12,
+        "baseline": 4,
+        "success": 11,
+        "gains": 7,
+        "losses": 0
+      },
+      "none": {
+        "n": 12,
+        "baseline": 4,
+        "success": 4,
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "n": 12,
+        "baseline": 4,
+        "success": 6,
+        "gains": 3,
+        "losses": 1
+      },
+      "qwen4": {
+        "n": 12,
+        "baseline": 4,
+        "success": 7,
+        "gains": 3,
+        "losses": 0
+      },
+      "qwen27": {
+        "n": 12,
+        "baseline": 4,
+        "success": 9,
+        "gains": 5,
+        "losses": 0
+      },
+      "cascade": {
+        "n": 12,
+        "baseline": 4,
+        "success": 10,
+        "gains": 6,
+        "losses": 0
+      },
+      "search": {
+        "n": 12,
+        "baseline": 4,
+        "success": 11,
+        "gains": 7,
+        "losses": 0
+      }
+    },
+    "by_fault": {
+      "A": {
+        "n": 3,
+        "baseline": 0,
+        "success": 3,
+        "gains": 3,
+        "losses": 0
+      },
+      "B": {
+        "n": 3,
+        "baseline": 0,
+        "success": 3,
+        "gains": 3,
+        "losses": 0
+      },
+      "C": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "D": {
+        "n": 3,
+        "baseline": 1,
+        "success": 2,
+        "gains": 1,
+        "losses": 0
+      }
+    },
+    "contact": {
+      "n": 9,
+      "baseline": 8,
+      "success": 6,
+      "gains": 0,
+      "losses": 2
+    },
+    "stress": {
+      "delay": {
+        "n": 3,
+        "baseline": 3,
+        "success": 1,
+        "gains": 0,
+        "losses": 2
+      },
+      "dim": {
+        "n": 3,
+        "baseline": 3,
+        "success": 1,
+        "gains": 0,
+        "losses": 2
+      },
+      "compliance": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "damping": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "transfer": {
+      "blind": {
+        "n": 8,
+        "baseline": 3,
+        "success": 7,
+        "gains": 4,
+        "losses": 0
+      },
+      "calibrated": {
+        "n": 8,
+        "baseline": 3,
+        "success": 7,
+        "gains": 4,
+        "losses": 0
+      },
+      "recognized": 7,
+      "factory": {
+        "n": 2,
+        "baseline": 1,
+        "success": 1,
+        "gains": 0,
+        "losses": 0
+      },
+      "false_activations": 1,
+      "unseen": {
+        "n": 0,
+        "baseline": 0,
+        "success": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "check": {
+      "blind": {
+        "n": 16,
+        "baseline": 5,
+        "success": 7,
+        "gains": 2,
+        "losses": 0
+      },
+      "calibrated": {
+        "n": 16,
+        "baseline": 5,
+        "success": 11,
+        "gains": 6,
+        "losses": 0
+      },
+      "recognized": 12,
+      "factory": {
+        "n": 4,
+        "baseline": 3,
+        "success": 4,
+        "gains": 1,
+        "losses": 0
+      },
+      "false_activations": 3,
+      "unseen": {
+        "n": 4,
+        "baseline": 0,
+        "success": 1,
+        "gains": 1,
+        "losses": 0
+      }
+    }
+  },
+  "pi05": {
+    "params": 3616757520,
+    "runs": 185,
+    "chunk_ms": [
+      130.5604559602216,
+      134.8336323047988
+    ],
+    "peak_GB": 7.672407552,
+    "primary": {
+      "original": {
+        "n": 12,
+        "baseline": 5,
+        "success": 12,
+        "gains": 7,
+        "losses": 0
+      },
+      "none": {
+        "n": 12,
+        "baseline": 5,
+        "success": 5,
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "n": 12,
+        "baseline": 5,
+        "success": 7,
+        "gains": 3,
+        "losses": 1
+      },
+      "qwen4": {
+        "n": 12,
+        "baseline": 5,
+        "success": 8,
+        "gains": 3,
+        "losses": 0
+      },
+      "qwen27": {
+        "n": 12,
+        "baseline": 5,
+        "success": 9,
+        "gains": 4,
+        "losses": 0
+      },
+      "cascade": {
+        "n": 12,
+        "baseline": 5,
+        "success": 11,
+        "gains": 6,
+        "losses": 0
+      },
+      "search": {
+        "n": 12,
+        "baseline": 5,
+        "success": 12,
+        "gains": 7,
+        "losses": 0
+      }
+    },
+    "by_fault": {
+      "A": {
+        "n": 3,
+        "baseline": 0,
+        "success": 3,
+        "gains": 3,
+        "losses": 0
+      },
+      "B": {
+        "n": 3,
+        "baseline": 1,
+        "success": 3,
+        "gains": 2,
+        "losses": 0
+      },
+      "C": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "D": {
+        "n": 3,
+        "baseline": 1,
+        "success": 3,
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "contact": {
+      "n": 9,
+      "baseline": 9,
+      "success": 9,
+      "gains": 0,
+      "losses": 0
+    },
+    "stress": {
+      "delay": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "dim": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "compliance": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      },
+      "damping": {
+        "n": 3,
+        "baseline": 3,
+        "success": 3,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "transfer": {
+      "blind": {
+        "n": 8,
+        "baseline": 2,
+        "success": 6,
+        "gains": 4,
+        "losses": 0
+      },
+      "calibrated": {
+        "n": 8,
+        "baseline": 2,
+        "success": 8,
+        "gains": 6,
+        "losses": 0
+      },
+      "recognized": 7,
+      "factory": {
+        "n": 2,
+        "baseline": 2,
+        "success": 2,
+        "gains": 0,
+        "losses": 0
+      },
+      "false_activations": 2,
+      "unseen": {
+        "n": 0,
+        "baseline": 0,
+        "success": 0,
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "check": {
+      "blind": {
+        "n": 16,
+        "baseline": 6,
+        "success": 9,
+        "gains": 4,
+        "losses": 1
+      },
+      "calibrated": {
+        "n": 16,
+        "baseline": 6,
+        "success": 15,
+        "gains": 9,
+        "losses": 0
+      },
+      "recognized": 11,
+      "factory": {
+        "n": 4,
+        "baseline": 4,
+        "success": 4,
+        "gains": 0,
+        "losses": 0
+      },
+      "false_activations": 3,
+      "unseen": {
+        "n": 4,
+        "baseline": 0,
+        "success": 2,
+        "gains": 2,
+        "losses": 0
+      }
+    }
+  },
+  "memory": {
+    "n": 30,
+    "correct": 30,
+    "rmse_mm": {
+      "nominal": 0.7084119886437387,
+      "retrieval": 0.2243730528716042,
+      "oracle_id": 0.2243730528716042,
+      "last_updated": 1.2175215333514693
+    }
+  },
+  "heldout_mm": {
+    "none": 1.0414861011136893,
+    "linear": 0.6838564872760039,
+    "qwen4": 0.6777062514452692,
+    "qwen27": 0.4183909939510949,
+    "cascade": 0.42162817930081153,
+    "search": 0.2800883574727806
+  }
+}
