@@ -36,6 +36,8 @@ Source code, research reports, and selected artifacts from the formal strategy-c
 | V31 | Unlabeled dynamics, persistent memory and local feedback | [Report](results/v31_h200/REPORT.md) · [Reproduction](v31/README.md) · [Results chart](results/v31_h200/v31.png) |
 | V32 | Predictive control, delayed feedback and transfer of learned equations | [Report](results/v32/REPORT.md) · [Reproduction](v32/README.md) · [Results chart](results/v32/v32.png) |
 | V33 | Panda manipulation, failure recovery and slip feedback | [Report](results/v33/REPORT.md) · [Simulation replays](results/v33/visuals/README.md) · [Reproduction](v33/README.md) · [Results chart](results/v33/results.png) |
+| V34 | Frozen policy calibration and blind rule selection | [Report](results/v34/REPORT.md) · [Reproduction](v34/README.md) · [Replay](results/v34/replay.gif) |
+| V35 | Persistent actuator calibration and mathematical rule discovery | [Report](results/v35/REPORT.md) · [Reproduction](v35/README.md) · [Results chart](results/v35/outcomes.png) |
 
 This history was assembled from the available Hyak and desktop snapshots. Report files retain their original artifact references.
 Large datasets, neural checkpoints, training-rollout collections, and W&B archives remain in the original experiment locations.

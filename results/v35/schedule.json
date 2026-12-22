@@ -1,0 +1,4538 @@
+[
+ {
+  "id": 0,
+  "case": 4,
+  "cycle": 0,
+  "init": 16,
+  "seed": 350000,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 1,
+  "case": 2,
+  "cycle": 0,
+  "init": 26,
+  "seed": 350250,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 2,
+  "case": 4,
+  "cycle": 0,
+  "init": 26,
+  "seed": 350500,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 3,
+  "case": 0,
+  "cycle": 0,
+  "init": 16,
+  "seed": 350750,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 4,
+  "case": 3,
+  "cycle": 0,
+  "init": 40,
+  "seed": 351000,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 5,
+  "case": 1,
+  "cycle": 0,
+  "init": 40,
+  "seed": 351250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 6,
+  "case": 1,
+  "cycle": 0,
+  "init": 30,
+  "seed": 351500,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 7,
+  "case": 3,
+  "cycle": 0,
+  "init": 30,
+  "seed": 351750,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 8,
+  "case": 0,
+  "cycle": 0,
+  "init": 26,
+  "seed": 352000,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 9,
+  "case": 2,
+  "cycle": 0,
+  "init": 16,
+  "seed": 352250,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 10,
+  "case": 5,
+  "cycle": 0,
+  "init": 40,
+  "seed": 352500,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 11,
+  "case": 5,
+  "cycle": 0,
+  "init": 30,
+  "seed": 352750,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 12,
+  "case": 4,
+  "cycle": 0,
+  "init": 33,
+  "seed": 353000,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 13,
+  "case": 4,
+  "cycle": 0,
+  "init": 43,
+  "seed": 353250,
+  "fault": "hysteresis",
+  "gain": 1.1
+ },
+ {
+  "id": 14,
+  "case": 1,
+  "cycle": 0,
+  "init": 19,
+  "seed": 353500,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 15,
+  "case": 2,
+  "cycle": 0,
+  "init": 33,
+  "seed": 353750,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 16,
+  "case": 5,
+  "cycle": 0,
+  "init": 19,
+  "seed": 354000,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 17,
+  "case": 3,
+  "cycle": 0,
+  "init": 29,
+  "seed": 354250,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 18,
+  "case": 1,
+  "cycle": 0,
+  "init": 29,
+  "seed": 354500,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 19,
+  "case": 3,
+  "cycle": 0,
+  "init": 19,
+  "seed": 354750,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 20,
+  "case": 0,
+  "cycle": 0,
+  "init": 25,
+  "seed": 355000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 21,
+  "case": 0,
+  "cycle": 0,
+  "init": 43,
+  "seed": 355250,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 22,
+  "case": 2,
+  "cycle": 0,
+  "init": 43,
+  "seed": 355500,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 23,
+  "case": 5,
+  "cycle": 0,
+  "init": 29,
+  "seed": 355750,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 24,
+  "case": 1,
+  "cycle": 0,
+  "init": 28,
+  "seed": 356000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 25,
+  "case": 2,
+  "cycle": 0,
+  "init": 32,
+  "seed": 356250,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 26,
+  "case": 2,
+  "cycle": 0,
+  "init": 22,
+  "seed": 356500,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 27,
+  "case": 0,
+  "cycle": 0,
+  "init": 32,
+  "seed": 356750,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 28,
+  "case": 5,
+  "cycle": 0,
+  "init": 36,
+  "seed": 357000,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 29,
+  "case": 3,
+  "cycle": 0,
+  "init": 36,
+  "seed": 357250,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 30,
+  "case": 4,
+  "cycle": 0,
+  "init": 32,
+  "seed": 357500,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 31,
+  "case": 4,
+  "cycle": 0,
+  "init": 22,
+  "seed": 357750,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 32,
+  "case": 5,
+  "cycle": 0,
+  "init": 18,
+  "seed": 358000,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 33,
+  "case": 1,
+  "cycle": 0,
+  "init": 18,
+  "seed": 358250,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 34,
+  "case": 3,
+  "cycle": 0,
+  "init": 18,
+  "seed": 358500,
+  "fault": "saturation",
+  "gain": 1.05
+ },
+ {
+  "id": 35,
+  "case": 0,
+  "cycle": 0,
+  "init": 42,
+  "seed": 358750,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 36,
+  "case": 0,
+  "cycle": 0,
+  "init": 31,
+  "seed": 359000,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 37,
+  "case": 4,
+  "cycle": 0,
+  "init": 39,
+  "seed": 359250,
+  "fault": "A",
+  "gain": 1.0
+ },
+ {
+  "id": 38,
+  "case": 0,
+  "cycle": 0,
+  "init": 21,
+  "seed": 359500,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 39,
+  "case": 2,
+  "cycle": 0,
+  "init": 31,
+  "seed": 359750,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 40,
+  "case": 2,
+  "cycle": 0,
+  "init": 21,
+  "seed": 360000,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 41,
+  "case": 3,
+  "cycle": 0,
+  "init": 25,
+  "seed": 360250,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 42,
+  "case": 1,
+  "cycle": 0,
+  "init": 35,
+  "seed": 360500,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 43,
+  "case": 5,
+  "cycle": 0,
+  "init": 25,
+  "seed": 360750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 44,
+  "case": 3,
+  "cycle": 0,
+  "init": 35,
+  "seed": 361000,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 45,
+  "case": 4,
+  "cycle": 0,
+  "init": 21,
+  "seed": 361250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 46,
+  "case": 1,
+  "cycle": 0,
+  "init": 17,
+  "seed": 361500,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 47,
+  "case": 5,
+  "cycle": 0,
+  "init": 35,
+  "seed": 361750,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 48,
+  "case": 3,
+  "cycle": 0,
+  "init": 34,
+  "seed": 362000,
+  "fault": "switch",
+  "gain": 0.9
+ },
+ {
+  "id": 49,
+  "case": 1,
+  "cycle": 0,
+  "init": 24,
+  "seed": 362250,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 50,
+  "case": 3,
+  "cycle": 0,
+  "init": 24,
+  "seed": 362500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 51,
+  "case": 5,
+  "cycle": 0,
+  "init": 24,
+  "seed": 362750,
+  "fault": "saturation",
+  "gain": 1.05
+ },
+ {
+  "id": 52,
+  "case": 4,
+  "cycle": 0,
+  "init": 28,
+  "seed": 363000,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 53,
+  "case": 2,
+  "cycle": 0,
+  "init": 20,
+  "seed": 363250,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 54,
+  "case": 1,
+  "cycle": 0,
+  "init": 34,
+  "seed": 363500,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 55,
+  "case": 4,
+  "cycle": 0,
+  "init": 38,
+  "seed": 363750,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 56,
+  "case": 2,
+  "cycle": 0,
+  "init": 38,
+  "seed": 364000,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 57,
+  "case": 0,
+  "cycle": 0,
+  "init": 38,
+  "seed": 364250,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 58,
+  "case": 0,
+  "cycle": 0,
+  "init": 20,
+  "seed": 364500,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 59,
+  "case": 5,
+  "cycle": 0,
+  "init": 42,
+  "seed": 364750,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 60,
+  "case": 3,
+  "cycle": 0,
+  "init": 23,
+  "seed": 365000,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 61,
+  "case": 1,
+  "cycle": 0,
+  "init": 23,
+  "seed": 365250,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 62,
+  "case": 3,
+  "cycle": 0,
+  "init": 41,
+  "seed": 365500,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 63,
+  "case": 4,
+  "cycle": 0,
+  "init": 27,
+  "seed": 365750,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 64,
+  "case": 0,
+  "cycle": 0,
+  "init": 27,
+  "seed": 366000,
+  "fault": "A",
+  "gain": 0.95
+ },
+ {
+  "id": 65,
+  "case": 1,
+  "cycle": 0,
+  "init": 41,
+  "seed": 366250,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 66,
+  "case": 2,
+  "cycle": 0,
+  "init": 27,
+  "seed": 366500,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 67,
+  "case": 5,
+  "cycle": 0,
+  "init": 31,
+  "seed": 366750,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 68,
+  "case": 5,
+  "cycle": 0,
+  "init": 41,
+  "seed": 367000,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 69,
+  "case": 0,
+  "cycle": 0,
+  "init": 37,
+  "seed": 367250,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 70,
+  "case": 4,
+  "cycle": 0,
+  "init": 37,
+  "seed": 367500,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 71,
+  "case": 2,
+  "cycle": 0,
+  "init": 37,
+  "seed": 367750,
+  "fault": "hysteresis",
+  "gain": 1.1
+ },
+ {
+  "id": 72,
+  "case": 3,
+  "cycle": 1,
+  "init": 30,
+  "seed": 368000,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 73,
+  "case": 0,
+  "cycle": 1,
+  "init": 26,
+  "seed": 368250,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 74,
+  "case": 5,
+  "cycle": 1,
+  "init": 20,
+  "seed": 368500,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 75,
+  "case": 2,
+  "cycle": 1,
+  "init": 16,
+  "seed": 368750,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 76,
+  "case": 5,
+  "cycle": 1,
+  "init": 30,
+  "seed": 369000,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 77,
+  "case": 4,
+  "cycle": 1,
+  "init": 34,
+  "seed": 369250,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 78,
+  "case": 4,
+  "cycle": 1,
+  "init": 16,
+  "seed": 369500,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 79,
+  "case": 1,
+  "cycle": 1,
+  "init": 20,
+  "seed": 369750,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 80,
+  "case": 2,
+  "cycle": 1,
+  "init": 34,
+  "seed": 370000,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 81,
+  "case": 0,
+  "cycle": 1,
+  "init": 16,
+  "seed": 370250,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 82,
+  "case": 1,
+  "cycle": 1,
+  "init": 30,
+  "seed": 370500,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 83,
+  "case": 3,
+  "cycle": 1,
+  "init": 20,
+  "seed": 370750,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 84,
+  "case": 0,
+  "cycle": 1,
+  "init": 43,
+  "seed": 371000,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 85,
+  "case": 0,
+  "cycle": 1,
+  "init": 33,
+  "seed": 371250,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 86,
+  "case": 2,
+  "cycle": 1,
+  "init": 23,
+  "seed": 371500,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 87,
+  "case": 4,
+  "cycle": 1,
+  "init": 33,
+  "seed": 371750,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 88,
+  "case": 1,
+  "cycle": 1,
+  "init": 19,
+  "seed": 372000,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 89,
+  "case": 5,
+  "cycle": 1,
+  "init": 19,
+  "seed": 372250,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 90,
+  "case": 1,
+  "cycle": 1,
+  "init": 29,
+  "seed": 372500,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 91,
+  "case": 3,
+  "cycle": 1,
+  "init": 37,
+  "seed": 372750,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 92,
+  "case": 5,
+  "cycle": 1,
+  "init": 37,
+  "seed": 373000,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 93,
+  "case": 4,
+  "cycle": 1,
+  "init": 23,
+  "seed": 373250,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 94,
+  "case": 3,
+  "cycle": 1,
+  "init": 19,
+  "seed": 373500,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 95,
+  "case": 2,
+  "cycle": 1,
+  "init": 33,
+  "seed": 373750,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 96,
+  "case": 4,
+  "cycle": 1,
+  "init": 22,
+  "seed": 374000,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 97,
+  "case": 0,
+  "cycle": 1,
+  "init": 22,
+  "seed": 374250,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 98,
+  "case": 3,
+  "cycle": 1,
+  "init": 26,
+  "seed": 374500,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 99,
+  "case": 1,
+  "cycle": 1,
+  "init": 36,
+  "seed": 374750,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 100,
+  "case": 0,
+  "cycle": 1,
+  "init": 32,
+  "seed": 375000,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 101,
+  "case": 3,
+  "cycle": 1,
+  "init": 36,
+  "seed": 375250,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 102,
+  "case": 2,
+  "cycle": 1,
+  "init": 22,
+  "seed": 375500,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 103,
+  "case": 5,
+  "cycle": 1,
+  "init": 36,
+  "seed": 375750,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 104,
+  "case": 2,
+  "cycle": 1,
+  "init": 32,
+  "seed": 376000,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 105,
+  "case": 1,
+  "cycle": 1,
+  "init": 18,
+  "seed": 376250,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 106,
+  "case": 5,
+  "cycle": 1,
+  "init": 26,
+  "seed": 376500,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 107,
+  "case": 4,
+  "cycle": 1,
+  "init": 40,
+  "seed": 376750,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 108,
+  "case": 2,
+  "cycle": 1,
+  "init": 21,
+  "seed": 377000,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 109,
+  "case": 5,
+  "cycle": 1,
+  "init": 25,
+  "seed": 377250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 110,
+  "case": 1,
+  "cycle": 1,
+  "init": 25,
+  "seed": 377500,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 111,
+  "case": 3,
+  "cycle": 1,
+  "init": 35,
+  "seed": 377750,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 112,
+  "case": 4,
+  "cycle": 1,
+  "init": 29,
+  "seed": 378000,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 113,
+  "case": 0,
+  "cycle": 1,
+  "init": 21,
+  "seed": 378250,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 114,
+  "case": 1,
+  "cycle": 1,
+  "init": 35,
+  "seed": 378500,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 115,
+  "case": 0,
+  "cycle": 1,
+  "init": 39,
+  "seed": 378750,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 116,
+  "case": 5,
+  "cycle": 1,
+  "init": 43,
+  "seed": 379000,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 117,
+  "case": 4,
+  "cycle": 1,
+  "init": 39,
+  "seed": 379250,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 118,
+  "case": 3,
+  "cycle": 1,
+  "init": 25,
+  "seed": 379500,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 119,
+  "case": 2,
+  "cycle": 1,
+  "init": 39,
+  "seed": 379750,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 120,
+  "case": 5,
+  "cycle": 1,
+  "init": 32,
+  "seed": 380000,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 121,
+  "case": 1,
+  "cycle": 1,
+  "init": 24,
+  "seed": 380250,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 122,
+  "case": 0,
+  "cycle": 1,
+  "init": 38,
+  "seed": 380500,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 123,
+  "case": 5,
+  "cycle": 1,
+  "init": 42,
+  "seed": 380750,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 124,
+  "case": 4,
+  "cycle": 1,
+  "init": 38,
+  "seed": 381000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 125,
+  "case": 2,
+  "cycle": 1,
+  "init": 38,
+  "seed": 381250,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 126,
+  "case": 2,
+  "cycle": 1,
+  "init": 28,
+  "seed": 381500,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 127,
+  "case": 3,
+  "cycle": 1,
+  "init": 24,
+  "seed": 381750,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 128,
+  "case": 4,
+  "cycle": 1,
+  "init": 28,
+  "seed": 382000,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 129,
+  "case": 1,
+  "cycle": 1,
+  "init": 42,
+  "seed": 382250,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 130,
+  "case": 0,
+  "cycle": 1,
+  "init": 28,
+  "seed": 382500,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 131,
+  "case": 3,
+  "cycle": 1,
+  "init": 42,
+  "seed": 382750,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 132,
+  "case": 4,
+  "cycle": 1,
+  "init": 27,
+  "seed": 383000,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 133,
+  "case": 4,
+  "cycle": 1,
+  "init": 17,
+  "seed": 383250,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 134,
+  "case": 2,
+  "cycle": 1,
+  "init": 17,
+  "seed": 383500,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 135,
+  "case": 0,
+  "cycle": 1,
+  "init": 27,
+  "seed": 383750,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 136,
+  "case": 0,
+  "cycle": 1,
+  "init": 17,
+  "seed": 384000,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 137,
+  "case": 2,
+  "cycle": 1,
+  "init": 27,
+  "seed": 384250,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 138,
+  "case": 3,
+  "cycle": 1,
+  "init": 31,
+  "seed": 384500,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 139,
+  "case": 5,
+  "cycle": 1,
+  "init": 31,
+  "seed": 384750,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 140,
+  "case": 1,
+  "cycle": 1,
+  "init": 31,
+  "seed": 385000,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 141,
+  "case": 5,
+  "cycle": 1,
+  "init": 41,
+  "seed": 385250,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 142,
+  "case": 3,
+  "cycle": 1,
+  "init": 41,
+  "seed": 385500,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 143,
+  "case": 1,
+  "cycle": 1,
+  "init": 41,
+  "seed": 385750,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 144,
+  "case": 3,
+  "cycle": 2,
+  "init": 38,
+  "seed": 386000,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 145,
+  "case": 2,
+  "cycle": 2,
+  "init": 24,
+  "seed": 386250,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 146,
+  "case": 5,
+  "cycle": 2,
+  "init": 20,
+  "seed": 386500,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 147,
+  "case": 4,
+  "cycle": 2,
+  "init": 34,
+  "seed": 386750,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 148,
+  "case": 2,
+  "cycle": 2,
+  "init": 34,
+  "seed": 387000,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 149,
+  "case": 3,
+  "cycle": 2,
+  "init": 20,
+  "seed": 387250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 150,
+  "case": 5,
+  "cycle": 2,
+  "init": 38,
+  "seed": 387500,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 151,
+  "case": 4,
+  "cycle": 2,
+  "init": 24,
+  "seed": 387750,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 152,
+  "case": 0,
+  "cycle": 2,
+  "init": 34,
+  "seed": 388000,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 153,
+  "case": 1,
+  "cycle": 2,
+  "init": 30,
+  "seed": 388250,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 154,
+  "case": 1,
+  "cycle": 2,
+  "init": 20,
+  "seed": 388500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 155,
+  "case": 0,
+  "cycle": 2,
+  "init": 16,
+  "seed": 388750,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 156,
+  "case": 3,
+  "cycle": 2,
+  "init": 27,
+  "seed": 389000,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 157,
+  "case": 2,
+  "cycle": 2,
+  "init": 33,
+  "seed": 389250,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 158,
+  "case": 0,
+  "cycle": 2,
+  "init": 33,
+  "seed": 389500,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 159,
+  "case": 4,
+  "cycle": 2,
+  "init": 41,
+  "seed": 389750,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 160,
+  "case": 5,
+  "cycle": 2,
+  "init": 27,
+  "seed": 390000,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 161,
+  "case": 5,
+  "cycle": 2,
+  "init": 37,
+  "seed": 390250,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 162,
+  "case": 1,
+  "cycle": 2,
+  "init": 37,
+  "seed": 390500,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 163,
+  "case": 3,
+  "cycle": 2,
+  "init": 37,
+  "seed": 390750,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 164,
+  "case": 0,
+  "cycle": 2,
+  "init": 23,
+  "seed": 391000,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 165,
+  "case": 2,
+  "cycle": 2,
+  "init": 23,
+  "seed": 391250,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 166,
+  "case": 4,
+  "cycle": 2,
+  "init": 23,
+  "seed": 391500,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 167,
+  "case": 1,
+  "cycle": 2,
+  "init": 19,
+  "seed": 391750,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 168,
+  "case": 1,
+  "cycle": 2,
+  "init": 36,
+  "seed": 392000,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 169,
+  "case": 1,
+  "cycle": 2,
+  "init": 26,
+  "seed": 392250,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 170,
+  "case": 2,
+  "cycle": 2,
+  "init": 40,
+  "seed": 392500,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 171,
+  "case": 0,
+  "cycle": 2,
+  "init": 40,
+  "seed": 392750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 172,
+  "case": 5,
+  "cycle": 2,
+  "init": 26,
+  "seed": 393000,
+  "fault": "saturation",
+  "gain": 1.05
+ },
+ {
+  "id": 173,
+  "case": 0,
+  "cycle": 2,
+  "init": 22,
+  "seed": 393250,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 174,
+  "case": 3,
+  "cycle": 2,
+  "init": 26,
+  "seed": 393500,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 175,
+  "case": 2,
+  "cycle": 2,
+  "init": 22,
+  "seed": 393750,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 176,
+  "case": 4,
+  "cycle": 2,
+  "init": 30,
+  "seed": 394000,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 177,
+  "case": 4,
+  "cycle": 2,
+  "init": 40,
+  "seed": 394250,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 178,
+  "case": 5,
+  "cycle": 2,
+  "init": 16,
+  "seed": 394500,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 179,
+  "case": 3,
+  "cycle": 2,
+  "init": 36,
+  "seed": 394750,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 180,
+  "case": 1,
+  "cycle": 2,
+  "init": 43,
+  "seed": 395000,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 181,
+  "case": 2,
+  "cycle": 2,
+  "init": 39,
+  "seed": 395250,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 182,
+  "case": 4,
+  "cycle": 2,
+  "init": 29,
+  "seed": 395500,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 183,
+  "case": 0,
+  "cycle": 2,
+  "init": 39,
+  "seed": 395750,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 184,
+  "case": 1,
+  "cycle": 2,
+  "init": 25,
+  "seed": 396000,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 185,
+  "case": 0,
+  "cycle": 2,
+  "init": 29,
+  "seed": 396250,
+  "fault": "A",
+  "gain": 0.95
+ },
+ {
+  "id": 186,
+  "case": 5,
+  "cycle": 2,
+  "init": 33,
+  "seed": 396500,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 187,
+  "case": 3,
+  "cycle": 2,
+  "init": 25,
+  "seed": 396750,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 188,
+  "case": 5,
+  "cycle": 2,
+  "init": 43,
+  "seed": 397000,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 189,
+  "case": 4,
+  "cycle": 2,
+  "init": 39,
+  "seed": 397250,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 190,
+  "case": 2,
+  "cycle": 2,
+  "init": 29,
+  "seed": 397500,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 191,
+  "case": 3,
+  "cycle": 2,
+  "init": 43,
+  "seed": 397750,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 192,
+  "case": 1,
+  "cycle": 2,
+  "init": 42,
+  "seed": 398000,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 193,
+  "case": 2,
+  "cycle": 2,
+  "init": 18,
+  "seed": 398250,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 194,
+  "case": 4,
+  "cycle": 2,
+  "init": 18,
+  "seed": 398500,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 195,
+  "case": 3,
+  "cycle": 2,
+  "init": 32,
+  "seed": 398750,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 196,
+  "case": 0,
+  "cycle": 2,
+  "init": 18,
+  "seed": 399000,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 197,
+  "case": 0,
+  "cycle": 2,
+  "init": 28,
+  "seed": 399250,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 198,
+  "case": 4,
+  "cycle": 2,
+  "init": 28,
+  "seed": 399500,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 199,
+  "case": 2,
+  "cycle": 2,
+  "init": 28,
+  "seed": 399750,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 200,
+  "case": 5,
+  "cycle": 2,
+  "init": 42,
+  "seed": 400000,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 201,
+  "case": 1,
+  "cycle": 2,
+  "init": 32,
+  "seed": 400250,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 202,
+  "case": 3,
+  "cycle": 2,
+  "init": 42,
+  "seed": 400500,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 203,
+  "case": 5,
+  "cycle": 2,
+  "init": 32,
+  "seed": 400750,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 204,
+  "case": 3,
+  "cycle": 2,
+  "init": 21,
+  "seed": 401000,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 205,
+  "case": 5,
+  "cycle": 2,
+  "init": 31,
+  "seed": 401250,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 206,
+  "case": 2,
+  "cycle": 2,
+  "init": 35,
+  "seed": 401500,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 207,
+  "case": 0,
+  "cycle": 2,
+  "init": 17,
+  "seed": 401750,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 208,
+  "case": 1,
+  "cycle": 2,
+  "init": 21,
+  "seed": 402000,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 209,
+  "case": 4,
+  "cycle": 2,
+  "init": 17,
+  "seed": 402250,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 210,
+  "case": 3,
+  "cycle": 2,
+  "init": 31,
+  "seed": 402500,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 211,
+  "case": 4,
+  "cycle": 2,
+  "init": 35,
+  "seed": 402750,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 212,
+  "case": 1,
+  "cycle": 2,
+  "init": 31,
+  "seed": 403000,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 213,
+  "case": 2,
+  "cycle": 2,
+  "init": 17,
+  "seed": 403250,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 214,
+  "case": 5,
+  "cycle": 2,
+  "init": 21,
+  "seed": 403500,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 215,
+  "case": 0,
+  "cycle": 2,
+  "init": 27,
+  "seed": 403750,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 216,
+  "case": 0,
+  "cycle": 3,
+  "init": 24,
+  "seed": 404000,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 217,
+  "case": 2,
+  "cycle": 3,
+  "init": 34,
+  "seed": 404250,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 218,
+  "case": 5,
+  "cycle": 3,
+  "init": 38,
+  "seed": 404500,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 219,
+  "case": 5,
+  "cycle": 3,
+  "init": 28,
+  "seed": 404750,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 220,
+  "case": 4,
+  "cycle": 3,
+  "init": 42,
+  "seed": 405000,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 221,
+  "case": 4,
+  "cycle": 3,
+  "init": 24,
+  "seed": 405250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 222,
+  "case": 1,
+  "cycle": 3,
+  "init": 38,
+  "seed": 405500,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 223,
+  "case": 3,
+  "cycle": 3,
+  "init": 38,
+  "seed": 405750,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 224,
+  "case": 2,
+  "cycle": 3,
+  "init": 24,
+  "seed": 406000,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 225,
+  "case": 3,
+  "cycle": 3,
+  "init": 28,
+  "seed": 406250,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 226,
+  "case": 1,
+  "cycle": 3,
+  "init": 20,
+  "seed": 406500,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 227,
+  "case": 0,
+  "cycle": 3,
+  "init": 34,
+  "seed": 406750,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 228,
+  "case": 0,
+  "cycle": 3,
+  "init": 23,
+  "seed": 407000,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 229,
+  "case": 4,
+  "cycle": 3,
+  "init": 31,
+  "seed": 407250,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 230,
+  "case": 1,
+  "cycle": 3,
+  "init": 27,
+  "seed": 407500,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 231,
+  "case": 2,
+  "cycle": 3,
+  "init": 23,
+  "seed": 407750,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 232,
+  "case": 2,
+  "cycle": 3,
+  "init": 41,
+  "seed": 408000,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 233,
+  "case": 5,
+  "cycle": 3,
+  "init": 17,
+  "seed": 408250,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 234,
+  "case": 3,
+  "cycle": 3,
+  "init": 27,
+  "seed": 408500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 235,
+  "case": 4,
+  "cycle": 3,
+  "init": 41,
+  "seed": 408750,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 236,
+  "case": 0,
+  "cycle": 3,
+  "init": 41,
+  "seed": 409000,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 237,
+  "case": 1,
+  "cycle": 3,
+  "init": 37,
+  "seed": 409250,
+  "fault": "hysteresis",
+  "gain": 1.1
+ },
+ {
+  "id": 238,
+  "case": 5,
+  "cycle": 3,
+  "init": 27,
+  "seed": 409500,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 239,
+  "case": 3,
+  "cycle": 3,
+  "init": 37,
+  "seed": 409750,
+  "fault": "switch",
+  "gain": 0.9
+ },
+ {
+  "id": 240,
+  "case": 1,
+  "cycle": 3,
+  "init": 16,
+  "seed": 410000,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 241,
+  "case": 2,
+  "cycle": 3,
+  "init": 30,
+  "seed": 410250,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 242,
+  "case": 3,
+  "cycle": 3,
+  "init": 16,
+  "seed": 410500,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 243,
+  "case": 1,
+  "cycle": 3,
+  "init": 26,
+  "seed": 410750,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 244,
+  "case": 0,
+  "cycle": 3,
+  "init": 30,
+  "seed": 411000,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 245,
+  "case": 2,
+  "cycle": 3,
+  "init": 40,
+  "seed": 411250,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 246,
+  "case": 3,
+  "cycle": 3,
+  "init": 26,
+  "seed": 411500,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 247,
+  "case": 0,
+  "cycle": 3,
+  "init": 40,
+  "seed": 411750,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 248,
+  "case": 4,
+  "cycle": 3,
+  "init": 30,
+  "seed": 412000,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 249,
+  "case": 4,
+  "cycle": 3,
+  "init": 40,
+  "seed": 412250,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 250,
+  "case": 5,
+  "cycle": 3,
+  "init": 34,
+  "seed": 412500,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 251,
+  "case": 5,
+  "cycle": 3,
+  "init": 16,
+  "seed": 412750,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 252,
+  "case": 0,
+  "cycle": 3,
+  "init": 19,
+  "seed": 413000,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 253,
+  "case": 1,
+  "cycle": 3,
+  "init": 33,
+  "seed": 413250,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 254,
+  "case": 1,
+  "cycle": 3,
+  "init": 43,
+  "seed": 413500,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 255,
+  "case": 5,
+  "cycle": 3,
+  "init": 43,
+  "seed": 413750,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 256,
+  "case": 2,
+  "cycle": 3,
+  "init": 29,
+  "seed": 414000,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 257,
+  "case": 3,
+  "cycle": 3,
+  "init": 43,
+  "seed": 414250,
+  "fault": "hysteresis",
+  "gain": 1.1
+ },
+ {
+  "id": 258,
+  "case": 0,
+  "cycle": 3,
+  "init": 29,
+  "seed": 414500,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 259,
+  "case": 4,
+  "cycle": 3,
+  "init": 19,
+  "seed": 414750,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 260,
+  "case": 5,
+  "cycle": 3,
+  "init": 33,
+  "seed": 415000,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 261,
+  "case": 2,
+  "cycle": 3,
+  "init": 19,
+  "seed": 415250,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 262,
+  "case": 3,
+  "cycle": 3,
+  "init": 33,
+  "seed": 415500,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 263,
+  "case": 4,
+  "cycle": 3,
+  "init": 29,
+  "seed": 415750,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 264,
+  "case": 2,
+  "cycle": 3,
+  "init": 18,
+  "seed": 416000,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 265,
+  "case": 2,
+  "cycle": 3,
+  "init": 36,
+  "seed": 416250,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 266,
+  "case": 4,
+  "cycle": 3,
+  "init": 36,
+  "seed": 416500,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 267,
+  "case": 5,
+  "cycle": 3,
+  "init": 32,
+  "seed": 416750,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 268,
+  "case": 5,
+  "cycle": 3,
+  "init": 22,
+  "seed": 417000,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 269,
+  "case": 3,
+  "cycle": 3,
+  "init": 32,
+  "seed": 417250,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 270,
+  "case": 1,
+  "cycle": 3,
+  "init": 32,
+  "seed": 417500,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 271,
+  "case": 1,
+  "cycle": 3,
+  "init": 22,
+  "seed": 417750,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 272,
+  "case": 0,
+  "cycle": 3,
+  "init": 28,
+  "seed": 418000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 273,
+  "case": 3,
+  "cycle": 3,
+  "init": 22,
+  "seed": 418250,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 274,
+  "case": 0,
+  "cycle": 3,
+  "init": 18,
+  "seed": 418500,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 275,
+  "case": 4,
+  "cycle": 3,
+  "init": 18,
+  "seed": 418750,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 276,
+  "case": 0,
+  "cycle": 3,
+  "init": 17,
+  "seed": 419000,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 277,
+  "case": 3,
+  "cycle": 3,
+  "init": 21,
+  "seed": 419250,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 278,
+  "case": 3,
+  "cycle": 3,
+  "init": 39,
+  "seed": 419500,
+  "fault": "A",
+  "gain": 1.0
+ },
+ {
+  "id": 279,
+  "case": 5,
+  "cycle": 3,
+  "init": 39,
+  "seed": 419750,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 280,
+  "case": 2,
+  "cycle": 3,
+  "init": 35,
+  "seed": 420000,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 281,
+  "case": 1,
+  "cycle": 3,
+  "init": 21,
+  "seed": 420250,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 282,
+  "case": 5,
+  "cycle": 3,
+  "init": 21,
+  "seed": 420500,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 283,
+  "case": 2,
+  "cycle": 3,
+  "init": 25,
+  "seed": 420750,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 284,
+  "case": 4,
+  "cycle": 3,
+  "init": 35,
+  "seed": 421000,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 285,
+  "case": 0,
+  "cycle": 3,
+  "init": 35,
+  "seed": 421250,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 286,
+  "case": 1,
+  "cycle": 3,
+  "init": 31,
+  "seed": 421500,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 287,
+  "case": 4,
+  "cycle": 3,
+  "init": 25,
+  "seed": 421750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 288,
+  "case": 0,
+  "cycle": 4,
+  "init": 24,
+  "seed": 422000,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 289,
+  "case": 1,
+  "cycle": 4,
+  "init": 28,
+  "seed": 422250,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 290,
+  "case": 0,
+  "cycle": 4,
+  "init": 42,
+  "seed": 422500,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 291,
+  "case": 3,
+  "cycle": 4,
+  "init": 28,
+  "seed": 422750,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 292,
+  "case": 4,
+  "cycle": 4,
+  "init": 32,
+  "seed": 423000,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 293,
+  "case": 1,
+  "cycle": 4,
+  "init": 38,
+  "seed": 423250,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 294,
+  "case": 5,
+  "cycle": 4,
+  "init": 18,
+  "seed": 423500,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 295,
+  "case": 2,
+  "cycle": 4,
+  "init": 24,
+  "seed": 423750,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 296,
+  "case": 3,
+  "cycle": 4,
+  "init": 38,
+  "seed": 424000,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 297,
+  "case": 5,
+  "cycle": 4,
+  "init": 28,
+  "seed": 424250,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 298,
+  "case": 2,
+  "cycle": 4,
+  "init": 42,
+  "seed": 424500,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 299,
+  "case": 4,
+  "cycle": 4,
+  "init": 42,
+  "seed": 424750,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 300,
+  "case": 2,
+  "cycle": 4,
+  "init": 31,
+  "seed": 425000,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 301,
+  "case": 0,
+  "cycle": 4,
+  "init": 41,
+  "seed": 425250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 302,
+  "case": 3,
+  "cycle": 4,
+  "init": 27,
+  "seed": 425500,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 303,
+  "case": 4,
+  "cycle": 4,
+  "init": 41,
+  "seed": 425750,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 304,
+  "case": 2,
+  "cycle": 4,
+  "init": 41,
+  "seed": 426000,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 305,
+  "case": 4,
+  "cycle": 4,
+  "init": 31,
+  "seed": 426250,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 306,
+  "case": 0,
+  "cycle": 4,
+  "init": 31,
+  "seed": 426500,
+  "fault": "A",
+  "gain": 1.0
+ },
+ {
+  "id": 307,
+  "case": 1,
+  "cycle": 4,
+  "init": 17,
+  "seed": 426750,
+  "fault": "B",
+  "gain": 0.9
+ },
+ {
+  "id": 308,
+  "case": 5,
+  "cycle": 4,
+  "init": 35,
+  "seed": 427000,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 309,
+  "case": 3,
+  "cycle": 4,
+  "init": 17,
+  "seed": 427250,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 310,
+  "case": 5,
+  "cycle": 4,
+  "init": 17,
+  "seed": 427500,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 311,
+  "case": 1,
+  "cycle": 4,
+  "init": 27,
+  "seed": 427750,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 312,
+  "case": 4,
+  "cycle": 4,
+  "init": 30,
+  "seed": 428000,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 313,
+  "case": 0,
+  "cycle": 4,
+  "init": 20,
+  "seed": 428250,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 314,
+  "case": 1,
+  "cycle": 4,
+  "init": 16,
+  "seed": 428500,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 315,
+  "case": 1,
+  "cycle": 4,
+  "init": 34,
+  "seed": 428750,
+  "fault": "A",
+  "gain": 0.95
+ },
+ {
+  "id": 316,
+  "case": 2,
+  "cycle": 4,
+  "init": 30,
+  "seed": 429000,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 317,
+  "case": 5,
+  "cycle": 4,
+  "init": 34,
+  "seed": 429250,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 318,
+  "case": 0,
+  "cycle": 4,
+  "init": 30,
+  "seed": 429500,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 319,
+  "case": 2,
+  "cycle": 4,
+  "init": 20,
+  "seed": 429750,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 320,
+  "case": 3,
+  "cycle": 4,
+  "init": 16,
+  "seed": 430000,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 321,
+  "case": 4,
+  "cycle": 4,
+  "init": 20,
+  "seed": 430250,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 322,
+  "case": 5,
+  "cycle": 4,
+  "init": 16,
+  "seed": 430500,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 323,
+  "case": 3,
+  "cycle": 4,
+  "init": 34,
+  "seed": 430750,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 324,
+  "case": 0,
+  "cycle": 4,
+  "init": 29,
+  "seed": 431000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 325,
+  "case": 3,
+  "cycle": 4,
+  "init": 33,
+  "seed": 431250,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 326,
+  "case": 2,
+  "cycle": 4,
+  "init": 37,
+  "seed": 431500,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 327,
+  "case": 4,
+  "cycle": 4,
+  "init": 37,
+  "seed": 431750,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 328,
+  "case": 1,
+  "cycle": 4,
+  "init": 23,
+  "seed": 432000,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 329,
+  "case": 5,
+  "cycle": 4,
+  "init": 23,
+  "seed": 432250,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 330,
+  "case": 0,
+  "cycle": 4,
+  "init": 19,
+  "seed": 432500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 331,
+  "case": 4,
+  "cycle": 4,
+  "init": 19,
+  "seed": 432750,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 332,
+  "case": 2,
+  "cycle": 4,
+  "init": 19,
+  "seed": 433000,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 333,
+  "case": 5,
+  "cycle": 4,
+  "init": 33,
+  "seed": 433250,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 334,
+  "case": 3,
+  "cycle": 4,
+  "init": 23,
+  "seed": 433500,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 335,
+  "case": 1,
+  "cycle": 4,
+  "init": 33,
+  "seed": 433750,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 336,
+  "case": 0,
+  "cycle": 4,
+  "init": 36,
+  "seed": 434000,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 337,
+  "case": 4,
+  "cycle": 4,
+  "init": 26,
+  "seed": 434250,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 338,
+  "case": 5,
+  "cycle": 4,
+  "init": 22,
+  "seed": 434500,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 339,
+  "case": 5,
+  "cycle": 4,
+  "init": 40,
+  "seed": 434750,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 340,
+  "case": 0,
+  "cycle": 4,
+  "init": 18,
+  "seed": 435000,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 341,
+  "case": 2,
+  "cycle": 4,
+  "init": 26,
+  "seed": 435250,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 342,
+  "case": 3,
+  "cycle": 4,
+  "init": 22,
+  "seed": 435500,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 343,
+  "case": 4,
+  "cycle": 4,
+  "init": 36,
+  "seed": 435750,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 344,
+  "case": 1,
+  "cycle": 4,
+  "init": 32,
+  "seed": 436000,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 345,
+  "case": 1,
+  "cycle": 4,
+  "init": 22,
+  "seed": 436250,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 346,
+  "case": 2,
+  "cycle": 4,
+  "init": 36,
+  "seed": 436500,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 347,
+  "case": 3,
+  "cycle": 4,
+  "init": 40,
+  "seed": 436750,
+  "fault": "A",
+  "gain": 0.95
+ },
+ {
+  "id": 348,
+  "case": 1,
+  "cycle": 4,
+  "init": 39,
+  "seed": 437000,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 349,
+  "case": 2,
+  "cycle": 4,
+  "init": 25,
+  "seed": 437250,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 350,
+  "case": 2,
+  "cycle": 4,
+  "init": 35,
+  "seed": 437500,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 351,
+  "case": 3,
+  "cycle": 4,
+  "init": 29,
+  "seed": 437750,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 352,
+  "case": 1,
+  "cycle": 4,
+  "init": 21,
+  "seed": 438000,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 353,
+  "case": 5,
+  "cycle": 4,
+  "init": 39,
+  "seed": 438250,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 354,
+  "case": 0,
+  "cycle": 4,
+  "init": 25,
+  "seed": 438500,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 355,
+  "case": 5,
+  "cycle": 4,
+  "init": 29,
+  "seed": 438750,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 356,
+  "case": 4,
+  "cycle": 4,
+  "init": 43,
+  "seed": 439000,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 357,
+  "case": 4,
+  "cycle": 4,
+  "init": 25,
+  "seed": 439250,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 358,
+  "case": 3,
+  "cycle": 4,
+  "init": 39,
+  "seed": 439500,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 359,
+  "case": 0,
+  "cycle": 4,
+  "init": 35,
+  "seed": 439750,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 360,
+  "case": 5,
+  "cycle": 5,
+  "init": 18,
+  "seed": 440000,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 361,
+  "case": 5,
+  "cycle": 5,
+  "init": 36,
+  "seed": 440250,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 362,
+  "case": 4,
+  "cycle": 5,
+  "init": 42,
+  "seed": 440500,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 363,
+  "case": 1,
+  "cycle": 5,
+  "init": 18,
+  "seed": 440750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 364,
+  "case": 3,
+  "cycle": 5,
+  "init": 28,
+  "seed": 441000,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 365,
+  "case": 4,
+  "cycle": 5,
+  "init": 32,
+  "seed": 441250,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 366,
+  "case": 2,
+  "cycle": 5,
+  "init": 42,
+  "seed": 441500,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 367,
+  "case": 3,
+  "cycle": 5,
+  "init": 18,
+  "seed": 441750,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 368,
+  "case": 0,
+  "cycle": 5,
+  "init": 32,
+  "seed": 442000,
+  "fault": "A",
+  "gain": 1.0
+ },
+ {
+  "id": 369,
+  "case": 0,
+  "cycle": 5,
+  "init": 42,
+  "seed": 442250,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 370,
+  "case": 1,
+  "cycle": 5,
+  "init": 28,
+  "seed": 442500,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 371,
+  "case": 2,
+  "cycle": 5,
+  "init": 32,
+  "seed": 442750,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 372,
+  "case": 4,
+  "cycle": 5,
+  "init": 31,
+  "seed": 443000,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 373,
+  "case": 1,
+  "cycle": 5,
+  "init": 17,
+  "seed": 443250,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 374,
+  "case": 0,
+  "cycle": 5,
+  "init": 21,
+  "seed": 443500,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 375,
+  "case": 2,
+  "cycle": 5,
+  "init": 31,
+  "seed": 443750,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 376,
+  "case": 3,
+  "cycle": 5,
+  "init": 17,
+  "seed": 444000,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 377,
+  "case": 5,
+  "cycle": 5,
+  "init": 17,
+  "seed": 444250,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 378,
+  "case": 4,
+  "cycle": 5,
+  "init": 21,
+  "seed": 444500,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 379,
+  "case": 2,
+  "cycle": 5,
+  "init": 21,
+  "seed": 444750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 380,
+  "case": 5,
+  "cycle": 5,
+  "init": 35,
+  "seed": 445000,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 381,
+  "case": 1,
+  "cycle": 5,
+  "init": 35,
+  "seed": 445250,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 382,
+  "case": 3,
+  "cycle": 5,
+  "init": 35,
+  "seed": 445500,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 383,
+  "case": 0,
+  "cycle": 5,
+  "init": 31,
+  "seed": 445750,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 384,
+  "case": 1,
+  "cycle": 5,
+  "init": 24,
+  "seed": 446000,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 385,
+  "case": 4,
+  "cycle": 5,
+  "init": 20,
+  "seed": 446250,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 386,
+  "case": 5,
+  "cycle": 5,
+  "init": 24,
+  "seed": 446500,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 387,
+  "case": 0,
+  "cycle": 5,
+  "init": 30,
+  "seed": 446750,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 388,
+  "case": 3,
+  "cycle": 5,
+  "init": 34,
+  "seed": 447000,
+  "fault": "backlash",
+  "gain": 1.05
+ },
+ {
+  "id": 389,
+  "case": 4,
+  "cycle": 5,
+  "init": 38,
+  "seed": 447250,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 390,
+  "case": 2,
+  "cycle": 5,
+  "init": 38,
+  "seed": 447500,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 391,
+  "case": 1,
+  "cycle": 5,
+  "init": 34,
+  "seed": 447750,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 392,
+  "case": 3,
+  "cycle": 5,
+  "init": 24,
+  "seed": 448000,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 393,
+  "case": 2,
+  "cycle": 5,
+  "init": 20,
+  "seed": 448250,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 394,
+  "case": 0,
+  "cycle": 5,
+  "init": 20,
+  "seed": 448500,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 395,
+  "case": 5,
+  "cycle": 5,
+  "init": 34,
+  "seed": 448750,
+  "fault": "compound",
+  "gain": 0.9
+ },
+ {
+  "id": 396,
+  "case": 3,
+  "cycle": 5,
+  "init": 23,
+  "seed": 449000,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 397,
+  "case": 1,
+  "cycle": 5,
+  "init": 23,
+  "seed": 449250,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 398,
+  "case": 5,
+  "cycle": 5,
+  "init": 23,
+  "seed": 449500,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 399,
+  "case": 4,
+  "cycle": 5,
+  "init": 27,
+  "seed": 449750,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 400,
+  "case": 2,
+  "cycle": 5,
+  "init": 37,
+  "seed": 450000,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 401,
+  "case": 3,
+  "cycle": 5,
+  "init": 41,
+  "seed": 450250,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 402,
+  "case": 4,
+  "cycle": 5,
+  "init": 37,
+  "seed": 450500,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 403,
+  "case": 5,
+  "cycle": 5,
+  "init": 41,
+  "seed": 450750,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 404,
+  "case": 2,
+  "cycle": 5,
+  "init": 27,
+  "seed": 451000,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 405,
+  "case": 0,
+  "cycle": 5,
+  "init": 19,
+  "seed": 451250,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 406,
+  "case": 1,
+  "cycle": 5,
+  "init": 33,
+  "seed": 451500,
+  "fault": "switch",
+  "gain": 1.1
+ },
+ {
+  "id": 407,
+  "case": 0,
+  "cycle": 5,
+  "init": 37,
+  "seed": 451750,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 408,
+  "case": 5,
+  "cycle": 5,
+  "init": 30,
+  "seed": 452000,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 409,
+  "case": 4,
+  "cycle": 5,
+  "init": 26,
+  "seed": 452250,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 410,
+  "case": 0,
+  "cycle": 5,
+  "init": 36,
+  "seed": 452500,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 411,
+  "case": 1,
+  "cycle": 5,
+  "init": 40,
+  "seed": 452750,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 412,
+  "case": 0,
+  "cycle": 5,
+  "init": 26,
+  "seed": 453000,
+  "fault": "C",
+  "gain": 1.05
+ },
+ {
+  "id": 413,
+  "case": 3,
+  "cycle": 5,
+  "init": 30,
+  "seed": 453250,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 414,
+  "case": 4,
+  "cycle": 5,
+  "init": 16,
+  "seed": 453500,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 415,
+  "case": 5,
+  "cycle": 5,
+  "init": 40,
+  "seed": 453750,
+  "fault": "backlash",
+  "gain": 1.0
+ },
+ {
+  "id": 416,
+  "case": 1,
+  "cycle": 5,
+  "init": 22,
+  "seed": 454000,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 417,
+  "case": 3,
+  "cycle": 5,
+  "init": 40,
+  "seed": 454250,
+  "fault": "deadband",
+  "gain": 1.0
+ },
+ {
+  "id": 418,
+  "case": 2,
+  "cycle": 5,
+  "init": 26,
+  "seed": 454500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 419,
+  "case": 2,
+  "cycle": 5,
+  "init": 36,
+  "seed": 454750,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 420,
+  "case": 0,
+  "cycle": 5,
+  "init": 25,
+  "seed": 455000,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 421,
+  "case": 4,
+  "cycle": 5,
+  "init": 43,
+  "seed": 455250,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 422,
+  "case": 4,
+  "cycle": 5,
+  "init": 33,
+  "seed": 455500,
+  "fault": "healthy",
+  "gain": 1.05
+ },
+ {
+  "id": 423,
+  "case": 5,
+  "cycle": 5,
+  "init": 29,
+  "seed": 455750,
+  "fault": "saturation",
+  "gain": 1.1
+ },
+ {
+  "id": 424,
+  "case": 1,
+  "cycle": 5,
+  "init": 29,
+  "seed": 456000,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 425,
+  "case": 3,
+  "cycle": 5,
+  "init": 29,
+  "seed": 456250,
+  "fault": "step",
+  "gain": 0.9
+ },
+ {
+  "id": 426,
+  "case": 5,
+  "cycle": 5,
+  "init": 19,
+  "seed": 456500,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 427,
+  "case": 1,
+  "cycle": 5,
+  "init": 39,
+  "seed": 456750,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 428,
+  "case": 2,
+  "cycle": 5,
+  "init": 43,
+  "seed": 457000,
+  "fault": "D",
+  "gain": 1.05
+ },
+ {
+  "id": 429,
+  "case": 0,
+  "cycle": 5,
+  "init": 43,
+  "seed": 457250,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 430,
+  "case": 3,
+  "cycle": 5,
+  "init": 39,
+  "seed": 457500,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 431,
+  "case": 2,
+  "cycle": 5,
+  "init": 25,
+  "seed": 457750,
+  "fault": "compound",
+  "gain": 1.0
+ },
+ {
+  "id": 432,
+  "case": 1,
+  "cycle": 6,
+  "init": 36,
+  "seed": 458000,
+  "fault": "A",
+  "gain": 1.05
+ },
+ {
+  "id": 433,
+  "case": 2,
+  "cycle": 6,
+  "init": 22,
+  "seed": 458250,
+  "fault": "B",
+  "gain": 1.0
+ },
+ {
+  "id": 434,
+  "case": 5,
+  "cycle": 6,
+  "init": 36,
+  "seed": 458500,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 435,
+  "case": 2,
+  "cycle": 6,
+  "init": 32,
+  "seed": 458750,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 436,
+  "case": 0,
+  "cycle": 6,
+  "init": 32,
+  "seed": 459000,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 437,
+  "case": 4,
+  "cycle": 6,
+  "init": 22,
+  "seed": 459250,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 438,
+  "case": 4,
+  "cycle": 6,
+  "init": 32,
+  "seed": 459500,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 439,
+  "case": 3,
+  "cycle": 6,
+  "init": 36,
+  "seed": 459750,
+  "fault": "C",
+  "gain": 1.1
+ },
+ {
+  "id": 440,
+  "case": 1,
+  "cycle": 6,
+  "init": 18,
+  "seed": 460000,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 441,
+  "case": 3,
+  "cycle": 6,
+  "init": 18,
+  "seed": 460250,
+  "fault": "hysteresis",
+  "gain": 1.0
+ },
+ {
+  "id": 442,
+  "case": 0,
+  "cycle": 6,
+  "init": 22,
+  "seed": 460500,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 443,
+  "case": 5,
+  "cycle": 6,
+  "init": 18,
+  "seed": 460750,
+  "fault": "switch",
+  "gain": 0.9
+ },
+ {
+  "id": 444,
+  "case": 5,
+  "cycle": 6,
+  "init": 35,
+  "seed": 461000,
+  "fault": "compound",
+  "gain": 0.95
+ },
+ {
+  "id": 445,
+  "case": 1,
+  "cycle": 6,
+  "init": 25,
+  "seed": 461250,
+  "fault": "healthy",
+  "gain": 1.1
+ },
+ {
+  "id": 446,
+  "case": 4,
+  "cycle": 6,
+  "init": 21,
+  "seed": 461500,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 447,
+  "case": 1,
+  "cycle": 6,
+  "init": 35,
+  "seed": 461750,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 448,
+  "case": 3,
+  "cycle": 6,
+  "init": 35,
+  "seed": 462000,
+  "fault": "backlash",
+  "gain": 0.9
+ },
+ {
+  "id": 449,
+  "case": 4,
+  "cycle": 6,
+  "init": 39,
+  "seed": 462250,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 450,
+  "case": 5,
+  "cycle": 6,
+  "init": 25,
+  "seed": 462500,
+  "fault": "D",
+  "gain": 0.95
+ },
+ {
+  "id": 451,
+  "case": 2,
+  "cycle": 6,
+  "init": 21,
+  "seed": 462750,
+  "fault": "saturation",
+  "gain": 0.95
+ },
+ {
+  "id": 452,
+  "case": 0,
+  "cycle": 6,
+  "init": 31,
+  "seed": 463000,
+  "fault": "switch",
+  "gain": 0.9
+ },
+ {
+  "id": 453,
+  "case": 0,
+  "cycle": 6,
+  "init": 21,
+  "seed": 463250,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 454,
+  "case": 3,
+  "cycle": 6,
+  "init": 25,
+  "seed": 463500,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 455,
+  "case": 2,
+  "cycle": 6,
+  "init": 39,
+  "seed": 463750,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 456,
+  "case": 3,
+  "cycle": 6,
+  "init": 42,
+  "seed": 464000,
+  "fault": "A",
+  "gain": 1.0
+ },
+ {
+  "id": 457,
+  "case": 5,
+  "cycle": 6,
+  "init": 24,
+  "seed": 464250,
+  "fault": "hysteresis",
+  "gain": 0.9
+ },
+ {
+  "id": 458,
+  "case": 0,
+  "cycle": 6,
+  "init": 38,
+  "seed": 464500,
+  "fault": "D",
+  "gain": 1.1
+ },
+ {
+  "id": 459,
+  "case": 2,
+  "cycle": 6,
+  "init": 38,
+  "seed": 464750,
+  "fault": "deadband",
+  "gain": 0.9
+ },
+ {
+  "id": 460,
+  "case": 2,
+  "cycle": 6,
+  "init": 28,
+  "seed": 465000,
+  "fault": "healthy",
+  "gain": 0.95
+ },
+ {
+  "id": 461,
+  "case": 3,
+  "cycle": 6,
+  "init": 24,
+  "seed": 465250,
+  "fault": "saturation",
+  "gain": 1.0
+ },
+ {
+  "id": 462,
+  "case": 4,
+  "cycle": 6,
+  "init": 38,
+  "seed": 465500,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 463,
+  "case": 4,
+  "cycle": 6,
+  "init": 28,
+  "seed": 465750,
+  "fault": "B",
+  "gain": 0.95
+ },
+ {
+  "id": 464,
+  "case": 0,
+  "cycle": 6,
+  "init": 20,
+  "seed": 466000,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 465,
+  "case": 1,
+  "cycle": 6,
+  "init": 24,
+  "seed": 466250,
+  "fault": "step",
+  "gain": 1.0
+ },
+ {
+  "id": 466,
+  "case": 1,
+  "cycle": 6,
+  "init": 34,
+  "seed": 466500,
+  "fault": "switch",
+  "gain": 1.05
+ },
+ {
+  "id": 467,
+  "case": 5,
+  "cycle": 6,
+  "init": 42,
+  "seed": 466750,
+  "fault": "C",
+  "gain": 1.0
+ },
+ {
+  "id": 468,
+  "case": 3,
+  "cycle": 6,
+  "init": 41,
+  "seed": 467000,
+  "fault": "deadband",
+  "gain": 1.05
+ },
+ {
+  "id": 469,
+  "case": 0,
+  "cycle": 6,
+  "init": 37,
+  "seed": 467250,
+  "fault": "hysteresis",
+  "gain": 1.05
+ },
+ {
+  "id": 470,
+  "case": 4,
+  "cycle": 6,
+  "init": 27,
+  "seed": 467500,
+  "fault": "saturation",
+  "gain": 1.05
+ },
+ {
+  "id": 471,
+  "case": 5,
+  "cycle": 6,
+  "init": 41,
+  "seed": 467750,
+  "fault": "backlash",
+  "gain": 1.1
+ },
+ {
+  "id": 472,
+  "case": 0,
+  "cycle": 6,
+  "init": 27,
+  "seed": 468000,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 473,
+  "case": 3,
+  "cycle": 6,
+  "init": 31,
+  "seed": 468250,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 474,
+  "case": 2,
+  "cycle": 6,
+  "init": 37,
+  "seed": 468500,
+  "fault": "switch",
+  "gain": 0.9
+ },
+ {
+  "id": 475,
+  "case": 5,
+  "cycle": 6,
+  "init": 31,
+  "seed": 468750,
+  "fault": "B",
+  "gain": 1.05
+ },
+ {
+  "id": 476,
+  "case": 4,
+  "cycle": 6,
+  "init": 17,
+  "seed": 469000,
+  "fault": "A",
+  "gain": 1.1
+ },
+ {
+  "id": 477,
+  "case": 1,
+  "cycle": 6,
+  "init": 23,
+  "seed": 469250,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 478,
+  "case": 2,
+  "cycle": 6,
+  "init": 27,
+  "seed": 469500,
+  "fault": "step",
+  "gain": 1.1
+ },
+ {
+  "id": 479,
+  "case": 1,
+  "cycle": 6,
+  "init": 41,
+  "seed": 469750,
+  "fault": "D",
+  "gain": 1.0
+ },
+ {
+  "id": 480,
+  "case": 5,
+  "cycle": 6,
+  "init": 20,
+  "seed": 470000,
+  "fault": "A",
+  "gain": 0.9
+ },
+ {
+  "id": 481,
+  "case": 1,
+  "cycle": 6,
+  "init": 30,
+  "seed": 470250,
+  "fault": "C",
+  "gain": 0.95
+ },
+ {
+  "id": 482,
+  "case": 5,
+  "cycle": 6,
+  "init": 30,
+  "seed": 470500,
+  "fault": "saturation",
+  "gain": 0.9
+ },
+ {
+  "id": 483,
+  "case": 3,
+  "cycle": 6,
+  "init": 40,
+  "seed": 470750,
+  "fault": "switch",
+  "gain": 0.95
+ },
+ {
+  "id": 484,
+  "case": 2,
+  "cycle": 6,
+  "init": 16,
+  "seed": 471000,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 485,
+  "case": 4,
+  "cycle": 6,
+  "init": 34,
+  "seed": 471250,
+  "fault": "healthy",
+  "gain": 0.9
+ },
+ {
+  "id": 486,
+  "case": 2,
+  "cycle": 6,
+  "init": 26,
+  "seed": 471500,
+  "fault": "compound",
+  "gain": 1.05
+ },
+ {
+  "id": 487,
+  "case": 1,
+  "cycle": 6,
+  "init": 40,
+  "seed": 471750,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 488,
+  "case": 4,
+  "cycle": 6,
+  "init": 16,
+  "seed": 472000,
+  "fault": "deadband",
+  "gain": 1.1
+ },
+ {
+  "id": 489,
+  "case": 3,
+  "cycle": 6,
+  "init": 30,
+  "seed": 472250,
+  "fault": "step",
+  "gain": 1.05
+ },
+ {
+  "id": 490,
+  "case": 0,
+  "cycle": 6,
+  "init": 26,
+  "seed": 472500,
+  "fault": "backlash",
+  "gain": 0.95
+ },
+ {
+  "id": 491,
+  "case": 0,
+  "cycle": 6,
+  "init": 16,
+  "seed": 472750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 492,
+  "case": 5,
+  "cycle": 6,
+  "init": 37,
+  "seed": 473000,
+  "fault": "healthy",
+  "gain": 1.0
+ },
+ {
+  "id": 493,
+  "case": 2,
+  "cycle": 6,
+  "init": 43,
+  "seed": 473250,
+  "fault": "hysteresis",
+  "gain": 0.95
+ },
+ {
+  "id": 494,
+  "case": 4,
+  "cycle": 6,
+  "init": 33,
+  "seed": 473500,
+  "fault": "step",
+  "gain": 0.95
+ },
+ {
+  "id": 495,
+  "case": 1,
+  "cycle": 6,
+  "init": 19,
+  "seed": 473750,
+  "fault": "B",
+  "gain": 1.1
+ },
+ {
+  "id": 496,
+  "case": 0,
+  "cycle": 6,
+  "init": 43,
+  "seed": 474000,
+  "fault": "saturation",
+  "gain": 1.05
+ },
+ {
+  "id": 497,
+  "case": 3,
+  "cycle": 6,
+  "init": 19,
+  "seed": 474250,
+  "fault": "D",
+  "gain": 0.9
+ },
+ {
+  "id": 498,
+  "case": 5,
+  "cycle": 6,
+  "init": 19,
+  "seed": 474500,
+  "fault": "deadband",
+  "gain": 0.95
+ },
+ {
+  "id": 499,
+  "case": 4,
+  "cycle": 6,
+  "init": 43,
+  "seed": 474750,
+  "fault": "switch",
+  "gain": 1.0
+ },
+ {
+  "id": 500,
+  "case": 0,
+  "cycle": 6,
+  "init": 33,
+  "seed": 475000,
+  "fault": "A",
+  "gain": 0.95
+ },
+ {
+  "id": 501,
+  "case": 3,
+  "cycle": 6,
+  "init": 29,
+  "seed": 475250,
+  "fault": "compound",
+  "gain": 1.1
+ },
+ {
+  "id": 502,
+  "case": 2,
+  "cycle": 6,
+  "init": 33,
+  "seed": 475500,
+  "fault": "C",
+  "gain": 0.9
+ },
+ {
+  "id": 503,
+  "case": 1,
+  "cycle": 6,
+  "init": 29,
+  "seed": 475750,
+  "fault": "backlash",
+  "gain": 0.9
+ }
+]
